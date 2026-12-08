@@ -1,0 +1,971 @@
+{
+  "contentSlug": "basic-arabic-education-communication",
+  "titleTr": "Eğitim, öğrenim ve iletişim araçları",
+  "titleAr": "التعليم والدراسة ووسائل الاتصال",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-06-1-01",
+      "titleTr": "Eğitim, öğrenim ve iletişim araçları · Kart 1",
+      "titleAr": "التعليم والدراسة ووسائل الاتصال",
+      "words": [
+        {
+          "front": "مَدْرَسَة",
+          "back": "okul",
+          "metadata": {
+            "sourceId": "kelime_111",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَدَارِس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "جَامِعَة",
+          "back": "üniversite",
+          "metadata": {
+            "sourceId": "kelime_112",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جَامِعَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "صَفّ",
+          "back": "sınıf",
+          "metadata": {
+            "sourceId": "kelime_113",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صُفُوف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-01",
+            "note": "Sıra anlamı da vardır; burada eğitim sınıfı."
+          }
+        },
+        {
+          "front": "طَالِب",
+          "back": "öğrenci",
+          "metadata": {
+            "sourceId": "kelime_114",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "طُلَّاب",
+            "feminine": "طَالِبَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-01",
+            "note": "Dişil: طَالِبَة."
+          }
+        },
+        {
+          "front": "مُعَلِّم",
+          "back": "öğretmen",
+          "metadata": {
+            "sourceId": "kelime_115",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُعَلِّمُون",
+            "feminine": "مُعَلِّمَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-01",
+            "note": "Dişil: مُعَلِّمَة."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-06-1-02",
+      "titleTr": "Eğitim, öğrenim ve iletişim araçları · Kart 2",
+      "titleAr": "التعليم والدراسة ووسائل الاتصال",
+      "words": [
+        {
+          "front": "كِتَاب",
+          "back": "kitap",
+          "metadata": {
+            "sourceId": "kelime_116",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "كُتُب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "دَفْتَر",
+          "back": "defter",
+          "metadata": {
+            "sourceId": "kelime_117",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "دَفَاتِر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "قَلَم",
+          "back": "kalem",
+          "metadata": {
+            "sourceId": "kelime_118",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَقْلَام",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "وَرَقَة",
+          "back": "kâğıt; yaprak",
+          "metadata": {
+            "sourceId": "kelime_119",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَوْرَاق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَقِيبَة",
+          "back": "çanta",
+          "metadata": {
+            "sourceId": "kelime_120",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَقَائِب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-06-1-03",
+      "titleTr": "Eğitim, öğrenim ve iletişim araçları · Kart 3",
+      "titleAr": "التعليم والدراسة ووسائل الاتصال",
+      "words": [
+        {
+          "front": "دَرْس",
+          "back": "ders",
+          "metadata": {
+            "sourceId": "kelime_121",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "دُرُوس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "وَاجِب",
+          "back": "ödev; görev",
+          "metadata": {
+            "sourceId": "kelime_122",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "وَاجِبَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "اِمْتِحَان",
+          "back": "sınav",
+          "metadata": {
+            "sourceId": "kelime_123",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "اِمْتِحَانَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "سُؤَال",
+          "back": "soru",
+          "metadata": {
+            "sourceId": "kelime_124",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسْئِلَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "جَوَاب",
+          "back": "cevap",
+          "metadata": {
+            "sourceId": "kelime_125",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَجْوِبَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-06-1-04",
+      "titleTr": "Eğitim, öğrenim ve iletişim araçları · Kart 4",
+      "titleAr": "التعليم والدراسة ووسائل الاتصال",
+      "words": [
+        {
+          "front": "لُغَة",
+          "back": "dil",
+          "metadata": {
+            "sourceId": "kelime_126",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "لُغَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "كَلِمَة",
+          "back": "kelime",
+          "metadata": {
+            "sourceId": "kelime_127",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "كَلِمَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "جُمْلَة",
+          "back": "cümle",
+          "metadata": {
+            "sourceId": "kelime_128",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جُمَل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَرْف",
+          "back": "harf",
+          "metadata": {
+            "sourceId": "kelime_129",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حُرُوف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "صَفْحَة",
+          "back": "sayfa",
+          "metadata": {
+            "sourceId": "kelime_130",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَفَحَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-04",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-06-1-05",
+      "titleTr": "Eğitim, öğrenim ve iletişim araçları · Kart 5",
+      "titleAr": "التعليم والدراسة ووسائل الاتصال",
+      "words": [
+        {
+          "front": "هَاتِف",
+          "back": "telefon",
+          "metadata": {
+            "sourceId": "kelime_131",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "هَوَاتِف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَاسُوب",
+          "back": "bilgisayar",
+          "metadata": {
+            "sourceId": "kelime_132",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَوَاسِيب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "إِنْتَرْنِت",
+          "back": "internet",
+          "metadata": {
+            "sourceId": "kelime_133",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-05",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "رِسَالَة",
+          "back": "mesaj; mektup",
+          "metadata": {
+            "sourceId": "kelime_134",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رَسَائِل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "صَوْت",
+          "back": "ses",
+          "metadata": {
+            "sourceId": "kelime_135",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَصْوَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "06-1-05",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-06-2-01",
+      "titleTr": "Eğitim, öğrenim ve iletişim araçları · Kart 6",
+      "titleAr": "التعليم والدراسة ووسائل الاتصال",
+      "words": [
+        {
+          "front": "مَكْتَبَة",
+          "back": "kütüphane; kitapçı",
+          "metadata": {
+            "sourceId": "kelime_506",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَكْتَبَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-01",
+            "note": "İki anlamı da bağlama göre kullanılır."
+          }
+        },
+        {
+          "front": "سَبُّورَة",
+          "back": "yazı tahtası",
+          "metadata": {
+            "sourceId": "kelime_507",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَبُّورَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِمْحَاة",
+          "back": "silgi",
+          "metadata": {
+            "sourceId": "kelime_508",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَمَاحٍ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-01",
+            "note": "Belirli çoğul: الْمَمَاحِي."
+          }
+        },
+        {
+          "front": "مِسْطَرَة",
+          "back": "cetvel",
+          "metadata": {
+            "sourceId": "kelime_509",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَسَاطِر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "قَامُوس",
+          "back": "sözlük",
+          "metadata": {
+            "sourceId": "kelime_510",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قَوَامِيس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-06-2-02",
+      "titleTr": "Eğitim, öğrenim ve iletişim araçları · Kart 7",
+      "titleAr": "التعليم والدراسة ووسائل الاتصال",
+      "words": [
+        {
+          "front": "مَادَّة دِرَاسِيَّة",
+          "back": "ders; ders konusu",
+          "metadata": {
+            "sourceId": "kelime_511",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَوَادّ دِرَاسِيَّة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مُحَاضَرَة",
+          "back": "üniversite dersi; konferans",
+          "metadata": {
+            "sourceId": "kelime_512",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُحَاضَرَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "شَهَادَة",
+          "back": "diploma; belge",
+          "metadata": {
+            "sourceId": "kelime_513",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شَهَادَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "دَرَجَة",
+          "back": "not; derece",
+          "metadata": {
+            "sourceId": "kelime_514",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "دَرَجَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-02",
+            "note": "Burada sınav notu; sıcaklık derecesinde de kullanılır."
+          }
+        },
+        {
+          "front": "نَجَاح",
+          "back": "başarı",
+          "metadata": {
+            "sourceId": "kelime_515",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "نَجَاحَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-02",
+            "note": "نَجَاحَات ayrı başarıları anlatır; soyut başarı kavramında نَجَاح kullanılır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-06-2-03",
+      "titleTr": "Eğitim, öğrenim ve iletişim araçları · Kart 8",
+      "titleAr": "التعليم والدراسة ووسائل الاتصال",
+      "words": [
+        {
+          "front": "خَطَأ",
+          "back": "hata",
+          "metadata": {
+            "sourceId": "kelime_516",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَخْطَاء",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "قَاعِدَة",
+          "back": "kural",
+          "metadata": {
+            "sourceId": "kelime_517",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قَوَاعِد",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَعْنًى",
+          "back": "anlam",
+          "metadata": {
+            "sourceId": "kelime_518",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَعَانٍ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-03",
+            "note": "Belirli çoğul: الْمَعَانِي."
+          }
+        },
+        {
+          "front": "مِثَال",
+          "back": "örnek",
+          "metadata": {
+            "sourceId": "kelime_519",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمْثِلَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "شَاشَة",
+          "back": "ekran",
+          "metadata": {
+            "sourceId": "kelime_520",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شَاشَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-06-2-04",
+      "titleTr": "Eğitim, öğrenim ve iletişim araçları · Kart 9",
+      "titleAr": "التعليم والدراسة ووسائل الاتصال",
+      "words": [
+        {
+          "front": "شَاحِن",
+          "back": "şarj cihazı",
+          "metadata": {
+            "sourceId": "kelime_521",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شَوَاحِن",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "بَطَّارِيَّة",
+          "back": "pil; batarya",
+          "metadata": {
+            "sourceId": "kelime_522",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بَطَّارِيَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "صُورَة",
+          "back": "fotoğraf; resim",
+          "metadata": {
+            "sourceId": "kelime_523",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صُوَر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "تَطْبِيق",
+          "back": "uygulama",
+          "metadata": {
+            "sourceId": "kelime_524",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تَطْبِيقَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-04",
+            "note": "Burada telefon/bilgisayar uygulaması."
+          }
+        },
+        {
+          "front": "مِلَفّ",
+          "back": "dosya",
+          "metadata": {
+            "sourceId": "kelime_525",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مِلَفَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "06-2-04",
+            "note": ""
+          }
+        }
+      ]
+    }
+  ]
+}

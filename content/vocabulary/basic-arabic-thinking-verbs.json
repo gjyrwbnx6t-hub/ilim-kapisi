@@ -1,0 +1,757 @@
+{
+  "contentSlug": "basic-arabic-thinking-verbs",
+  "titleTr": "Düşünme, öğrenme ve algılama fiilleri",
+  "titleAr": "أفعال التفكير والتعلم والإدراك",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-17-1-01",
+      "titleTr": "Düşünme, öğrenme ve algılama fiilleri · Kart 1",
+      "titleAr": "أفعال التفكير والتعلم والإدراك",
+      "words": [
+        {
+          "front": "عَرَفَ",
+          "back": "bilmek; tanımak",
+          "metadata": {
+            "sourceId": "kelime_336",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَعْرِفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-01",
+            "note": "Bir kişiyi tanımak veya bir bilgiyi bilmek."
+          }
+        },
+        {
+          "front": "عَلِمَ",
+          "back": "bilmek; haberdar olmak",
+          "metadata": {
+            "sourceId": "kelime_337",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَعْلَمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-01",
+            "note": "عَلِمَ أَنَّ … olduğunu öğrendi/bildi; عَرَفَ ile bazı bağlamlarda örtüşür."
+          }
+        },
+        {
+          "front": "فَهِمَ",
+          "back": "anlamak",
+          "metadata": {
+            "sourceId": "kelime_338",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَفْهَمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-01",
+            "note": "Sözü, metni veya durumu anlamak."
+          }
+        },
+        {
+          "front": "تَعَلَّمَ",
+          "back": "öğrenmek",
+          "metadata": {
+            "sourceId": "kelime_339",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَعَلَّمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-01",
+            "note": "Bilgi veya beceri edinmek."
+          }
+        },
+        {
+          "front": "دَرَسَ",
+          "back": "ders çalışmak; öğrenim görmek",
+          "metadata": {
+            "sourceId": "kelime_340",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَدْرُسُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-01",
+            "note": "Bir konuyu incelemek anlamı da vardır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-17-1-02",
+      "titleTr": "Düşünme, öğrenme ve algılama fiilleri · Kart 2",
+      "titleAr": "أفعال التفكير والتعلم والإدراك",
+      "words": [
+        {
+          "front": "قَرَأَ",
+          "back": "okumak",
+          "metadata": {
+            "sourceId": "kelime_341",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَقْرَأُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-02",
+            "note": "Yazılı metni okumak."
+          }
+        },
+        {
+          "front": "كَتَبَ",
+          "back": "yazmak",
+          "metadata": {
+            "sourceId": "kelime_342",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَكْتُبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-02",
+            "note": "Metin, mesaj vb. yazmak."
+          }
+        },
+        {
+          "front": "سَمِعَ",
+          "back": "duymak; işitmek",
+          "metadata": {
+            "sourceId": "kelime_343",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْمَعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-02",
+            "note": "Sesin kulağa gelmesi."
+          }
+        },
+        {
+          "front": "اِسْتَمَعَ",
+          "back": "dinlemek",
+          "metadata": {
+            "sourceId": "kelime_344",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَمِعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-02",
+            "note": "اِسْتَمَعَ إِلَى …i dinlemek; dikkatle işitmeye yönelmek."
+          }
+        },
+        {
+          "front": "رَأَى",
+          "back": "görmek",
+          "metadata": {
+            "sourceId": "kelime_345",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَرَى",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-02",
+            "note": "Gözle görmek; bağlama göre bir görüşü benimsemek de olabilir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-17-1-03",
+      "titleTr": "Düşünme, öğrenme ve algılama fiilleri · Kart 3",
+      "titleAr": "أفعال التفكير والتعلم والإدراك",
+      "words": [
+        {
+          "front": "نَظَرَ",
+          "back": "bakmak",
+          "metadata": {
+            "sourceId": "kelime_346",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْظُرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-03",
+            "note": "نَظَرَ إِلَى …e bakmak."
+          }
+        },
+        {
+          "front": "فَكَّرَ",
+          "back": "düşünmek",
+          "metadata": {
+            "sourceId": "kelime_347",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُفَكِّرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-03",
+            "note": "فَكَّرَ فِي … hakkında düşünmek."
+          }
+        },
+        {
+          "front": "تَذَكَّرَ",
+          "back": "hatırlamak",
+          "metadata": {
+            "sourceId": "kelime_348",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَذَكَّرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-03",
+            "note": "Bilgiyi veya olayı yeniden hatırlamak."
+          }
+        },
+        {
+          "front": "نَسِيَ",
+          "back": "unutmak",
+          "metadata": {
+            "sourceId": "kelime_349",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْسَى",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-03",
+            "note": "Bir şeyi veya yapacağı işi unutmak."
+          }
+        },
+        {
+          "front": "حَفِظَ",
+          "back": "ezberlemek; korumak",
+          "metadata": {
+            "sourceId": "kelime_350",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْفَظُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "17-1-03",
+            "note": "حَفِظَ الدَّرْسَ dersi ezberledi; حَفِظَ الْمِلَفَّ dosyayı kaydetti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-17-2-01",
+      "titleTr": "Düşünme, öğrenme ve algılama fiilleri · Kart 4",
+      "titleAr": "أفعال التفكير والتعلم والإدراك",
+      "words": [
+        {
+          "front": "عَلَّمَ",
+          "back": "öğretmek",
+          "metadata": {
+            "sourceId": "kelime_726",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُعَلِّمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-01",
+            "note": "عَلَّمَ شَخْصًا شَيْئًا birine bir şey öğretmek."
+          }
+        },
+        {
+          "front": "شَرَحَ",
+          "back": "açıklamak; anlatmak",
+          "metadata": {
+            "sourceId": "kelime_727",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَشْرَحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-01",
+            "note": "Bir konuyu açıklığa kavuşturmak."
+          }
+        },
+        {
+          "front": "رَاجَعَ",
+          "back": "tekrar etmek; gözden geçirmek",
+          "metadata": {
+            "sourceId": "kelime_728",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُرَاجِعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-01",
+            "note": "رَاجَعَ الدَّرْسَ dersi tekrar etti."
+          }
+        },
+        {
+          "front": "كَرَّرَ",
+          "back": "tekrarlamak",
+          "metadata": {
+            "sourceId": "kelime_729",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُكَرِّرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-01",
+            "note": "Sözü veya eylemi yeniden yapmak."
+          }
+        },
+        {
+          "front": "تَرْجَمَ",
+          "back": "tercüme etmek",
+          "metadata": {
+            "sourceId": "kelime_730",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُتَرْجِمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-01",
+            "note": "تَرْجَمَ مِنْ … إِلَى … bir dilden diğerine çevirmek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-17-2-02",
+      "titleTr": "Düşünme, öğrenme ve algılama fiilleri · Kart 5",
+      "titleAr": "أفعال التفكير والتعلم والإدراك",
+      "words": [
+        {
+          "front": "نَطَقَ",
+          "back": "telaffuz etmek; söylemek",
+          "metadata": {
+            "sourceId": "kelime_731",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْطِقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-02",
+            "note": "نَطَقَ بِالْكَلِمَةِ kelimeyi telaffuz etti."
+          }
+        },
+        {
+          "front": "حَضَرَ",
+          "back": "hazır bulunmak; katılmak",
+          "metadata": {
+            "sourceId": "kelime_732",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْضُرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-02",
+            "note": "حَضَرَ الدَّرْسَ derse katıldı; أَحْضَرَ getirdi fiilinden farklıdır."
+          }
+        },
+        {
+          "front": "حَسَبَ",
+          "back": "hesaplamak",
+          "metadata": {
+            "sourceId": "kelime_733",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْسُبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-02",
+            "note": "حَسَبَ الْمَبْلَغَ tutarı hesapladı; حَسِبَ sandı fiilinden farklıdır."
+          }
+        },
+        {
+          "front": "عَدَّ",
+          "back": "saymak",
+          "metadata": {
+            "sourceId": "kelime_734",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَعُدُّ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-02",
+            "note": "Sayı olarak saymak; أَعَدَّ hazırladı fiilinden farklıdır."
+          }
+        },
+        {
+          "front": "قَارَنَ",
+          "back": "karşılaştırmak",
+          "metadata": {
+            "sourceId": "kelime_735",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُقَارِنُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-02",
+            "note": "قَارَنَ بَيْنَ شَيْئَيْنِ iki şeyi karşılaştırmak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-17-2-03",
+      "titleTr": "Düşünme, öğrenme ve algılama fiilleri · Kart 6",
+      "titleAr": "أفعال التفكير والتعلم والإدراك",
+      "words": [
+        {
+          "front": "مَيَّزَ",
+          "back": "ayırt etmek",
+          "metadata": {
+            "sourceId": "kelime_736",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُمَيِّزُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-03",
+            "note": "مَيَّزَ بَيْنَ … وَ… iki şey arasındaki farkı ayırt etmek."
+          }
+        },
+        {
+          "front": "لَاحَظَ",
+          "back": "fark etmek; gözlemlemek",
+          "metadata": {
+            "sourceId": "kelime_737",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُلَاحِظُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-03",
+            "note": "Bir ayrıntıyı veya değişikliği fark etmek."
+          }
+        },
+        {
+          "front": "اِكْتَشَفَ",
+          "back": "keşfetmek; ortaya çıkarmak",
+          "metadata": {
+            "sourceId": "kelime_738",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَكْتَشِفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-03",
+            "note": "Önceden bilinmeyen bir bilgiyi bulmak."
+          }
+        },
+        {
+          "front": "بَحَثَ",
+          "back": "aramak; araştırmak",
+          "metadata": {
+            "sourceId": "kelime_739",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَبْحَثُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-03",
+            "note": "بَحَثَ عَنْ bir şeyi aramak; بَحَثَ فِي bir konuyu araştırmak."
+          }
+        },
+        {
+          "front": "تَأَكَّدَ",
+          "back": "emin olmak; doğrulamak",
+          "metadata": {
+            "sourceId": "kelime_740",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَأَكَّدُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-03",
+            "note": "تَأَكَّدَ مِنْ …den emin olmak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-17-2-04",
+      "titleTr": "Düşünme, öğrenme ve algılama fiilleri · Kart 7",
+      "titleAr": "أفعال التفكير والتعلم والإدراك",
+      "words": [
+        {
+          "front": "ظَنَّ",
+          "back": "sanmak; zannetmek",
+          "metadata": {
+            "sourceId": "kelime_741",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَظُنُّ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-04",
+            "note": "ظَنَّ أَنَّ … olduğunu sanmak."
+          }
+        },
+        {
+          "front": "قَرَّرَ",
+          "back": "karar vermek",
+          "metadata": {
+            "sourceId": "kelime_742",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُقَرِّرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-04",
+            "note": "قَرَّرَ أَنْ … yapmaya karar vermek."
+          }
+        },
+        {
+          "front": "خَطَّطَ",
+          "back": "planlamak",
+          "metadata": {
+            "sourceId": "kelime_743",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُخَطِّطُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-04",
+            "note": "خَطَّطَ لِـ … için plan yapmak."
+          }
+        },
+        {
+          "front": "حَلَّ",
+          "back": "çözmek",
+          "metadata": {
+            "sourceId": "kelime_744",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحُلُّ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-04",
+            "note": "حَلَّ الْمُشْكِلَةَ sorunu çözdü; حَلَّ يَحِلُّ bazı başka anlamlarda kullanılır."
+          }
+        },
+        {
+          "front": "سَجَّلَ",
+          "back": "kaydetmek; kayda geçirmek",
+          "metadata": {
+            "sourceId": "kelime_745",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُسَجِّلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "17-2-04",
+            "note": "Ses, bilgi veya bir kişinin kaydını almak."
+          }
+        }
+      ]
+    }
+  ]
+}

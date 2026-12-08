@@ -1,14 +1,21 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, Eye, MoreHorizontal } from "lucide-react";
-import { SpeakButton, speakFrontText } from "@/components/course/VocabularySpeak";
+import {
+  SpeakButton,
+  speakFrontText,
+  speakText,
+} from "@/components/course/VocabularySpeak";
 import {
   BROWSE_STATUS_META,
   type BrowseFlashcardWord,
 } from "@/lib/rearapca-browse-flashcards";
+import { stripArabicDiacritics } from "@/lib/rearapca-settings";
 
 type FirstSide = "foreign" | "turkish";
+
+const SWIPE_THRESHOLD_PX = 64;
 
 interface BrowseFlashcardsSessionProps {
   courseSlugs: string[];
@@ -16,6 +23,12 @@ interface BrowseFlashcardsSessionProps {
   firstSide: FirstSide;
   showTranslationAtOnce: boolean;
   autoPronounce: boolean;
+  handsFreeDelays?: {
+    translationMs: number;
+    cardMs: number;
+  };
+  showDiacritics: boolean;
+  speechRate: number;
   onBack: () => void;
 }
 
@@ -42,6 +55,9 @@ export default function BrowseFlashcardsSession({
   firstSide,
   showTranslationAtOnce,
   autoPronounce,
+  handsFreeDelays,
+  showDiacritics,
+  speechRate,
   onBack,
 }: BrowseFlashcardsSessionProps) {
   const [words, setWords] = useState<BrowseFlashcardWord[]>([]);
@@ -49,6 +65,11 @@ export default function BrowseFlashcardsSession({
   const [error, setError] = useState<string | null>(null);
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(showTranslationAtOnce);
+  const [dragX, setDragX] = useState(0);
+  const [dragging, setDragging] = useState(false);
+  const dragStartXRef = useRef(0);
+  const activePointerRef = useRef<number | null>(null);
+  const suppressClickRef = useRef(false);
 
   const loadWords = useCallback(async () => {
     setLoading(true);
@@ -105,32 +126,159 @@ export default function BrowseFlashcardsSession({
   const secondaryDir =
     firstSide === "foreign" ? "ltr" : (current?.frontDir ?? "rtl");
 
+  const visiblePrimaryText =
+    !showDiacritics && primaryDir === "rtl"
+      ? stripArabicDiacritics(primaryText)
+      : primaryText;
+  const visibleSecondaryText =
+    !showDiacritics && secondaryDir === "rtl"
+      ? stripArabicDiacritics(secondaryText)
+      : secondaryText;
+
   const foreignVisible =
     firstSide === "foreign" || (firstSide === "turkish" && showSecondary);
 
-  const goBack = () => {
+  const goBack = useCallback(() => {
     if (index <= 0) return;
     setIndex((value) => value - 1);
     setRevealed(showTranslationAtOnce);
-  };
+  }, [index, showTranslationAtOnce]);
 
-  const goForward = () => {
+  const goForward = useCallback(() => {
     if (index >= total - 1) return;
     setIndex((value) => value + 1);
     setRevealed(showTranslationAtOnce);
-  };
+  }, [index, showTranslationAtOnce, total]);
+
+  const handleCardPointerDown = useCallback(
+    (event: React.PointerEvent<HTMLDivElement>) => {
+      if ((event.target as HTMLElement).closest("input, textarea")) return;
+
+      activePointerRef.current = event.pointerId;
+      dragStartXRef.current = event.clientX;
+      setDragging(true);
+
+      const interactiveTarget = (event.target as HTMLElement).closest<HTMLElement>(
+        "button, a",
+      );
+      (interactiveTarget ?? event.currentTarget).setPointerCapture(event.pointerId);
+    },
+    [],
+  );
+
+  const handleCardPointerMove = useCallback(
+    (event: React.PointerEvent<HTMLDivElement>) => {
+      if (activePointerRef.current !== event.pointerId) return;
+      setDragX(event.clientX - dragStartXRef.current);
+    },
+    [],
+  );
+
+  const handleCardPointerUp = useCallback(
+    (event: React.PointerEvent<HTMLDivElement>) => {
+      if (activePointerRef.current !== event.pointerId) return;
+
+      activePointerRef.current = null;
+      setDragging(false);
+      const finalDragX = event.clientX - dragStartXRef.current;
+
+      if (Math.abs(finalDragX) >= SWIPE_THRESHOLD_PX) {
+        suppressClickRef.current = true;
+        window.setTimeout(() => {
+          suppressClickRef.current = false;
+        }, 0);
+
+        if (finalDragX < 0) goForward();
+        else goBack();
+      }
+
+      setDragX(0);
+    },
+    [goBack, goForward],
+  );
+
+  const handleCardPointerCancel = useCallback(() => {
+    activePointerRef.current = null;
+    setDragging(false);
+    setDragX(0);
+  }, []);
+
+  const handleCardClickCapture = useCallback(
+    (event: React.MouseEvent<HTMLDivElement>) => {
+      if (!suppressClickRef.current) return;
+      event.preventDefault();
+      event.stopPropagation();
+      suppressClickRef.current = false;
+    },
+    [],
+  );
 
   useEffect(() => {
     setRevealed(showTranslationAtOnce);
   }, [index, showTranslationAtOnce]);
 
   useEffect(() => {
-    if (loading || !autoPronounce || firstSide !== "foreign" || !current?.front.trim()) {
+    if (
+      handsFreeDelays ||
+      loading ||
+      !autoPronounce ||
+      firstSide !== "foreign" ||
+      !current?.front.trim()
+    ) {
       return;
     }
 
-    speakFrontText(current.front, current.frontDir);
-  }, [loading, autoPronounce, firstSide, current, index]);
+    speakFrontText(current.front, current.frontDir, speechRate);
+  }, [
+    loading,
+    autoPronounce,
+    firstSide,
+    current,
+    handsFreeDelays,
+    index,
+    speechRate,
+  ]);
+
+  useEffect(() => {
+    if (!handsFreeDelays || loading || !current) return;
+
+    setRevealed(false);
+    const foreignLang = current.frontDir === "rtl" ? "ar-SA" : "en-US";
+    const primaryText = firstSide === "foreign" ? current.front : current.answerText;
+    const primaryLang = firstSide === "foreign" ? foreignLang : "tr-TR";
+    const secondaryText = firstSide === "foreign" ? current.answerText : current.front;
+    const secondaryLang = firstSide === "foreign" ? "tr-TR" : foreignLang;
+
+    speakText(primaryText, primaryLang, speechRate);
+
+    const revealTimer = window.setTimeout(() => {
+      setRevealed(true);
+      speakText(secondaryText, secondaryLang, speechRate);
+    }, handsFreeDelays.translationMs);
+
+    const advanceTimer =
+      index < total - 1
+        ? window.setTimeout(
+            goForward,
+            handsFreeDelays.translationMs + handsFreeDelays.cardMs,
+          )
+        : null;
+
+    return () => {
+      window.clearTimeout(revealTimer);
+      if (advanceTimer !== null) window.clearTimeout(advanceTimer);
+      window.speechSynthesis?.cancel();
+    };
+  }, [
+    current,
+    firstSide,
+    goForward,
+    handsFreeDelays,
+    index,
+    loading,
+    speechRate,
+    total,
+  ]);
 
   if (loading) {
     return (
@@ -212,7 +360,21 @@ export default function BrowseFlashcardsSession({
         </div>
       </div>
 
-      <div className="flex flex-1 flex-col rounded-2xl bg-white shadow-sm">
+      <div
+        className={`flex flex-1 touch-none select-none flex-col rounded-2xl bg-white shadow-sm ${
+          dragging ? "cursor-grabbing" : "cursor-grab"
+        }`}
+        style={{
+          transform: `translateX(${dragX}px)`,
+          transition: dragging ? "none" : "transform 220ms ease",
+          opacity: 1 - Math.min(Math.abs(dragX) / 900, 0.18),
+        }}
+        onPointerDown={handleCardPointerDown}
+        onPointerMove={handleCardPointerMove}
+        onPointerUp={handleCardPointerUp}
+        onPointerCancel={handleCardPointerCancel}
+        onClickCapture={handleCardClickCapture}
+      >
         <div className="flex items-center justify-between border-b border-slate-100 px-5 py-3">
           <span className="flex items-center gap-2 text-sm font-semibold text-slate-800">
             <span
@@ -241,7 +403,7 @@ export default function BrowseFlashcardsSession({
                   primaryDir === "rtl" ? "text-right font-arabic" : ""
                 }`}
               >
-                {primaryText}
+                {visiblePrimaryText}
               </p>
               {showSecondary && (
                 <p
@@ -250,12 +412,16 @@ export default function BrowseFlashcardsSession({
                     secondaryDir === "rtl" ? "text-right font-arabic" : ""
                   }`}
                 >
-                  {secondaryText}
+                  {visibleSecondaryText}
                 </p>
               )}
             </div>
             {foreignVisible && current.front.trim() && (
-              <SpeakButton text={current.front} frontDir={current.frontDir} />
+              <SpeakButton
+                text={current.front}
+                frontDir={current.frontDir}
+                rate={speechRate}
+              />
             )}
           </div>
 

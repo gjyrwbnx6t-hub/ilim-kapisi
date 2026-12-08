@@ -120,6 +120,18 @@ create table if not exists public.career_snapshots (
   updated_at timestamptz not null default now()
 );
 
+create table if not exists public.career_records (
+  user_id uuid primary key references public.profiles (id) on delete cascade,
+  data jsonb not null default '{"universities":[]}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+
+create table if not exists public.habit_records (
+  user_id uuid primary key references public.profiles (id) on delete cascade,
+  data jsonb not null default '{"habits":[],"entries":[]}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+
 create table if not exists public.teacher_feedback (
   id uuid primary key default gen_random_uuid(),
   teacher_id uuid not null constraint teacher_feedback_teacher_id_fkey
@@ -344,6 +356,8 @@ alter table public.activity_events enable row level security;
 alter table public.study_progress enable row level security;
 alter table public.teacher_permissions enable row level security;
 alter table public.career_snapshots enable row level security;
+alter table public.career_records enable row level security;
+alter table public.habit_records enable row level security;
 alter table public.teacher_feedback enable row level security;
 
 -- profiles: kişi kendi profilini görür; öğrenciler öğretmen kodu için öğretmenleri,
@@ -432,6 +446,38 @@ create policy career_snapshots_insert_own on public.career_snapshots
 
 drop policy if exists career_snapshots_update_own on public.career_snapshots;
 create policy career_snapshots_update_own on public.career_snapshots
+  for update using (user_id = auth.uid())
+  with check (user_id = auth.uid());
+
+-- career_records: öğrenci kendi kariyer verisini yazar; öğretmen yalnız
+-- Kariyer izni verilen öğrencilerin kaydını görür.
+drop policy if exists career_records_select_own_or_teacher on public.career_records;
+create policy career_records_select_own_or_teacher on public.career_records
+  for select using (
+    user_id = auth.uid()
+    or public.can_teacher_access_student(user_id, 'career')
+  );
+
+drop policy if exists career_records_insert_own on public.career_records;
+create policy career_records_insert_own on public.career_records
+  for insert with check (user_id = auth.uid());
+
+drop policy if exists career_records_update_own on public.career_records;
+create policy career_records_update_own on public.career_records
+  for update using (user_id = auth.uid())
+  with check (user_id = auth.uid());
+
+-- habit_records: yalnızca kullanıcının kendi rutin verisi.
+drop policy if exists habit_records_select_own on public.habit_records;
+create policy habit_records_select_own on public.habit_records
+  for select using (user_id = auth.uid());
+
+drop policy if exists habit_records_insert_own on public.habit_records;
+create policy habit_records_insert_own on public.habit_records
+  for insert with check (user_id = auth.uid());
+
+drop policy if exists habit_records_update_own on public.habit_records;
+create policy habit_records_update_own on public.habit_records
   for update using (user_id = auth.uid())
   with check (user_id = auth.uid());
 

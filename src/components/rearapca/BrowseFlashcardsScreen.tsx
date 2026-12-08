@@ -7,10 +7,12 @@ import { primeSpeechSynthesis } from "@/components/course/VocabularySpeak";
 import type { BrowseWordStatus } from "@/lib/rearapca-browse-flashcards";
 
 import type { RearapcaDomainGroup } from "@/lib/rearapca-types";
+import type { RearapcaSettings } from "@/lib/rearapca-settings";
 
 type WordStatusFilter = BrowseWordStatus;
 
 type FirstSide = "foreign" | "turkish";
+type BrowseScreenMode = "browse" | "hands-free";
 
 const WORD_STATUS_OPTIONS: {
   id: WordStatusFilter;
@@ -45,7 +47,40 @@ function formatWordStatusSummary(filters: Set<WordStatusFilter>): string {
 interface BrowseFlashcardsScreenProps {
   domainGroups: RearapcaDomainGroup[];
   initialSelectedSlugs?: string[];
+  mode?: BrowseScreenMode;
+  settings: RearapcaSettings;
   onBack: () => void;
+}
+
+function DelaySlider({
+  label,
+  value,
+  onChange,
+}: {
+  label: string;
+  value: number;
+  onChange: (value: number) => void;
+}) {
+  return (
+    <div className="border-b border-slate-100 px-5 py-4 last:border-b-0">
+      <div className="flex items-center justify-between gap-4">
+        <span className="text-[15px] text-slate-900">{label}</span>
+        <span className="shrink-0 text-[15px] font-semibold text-sky-500">
+          {value.toFixed(1)} sn
+        </span>
+      </div>
+      <input
+        type="range"
+        min="0.3"
+        max="5"
+        step="0.1"
+        value={value}
+        onChange={(event) => onChange(Number(event.target.value))}
+        className="mt-3 h-2 w-full cursor-pointer accent-sky-500"
+        aria-label={label}
+      />
+    </div>
+  );
 }
 
 function SettingsRow({
@@ -235,8 +270,11 @@ function WordStatusFilterSheet({
 export default function BrowseFlashcardsScreen({
   domainGroups,
   initialSelectedSlugs = [],
+  mode = "browse",
+  settings,
   onBack,
 }: BrowseFlashcardsScreenProps) {
+  const handsFree = mode === "hands-free";
   const readyCourses = useMemo(
     () =>
       domainGroups.flatMap((group) =>
@@ -252,13 +290,33 @@ export default function BrowseFlashcardsScreen({
   const [wordStatusDraft, setWordStatusDraft] = useState<Set<WordStatusFilter>>(
     () => new Set(DEFAULT_WORD_STATUS_FILTERS),
   );
-  const [firstSide, setFirstSide] = useState<FirstSide>("foreign");
+  const [firstSide, setFirstSide] = useState<FirstSide>(
+    settings.newWordsFirst === "arabic" ? "foreign" : "turkish",
+  );
   const [showTranslationAtOnce, setShowTranslationAtOnce] = useState(false);
-  const [autoPronounce, setAutoPronounce] = useState(false);
+  const [autoPronounce, setAutoPronounce] = useState(settings.autoPronounce);
+  const [translationDelaySeconds, setTranslationDelaySeconds] = useState(0.3);
+  const [cardDelaySeconds, setCardDelaySeconds] = useState(0.5);
   const [selectedSlugs, setSelectedSlugs] = useState<Set<string>>(
     () => new Set(initialSelectedSlugs.filter((slug) => readyCourses.some((item) => item.course.slug === slug))),
   );
   const [started, setStarted] = useState(false);
+
+  const selectedCourseSlugs = useMemo(() => [...selectedSlugs], [selectedSlugs]);
+  const selectedStatusFilters = useMemo(
+    () => [...wordStatusFilters],
+    [wordStatusFilters],
+  );
+  const handsFreeDelays = useMemo(
+    () =>
+      handsFree
+        ? {
+            translationMs: translationDelaySeconds * 1000,
+            cardMs: cardDelaySeconds * 1000,
+          }
+        : undefined,
+    [cardDelaySeconds, handsFree, translationDelaySeconds],
+  );
 
   const allSelected =
     readyCourses.length > 0 &&
@@ -294,11 +352,14 @@ export default function BrowseFlashcardsScreen({
   if (started) {
     return (
       <BrowseFlashcardsSession
-        courseSlugs={[...selectedSlugs]}
-        statusFilters={[...wordStatusFilters]}
+        courseSlugs={selectedCourseSlugs}
+        statusFilters={selectedStatusFilters}
         firstSide={firstSide}
-        showTranslationAtOnce={showTranslationAtOnce}
-        autoPronounce={autoPronounce}
+        showTranslationAtOnce={handsFree ? false : showTranslationAtOnce}
+        autoPronounce={handsFree ? true : autoPronounce}
+        handsFreeDelays={handsFreeDelays}
+        showDiacritics={settings.showDiacritics}
+        speechRate={settings.speechRate}
         onBack={() => setStarted(false)}
       />
     );
@@ -327,7 +388,9 @@ export default function BrowseFlashcardsScreen({
         >
           <ArrowLeft className="h-5 w-5" />
         </button>
-        <h2 className="text-lg font-bold text-slate-900">Kartları gözat</h2>
+        <h2 className="text-lg font-bold text-slate-900">
+          {handsFree ? "Eller serbest mod" : "Kartları gözat"}
+        </h2>
       </div>
 
       <div className="space-y-4 pb-24">
@@ -342,18 +405,41 @@ export default function BrowseFlashcardsScreen({
             value={FIRST_SIDE_LABELS[firstSide]}
             onClick={cycleFirstSide}
           />
-          <ToggleRow
-            label="Çeviriyi hemen göster"
-            checked={showTranslationAtOnce}
-            onChange={setShowTranslationAtOnce}
-          />
-          <ToggleRow
-            label="Yabancı kelimeleri otomatik oku"
-            checked={autoPronounce}
-            onChange={setAutoPronounce}
-            disabled={firstSide === "turkish"}
-          />
+          {handsFree ? (
+            <>
+              <DelaySlider
+                label="Kelime ve çeviri arasındaki gecikme"
+                value={translationDelaySeconds}
+                onChange={setTranslationDelaySeconds}
+              />
+              <DelaySlider
+                label="Kartlar arasındaki gecikme"
+                value={cardDelaySeconds}
+                onChange={setCardDelaySeconds}
+              />
+            </>
+          ) : (
+            <>
+              <ToggleRow
+                label="Çeviriyi hemen göster"
+                checked={showTranslationAtOnce}
+                onChange={setShowTranslationAtOnce}
+              />
+              <ToggleRow
+                label="Yabancı kelimeleri otomatik oku"
+                checked={autoPronounce}
+                onChange={setAutoPronounce}
+                disabled={firstSide === "turkish"}
+              />
+            </>
+          )}
         </div>
+
+        {handsFree && (
+          <p className="px-1 text-xs font-semibold uppercase tracking-wide text-slate-500">
+            Kategoriler
+          </p>
+        )}
 
         <div className="overflow-hidden rounded-2xl bg-white shadow-sm">
           <div className="flex items-center gap-3 border-b border-slate-100 px-5 py-4">
@@ -410,13 +496,13 @@ export default function BrowseFlashcardsScreen({
         </div>
       </div>
 
-      <div className="fixed bottom-0 left-0 right-0 border-t border-slate-200 bg-[#e8e8ed]/95 px-4 py-4 backdrop-blur sm:px-6">
+      <div className="rearapca-footer fixed bottom-0 left-0 right-0 border-t border-slate-200 bg-[#e8e8ed]/95 px-4 py-4 backdrop-blur sm:px-6">
         <div className="mx-auto w-full max-w-lg">
           <button
             type="button"
             disabled={selectedSlugs.size === 0}
             onClick={() => {
-              if (autoPronounce && firstSide === "foreign") {
+              if (handsFree || (autoPronounce && firstSide === "foreign")) {
                 primeSpeechSynthesis();
               }
               setStarted(true);

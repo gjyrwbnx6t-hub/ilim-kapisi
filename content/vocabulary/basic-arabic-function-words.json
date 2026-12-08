@@ -1,0 +1,904 @@
+{
+  "contentSlug": "basic-arabic-function-words",
+  "titleTr": "Soru, zamir ve diğer işlev kelimeleri",
+  "titleAr": "أدوات الاستفهام والضمائر والكلمات الوظيفية",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-20-1-01",
+      "titleTr": "Soru, zamir ve diğer işlev kelimeleri · Kart 1",
+      "titleAr": "أدوات الاستفهام والضمائر والكلمات الوظيفية",
+      "words": [
+        {
+          "front": "أَنَا",
+          "back": "ben",
+          "metadata": {
+            "sourceId": "kelime_381",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-01",
+            "note": "Bağımsız kişi zamiri; her iki cinsiyet için."
+          }
+        },
+        {
+          "front": "أَنْتَ",
+          "back": "sen",
+          "metadata": {
+            "sourceId": "kelime_382",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "أَنْتِ"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "20-1-01",
+            "note": "Erkeğe أَنْتَ; kadına أَنْتِ. İki biçim aynı öğrenme maddesinde."
+          }
+        },
+        {
+          "front": "هُوَ",
+          "back": "o; erkek için",
+          "metadata": {
+            "sourceId": "kelime_383",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-01",
+            "note": "Eril tekil zamir; eril kabul edilen nesne için de kullanılır."
+          }
+        },
+        {
+          "front": "هِيَ",
+          "back": "o; kadın için",
+          "metadata": {
+            "sourceId": "kelime_384",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-01",
+            "note": "Dişil tekil zamir; dişil kabul edilen nesne için de kullanılır."
+          }
+        },
+        {
+          "front": "نَحْنُ",
+          "back": "biz",
+          "metadata": {
+            "sourceId": "kelime_385",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-01",
+            "note": "Her iki cinsiyet için."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-20-1-02",
+      "titleTr": "Soru, zamir ve diğer işlev kelimeleri · Kart 2",
+      "titleAr": "أدوات الاستفهام والضمائر والكلمات الوظيفية",
+      "words": [
+        {
+          "front": "هَذَا",
+          "back": "bu; eril",
+          "metadata": {
+            "sourceId": "kelime_386",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-02",
+            "note": "هَذَا كِتَابٌ bu bir kitaptır."
+          }
+        },
+        {
+          "front": "هَذِهِ",
+          "back": "bu; dişil",
+          "metadata": {
+            "sourceId": "kelime_387",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-02",
+            "note": "هَذِهِ سَيَّارَةٌ bu bir arabadır; insan dışı çoğullarla da kullanılabilir."
+          }
+        },
+        {
+          "front": "هُنَا",
+          "back": "burada",
+          "metadata": {
+            "sourceId": "kelime_388",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-02",
+            "note": "Yakın yer bildirir."
+          }
+        },
+        {
+          "front": "هُنَاكَ",
+          "back": "orada; var",
+          "metadata": {
+            "sourceId": "kelime_389",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-02",
+            "note": "هُنَاكَ مَطْعَمٌ bir restoran var."
+          }
+        },
+        {
+          "front": "هَلْ",
+          "back": "mı; mi",
+          "metadata": {
+            "sourceId": "kelime_390",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-02",
+            "note": "Evet/hayır sorusu kurar: هَلْ أَنْتَ جَاهِزٌ؟ Hazır mısın?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-20-1-03",
+      "titleTr": "Soru, zamir ve diğer işlev kelimeleri · Kart 3",
+      "titleAr": "أدوات الاستفهام والضمائر والكلمات الوظيفية",
+      "words": [
+        {
+          "front": "مَنْ",
+          "back": "kim",
+          "metadata": {
+            "sourceId": "kelime_391",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-03",
+            "note": "Kişiyi sorar. مَنْ هَذَا؟ Bu kim? İlgi zamiri kullanımı da vardır."
+          }
+        },
+        {
+          "front": "مَا",
+          "back": "ne",
+          "metadata": {
+            "sourceId": "kelime_392",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-03",
+            "note": "مَا هَذَا؟ Bu ne? Başka bağlamlarda olumsuzluk veya ilgi sözcüğü olabilir."
+          }
+        },
+        {
+          "front": "أَيْنَ",
+          "back": "nerede; nereye",
+          "metadata": {
+            "sourceId": "kelime_393",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-03",
+            "note": "أَيْنَ الْبَيْتُ؟ Ev nerede? Yön için إِلَى أَيْنَ؟ Nereye?"
+          }
+        },
+        {
+          "front": "مَتَى",
+          "back": "ne zaman",
+          "metadata": {
+            "sourceId": "kelime_394",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-03",
+            "note": "Zaman sorar."
+          }
+        },
+        {
+          "front": "كَيْفَ",
+          "back": "nasıl",
+          "metadata": {
+            "sourceId": "kelime_395",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-03",
+            "note": "Durum veya yöntem sorar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-20-1-04",
+      "titleTr": "Soru, zamir ve diğer işlev kelimeleri · Kart 4",
+      "titleAr": "أدوات الاستفهام والضمائر والكلمات الوظيفية",
+      "words": [
+        {
+          "front": "كَمْ",
+          "back": "kaç; ne kadar",
+          "metadata": {
+            "sourceId": "kelime_396",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-04",
+            "note": "كَمْ كِتَابًا؟ Kaç kitap? Sayılan isim genellikle tekil ve mansuptur."
+          }
+        },
+        {
+          "front": "نَعَمْ",
+          "back": "evet",
+          "metadata": {
+            "sourceId": "kelime_397",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-04",
+            "note": "Olumlu cevap sözcüğü."
+          }
+        },
+        {
+          "front": "لَا",
+          "back": "hayır; değil; …me",
+          "metadata": {
+            "sourceId": "kelime_398",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-04",
+            "note": "Olumsuzluk veya yasaklama işlevi cümleye göre değişir; muzâri üzerindeki etkileri farklıdır."
+          }
+        },
+        {
+          "front": "لَيْسَ",
+          "back": "değil",
+          "metadata": {
+            "sourceId": "kelime_399",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "لَيْسَتْ"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "20-1-04",
+            "note": "Dil bilgisi bakımından eksik fiildir; işlevi nedeniyle burada. لَسْتُ ben değilim; لَيْسَتْ dişil biçim."
+          }
+        },
+        {
+          "front": "لَدَى",
+          "back": "…de; yanında; sahip",
+          "metadata": {
+            "sourceId": "kelime_400",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "20-1-04",
+            "note": "لَدَيَّ سُؤَالٌ bir sorum var. İsim/zarf; iyelik anlatımında kullanılır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-20-2-01",
+      "titleTr": "Soru, zamir ve diğer işlev kelimeleri · Kart 5",
+      "titleAr": "أدوات الاستفهام والضمائر والكلمات الوظيفية",
+      "words": [
+        {
+          "front": "أَنْتُمْ",
+          "back": "siz",
+          "metadata": {
+            "sourceId": "kelime_781",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "أَنْتُنَّ؛ أَنْتُمَا"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "20-2-01",
+            "note": "أَنْتُنَّ kadın çoğul; أَنْتُمَا iki kişi. أَنْتُمْ erkek veya karma çoğul."
+          }
+        },
+        {
+          "front": "هُمْ",
+          "back": "onlar",
+          "metadata": {
+            "sourceId": "kelime_782",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "هُنَّ؛ هُمَا"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "20-2-01",
+            "note": "هُنَّ kadın çoğul; هُمَا ikil. هُمْ erkek veya karma çoğul."
+          }
+        },
+        {
+          "front": "ذَلِكَ",
+          "back": "şu; o; eril",
+          "metadata": {
+            "sourceId": "kelime_783",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-01",
+            "note": "Uzak eril işaret sözcüğü."
+          }
+        },
+        {
+          "front": "تِلْكَ",
+          "back": "şu; o; dişil",
+          "metadata": {
+            "sourceId": "kelime_784",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-01",
+            "note": "Uzak dişil işaret sözcüğü; insan dışı çoğullarla da kullanılabilir."
+          }
+        },
+        {
+          "front": "هَؤُلَاءِ",
+          "back": "bunlar",
+          "metadata": {
+            "sourceId": "kelime_785",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-01",
+            "note": "Yakın insan çoğulu için işaret sözcüğü."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-20-2-02",
+      "titleTr": "Soru, zamir ve diğer işlev kelimeleri · Kart 6",
+      "titleAr": "أدوات الاستفهام والضمائر والكلمات الوظيفية",
+      "words": [
+        {
+          "front": "الَّذِي",
+          "back": "…olan; …ki; eril",
+          "metadata": {
+            "sourceId": "kelime_786",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "الَّذِينَ"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "20-2-02",
+            "note": "İlgi zamiri; ek biçim erkek insan çoğulu. الَّذِي جَاءَ gelen kişi."
+          }
+        },
+        {
+          "front": "الَّتِي",
+          "back": "…olan; …ki; dişil",
+          "metadata": {
+            "sourceId": "kelime_787",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "اللَّاتِي"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "20-2-02",
+            "note": "İlgi zamiri; ek biçim kadın çoğulu. İnsan dışı çoğullarla da الَّتِي kullanılır."
+          }
+        },
+        {
+          "front": "مَاذَا",
+          "back": "ne",
+          "metadata": {
+            "sourceId": "kelime_788",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-02",
+            "note": "مَاذَا تُرِيدُ؟ Ne istiyorsun? مَا ile bazı kullanımları örtüşür."
+          }
+        },
+        {
+          "front": "أَيّ",
+          "back": "hangi",
+          "metadata": {
+            "sourceId": "kelime_789",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "أَيَّة"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "20-2-02",
+            "note": "İrabı cümledeki görevine göre değişir; أَيَّة dişil biçim."
+          }
+        },
+        {
+          "front": "لِمَاذَا",
+          "back": "niçin; neden",
+          "metadata": {
+            "sourceId": "kelime_790",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-02",
+            "note": "Sebep sorar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-20-2-03",
+      "titleTr": "Soru, zamir ve diğer işlev kelimeleri · Kart 7",
+      "titleAr": "أدوات الاستفهام والضمائر والكلمات الوظيفية",
+      "words": [
+        {
+          "front": "لَمْ",
+          "back": "…medi; …madı",
+          "metadata": {
+            "sourceId": "kelime_791",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-03",
+            "note": "Muzâriyi cezm eder, geçmişi olumsuzlar: لَمْ يَذْهَبْ gitmedi."
+          }
+        },
+        {
+          "front": "لَنْ",
+          "back": "…meyecek; …mayacak",
+          "metadata": {
+            "sourceId": "kelime_792",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-03",
+            "note": "Muzâriyi nasb eder, geleceği olumsuzlar: لَنْ يَذْهَبَ gitmeyecek."
+          }
+        },
+        {
+          "front": "قَدْ",
+          "back": "…mış olabilir; gerçekten …dı",
+          "metadata": {
+            "sourceId": "kelime_793",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-03",
+            "note": "Mâziyle gerçekleşme/pekiştirme, muzâriyle çoğunlukla olasılık bildirir; tek Türkçe karşılığı yoktur."
+          }
+        },
+        {
+          "front": "سَوْفَ",
+          "back": "…ecek; …acak",
+          "metadata": {
+            "sourceId": "kelime_794",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "سَـ"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "20-2-03",
+            "note": "İki gelecek zaman aracı; سَـ fiile bitişir. سَوْفَ أَذْهَبُ / سَأَذْهَبُ gideceğim."
+          }
+        },
+        {
+          "front": "كُلّ",
+          "back": "her; bütün",
+          "metadata": {
+            "sourceId": "kelime_795",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-03",
+            "note": "كُلُّ يَوْمٍ her gün; irabı cümledeki görevine göre değişir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-20-2-04",
+      "titleTr": "Soru, zamir ve diğer işlev kelimeleri · Kart 8",
+      "titleAr": "أدوات الاستفهام والضمائر والكلمات الوظيفية",
+      "words": [
+        {
+          "front": "بَعْض",
+          "back": "bazı; bir kısmı",
+          "metadata": {
+            "sourceId": "kelime_796",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-04",
+            "note": "بَعْضُ النَّاسِ bazı insanlar."
+          }
+        },
+        {
+          "front": "أَيْضًا",
+          "back": "de; da; ayrıca",
+          "metadata": {
+            "sourceId": "kelime_797",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-04",
+            "note": "أَنَا أَيْضًا ben de."
+          }
+        },
+        {
+          "front": "فَقَطْ",
+          "back": "sadece; yalnızca",
+          "metadata": {
+            "sourceId": "kelime_798",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-04",
+            "note": "Sınırlama bildirir."
+          }
+        },
+        {
+          "front": "جِدًّا",
+          "back": "çok; pek",
+          "metadata": {
+            "sourceId": "kelime_799",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-04",
+            "note": "Sıfatı veya zarfı derecelendirir: جَيِّدٌ جِدًّا çok iyi."
+          }
+        },
+        {
+          "front": "رُبَّمَا",
+          "back": "belki",
+          "metadata": {
+            "sourceId": "kelime_800",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "20-2-04",
+            "note": "Olasılık bildirir."
+          }
+        }
+      ]
+    }
+  ]
+}

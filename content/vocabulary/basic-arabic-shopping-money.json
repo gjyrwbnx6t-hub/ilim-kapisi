@@ -1,0 +1,650 @@
+{
+  "contentSlug": "basic-arabic-shopping-money",
+  "titleTr": "Alışveriş, para ve ölçüler",
+  "titleAr": "التسوق والنقود والمقاييس",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-09-1-01",
+      "titleTr": "Alışveriş, para ve ölçüler · Kart 1",
+      "titleAr": "التسوق والنقود والمقاييس",
+      "words": [
+        {
+          "front": "سُوق",
+          "back": "pazar; çarşı",
+          "metadata": {
+            "sourceId": "kelime_171",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسْوَاق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَتْجَر",
+          "back": "mağaza",
+          "metadata": {
+            "sourceId": "kelime_172",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَتَاجِر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَال",
+          "back": "para; mal",
+          "metadata": {
+            "sourceId": "kelime_173",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمْوَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "نُقُود",
+          "back": "nakit para",
+          "metadata": {
+            "sourceId": "kelime_174",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "نَقْد",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "zaten_cogul",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-01",
+            "note": "Yaygın çoğul/toplu biçim. Ana başlık zaten çoğuldur; yeniden çoğul üretilmez."
+          }
+        },
+        {
+          "front": "سِعْر",
+          "back": "fiyat",
+          "metadata": {
+            "sourceId": "kelime_175",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسْعَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-09-1-02",
+      "titleTr": "Alışveriş, para ve ölçüler · Kart 2",
+      "titleAr": "التسوق والنقود والمقاييس",
+      "words": [
+        {
+          "front": "فَاتُورَة",
+          "back": "fatura; hesap",
+          "metadata": {
+            "sourceId": "kelime_176",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "فَوَاتِير",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "بِطَاقَة",
+          "back": "kart",
+          "metadata": {
+            "sourceId": "kelime_177",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بِطَاقَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "كِيس",
+          "back": "poşet; torba",
+          "metadata": {
+            "sourceId": "kelime_178",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَكْيَاس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "كِيلُوغْرَام",
+          "back": "kilogram",
+          "metadata": {
+            "sourceId": "kelime_179",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "كِيلُوغْرَامَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "لِتْر",
+          "back": "litre",
+          "metadata": {
+            "sourceId": "kelime_180",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "لِتْرَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-09-1-03",
+      "titleTr": "Alışveriş, para ve ölçüler · Kart 3",
+      "titleAr": "التسوق والنقود والمقاييس",
+      "words": [
+        {
+          "front": "مِتْر",
+          "back": "metre",
+          "metadata": {
+            "sourceId": "kelime_181",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمْتَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "قِطْعَة",
+          "back": "parça; adet",
+          "metadata": {
+            "sourceId": "kelime_182",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قِطَع",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "نِصْف",
+          "back": "yarım; yarı",
+          "metadata": {
+            "sourceId": "kelime_183",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَنْصَاف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَجْم",
+          "back": "boyut; hacim",
+          "metadata": {
+            "sourceId": "kelime_184",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَحْجَام",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "رَقْم",
+          "back": "numara; rakam",
+          "metadata": {
+            "sourceId": "kelime_185",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَرْقَام",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "09-1-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-09-2-01",
+      "titleTr": "Alışveriş, para ve ölçüler · Kart 4",
+      "titleAr": "التسوق والنقود والمقاييس",
+      "words": [
+        {
+          "front": "بَنْك",
+          "back": "banka",
+          "metadata": {
+            "sourceId": "kelime_566",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بُنُوك",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "حِسَاب",
+          "back": "hesap",
+          "metadata": {
+            "sourceId": "kelime_567",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حِسَابَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-01",
+            "note": "Banka hesabı dâhil."
+          }
+        },
+        {
+          "front": "عُمْلَة",
+          "back": "para birimi",
+          "metadata": {
+            "sourceId": "kelime_568",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عُمْلَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "دِينَار",
+          "back": "dinar",
+          "metadata": {
+            "sourceId": "kelime_569",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "دَنَانِير",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "لِيرَة",
+          "back": "lira",
+          "metadata": {
+            "sourceId": "kelime_570",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "لِيرَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-09-2-02",
+      "titleTr": "Alışveriş, para ve ölçüler · Kart 5",
+      "titleAr": "التسوق والنقود والمقاييس",
+      "words": [
+        {
+          "front": "دُولَار",
+          "back": "dolar",
+          "metadata": {
+            "sourceId": "kelime_571",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "دُولَارَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "إِيصَال",
+          "back": "makbuz; fiş",
+          "metadata": {
+            "sourceId": "kelime_572",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "إِيصَالَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "خَصْم",
+          "back": "indirim",
+          "metadata": {
+            "sourceId": "kelime_573",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "خُصُومَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-02",
+            "note": "Alışveriş bağlamı; خَصْم rakip anlamından ayrıdır."
+          }
+        },
+        {
+          "front": "عَرْض",
+          "back": "teklif; kampanya",
+          "metadata": {
+            "sourceId": "kelime_574",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عُرُوض",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مُنْتَج",
+          "back": "ürün",
+          "metadata": {
+            "sourceId": "kelime_575",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُنْتَجَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-09-2-03",
+      "titleTr": "Alışveriş, para ve ölçüler · Kart 6",
+      "titleAr": "التسوق والنقود والمقاييس",
+      "words": [
+        {
+          "front": "زَبُون",
+          "back": "müşteri",
+          "metadata": {
+            "sourceId": "kelime_576",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "زَبَائِن",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِيزَان",
+          "back": "terazi",
+          "metadata": {
+            "sourceId": "kelime_577",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَوَازِين",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "وَزْن",
+          "back": "ağırlık",
+          "metadata": {
+            "sourceId": "kelime_578",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَوْزَان",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَقَاس",
+          "back": "beden; ölçü",
+          "metadata": {
+            "sourceId": "kelime_579",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَقَاسَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "رُبْع",
+          "back": "çeyrek; dörtte bir",
+          "metadata": {
+            "sourceId": "kelime_580",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَرْبَاع",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "09-2-03",
+            "note": ""
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import {
   getAcceptableAnswers as getSrsAcceptableAnswers,
   isAnswerCorrect,
 } from "@/lib/rearapca-srs.mjs";
+import { normalizeArabicAnswer } from "@/lib/rearapca-settings";
 
 /** Arka yüzdeki kabul edilebilir Türkçe cevapları çıkarır. */
 export function getAcceptableAnswers(back: string): string[] {
@@ -56,6 +57,12 @@ export function buildLearnWordPool(sets: RearapcaReadySet[]): LearnWordEntry[] {
 
 export function isTurkishAnswerCorrect(input: string, back: string): boolean {
   return isAnswerCorrect(input, back);
+}
+
+export function isArabicAnswerCorrect(input: string, front: string): boolean {
+  const normalizedInput = normalizeArabicAnswer(input);
+  const normalizedFront = normalizeArabicAnswer(front);
+  return normalizedInput.length > 0 && normalizedInput === normalizedFront;
 }
 
 export const MULTIPLE_CHOICE_OPTION_COUNT = 4;

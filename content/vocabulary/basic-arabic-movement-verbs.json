@@ -1,0 +1,650 @@
+{
+  "contentSlug": "basic-arabic-movement-verbs",
+  "titleTr": "Hareket ve ulaşım fiilleri",
+  "titleAr": "أفعال الحركة والتنقل",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-14-1-01",
+      "titleTr": "Hareket ve ulaşım fiilleri · Kart 1",
+      "titleAr": "أفعال الحركة والتنقل",
+      "words": [
+        {
+          "front": "ذَهَبَ",
+          "back": "gitmek",
+          "metadata": {
+            "sourceId": "kelime_281",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَذْهَبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-01",
+            "note": "ذَهَبَ إِلَى …e gitmek."
+          }
+        },
+        {
+          "front": "جَاءَ",
+          "back": "gelmek",
+          "metadata": {
+            "sourceId": "kelime_282",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَجِيءُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-01",
+            "note": "جَاءَ مِنْ …den gelmek. Birini veya bir şeyi getirmek: جَاءَ بِـ."
+          }
+        },
+        {
+          "front": "عَادَ",
+          "back": "dönmek; geri gelmek",
+          "metadata": {
+            "sourceId": "kelime_283",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَعُودُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-01",
+            "note": "عَادَ إِلَى …e dönmek."
+          }
+        },
+        {
+          "front": "دَخَلَ",
+          "back": "girmek",
+          "metadata": {
+            "sourceId": "kelime_284",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَدْخُلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-01",
+            "note": "دَخَلَ الْبَيْتَ eve girdi; yer adı doğrudan nesne olabilir."
+          }
+        },
+        {
+          "front": "خَرَجَ",
+          "back": "çıkmak",
+          "metadata": {
+            "sourceId": "kelime_285",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَخْرُجُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-01",
+            "note": "خَرَجَ مِنْ …den çıkmak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-14-1-02",
+      "titleTr": "Hareket ve ulaşım fiilleri · Kart 2",
+      "titleAr": "أفعال الحركة والتنقل",
+      "words": [
+        {
+          "front": "وَصَلَ",
+          "back": "varmak; ulaşmak",
+          "metadata": {
+            "sourceId": "kelime_286",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَصِلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-02",
+            "note": "وَصَلَ إِلَى …e ulaşmak."
+          }
+        },
+        {
+          "front": "سَافَرَ",
+          "back": "seyahat etmek",
+          "metadata": {
+            "sourceId": "kelime_287",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُسَافِرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-02",
+            "note": "سَافَرَ إِلَى …e seyahat etmek."
+          }
+        },
+        {
+          "front": "مَشَى",
+          "back": "yürümek",
+          "metadata": {
+            "sourceId": "kelime_288",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَمْشِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-02",
+            "note": "Yaya ilerlemek."
+          }
+        },
+        {
+          "front": "جَرَى",
+          "back": "koşmak",
+          "metadata": {
+            "sourceId": "kelime_289",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَجْرِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-02",
+            "note": "Akmak veya meydana gelmek anlamları da vardır; burada hareket."
+          }
+        },
+        {
+          "front": "جَلَسَ",
+          "back": "oturmak",
+          "metadata": {
+            "sourceId": "kelime_290",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَجْلِسُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-02",
+            "note": "Oturma eylemi; ikamet etmek için سَكَنَ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-14-1-03",
+      "titleTr": "Hareket ve ulaşım fiilleri · Kart 3",
+      "titleAr": "أفعال الحركة والتنقل",
+      "words": [
+        {
+          "front": "وَقَفَ",
+          "back": "ayakta durmak; durmak",
+          "metadata": {
+            "sourceId": "kelime_291",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَقِفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-03",
+            "note": "وَقَفَ أَمَامَ …in önünde durdu."
+          }
+        },
+        {
+          "front": "قَامَ",
+          "back": "ayağa kalkmak",
+          "metadata": {
+            "sourceId": "kelime_292",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَقُومُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-03",
+            "note": "قَامَ مِنْ مَكَانِهِ yerinden kalktı. قَامَ بِـ başka bir kullanım kalıbıdır."
+          }
+        },
+        {
+          "front": "رَكِبَ",
+          "back": "binmek",
+          "metadata": {
+            "sourceId": "kelime_293",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَرْكَبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-03",
+            "note": "رَكِبَ الْحَافِلَةَ otobüse bindi."
+          }
+        },
+        {
+          "front": "نَزَلَ",
+          "back": "inmek",
+          "metadata": {
+            "sourceId": "kelime_294",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْزِلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-03",
+            "note": "نَزَلَ مِنَ الْحَافِلَةِ otobüsten indi."
+          }
+        },
+        {
+          "front": "صَعِدَ",
+          "back": "çıkmak; yukarı çıkmak",
+          "metadata": {
+            "sourceId": "kelime_295",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَصْعَدُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "14-1-03",
+            "note": "صَعِدَ الدَّرَجَ merdiveni çıktı; خَرَجَ dışarı çıkmaktır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-14-2-01",
+      "titleTr": "Hareket ve ulaşım fiilleri · Kart 4",
+      "titleAr": "أفعال الحركة والتنقل",
+      "words": [
+        {
+          "front": "قَادَ",
+          "back": "sürmek; yönetmek",
+          "metadata": {
+            "sourceId": "kelime_676",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَقُودُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-01",
+            "note": "قَادَ السَّيَّارَةَ araba sürdü."
+          }
+        },
+        {
+          "front": "عَبَرَ",
+          "back": "geçmek; karşıya geçmek",
+          "metadata": {
+            "sourceId": "kelime_677",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَعْبُرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-01",
+            "note": "عَبَرَ الشَّارِعَ caddenin karşısına geçti."
+          }
+        },
+        {
+          "front": "مَرَّ",
+          "back": "geçmek; uğramak",
+          "metadata": {
+            "sourceId": "kelime_678",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَمُرُّ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-01",
+            "note": "مَرَّ بِـ …den geçmek; …e uğramak."
+          }
+        },
+        {
+          "front": "دَارَ",
+          "back": "dönmek; çevresinde dolaşmak",
+          "metadata": {
+            "sourceId": "kelime_679",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَدُورُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-01",
+            "note": "دَارَ حَوْلَ …in çevresinde döndü; geri dönmek için عَادَ."
+          }
+        },
+        {
+          "front": "أَحْضَرَ",
+          "back": "getirmek; hazır etmek",
+          "metadata": {
+            "sourceId": "kelime_680",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُحْضِرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-01",
+            "note": "أَحْضَرَ الْكِتَابَ kitabı getirdi; حَضَرَ hazır bulundu fiilinden farklıdır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-14-2-02",
+      "titleTr": "Hareket ve ulaşım fiilleri · Kart 5",
+      "titleAr": "أفعال الحركة والتنقل",
+      "words": [
+        {
+          "front": "تَحَرَّكَ",
+          "back": "hareket etmek",
+          "metadata": {
+            "sourceId": "kelime_681",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَحَرَّكُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-02",
+            "note": "Bir kişinin veya nesnenin hareketi."
+          }
+        },
+        {
+          "front": "تَوَقَّفَ",
+          "back": "durmak; ara vermek",
+          "metadata": {
+            "sourceId": "kelime_682",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَوَقَّفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-02",
+            "note": "تَوَقَّفَ عَنْ … yapmayı bırakmak; …e ara vermek."
+          }
+        },
+        {
+          "front": "اِنْطَلَقَ",
+          "back": "hareket etmek; yola çıkmak",
+          "metadata": {
+            "sourceId": "kelime_683",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْطَلِقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-02",
+            "note": "اِنْطَلَقَ الْقِطَارُ tren hareket etti."
+          }
+        },
+        {
+          "front": "اِقْتَرَبَ",
+          "back": "yaklaşmak",
+          "metadata": {
+            "sourceId": "kelime_684",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَقْتَرِبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-02",
+            "note": "اِقْتَرَبَ مِنْ …e yaklaşmak."
+          }
+        },
+        {
+          "front": "اِبْتَعَدَ",
+          "back": "uzaklaşmak",
+          "metadata": {
+            "sourceId": "kelime_685",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَبْتَعِدُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-02",
+            "note": "اِبْتَعَدَ عَنْ …den uzaklaşmak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-14-2-03",
+      "titleTr": "Hareket ve ulaşım fiilleri · Kart 6",
+      "titleAr": "أفعال الحركة والتنقل",
+      "words": [
+        {
+          "front": "تَبِعَ",
+          "back": "izlemek; peşinden gitmek",
+          "metadata": {
+            "sourceId": "kelime_686",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتْبَعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-03",
+            "note": "تَبِعَ شَخْصًا birinin peşinden gitmek."
+          }
+        },
+        {
+          "front": "لَحِقَ",
+          "back": "yetişmek; ardından ulaşmak",
+          "metadata": {
+            "sourceId": "kelime_687",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَلْحَقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-03",
+            "note": "لَحِقَ بِـ …e yetişmek."
+          }
+        },
+        {
+          "front": "حَمَلَ",
+          "back": "taşımak; yüklenmek",
+          "metadata": {
+            "sourceId": "kelime_688",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْمِلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-03",
+            "note": "Bir eşyayı taşımak."
+          }
+        },
+        {
+          "front": "نَقَلَ",
+          "back": "nakletmek; bir yerden başka yere taşımak",
+          "metadata": {
+            "sourceId": "kelime_689",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْقُلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-03",
+            "note": "نَقَلَ … مِنْ … إِلَى … bir şeyi bir yerden diğerine taşımak."
+          }
+        },
+        {
+          "front": "رَمَى",
+          "back": "atmak; fırlatmak",
+          "metadata": {
+            "sourceId": "kelime_690",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَرْمِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "14-2-03",
+            "note": "Bir nesneyi atmak."
+          }
+        }
+      ]
+    }
+  ]
+}

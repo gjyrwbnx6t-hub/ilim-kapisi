@@ -12,6 +12,7 @@ const baseLinks = [
   { href: "/departments/usul-al-fiqh", labelKey: "fiqh" },
   { href: "/departments/usul-al-din", labelKey: "din" },
   { href: "/rearapca", labelKey: "rearapca" },
+  { href: "/garibul-kuran-vel-hadis", labelKey: "garib" },
   { href: "/kariyer", labelKey: "career" },
   { href: "/rutin", labelKey: "routine" },
   { href: "/ayarlar", labelKey: "settings" },
@@ -36,7 +37,7 @@ export default function NavLinks({ isAuthed, isTeacher }: NavLinksProps) {
 
   const links: Array<{ href: string; labelKey: NavLabelKey }> = [...baseLinks];
   if (isTeacher) links.push({ href: "/panel", labelKey: "panel" });
-  if (isAuthed && !isTeacher) links.push({ href: "/profil", labelKey: "profile" });
+  if (isAuthed) links.push({ href: "/profil", labelKey: "profile" });
 
   useEffect(() => {
     setMenuOpen(false);

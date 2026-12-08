@@ -13,7 +13,9 @@ import {
 } from "lucide-react";
 import LearnNewWordsScreen from "@/components/rearapca/LearnNewWordsScreen";
 import BrowseFlashcardsScreen from "@/components/rearapca/BrowseFlashcardsScreen";
+import { primeSpeechSynthesis } from "@/components/course/VocabularySpeak";
 import RearapcaAnalyticsPanel from "@/components/rearapca/RearapcaAnalyticsPanel";
+import RearapcaSettingsScreen from "@/components/rearapca/RearapcaSettingsScreen";
 import RearapcaVocabularyPanel from "@/components/rearapca/RearapcaVocabularyPanel";
 import type { RearapcaDomainGroup } from "@/lib/rearapca-types";
 import { DEFAULT_REARAPCA_DAILY_GOAL } from "@/lib/rearapca-srs.mjs";
@@ -27,9 +29,24 @@ import {
   writeSelectedCourseSlugs,
 } from "@/lib/rearapca-course-selection";
 import { useStudyTimeTracker } from "@/hooks/useStudyTimeTracker";
+import {
+  DEFAULT_REARAPCA_SETTINGS,
+  REARAPCA_LAST_NOTIFICATION_STORAGE_KEY,
+  isWithinQuietHours,
+  readRearapcaSettings,
+  writeRearapcaSettings,
+  type RearapcaSettings,
+} from "@/lib/rearapca-settings";
 
 type Tab = "learn" | "vocabulary" | "menu";
-type LearnView = "home" | "new-words" | "review-words" | "mixed-words" | "browse-flashcards";
+type MenuView = "home" | "settings";
+type LearnView =
+  | "home"
+  | "new-words"
+  | "review-words"
+  | "mixed-words"
+  | "browse-flashcards"
+  | "hands-free";
 
 const WEEK_DAYS = ["Pz", "Pt", "Sa", "Ça", "Pe", "Cu", "Ct"] as const;
 
@@ -65,7 +82,7 @@ function TabBar({ active, onChange }: { active: Tab; onChange: (tab: Tab) => voi
   ];
 
   return (
-    <nav className="mx-auto flex w-fit gap-1 rounded-full bg-[#d8d8de] p-1">
+    <nav className="rearapca-segmented mx-auto flex w-fit gap-1 rounded-full bg-[#d8d8de] p-1">
       {tabs.map((tab) => {
         const isActive = active === tab.id;
         return (
@@ -177,6 +194,7 @@ function LearnHome({
   onReviewWords,
   onMixedMode,
   onBrowseFlashcards,
+  onHandsFree,
   onDailyGoalChange,
 }: {
   readyCount: number;
@@ -188,6 +206,7 @@ function LearnHome({
   onReviewWords: () => void;
   onMixedMode: () => void;
   onBrowseFlashcards: () => void;
+  onHandsFree: () => void;
   onDailyGoalChange: (goal: number) => void;
 }) {
   const todayIndex = new Date().getDay();
@@ -268,6 +287,7 @@ function LearnHome({
             </span>
           }
           title="Eller serbest mod"
+          onClick={onHandsFree}
         />
       </ListCard>
 
@@ -363,7 +383,13 @@ function LearnHome({
   );
 }
 
-function MenuPanel({ dailyGoal }: { dailyGoal: number }) {
+function MenuPanel({
+  dailyGoal,
+  onOpenSettings,
+}: {
+  dailyGoal: number;
+  onOpenSettings: () => void;
+}) {
   return (
     <ListCard>
       <ListRow
@@ -373,7 +399,8 @@ function MenuPanel({ dailyGoal }: { dailyGoal: number }) {
           </span>
         }
         title="Ayarlar"
-        subtitle="Yakında"
+        subtitle="Öğrenme, telaffuz ve bildirim tercihleri"
+        onClick={onOpenSettings}
       />
       <ListRow
         icon={
@@ -383,6 +410,7 @@ function MenuPanel({ dailyGoal }: { dailyGoal: number }) {
         }
         title="Günlük hedef"
         subtitle={`${dailyGoal} kelime`}
+        onClick={onOpenSettings}
       />
     </ListCard>
   );
@@ -400,7 +428,11 @@ export default function RearapcaApp({
 
   const [tab, setTab] = useState<Tab>("learn");
   const [learnView, setLearnView] = useState<LearnView>("home");
+  const [menuView, setMenuView] = useState<MenuView>("home");
   const [dailyGoal, setDailyGoal] = useState(DEFAULT_REARAPCA_DAILY_GOAL);
+  const [rearapcaSettings, setRearapcaSettings] = useState<RearapcaSettings>(
+    DEFAULT_REARAPCA_SETTINGS,
+  );
   const [selectedCourseSlugs, setSelectedCourseSlugs] = useState<Set<string>>(
     new Set(),
   );
@@ -430,10 +462,21 @@ export default function RearapcaApp({
     [domainGroups],
   );
 
-  const inLearnSession = tab === "learn" && learnView !== "home";
+  const reviewCourseList = useMemo(
+    () =>
+      rearapcaSettings.reviewScope === "all"
+        ? readyCourseSlugs
+        : selectedCourseList,
+    [readyCourseSlugs, rearapcaSettings.reviewScope, selectedCourseList],
+  );
+
+  const inFocusedView =
+    (tab === "learn" && learnView !== "home") ||
+    (tab === "menu" && menuView === "settings");
 
   useEffect(() => {
     setDailyGoal(readDailyGoalFromStorage());
+    setRearapcaSettings(readRearapcaSettings());
 
     const stored = readSelectedCourseSlugs();
     if (stored.length > 0) {
@@ -473,13 +516,17 @@ export default function RearapcaApp({
 
   const startLearnView = useCallback(
     (view: LearnView) => {
-      if (selectedReadyCount === 0) {
+      const canUseAllCoursesForReview =
+        view === "review-words" &&
+        rearapcaSettings.reviewScope === "all" &&
+        readyCourseSlugs.length > 0;
+      if (selectedReadyCount === 0 && !canUseAllCoursesForReview) {
         setTab("vocabulary");
         return;
       }
       setLearnView(view);
     },
-    [selectedReadyCount],
+    [readyCourseSlugs.length, rearapcaSettings.reviewScope, selectedReadyCount],
   );
 
   const handleToggleCourse = useCallback((slug: string) => {
@@ -580,6 +627,75 @@ export default function RearapcaApp({
     });
   }, []);
 
+  const handleSettingsChange = useCallback((next: RearapcaSettings) => {
+    setRearapcaSettings(writeRearapcaSettings(next));
+  }, []);
+
+  useEffect(() => {
+    if (
+      !rearapcaSettings.notificationsEnabled ||
+      stats.dueCount <= 0 ||
+      typeof window === "undefined" ||
+      !("Notification" in window) ||
+      Notification.permission !== "granted"
+    ) {
+      return;
+    }
+
+    const checkReminder = () => {
+      if (document.visibilityState === "hidden") return;
+      const now = new Date();
+      if (
+        isWithinQuietHours(
+          now.getHours(),
+          rearapcaSettings.quietHoursStart,
+          rearapcaSettings.quietHoursEnd,
+        )
+      ) {
+        return;
+      }
+
+      const lastRaw = window.localStorage.getItem(
+        REARAPCA_LAST_NOTIFICATION_STORAGE_KEY,
+      );
+      const last = lastRaw ? Number(lastRaw) : Number.NaN;
+      if (!Number.isFinite(last)) {
+        window.localStorage.setItem(
+          REARAPCA_LAST_NOTIFICATION_STORAGE_KEY,
+          String(now.getTime()),
+        );
+        return;
+      }
+
+      const minimumGap =
+        rearapcaSettings.notificationFrequencyHours * 60 * 60 * 1000;
+      if (now.getTime() - last < minimumGap) return;
+
+      try {
+        new Notification("Rearapça tekrar zamanı", {
+          body: `${stats.dueCount} kelime tekrarınızı bekliyor.`,
+          tag: "rearapca-review-reminder",
+        });
+        window.localStorage.setItem(
+          REARAPCA_LAST_NOTIFICATION_STORAGE_KEY,
+          String(now.getTime()),
+        );
+      } catch {
+        // Tarayıcı bildirimi oluşturamazsa uygulama sessizce devam eder.
+      }
+    };
+
+    checkReminder();
+    const interval = window.setInterval(checkReminder, 60_000);
+    return () => window.clearInterval(interval);
+  }, [
+    rearapcaSettings.notificationFrequencyHours,
+    rearapcaSettings.notificationsEnabled,
+    rearapcaSettings.quietHoursEnd,
+    rearapcaSettings.quietHoursStart,
+    stats.dueCount,
+  ]);
+
   useEffect(() => {
     let alive = true;
 
@@ -617,6 +733,7 @@ export default function RearapcaApp({
           reviewCount={reviewQueueCount}
           dailyGoal={dailyGoal}
           selectedCourseSlugs={selectedCourseList}
+          settings={rearapcaSettings}
           initialStats={stats}
           onBack={() => setLearnView("home")}
           onStatsChange={handleStatsChange}
@@ -630,7 +747,8 @@ export default function RearapcaApp({
           initialMode="review"
           reviewCount={reviewQueueCount}
           dailyGoal={dailyGoal}
-          selectedCourseSlugs={selectedCourseList}
+          selectedCourseSlugs={reviewCourseList}
+          settings={rearapcaSettings}
           initialStats={stats}
           onBack={() => setLearnView("home")}
           onStatsChange={handleStatsChange}
@@ -645,6 +763,7 @@ export default function RearapcaApp({
           reviewCount={reviewQueueCount}
           dailyGoal={dailyGoal}
           selectedCourseSlugs={selectedCourseList}
+          settings={rearapcaSettings}
           initialStats={stats}
           onBack={() => setLearnView("home")}
           onStatsChange={handleStatsChange}
@@ -657,7 +776,32 @@ export default function RearapcaApp({
         <BrowseFlashcardsScreen
           domainGroups={domainGroups}
           initialSelectedSlugs={selectedCourseList}
+          settings={rearapcaSettings}
           onBack={() => setLearnView("home")}
+        />
+      );
+    }
+
+    if (tab === "learn" && learnView === "hands-free") {
+      return (
+        <BrowseFlashcardsScreen
+          mode="hands-free"
+          domainGroups={domainGroups}
+          initialSelectedSlugs={selectedCourseList}
+          settings={rearapcaSettings}
+          onBack={() => setLearnView("home")}
+        />
+      );
+    }
+
+    if (tab === "menu" && menuView === "settings") {
+      return (
+        <RearapcaSettingsScreen
+          settings={rearapcaSettings}
+          dailyGoal={dailyGoal}
+          onChange={handleSettingsChange}
+          onDailyGoalChange={handleDailyGoalChange}
+          onBack={() => setMenuView("home")}
         />
       );
     }
@@ -671,10 +815,20 @@ export default function RearapcaApp({
             dailyGoal={dailyGoal}
             stats={stats}
             onOpenVocabulary={() => setTab("vocabulary")}
-            onLearnNewWords={() => startLearnView("new-words")}
-            onReviewWords={() => startLearnView("review-words")}
-            onMixedMode={() => startLearnView("mixed-words")}
+            onLearnNewWords={() => {
+              primeSpeechSynthesis();
+              startLearnView("new-words");
+            }}
+            onReviewWords={() => {
+              primeSpeechSynthesis();
+              startLearnView("review-words");
+            }}
+            onMixedMode={() => {
+              primeSpeechSynthesis();
+              startLearnView("mixed-words");
+            }}
             onBrowseFlashcards={() => setLearnView("browse-flashcards")}
+            onHandsFree={() => setLearnView("hands-free")}
             onDailyGoalChange={handleDailyGoalChange}
           />
         );
@@ -690,23 +844,32 @@ export default function RearapcaApp({
           />
         );
       case "menu":
-        return <MenuPanel dailyGoal={dailyGoal} />;
+        return (
+          <MenuPanel
+            dailyGoal={dailyGoal}
+            onOpenSettings={() => setMenuView("settings")}
+          />
+        );
       default:
         return null;
     }
   }, [
     tab,
     learnView,
+    menuView,
     domainGroups,
     readyCount,
     selectedReadyCount,
     selectedCourseList,
+    reviewCourseList,
     selectedCourseSlugs,
     courseProgress,
     reviewQueueCount,
     dailyGoal,
+    rearapcaSettings,
     stats,
     handleDailyGoalChange,
+    handleSettingsChange,
     handleStatsChange,
     handleToggleCourse,
     handleResetCourseProgress,
@@ -714,15 +877,16 @@ export default function RearapcaApp({
   ]);
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] bg-[#e8e8ed] px-4 py-6 sm:px-6">
+    <div className="rearapca-shell min-h-[calc(100vh-4rem)] bg-[#e8e8ed] px-4 py-6 sm:px-6">
       <div className="mx-auto w-full max-w-lg">
-        {!inLearnSession && (
+        {!inFocusedView && (
           <>
             <TabBar
               active={tab}
               onChange={(next) => {
                 setTab(next);
                 setLearnView("home");
+                setMenuView("home");
               }}
             />
 
@@ -733,9 +897,9 @@ export default function RearapcaApp({
           </>
         )}
 
-        <div className={inLearnSession ? "" : "mt-8"}>{content}</div>
+        <div className={inFocusedView ? "" : "mt-8"}>{content}</div>
 
-        {!inLearnSession && tab !== "vocabulary" && (
+        {!inFocusedView && tab !== "vocabulary" && (
           <div className="mt-8">
             <RearapcaAnalyticsPanel />
           </div>

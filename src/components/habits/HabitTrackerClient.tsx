@@ -83,6 +83,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
+import { useUserRecordSync } from "@/lib/user-record-sync";
 
 const STORAGE_KEY = "ilim-kapisi-rutin-defteri-v1";
 
@@ -912,6 +913,13 @@ function parseStoredStore(raw: string | null): HabitStore {
   } catch {
     return { habits: DEFAULT_HABITS, entries: [] };
   }
+}
+
+function isEmptyHabitStore(store: HabitStore) {
+  return (
+    store.entries.length === 0 &&
+    JSON.stringify(store.habits) === JSON.stringify(DEFAULT_HABITS)
+  );
 }
 
 function getHabitEntries(entries: HabitEntry[], habitId: string) {
@@ -2150,11 +2158,13 @@ function HabitTrackerCard({
 
 export default function HabitTrackerClient() {
   const { direction, language, copy } = useSitePreferences();
-  const [store, setStore] = useState<HabitStore>({
-    habits: DEFAULT_HABITS,
-    entries: [],
+  const { store, setStore, hasLoaded } = useUserRecordSync({
+    storageKey: STORAGE_KEY,
+    apiPath: "/api/habits/record",
+    defaultStore: { habits: DEFAULT_HABITS, entries: [] },
+    parse: parseStoredStore,
+    isEmpty: isEmptyHabitStore,
   });
-  const [hasLoaded, setHasLoaded] = useState(false);
   const [view, setView] = useState<TrackerView>("home");
   const [searchQuery, setSearchQuery] = useState("");
   const [showSearch, setShowSearch] = useState(false);
@@ -2181,21 +2191,20 @@ export default function HabitTrackerClient() {
   const [distributionPeriod, setDistributionPeriod] = useState<DistributionPeriod>("month");
   const [distributionAnchor, setDistributionAnchor] = useState("");
 
+  const hasInitializedSelection = useRef(false);
+
   useEffect(() => {
     const nextToday = getTodayDateString();
-    const savedStore = parseStoredStore(window.localStorage.getItem(STORAGE_KEY));
-    setStore(savedStore);
     setToday(nextToday);
     setEntryDate(nextToday);
     setDistributionAnchor(nextToday);
-    setSelectedHabitId(savedStore.habits[0]?.id ?? DEFAULT_HABITS[0].id);
-    setHasLoaded(true);
   }, []);
 
   useEffect(() => {
-    if (!hasLoaded) return;
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
-  }, [hasLoaded, store]);
+    if (!hasLoaded || hasInitializedSelection.current) return;
+    hasInitializedSelection.current = true;
+    setSelectedHabitId(store.habits[0]?.id ?? DEFAULT_HABITS[0].id);
+  }, [hasLoaded, store.habits]);
 
   const selectedHabit =
     store.habits.find((habit) => habit.id === selectedHabitId) ?? store.habits[0] ?? DEFAULT_HABITS[0];

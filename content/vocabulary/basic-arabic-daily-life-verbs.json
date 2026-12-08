@@ -1,0 +1,971 @@
+{
+  "contentSlug": "basic-arabic-daily-life-verbs",
+  "titleTr": "Günlük yaşam fiilleri",
+  "titleAr": "أفعال الحياة اليومية",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-15-1-01",
+      "titleTr": "Günlük yaşam fiilleri · Kart 1",
+      "titleAr": "أفعال الحياة اليومية",
+      "words": [
+        {
+          "front": "أَكَلَ",
+          "back": "yemek",
+          "metadata": {
+            "sourceId": "kelime_296",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَأْكُلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-01",
+            "note": "Yiyecek yemek."
+          }
+        },
+        {
+          "front": "شَرِبَ",
+          "back": "içmek",
+          "metadata": {
+            "sourceId": "kelime_297",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَشْرَبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-01",
+            "note": "Bir içecek içmek."
+          }
+        },
+        {
+          "front": "نَامَ",
+          "back": "uyumak",
+          "metadata": {
+            "sourceId": "kelime_298",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنَامُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-01",
+            "note": "Uykuya dalmak veya uykuda olmak."
+          }
+        },
+        {
+          "front": "اِسْتَيْقَظَ",
+          "back": "uyanmak",
+          "metadata": {
+            "sourceId": "kelime_299",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَيْقِظُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-01",
+            "note": "اِسْتَيْقَظَ مِنَ النَّوْمِ uykudan uyandı."
+          }
+        },
+        {
+          "front": "غَسَلَ",
+          "back": "yıkamak",
+          "metadata": {
+            "sourceId": "kelime_300",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَغْسِلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-01",
+            "note": "غَسَلَ يَدَيْهِ ellerini yıkadı."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-15-1-02",
+      "titleTr": "Günlük yaşam fiilleri · Kart 2",
+      "titleAr": "أفعال الحياة اليومية",
+      "words": [
+        {
+          "front": "لَبِسَ",
+          "back": "giymek",
+          "metadata": {
+            "sourceId": "kelime_301",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَلْبَسُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-02",
+            "note": "Giysi giymek."
+          }
+        },
+        {
+          "front": "خَلَعَ",
+          "back": "çıkarmak; üzerindekini çıkarmak",
+          "metadata": {
+            "sourceId": "kelime_302",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَخْلَعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-02",
+            "note": "خَلَعَ حِذَاءَهُ ayakkabısını çıkardı."
+          }
+        },
+        {
+          "front": "طَبَخَ",
+          "back": "yemek pişirmek",
+          "metadata": {
+            "sourceId": "kelime_303",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَطْبُخُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-02",
+            "note": "Genel pişirme fiili."
+          }
+        },
+        {
+          "front": "اِشْتَرَى",
+          "back": "satın almak",
+          "metadata": {
+            "sourceId": "kelime_304",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَشْتَرِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-02",
+            "note": "Alışverişte almak."
+          }
+        },
+        {
+          "front": "بَاعَ",
+          "back": "satmak",
+          "metadata": {
+            "sourceId": "kelime_305",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَبِيعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-02",
+            "note": "Bir malı satmak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-15-1-03",
+      "titleTr": "Günlük yaşam fiilleri · Kart 3",
+      "titleAr": "أفعال الحياة اليومية",
+      "words": [
+        {
+          "front": "دَفَعَ",
+          "back": "ödemek; itmek",
+          "metadata": {
+            "sourceId": "kelime_306",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَدْفَعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-03",
+            "note": "دَفَعَ الثَّمَنَ bedelini ödedi; nesneye göre itmek de olabilir."
+          }
+        },
+        {
+          "front": "نَظَّفَ",
+          "back": "temizlemek",
+          "metadata": {
+            "sourceId": "kelime_307",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُنَظِّفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-03",
+            "note": "Eşya, oda vb."
+          }
+        },
+        {
+          "front": "سَكَنَ",
+          "back": "oturmak; ikamet etmek",
+          "metadata": {
+            "sourceId": "kelime_308",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْكُنُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-03",
+            "note": "سَكَنَ فِي …de yaşamak; sandalyeye oturmak için جَلَسَ."
+          }
+        },
+        {
+          "front": "اِسْتَحَمَّ",
+          "back": "banyo yapmak; yıkanmak",
+          "metadata": {
+            "sourceId": "kelime_309",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَحِمُّ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-03",
+            "note": "Kendisini yıkamak."
+          }
+        },
+        {
+          "front": "اِسْتَرَاحَ",
+          "back": "dinlenmek",
+          "metadata": {
+            "sourceId": "kelime_310",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَرِيحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-03",
+            "note": "Ara verip dinlenmek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-15-1-04",
+      "titleTr": "Günlük yaşam fiilleri · Kart 4",
+      "titleAr": "أفعال الحياة اليومية",
+      "words": [
+        {
+          "front": "اِسْتَأْجَرَ",
+          "back": "kiralamak",
+          "metadata": {
+            "sourceId": "kelime_311",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَأْجِرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-04",
+            "note": "Kiracı olarak ev, araç vb. kiralamak."
+          }
+        },
+        {
+          "front": "حَجَزَ",
+          "back": "ayırtmak; rezervasyon yapmak",
+          "metadata": {
+            "sourceId": "kelime_312",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْجِزُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-04",
+            "note": "حَجَزَ غُرْفَةً bir oda ayırttı."
+          }
+        },
+        {
+          "front": "طَلَبَ",
+          "back": "istemek; talep etmek; sipariş vermek",
+          "metadata": {
+            "sourceId": "kelime_313",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَطْلُبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-04",
+            "note": "Birinden bir şey istemek; bilgi sormak için سَأَلَ."
+          }
+        },
+        {
+          "front": "مَلَأَ",
+          "back": "doldurmak",
+          "metadata": {
+            "sourceId": "kelime_314",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَمْلَأُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-04",
+            "note": "Bir kabı veya formu doldurmak."
+          }
+        },
+        {
+          "front": "أَفْرَغَ",
+          "back": "boşaltmak",
+          "metadata": {
+            "sourceId": "kelime_315",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُفْرِغُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-04",
+            "note": "Bir kabın veya yerin içini boşaltmak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-15-1-05",
+      "titleTr": "Günlük yaşam fiilleri · Kart 5",
+      "titleAr": "أفعال الحياة اليومية",
+      "words": [
+        {
+          "front": "أَعَدَّ",
+          "back": "hazırlamak",
+          "metadata": {
+            "sourceId": "kelime_316",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُعِدُّ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-05",
+            "note": "أَعَدَّ الطَّعَامَ yemeği hazırladı; عَدَّ saymak fiilinden farklıdır."
+          }
+        },
+        {
+          "front": "شَغَّلَ",
+          "back": "çalıştırmak; açmak",
+          "metadata": {
+            "sourceId": "kelime_317",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُشَغِّلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-05",
+            "note": "Cihazı, motoru vb. çalıştırmak."
+          }
+        },
+        {
+          "front": "أَطْفَأَ",
+          "back": "söndürmek; kapatmak",
+          "metadata": {
+            "sourceId": "kelime_318",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُطْفِئُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-05",
+            "note": "Işığı, ateşi veya cihazı kapatmak."
+          }
+        },
+        {
+          "front": "قَطَعَ",
+          "back": "kesmek",
+          "metadata": {
+            "sourceId": "kelime_319",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَقْطَعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-05",
+            "note": "Yiyeceği, ipi vb. kesmek."
+          }
+        },
+        {
+          "front": "قَشَّرَ",
+          "back": "soymak; kabuğunu çıkarmak",
+          "metadata": {
+            "sourceId": "kelime_320",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُقَشِّرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "15-1-05",
+            "note": "Meyve veya sebze soymak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-15-2-01",
+      "titleTr": "Günlük yaşam fiilleri · Kart 6",
+      "titleAr": "أفعال الحياة اليومية",
+      "words": [
+        {
+          "front": "غَلَى",
+          "back": "kaynamak",
+          "metadata": {
+            "sourceId": "kelime_691",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَغْلِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-01",
+            "note": "غَلَى الْمَاءُ su kaynadı; kaynatmak için أَغْلَى."
+          }
+        },
+        {
+          "front": "سَلَقَ",
+          "back": "haşlamak",
+          "metadata": {
+            "sourceId": "kelime_692",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْلُقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-01",
+            "note": "Yiyeceği suda pişirmek."
+          }
+        },
+        {
+          "front": "قَلَى",
+          "back": "kızartmak",
+          "metadata": {
+            "sourceId": "kelime_693",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَقْلِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-01",
+            "note": "Yağda pişirmek."
+          }
+        },
+        {
+          "front": "خَبَزَ",
+          "back": "fırında pişirmek; ekmek yapmak",
+          "metadata": {
+            "sourceId": "kelime_694",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَخْبِزُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-01",
+            "note": "Özellikle ekmek ve hamur işleri."
+          }
+        },
+        {
+          "front": "شَوَى",
+          "back": "ızgarada pişirmek; közlemek",
+          "metadata": {
+            "sourceId": "kelime_695",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَشْوِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-01",
+            "note": "Et veya sebzeyi közde/ızgarada pişirmek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-15-2-02",
+      "titleTr": "Günlük yaşam fiilleri · Kart 7",
+      "titleAr": "أفعال الحياة اليومية",
+      "words": [
+        {
+          "front": "خَلَطَ",
+          "back": "karıştırmak",
+          "metadata": {
+            "sourceId": "kelime_696",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَخْلِطُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-02",
+            "note": "Malzemeleri birbirine karıştırmak."
+          }
+        },
+        {
+          "front": "أَضَافَ",
+          "back": "eklemek",
+          "metadata": {
+            "sourceId": "kelime_697",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُضِيفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-02",
+            "note": "أَضَافَ … إِلَى … bir şeyi diğerine eklemek."
+          }
+        },
+        {
+          "front": "سَكَبَ",
+          "back": "dökmek",
+          "metadata": {
+            "sourceId": "kelime_698",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْكُبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-02",
+            "note": "Bir sıvıyı dökmek."
+          }
+        },
+        {
+          "front": "ذَاقَ",
+          "back": "tatmak",
+          "metadata": {
+            "sourceId": "kelime_699",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَذُوقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-02",
+            "note": "Yiyecek veya içeceğin tadına bakmak."
+          }
+        },
+        {
+          "front": "مَسَحَ",
+          "back": "silmek",
+          "metadata": {
+            "sourceId": "kelime_700",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَمْسَحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-02",
+            "note": "Yüzeyi veya yazıyı silmek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-15-2-03",
+      "titleTr": "Günlük yaşam fiilleri · Kart 8",
+      "titleAr": "أفعال الحياة اليومية",
+      "words": [
+        {
+          "front": "كَوَى",
+          "back": "ütülemek",
+          "metadata": {
+            "sourceId": "kelime_701",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَكْوِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-03",
+            "note": "كَوَى الْقَمِيصَ gömleği ütüledi."
+          }
+        },
+        {
+          "front": "حَلَقَ",
+          "back": "tıraş etmek",
+          "metadata": {
+            "sourceId": "kelime_702",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْلِقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-03",
+            "note": "حَلَقَ لِحْيَتَهُ sakalını tıraş etti."
+          }
+        },
+        {
+          "front": "صَلَّى",
+          "back": "namaz kılmak",
+          "metadata": {
+            "sourceId": "kelime_703",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُصَلِّي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-03",
+            "note": "Namaz ibadeti; dua etmek için دَعَا da kullanılır."
+          }
+        },
+        {
+          "front": "صَامَ",
+          "back": "oruç tutmak",
+          "metadata": {
+            "sourceId": "kelime_704",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَصُومُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-03",
+            "note": "Oruç ibadeti."
+          }
+        },
+        {
+          "front": "لَعِبَ",
+          "back": "oynamak",
+          "metadata": {
+            "sourceId": "kelime_705",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَلْعَبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-03",
+            "note": "Oyun veya spor oynamak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-15-2-04",
+      "titleTr": "Günlük yaşam fiilleri · Kart 9",
+      "titleAr": "أفعال الحياة اليومية",
+      "words": [
+        {
+          "front": "سَبَحَ",
+          "back": "yüzmek",
+          "metadata": {
+            "sourceId": "kelime_706",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْبَحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-04",
+            "note": "Suda yüzmek."
+          }
+        },
+        {
+          "front": "تَنَفَّسَ",
+          "back": "nefes almak",
+          "metadata": {
+            "sourceId": "kelime_707",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَنَفَّسُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-04",
+            "note": "Soluk alıp vermek."
+          }
+        },
+        {
+          "front": "مَرِضَ",
+          "back": "hastalanmak",
+          "metadata": {
+            "sourceId": "kelime_708",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَمْرَضُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-04",
+            "note": "Hasta olmak."
+          }
+        },
+        {
+          "front": "تَعَافَى",
+          "back": "iyileşmek; sağlığına kavuşmak",
+          "metadata": {
+            "sourceId": "kelime_709",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَعَافَى",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-04",
+            "note": "تَعَافَى مِنْ …den iyileşmek."
+          }
+        },
+        {
+          "front": "شَحَنَ",
+          "back": "şarj etmek",
+          "metadata": {
+            "sourceId": "kelime_710",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَشْحَنُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "15-2-04",
+            "note": "شَحَنَ الْهَاتِفَ telefonu şarj etti; yükleme/sevk anlamları da vardır."
+          }
+        }
+      ]
+    }
+  ]
+}

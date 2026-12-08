@@ -1,4 +1,5 @@
 export type DomainId =
+  | "basic-arabic"
   | "fiqh"
   | "usul"
   | "hadith"
@@ -34,6 +35,24 @@ export interface DomainMeta {
  * olduğu için JIT tarafından üretilir.
  */
 export const DOMAIN_META: Record<DomainId, DomainMeta> = {
+  "basic-arabic": {
+    labelTr: "Temel Arapça",
+    labelAr: "العربية الأساسية",
+    borderClass: "border-orange-200 border-l-orange-700",
+    badgeClass: "bg-orange-100 text-orange-800",
+    iconBgClass: "bg-orange-100",
+    iconClass: "text-orange-700",
+    cardTintClass: "bg-orange-50/70",
+    searchTerms: [
+      "temel arapça",
+      "arapça",
+      "arabic",
+      "arabiyya",
+      "العربية",
+      "أساسيات",
+      "الأساسية",
+    ],
+  },
   fiqh: {
     labelTr: "Fıkıh",
     labelAr: "الفقه",
@@ -223,6 +242,7 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
 
 /** Filtre menülerinde sabit sıralama için. */
 export const DOMAIN_ORDER: DomainId[] = [
+  "basic-arabic",
   "fiqh",
   "usul",
   "hadith",

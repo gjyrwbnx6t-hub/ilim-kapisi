@@ -19,6 +19,7 @@ import type { DomainId } from "./domains";
  * olarak kalsın diye ikon bileşenleri burada tutulur.
  */
 export const DOMAIN_ICONS: Record<DomainId, LucideIcon> = {
+  "basic-arabic": Languages,
   fiqh: Scale,
   usul: Compass,
   hadith: ScrollText,

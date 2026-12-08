@@ -1,0 +1,650 @@
+{
+  "contentSlug": "basic-arabic-social-verbs",
+  "titleTr": "İletişim ve sosyal ilişki fiilleri",
+  "titleAr": "أفعال التواصل والعلاقات الاجتماعية",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-16-1-01",
+      "titleTr": "İletişim ve sosyal ilişki fiilleri · Kart 1",
+      "titleAr": "أفعال التواصل والعلاقات الاجتماعية",
+      "words": [
+        {
+          "front": "قَالَ",
+          "back": "demek; söylemek",
+          "metadata": {
+            "sourceId": "kelime_321",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَقُولُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-01",
+            "note": "قَالَ لَهُ ona söyledi."
+          }
+        },
+        {
+          "front": "تَكَلَّمَ",
+          "back": "konuşmak",
+          "metadata": {
+            "sourceId": "kelime_322",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَكَلَّمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-01",
+            "note": "تَكَلَّمَ مَعَ birisiyle; عَنْ bir konu hakkında; بِـ bir dilde konuşmak."
+          }
+        },
+        {
+          "front": "سَأَلَ",
+          "back": "sormak",
+          "metadata": {
+            "sourceId": "kelime_323",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْأَلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-01",
+            "note": "سَأَلَ شَخْصًا عَنْ شَيْءٍ birine bir şey hakkında sormak."
+          }
+        },
+        {
+          "front": "أَجَابَ",
+          "back": "cevap vermek",
+          "metadata": {
+            "sourceId": "kelime_324",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُجِيبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-01",
+            "note": "أَجَابَ عَنِ السُّؤَالِ soruyu cevapladı."
+          }
+        },
+        {
+          "front": "أَخْبَرَ",
+          "back": "haber vermek; bildirmek",
+          "metadata": {
+            "sourceId": "kelime_325",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُخْبِرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-01",
+            "note": "أَخْبَرَ شَخْصًا بِشَيْءٍ birine bir şeyi bildirmek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-16-1-02",
+      "titleTr": "İletişim ve sosyal ilişki fiilleri · Kart 2",
+      "titleAr": "أفعال التواصل والعلاقات الاجتماعية",
+      "words": [
+        {
+          "front": "اِتَّصَلَ",
+          "back": "iletişime geçmek; telefon etmek",
+          "metadata": {
+            "sourceId": "kelime_326",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَّصِلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-02",
+            "note": "اِتَّصَلَ بِـ birini aramak; biriyle bağlantı kurmak."
+          }
+        },
+        {
+          "front": "أَرْسَلَ",
+          "back": "göndermek",
+          "metadata": {
+            "sourceId": "kelime_327",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُرْسِلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-02",
+            "note": "أَرْسَلَ … إِلَى … bir şeyi birine göndermek."
+          }
+        },
+        {
+          "front": "اِسْتَقْبَلَ",
+          "back": "karşılamak; kabul etmek",
+          "metadata": {
+            "sourceId": "kelime_328",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَقْبِلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-02",
+            "note": "Misafiri karşılamak; mesaj, sinyal vb. almak."
+          }
+        },
+        {
+          "front": "زَارَ",
+          "back": "ziyaret etmek",
+          "metadata": {
+            "sourceId": "kelime_329",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَزُورُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-02",
+            "note": "Kişiyi veya yeri doğrudan nesne alır."
+          }
+        },
+        {
+          "front": "اِلْتَقَى",
+          "back": "buluşmak; karşılaşmak",
+          "metadata": {
+            "sourceId": "kelime_330",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَلْتَقِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-02",
+            "note": "اِلْتَقَى بِـ biriyle buluşmak; doğrudan nesneli kullanımı da vardır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-16-1-03",
+      "titleTr": "İletişim ve sosyal ilişki fiilleri · Kart 3",
+      "titleAr": "أفعال التواصل والعلاقات الاجتماعية",
+      "words": [
+        {
+          "front": "شَكَرَ",
+          "back": "teşekkür etmek",
+          "metadata": {
+            "sourceId": "kelime_331",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَشْكُرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-03",
+            "note": "شَكَرَ شَخْصًا عَلَى شَيْءٍ birine bir şey için teşekkür etmek."
+          }
+        },
+        {
+          "front": "اِعْتَذَرَ",
+          "back": "özür dilemek",
+          "metadata": {
+            "sourceId": "kelime_332",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَعْتَذِرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-03",
+            "note": "اِعْتَذَرَ إِلَى شَخْصٍ عَنْ شَيْءٍ birinden bir şey için özür dilemek."
+          }
+        },
+        {
+          "front": "وَعَدَ",
+          "back": "söz vermek; vaat etmek",
+          "metadata": {
+            "sourceId": "kelime_333",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَعِدُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-03",
+            "note": "وَعَدَ شَخْصًا بِشَيْءٍ birine bir şey vaat etmek."
+          }
+        },
+        {
+          "front": "اِتَّفَقَ",
+          "back": "anlaşmak",
+          "metadata": {
+            "sourceId": "kelime_334",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَّفِقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-03",
+            "note": "اِتَّفَقَ مَعَ شَخْصٍ عَلَى شَيْءٍ biriyle bir konuda anlaşmak."
+          }
+        },
+        {
+          "front": "اِخْتَلَفَ",
+          "back": "farklı olmak; anlaşmazlığa düşmek",
+          "metadata": {
+            "sourceId": "kelime_335",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَخْتَلِفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "16-1-03",
+            "note": "اِخْتَلَفَ عَنْ …den farklı olmak; مَعَ biriyle görüş ayrılığı yaşamak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-16-2-01",
+      "titleTr": "İletişim ve sosyal ilişki fiilleri · Kart 4",
+      "titleAr": "أفعال التواصل والعلاقات الاجتماعية",
+      "words": [
+        {
+          "front": "حَكَى",
+          "back": "anlatmak",
+          "metadata": {
+            "sourceId": "kelime_711",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْكِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-01",
+            "note": "حَكَى قِصَّةً bir hikâye anlattı."
+          }
+        },
+        {
+          "front": "نَاقَشَ",
+          "back": "tartışmak; görüşmek",
+          "metadata": {
+            "sourceId": "kelime_712",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُنَاقِشُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-01",
+            "note": "نَاقَشَ الْمَوْضُوعَ konuyu görüştü; kavga etmek şart değildir."
+          }
+        },
+        {
+          "front": "وَصَفَ",
+          "back": "betimlemek; tarif etmek",
+          "metadata": {
+            "sourceId": "kelime_713",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَصِفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-01",
+            "note": "Kişinin, yerin veya nesnenin özelliklerini anlatmak."
+          }
+        },
+        {
+          "front": "عَرَّفَ",
+          "back": "tanıtmak",
+          "metadata": {
+            "sourceId": "kelime_714",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُعَرِّفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-01",
+            "note": "عَرَّفَهُ بِصَدِيقِهِ onu arkadaşıyla tanıştırdı."
+          }
+        },
+        {
+          "front": "تَعَرَّفَ",
+          "back": "tanışmak; tanımaya başlamak",
+          "metadata": {
+            "sourceId": "kelime_715",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَعَرَّفُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-01",
+            "note": "تَعَرَّفَ عَلَى … ile tanışmak; … hakkında bilgi edinmek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-16-2-02",
+      "titleTr": "İletişim ve sosyal ilişki fiilleri · Kart 5",
+      "titleAr": "أفعال التواصل والعلاقات الاجتماعية",
+      "words": [
+        {
+          "front": "سَلَّمَ",
+          "back": "selam vermek",
+          "metadata": {
+            "sourceId": "kelime_716",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُسَلِّمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-02",
+            "note": "Bu anlamdaki kalıp: سَلَّمَ عَلَى. Doğrudan nesneyle teslim etmek anlamı da vardır."
+          }
+        },
+        {
+          "front": "رَحَّبَ",
+          "back": "hoş karşılamak; hoş geldin demek",
+          "metadata": {
+            "sourceId": "kelime_717",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُرَحِّبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-02",
+            "note": "رَحَّبَ بِـ birini hoş karşılamak."
+          }
+        },
+        {
+          "front": "دَعَا",
+          "back": "davet etmek; dua etmek",
+          "metadata": {
+            "sourceId": "kelime_718",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَدْعُو",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-02",
+            "note": "دَعَاهُ إِلَى الطَّعَامِ onu yemeğe çağırdı; دَعَا اللهَ Allah'a dua etti."
+          }
+        },
+        {
+          "front": "هَنَّأَ",
+          "back": "tebrik etmek",
+          "metadata": {
+            "sourceId": "kelime_719",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُهَنِّئُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-02",
+            "note": "هَنَّأَ شَخْصًا بِشَيْءٍ birini bir şeyden dolayı tebrik etmek."
+          }
+        },
+        {
+          "front": "سَامَحَ",
+          "back": "affetmek; bağışlamak",
+          "metadata": {
+            "sourceId": "kelime_720",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُسَامِحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-02",
+            "note": "سَامَحَ شَخْصًا birini affetmek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-16-2-03",
+      "titleTr": "İletişim ve sosyal ilişki fiilleri · Kart 6",
+      "titleAr": "أفعال التواصل والعلاقات الاجتماعية",
+      "words": [
+        {
+          "front": "اِحْتَرَمَ",
+          "back": "saygı duymak",
+          "metadata": {
+            "sourceId": "kelime_721",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْتَرِمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-03",
+            "note": "اِحْتَرَمَ شَخْصًا birine saygı duymak."
+          }
+        },
+        {
+          "front": "تَعَاوَنَ",
+          "back": "iş birliği yapmak; yardımlaşmak",
+          "metadata": {
+            "sourceId": "kelime_722",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَعَاوَنُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-03",
+            "note": "تَعَاوَنَ مَعَ … ile iş birliği yapmak."
+          }
+        },
+        {
+          "front": "شَارَكَ",
+          "back": "katılmak; paylaşmak",
+          "metadata": {
+            "sourceId": "kelime_723",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُشَارِكُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-03",
+            "note": "شَارَكَ فِي etkinliğe katılmak; شَارَكَ شَخْصًا شَيْئًا biriyle bir şeyi paylaşmak."
+          }
+        },
+        {
+          "front": "أَزْعَجَ",
+          "back": "rahatsız etmek",
+          "metadata": {
+            "sourceId": "kelime_724",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُزْعِجُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-03",
+            "note": "أَزْعَجَ شَخْصًا birini rahatsız etmek."
+          }
+        },
+        {
+          "front": "قَاطَعَ",
+          "back": "sözünü kesmek",
+          "metadata": {
+            "sourceId": "kelime_725",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُقَاطِعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "16-2-03",
+            "note": "قَاطَعَ الْمُتَكَلِّمَ konuşanın sözünü kesti; boykot etmek anlamı da vardır."
+          }
+        }
+      ]
+    }
+  ]
+}

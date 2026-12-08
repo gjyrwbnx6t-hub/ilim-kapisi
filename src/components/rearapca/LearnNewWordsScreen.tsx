@@ -10,16 +10,25 @@ import {
   MoreHorizontal,
   RotateCcw,
 } from "lucide-react";
-import { SpeakButton } from "@/components/course/VocabularySpeak";
+import {
+  SpeakButton,
+  speakFrontText,
+} from "@/components/course/VocabularySpeak";
 import { requeueWord } from "@/lib/rearapca-srs.mjs";
 import {
   buildMultipleChoiceOptions,
+  isArabicAnswerCorrect,
   isTurkishAnswerCorrect,
 } from "@/lib/rearapca-learn";
+import {
+  stripArabicDiacritics,
+  type RearapcaSettings,
+} from "@/lib/rearapca-settings";
 
 export type LearnMode = "new" | "review" | "mixed";
 
 type CardStep = "intake" | "choose" | "type" | "reveal" | "multiple";
+type AnswerFeedback = "correct" | "incorrect" | null;
 
 interface SessionWord {
   id: string;
@@ -67,6 +76,7 @@ interface LearnNewWordsScreenProps {
   reviewCount?: number;
   dailyGoal: number;
   selectedCourseSlugs?: string[];
+  settings: RearapcaSettings;
   initialStats?: SessionStats;
   onBack: () => void;
   onStatsChange?: (stats: SessionStats) => void;
@@ -85,6 +95,8 @@ const LEARN_DEFER_GAP = 3;
 const SWIPE_THRESHOLD_PX = 72;
 const SWIPE_EXIT_OFFSET_PX = 520;
 const SWIPE_ANIM_MS = 360;
+const ANSWER_FEEDBACK_MS = 650;
+const MAX_ANSWER_ATTEMPTS = 3;
 
 function localDayBounds() {
   const start = new Date();
@@ -180,6 +192,7 @@ export default function LearnNewWordsScreen({
   reviewCount = 0,
   dailyGoal,
   selectedCourseSlugs = [],
+  settings,
   initialStats,
   onBack,
   onStatsChange,
@@ -200,18 +213,86 @@ export default function LearnNewWordsScreen({
   );
   const [distractorAnswers, setDistractorAnswers] = useState<string[]>([]);
   const [hintLettersRevealed, setHintLettersRevealed] = useState(0);
+  const [answerFeedback, setAnswerFeedback] = useState<AnswerFeedback>(null);
+  const [incorrectAttempts, setIncorrectAttempts] = useState(0);
   const [dragX, setDragX] = useState(0);
   const [dragging, setDragging] = useState(false);
   const [isExiting, setIsExiting] = useState(false);
   const dragStartXRef = useRef(0);
+  const dragXRef = useRef(0);
   const activePointerRef = useRef<number | null>(null);
+  const suppressClickRef = useRef(false);
+  const answerFeedbackTimerRef = useRef<number | null>(null);
+  const answerInputRef = useRef<HTMLInputElement | null>(null);
   const processingWordIdsRef = useRef<Set<string>>(new Set());
 
   const current = queue[0] ?? null;
-  const hintTarget = current ? getHintTarget(current.answerText) : "";
   const isInLearningPhase = current
     ? isWordInLearningPhase(current, pendingLearningIds)
     : false;
+  const recallTarget = current
+    ? current.sessionKind === "review"
+      ? settings.reviewRecallTarget
+      : settings.newWordRecallTarget
+    : "turkish";
+  const recallsArabic = recallTarget === "arabic";
+  const exercisePromptIsForeign = !recallsArabic;
+  const exerciseAnswerText = current
+    ? recallsArabic
+      ? current.front
+      : current.answerText
+    : "";
+  const isIntroductionFlow = Boolean(
+    current &&
+      current.sessionKind === "new" &&
+      !isInLearningPhase &&
+      (cardStep === "intake" || cardStep === "reveal"),
+  );
+  const displayPrimaryIsForeign = isIntroductionFlow
+    ? settings.newWordsFirst === "arabic"
+    : exercisePromptIsForeign;
+  const displayPrimaryText = current
+    ? displayPrimaryIsForeign
+      ? current.front
+      : current.answerText
+    : "";
+  const displaySecondaryText = current
+    ? displayPrimaryIsForeign
+      ? current.answerText
+      : current.front
+    : "";
+  const displayPrimaryDir = displayPrimaryIsForeign
+    ? (current?.frontDir ?? "rtl")
+    : "ltr";
+  const displaySecondaryDir = displayPrimaryIsForeign
+    ? "ltr"
+    : (current?.frontDir ?? "rtl");
+  const visiblePrimaryText =
+    !settings.showDiacritics && displayPrimaryDir === "rtl"
+      ? stripArabicDiacritics(displayPrimaryText)
+      : displayPrimaryText;
+  const visibleSecondaryText =
+    !settings.showDiacritics && displaySecondaryDir === "rtl"
+      ? stripArabicDiacritics(displaySecondaryText)
+      : displaySecondaryText;
+  const hintTarget = getHintTarget(exerciseAnswerText);
+  const autoPronounceToken = current
+    ? displayPrimaryIsForeign
+      ? `${current.id}:primary`
+      : cardStep === "reveal"
+        ? `${current.id}:secondary`
+        : ""
+    : "";
+
+  useEffect(() => {
+    if (!settings.autoPronounce || !current || !autoPronounceToken) return;
+    speakFrontText(current.front, current.frontDir, settings.speechRate);
+  }, [
+    autoPronounceToken,
+    current,
+    settings.autoPronounce,
+    settings.speechRate,
+  ]);
 
   const loadSession = useCallback(
     async (nextMode = mode) => {
@@ -224,6 +305,8 @@ export default function LearnNewWordsScreen({
       setPendingLearningIds(new Set());
       setDistractorAnswers([]);
       setHintLettersRevealed(0);
+      setAnswerFeedback(null);
+      setIncorrectAttempts(0);
 
       const response = await fetch("/api/rearapca/session", {
         method: "POST",
@@ -273,10 +356,27 @@ export default function LearnNewWordsScreen({
     }
     setAnswer("");
     setHintLettersRevealed(0);
+    setAnswerFeedback(null);
+    setIncorrectAttempts(0);
+    if (answerFeedbackTimerRef.current !== null) {
+      window.clearTimeout(answerFeedbackTimerRef.current);
+      answerFeedbackTimerRef.current = null;
+    }
     setDragX(0);
+    dragXRef.current = 0;
+    activePointerRef.current = null;
     setDragging(false);
     setIsExiting(false);
   }, [current, pendingLearningIds]);
+
+  useEffect(
+    () => () => {
+      if (answerFeedbackTimerRef.current !== null) {
+        window.clearTimeout(answerFeedbackTimerRef.current);
+      }
+    },
+    [],
+  );
 
   const revealNextHintLetter = useCallback(() => {
     if (!hintTarget) return;
@@ -315,13 +415,53 @@ export default function LearnNewWordsScreen({
   const choiceOptions = useMemo(() => {
     if (!current || cardStep !== "multiple") return [];
     return buildMultipleChoiceOptions({
-      correctAnswer: current.answerText,
+      correctAnswer: exerciseAnswerText,
       sessionAnswers: queue
         .filter((word) => word.id !== current.id)
-        .map((word) => word.answerText),
-      distractorPool: distractorAnswers,
+        .map((word) => (recallsArabic ? word.front : word.answerText)),
+      distractorPool: recallsArabic ? [] : distractorAnswers,
     });
-  }, [cardStep, current, queue, distractorAnswers]);
+  }, [
+    cardStep,
+    current,
+    distractorAnswers,
+    exerciseAnswerText,
+    queue,
+    recallsArabic,
+  ]);
+
+  const checkAnswerLocally = useCallback(
+    (value: string) => {
+      if (!current || answerFeedback !== null) return;
+
+      const correct = recallsArabic
+        ? isArabicAnswerCorrect(value, current.front)
+        : isTurkishAnswerCorrect(value, current.answerText);
+      const nextIncorrectAttempts = correct
+        ? incorrectAttempts
+        : incorrectAttempts + 1;
+      setAnswer(value);
+      setAnswerFeedback(correct ? "correct" : "incorrect");
+      if (!correct) setIncorrectAttempts(nextIncorrectAttempts);
+
+      if (answerFeedbackTimerRef.current !== null) {
+        window.clearTimeout(answerFeedbackTimerRef.current);
+      }
+      answerFeedbackTimerRef.current = window.setTimeout(() => {
+        setAnswerFeedback(null);
+        if (correct || nextIncorrectAttempts >= MAX_ANSWER_ATTEMPTS) {
+          setCardStep("reveal");
+        } else {
+          setAnswer("");
+          if (cardStep === "type") {
+            window.requestAnimationFrame(() => answerInputRef.current?.focus());
+          }
+        }
+        answerFeedbackTimerRef.current = null;
+      }, ANSWER_FEEDBACK_MS);
+    },
+    [answerFeedback, cardStep, current, incorrectAttempts, recallsArabic],
+  );
 
   const removeCurrent = useCallback(
     (word: SessionWord) => {
@@ -516,31 +656,49 @@ export default function LearnNewWordsScreen({
 
   const getSwipeOutcome = useCallback(
     (direction: "left" | "right") => {
-      if (!current || isExiting) return null;
+      if (!current || isExiting || answerFeedback !== null) return null;
+      const outcomeDirection = settings.invertSwipe
+        ? direction === "left"
+          ? "right"
+          : "left"
+        : direction;
 
       if (current.sessionKind === "review") {
         return {
           kind: "submit" as const,
-          action: direction === "left" ? ("know" as const) : ("unknown" as const),
+          action:
+            outcomeDirection === "left"
+              ? ("know" as const)
+              : ("unknown" as const),
         };
       }
 
       if (isInLearningPhase) {
         return {
           kind: "submit" as const,
-          action: direction === "left" ? ("know" as const) : ("unknown" as const),
+          action:
+            outcomeDirection === "left"
+              ? ("know" as const)
+              : ("unknown" as const),
         };
       }
 
       if (current.sessionKind === "new" && cardStep === "intake") {
-        return direction === "left"
+        return outcomeDirection === "left"
           ? { kind: "submit" as const, action: "already_known" as const }
           : { kind: "defer" as const };
       }
 
       return null;
     },
-    [cardStep, current, isInLearningPhase, isExiting],
+    [
+      answerFeedback,
+      cardStep,
+      current,
+      isInLearningPhase,
+      isExiting,
+      settings.invertSwipe,
+    ],
   );
 
   const executeSwipeOutcome = useCallback(
@@ -568,10 +726,14 @@ export default function LearnNewWordsScreen({
       const word = current;
       setDragging(false);
       setIsExiting(true);
-      setDragX(direction === "left" ? -SWIPE_EXIT_OFFSET_PX : SWIPE_EXIT_OFFSET_PX);
+      const exitOffset =
+        direction === "left" ? -SWIPE_EXIT_OFFSET_PX : SWIPE_EXIT_OFFSET_PX;
+      dragXRef.current = exitOffset;
+      setDragX(exitOffset);
 
       window.setTimeout(() => {
         executeSwipeOutcome(outcome, word);
+        dragXRef.current = 0;
         setDragX(0);
         setIsExiting(false);
       }, SWIPE_ANIM_MS);
@@ -581,26 +743,32 @@ export default function LearnNewWordsScreen({
 
   const handleCardPointerDown = useCallback(
     (event: React.PointerEvent<HTMLDivElement>) => {
-      if (isExiting) return;
-      if ((event.target as HTMLElement).closest("input, button, a, textarea")) {
+      if (isExiting || answerFeedback !== null) return;
+      if ((event.target as HTMLElement).closest("input, textarea")) {
         return;
       }
       activePointerRef.current = event.pointerId;
       dragStartXRef.current = event.clientX;
+      dragXRef.current = 0;
       setDragging(true);
-      event.currentTarget.setPointerCapture(event.pointerId);
+      const interactiveTarget = (event.target as HTMLElement).closest<HTMLElement>(
+        "button, a",
+      );
+      (interactiveTarget ?? event.currentTarget).setPointerCapture(event.pointerId);
     },
-    [isExiting],
+    [answerFeedback, isExiting],
   );
 
   const handleCardPointerMove = useCallback(
     (event: React.PointerEvent<HTMLDivElement>) => {
-      if (!dragging || activePointerRef.current !== event.pointerId || isExiting) {
+      if (activePointerRef.current !== event.pointerId || isExiting) {
         return;
       }
-      setDragX(event.clientX - dragStartXRef.current);
+      const nextDragX = event.clientX - dragStartXRef.current;
+      dragXRef.current = nextDragX;
+      setDragX(nextDragX);
     },
-    [dragging, isExiting],
+    [isExiting],
   );
 
   const handleCardPointerUp = useCallback(
@@ -608,28 +776,62 @@ export default function LearnNewWordsScreen({
       if (activePointerRef.current !== event.pointerId) return;
       activePointerRef.current = null;
       setDragging(false);
+      const finalDragX = event.clientX - dragStartXRef.current;
+      dragXRef.current = finalDragX;
 
-      if (dragX <= -SWIPE_THRESHOLD_PX) {
+      if (finalDragX <= -SWIPE_THRESHOLD_PX) {
+        suppressClickRef.current = true;
+        window.setTimeout(() => {
+          suppressClickRef.current = false;
+        }, 0);
         completeSwipe("left");
         return;
       }
-      if (dragX >= SWIPE_THRESHOLD_PX) {
+      if (finalDragX >= SWIPE_THRESHOLD_PX) {
+        suppressClickRef.current = true;
+        window.setTimeout(() => {
+          suppressClickRef.current = false;
+        }, 0);
         completeSwipe("right");
         return;
       }
+      dragXRef.current = 0;
       setDragX(0);
     },
-    [completeSwipe, dragX],
+    [completeSwipe],
   );
 
   const handleCardPointerCancel = useCallback(() => {
     activePointerRef.current = null;
+    dragXRef.current = 0;
     setDragging(false);
     if (!isExiting) setDragX(0);
   }, [isExiting]);
 
-  const greenSwipeOpacity = dragX < 0 ? Math.min(0.55, -dragX / 140) : 0;
-  const redSwipeOpacity = dragX > 0 ? Math.min(0.55, dragX / 140) : 0;
+  const handleCardClickCapture = useCallback(
+    (event: React.MouseEvent<HTMLDivElement>) => {
+      if (!suppressClickRef.current) return;
+      event.preventDefault();
+      event.stopPropagation();
+      suppressClickRef.current = false;
+    },
+    [],
+  );
+
+  const greenSwipeOpacity = settings.invertSwipe
+    ? dragX > 0
+      ? Math.min(0.55, dragX / 140)
+      : 0
+    : dragX < 0
+      ? Math.min(0.55, -dragX / 140)
+      : 0;
+  const redSwipeOpacity = settings.invertSwipe
+    ? dragX < 0
+      ? Math.min(0.55, -dragX / 140)
+      : 0
+    : dragX > 0
+      ? Math.min(0.55, dragX / 140)
+      : 0;
 
   const undo = useCallback(() => {
     const last = history[history.length - 1];
@@ -676,7 +878,7 @@ export default function LearnNewWordsScreen({
         </button>
 
         <div className="flex flex-1 justify-center">
-          <div className="flex gap-1 rounded-full bg-[#d8d8de] p-1">
+          <div className="rearapca-segmented flex gap-1 rounded-full bg-[#d8d8de] p-1">
             {(["new", "review", "mixed"] as const).map((item) => (
               <button
                 key={item}
@@ -758,7 +960,7 @@ export default function LearnNewWordsScreen({
         <>
           <div className="overflow-hidden rounded-2xl shadow-sm [perspective:1200px]">
             <div
-              className={`relative bg-white ${
+              className={`relative touch-none select-none bg-white ${
                 dragging || isExiting ? "cursor-grabbing" : "cursor-grab"
               }`}
               style={{
@@ -770,6 +972,7 @@ export default function LearnNewWordsScreen({
               onPointerMove={handleCardPointerMove}
               onPointerUp={handleCardPointerUp}
               onPointerCancel={handleCardPointerCancel}
+              onClickCapture={handleCardClickCapture}
             >
               <div
                 className="pointer-events-none absolute inset-0 z-10 bg-emerald-500"
@@ -802,32 +1005,34 @@ export default function LearnNewWordsScreen({
               </p>
               <div
                 className={`mt-3 flex items-start gap-3 ${
-                  current.frontDir === "rtl" ? "justify-end" : ""
+                  displayPrimaryDir === "rtl" ? "justify-end" : ""
                 }`}
               >
-                {current.frontDir === "rtl" && (
+                {displayPrimaryIsForeign && current.frontDir === "rtl" && (
                   <div className="pointer-events-auto shrink-0 pt-1">
                     <SpeakButton
                       text={current.front}
                       frontDir={current.frontDir}
                       stopPropagation
+                      rate={settings.speechRate}
                     />
                   </div>
                 )}
                 <h2
-                  dir={current.frontDir}
+                  dir={displayPrimaryDir}
                   className={`min-w-0 text-3xl font-bold leading-snug text-slate-900 ${
-                    current.frontDir === "rtl" ? "text-right font-arabic" : ""
+                    displayPrimaryDir === "rtl" ? "text-right font-arabic" : ""
                   }`}
                 >
-                  {current.front}
+                  {visiblePrimaryText}
                 </h2>
-                {current.frontDir === "ltr" && (
+                {displayPrimaryIsForeign && current.frontDir === "ltr" && (
                   <div className="pointer-events-auto shrink-0 pt-1">
                     <SpeakButton
                       text={current.front}
                       frontDir={current.frontDir}
                       stopPropagation
+                      rate={settings.speechRate}
                     />
                   </div>
                 )}
@@ -847,40 +1052,72 @@ export default function LearnNewWordsScreen({
               )}
 
               {cardStep === "choose" && (
-                <div className="mt-14 grid grid-cols-3 gap-3">
-                  <ModeChoiceButton
-                    icon={Keyboard}
-                    label="Cevabı yaz"
-                    onClick={() => setCardStep("type")}
-                  />
+                <div
+                  className={`mt-14 grid gap-3 ${
+                    settings.enableTypingExercise &&
+                    settings.enableMultipleChoiceExercise
+                      ? "grid-cols-3"
+                      : settings.enableTypingExercise ||
+                          settings.enableMultipleChoiceExercise
+                        ? "grid-cols-2"
+                        : "grid-cols-1"
+                  }`}
+                >
+                  {settings.enableTypingExercise && (
+                    <ModeChoiceButton
+                      icon={Keyboard}
+                      label="Cevabı yaz"
+                      onClick={() => setCardStep("type")}
+                    />
+                  )}
                   <ModeChoiceButton
                     icon={Eye}
                     label="Cevabı gör"
                     onClick={() => setCardStep("reveal")}
                   />
-                  <ModeChoiceButton
-                    icon={Grid2x2}
-                    label="Çoktan seçmeli"
-                    onClick={() => setCardStep("multiple")}
-                  />
+                  {settings.enableMultipleChoiceExercise && (
+                    <ModeChoiceButton
+                      icon={Grid2x2}
+                      label="Çoktan seçmeli"
+                      onClick={() => setCardStep("multiple")}
+                    />
+                  )}
                 </div>
               )}
 
               {cardStep === "type" && (
                 <div className="mt-12">
                   <input
+                    ref={answerInputRef}
                     type="text"
+                    dir={recallsArabic ? current.frontDir : "ltr"}
                     value={answer}
                     onChange={(event) => setAnswer(event.target.value)}
                     onKeyDown={(event) => {
                       if (event.key === "Enter" && current && answer.trim()) {
-                        void submitAction("answer", current, answer);
+                        checkAnswerLocally(answer);
                       }
                     }}
-                    placeholder="Cevabı yazın"
-                    className="w-full border-b-2 border-slate-200 bg-transparent py-3 text-lg outline-none transition-colors placeholder:text-slate-300 focus:border-primary"
+                    disabled={answerFeedback !== null}
+                    placeholder={
+                      recallsArabic ? "Arapça kelimeyi yazın" : "Türkçe anlamı yazın"
+                    }
+                    className={`w-full rounded-t-lg border-b-2 px-2 py-3 text-lg outline-none transition-colors placeholder:text-slate-300 disabled:cursor-wait ${
+                      recallsArabic ? "text-right font-arabic" : ""
+                    } ${
+                      answerFeedback === "correct"
+                        ? "animate-pulse border-emerald-500 bg-emerald-100 text-emerald-800"
+                        : answerFeedback === "incorrect"
+                          ? "animate-pulse border-red-500 bg-red-100 text-red-700"
+                          : "border-slate-200 bg-transparent focus:border-primary"
+                    }`}
                     autoFocus
                   />
+                  {incorrectAttempts > 0 && (
+                    <p className="mt-2 text-sm font-semibold text-red-500">
+                      {MAX_ANSWER_ATTEMPTS - incorrectAttempts} deneme hakkın kaldı.
+                    </p>
+                  )}
                   <div className="mt-4 flex items-center justify-between text-sm">
                     <button
                       type="button"
@@ -907,9 +1144,30 @@ export default function LearnNewWordsScreen({
 
               {cardStep === "reveal" && (
                 <div className="mt-12">
-                  <p className="text-4xl font-bold text-slate-900">
-                    {current.answerText}
-                  </p>
+                  <div
+                    className={`flex items-start gap-3 ${
+                      displaySecondaryDir === "rtl" ? "justify-end" : ""
+                    }`}
+                  >
+                    {!displayPrimaryIsForeign && (
+                      <SpeakButton
+                        text={current.front}
+                        frontDir={current.frontDir}
+                        stopPropagation
+                        rate={settings.speechRate}
+                      />
+                    )}
+                    <p
+                      dir={displaySecondaryDir}
+                      className={`text-4xl font-bold text-slate-900 ${
+                        displaySecondaryDir === "rtl"
+                          ? "text-right font-arabic"
+                          : ""
+                      }`}
+                    >
+                      {visibleSecondaryText}
+                    </p>
+                  </div>
                   <button
                     type="button"
                     onClick={() => setCardStep("choose")}
@@ -922,17 +1180,31 @@ export default function LearnNewWordsScreen({
 
               {cardStep === "multiple" && (
                 <div className="mt-12 space-y-3">
+                  {incorrectAttempts > 0 && (
+                    <p className="text-sm font-semibold text-red-500">
+                      {MAX_ANSWER_ATTEMPTS - incorrectAttempts} deneme hakkın kaldı.
+                    </p>
+                  )}
                   {choiceOptions.map((option) => (
                     <button
                       key={option}
                       type="button"
-                      onClick={() =>
-                        void submitAction("answer", current, option)
-                      }
-                      disabled={isExiting}
-                      className="block w-full rounded-xl bg-slate-100 px-4 py-3 text-left font-semibold text-slate-700 transition-colors hover:bg-primary-light hover:text-primary disabled:opacity-60"
+                      onClick={() => checkAnswerLocally(option)}
+                      disabled={isExiting || answerFeedback !== null}
+                      dir={recallsArabic ? current.frontDir : "ltr"}
+                      className={`block w-full rounded-xl px-4 py-3 font-semibold transition-colors disabled:cursor-wait ${
+                        recallsArabic ? "text-right font-arabic" : "text-left"
+                      } ${
+                        answer === option && answerFeedback === "correct"
+                          ? "animate-pulse bg-emerald-100 text-emerald-800"
+                          : answer === option && answerFeedback === "incorrect"
+                            ? "animate-pulse bg-red-100 text-red-700"
+                            : "bg-slate-100 text-slate-700 hover:bg-primary-light hover:text-primary disabled:opacity-60"
+                      }`}
                     >
-                      {option}
+                      {recallsArabic && !settings.showDiacritics
+                        ? stripArabicDiacritics(option)
+                        : option}
                     </button>
                   ))}
                   <button
@@ -959,7 +1231,7 @@ export default function LearnNewWordsScreen({
                       current,
                     )
                   }
-                  disabled={isExiting}
+                  disabled={isExiting || answerFeedback !== null}
                   className="rounded-xl py-2 text-slate-700 transition-colors hover:text-primary disabled:opacity-60"
                 >
                   {isInLearningPhase ? "Öğrendim" : "Önceden biliyordum"}
@@ -968,7 +1240,7 @@ export default function LearnNewWordsScreen({
                   <button
                     type="button"
                     onClick={() => void submitAction("unknown", current)}
-                    disabled={isExiting}
+                    disabled={isExiting || answerFeedback !== null}
                     className="rounded-xl bg-red-50 px-3 py-2 font-bold text-red-600 transition-colors hover:bg-red-100 disabled:opacity-60"
                   >
                     Bilmiyorum · Tekrar göster
@@ -977,7 +1249,7 @@ export default function LearnNewWordsScreen({
                   <button
                     type="button"
                     onClick={() => deferLearning(current)}
-                    disabled={isExiting}
+                    disabled={isExiting || answerFeedback !== null}
                     className="rounded-xl py-2 text-slate-700 transition-colors hover:text-primary disabled:opacity-60"
                   >
                     Bu kelimeyi öğrenmeye başla
@@ -989,7 +1261,7 @@ export default function LearnNewWordsScreen({
                 <button
                   type="button"
                   onClick={() => void submitAction("know", current)}
-                  disabled={isExiting}
+                  disabled={isExiting || answerFeedback !== null}
                   className="rounded-xl py-2 text-slate-700 transition-colors hover:text-primary disabled:opacity-60"
                 >
                   Bildim
@@ -997,7 +1269,7 @@ export default function LearnNewWordsScreen({
                 <button
                   type="button"
                   onClick={() => void submitAction("unknown", current)}
-                  disabled={isExiting}
+                  disabled={isExiting || answerFeedback !== null}
                   className="rounded-xl bg-red-50 px-3 py-2 font-bold text-red-600 transition-colors hover:bg-red-100 disabled:opacity-60"
                 >
                   Bilemedim
@@ -1009,10 +1281,11 @@ export default function LearnNewWordsScreen({
           {cardStep === "type" && answer.trim() && (
             <button
               type="button"
-              onClick={() => void submitAction("answer", current, answer)}
-              className="w-full rounded-xl bg-primary px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-primary-dark disabled:opacity-60"
+              onClick={() => checkAnswerLocally(answer)}
+              disabled={answerFeedback !== null}
+              className="w-full rounded-xl bg-primary px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-primary-dark disabled:cursor-wait disabled:opacity-60"
             >
-              Cevabı kontrol et
+              {answerFeedback === null ? "Cevabı kontrol et" : "Kontrol ediliyor…"}
             </button>
           )}
         </>

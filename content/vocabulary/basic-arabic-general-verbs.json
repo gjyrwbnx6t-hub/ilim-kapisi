@@ -1,0 +1,757 @@
+{
+  "contentSlug": "basic-arabic-general-verbs",
+  "titleTr": "Temel ve genel fiiller",
+  "titleAr": "الأفعال الأساسية والعامة",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-13-1-01",
+      "titleTr": "Temel ve genel fiiller · Kart 1",
+      "titleAr": "الأفعال الأساسية والعامة",
+      "words": [
+        {
+          "front": "كَانَ",
+          "back": "olmak",
+          "metadata": {
+            "sourceId": "kelime_261",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَكُونُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-01",
+            "note": "Geçmiş durum: كَانَ مَرِيضًا hastaydı. İsim cümlelerinde şimdiki zaman için her zaman fiil gerekmez."
+          }
+        },
+        {
+          "front": "صَارَ",
+          "back": "bir hâle gelmek; dönüşmek",
+          "metadata": {
+            "sourceId": "kelime_262",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَصِيرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-01",
+            "note": "صَارَ طَبِيبًا doktor oldu; durum değişikliği bildirir."
+          }
+        },
+        {
+          "front": "وَجَدَ",
+          "back": "bulmak",
+          "metadata": {
+            "sourceId": "kelime_263",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَجِدُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-01",
+            "note": "Bir şeyi bulmak; bulundurmak anlamı hedeflenmez."
+          }
+        },
+        {
+          "front": "فَعَلَ",
+          "back": "yapmak",
+          "metadata": {
+            "sourceId": "kelime_264",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَفْعَلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-01",
+            "note": "Genel bir eylemi yapmak."
+          }
+        },
+        {
+          "front": "عَمِلَ",
+          "back": "çalışmak; iş yapmak",
+          "metadata": {
+            "sourceId": "kelime_265",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَعْمَلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-01",
+            "note": "عَمِلَ فِي çalıştı; bir kurumda veya alanda çalışmak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-13-1-02",
+      "titleTr": "Temel ve genel fiiller · Kart 2",
+      "titleAr": "الأفعال الأساسية والعامة",
+      "words": [
+        {
+          "front": "أَخَذَ",
+          "back": "almak",
+          "metadata": {
+            "sourceId": "kelime_266",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَأْخُذُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-02",
+            "note": "Bir şeyi almak; satın almak için اِشْتَرَى."
+          }
+        },
+        {
+          "front": "أَعْطَى",
+          "back": "vermek",
+          "metadata": {
+            "sourceId": "kelime_267",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُعْطِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-02",
+            "note": "أَعْطَى شَخْصًا شَيْئًا birine bir şey vermek."
+          }
+        },
+        {
+          "front": "وَضَعَ",
+          "back": "koymak; yerleştirmek",
+          "metadata": {
+            "sourceId": "kelime_268",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَضَعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-02",
+            "note": "Bir şeyi bir yere koymak."
+          }
+        },
+        {
+          "front": "فَتَحَ",
+          "back": "açmak",
+          "metadata": {
+            "sourceId": "kelime_269",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَفْتَحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-02",
+            "note": "Kapı, pencere, dosya vb."
+          }
+        },
+        {
+          "front": "أَغْلَقَ",
+          "back": "kapatmak",
+          "metadata": {
+            "sourceId": "kelime_270",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُغْلِقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-02",
+            "note": "Kapı, pencere, dosya vb."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-13-1-03",
+      "titleTr": "Temel ve genel fiiller · Kart 3",
+      "titleAr": "الأفعال الأساسية والعامة",
+      "words": [
+        {
+          "front": "بَدَأَ",
+          "back": "başlamak",
+          "metadata": {
+            "sourceId": "kelime_271",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَبْدَأُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-03",
+            "note": "بَدَأَ الْعَمَلَ işe başladı; بَدَأَ بِـ …ile başladı."
+          }
+        },
+        {
+          "front": "اِنْتَهَى",
+          "back": "bitmek; tamamlanmak",
+          "metadata": {
+            "sourceId": "kelime_272",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْتَهِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-03",
+            "note": "اِنْتَهَى الدَّرْسُ ders bitti; اِنْتَهَى مِنَ الْعَمَلِ işi bitirdi."
+          }
+        },
+        {
+          "front": "تَرَكَ",
+          "back": "bırakmak; terk etmek",
+          "metadata": {
+            "sourceId": "kelime_273",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتْرُكُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-03",
+            "note": "Bir şeyi veya yeri bırakmak."
+          }
+        },
+        {
+          "front": "حَصَلَ",
+          "back": "elde etmek",
+          "metadata": {
+            "sourceId": "kelime_274",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْصُلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-03",
+            "note": "Bu anlamdaki kalıp: حَصَلَ عَلَى. Tek başına meydana gelmek anlamı da vardır."
+          }
+        },
+        {
+          "front": "اِسْتَخْدَمَ",
+          "back": "kullanmak",
+          "metadata": {
+            "sourceId": "kelime_275",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَخْدِمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-03",
+            "note": "Araç, eşya, yöntem vb."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-13-1-04",
+      "titleTr": "Temel ve genel fiiller · Kart 4",
+      "titleAr": "الأفعال الأساسية والعامة",
+      "words": [
+        {
+          "front": "اِحْتَاجَ",
+          "back": "ihtiyaç duymak",
+          "metadata": {
+            "sourceId": "kelime_276",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْتَاجُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-04",
+            "note": "اِحْتَاجَ إِلَى …e ihtiyaç duymak."
+          }
+        },
+        {
+          "front": "اِسْتَطَاعَ",
+          "back": "yapabilmek; gücü yetmek",
+          "metadata": {
+            "sourceId": "kelime_277",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَطِيعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-04",
+            "note": "اِسْتَطَاعَ أَنْ … yapabildi."
+          }
+        },
+        {
+          "front": "حَاوَلَ",
+          "back": "denemek; çabalamak",
+          "metadata": {
+            "sourceId": "kelime_278",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُحَاوِلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-04",
+            "note": "حَاوَلَ أَنْ … yapmaya çalışmak."
+          }
+        },
+        {
+          "front": "سَاعَدَ",
+          "back": "yardım etmek",
+          "metadata": {
+            "sourceId": "kelime_279",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُسَاعِدُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-04",
+            "note": "سَاعَدَ شَخْصًا birine yardım etmek; عَلَى … konusunda."
+          }
+        },
+        {
+          "front": "اِنْتَظَرَ",
+          "back": "beklemek",
+          "metadata": {
+            "sourceId": "kelime_280",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْتَظِرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "13-1-04",
+            "note": "اِنْتَظَرَ الْحَافِلَةَ otobüsü bekledi; nesne doğrudan gelir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-13-2-01",
+      "titleTr": "Temel ve genel fiiller · Kart 5",
+      "titleAr": "الأفعال الأساسية والعامة",
+      "words": [
+        {
+          "front": "بَقِيَ",
+          "back": "kalmak",
+          "metadata": {
+            "sourceId": "kelime_661",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَبْقَى",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-01",
+            "note": "Bir yerde kalmak veya bir durumun sürmesi."
+          }
+        },
+        {
+          "front": "زَادَ",
+          "back": "artmak; artırmak",
+          "metadata": {
+            "sourceId": "kelime_662",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَزِيدُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-01",
+            "note": "Hem geçişli hem geçişsiz kullanılabilir."
+          }
+        },
+        {
+          "front": "نَقَصَ",
+          "back": "azalmak; eksilmek; azaltmak",
+          "metadata": {
+            "sourceId": "kelime_663",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْقُصُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-01",
+            "note": "Bağlama göre geçişli de kullanılır."
+          }
+        },
+        {
+          "front": "غَيَّرَ",
+          "back": "değiştirmek",
+          "metadata": {
+            "sourceId": "kelime_664",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُغَيِّرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-01",
+            "note": "Bir şeyi değiştirmek; geçişlidir."
+          }
+        },
+        {
+          "front": "تَغَيَّرَ",
+          "back": "değişmek",
+          "metadata": {
+            "sourceId": "kelime_665",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَغَيَّرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-01",
+            "note": "Kendisi değişmek; geçişsizdir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-13-2-02",
+      "titleTr": "Temel ve genel fiiller · Kart 6",
+      "titleAr": "الأفعال الأساسية والعامة",
+      "words": [
+        {
+          "front": "أَصْلَحَ",
+          "back": "onarmak; düzeltmek",
+          "metadata": {
+            "sourceId": "kelime_666",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُصْلِحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-02",
+            "note": "Bozuk bir şeyi veya hatayı düzeltmek."
+          }
+        },
+        {
+          "front": "كَسَرَ",
+          "back": "kırmak",
+          "metadata": {
+            "sourceId": "kelime_667",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَكْسِرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-02",
+            "note": "Bir şeyi kırmak."
+          }
+        },
+        {
+          "front": "اِنْكَسَرَ",
+          "back": "kırılmak",
+          "metadata": {
+            "sourceId": "kelime_668",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْكَسِرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-02",
+            "note": "Bir şeyin kırılması."
+          }
+        },
+        {
+          "front": "اِخْتَارَ",
+          "back": "seçmek",
+          "metadata": {
+            "sourceId": "kelime_669",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَخْتَارُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-02",
+            "note": "Seçenekler arasından seçmek."
+          }
+        },
+        {
+          "front": "وَجَبَ",
+          "back": "gerekli olmak; gerekmek",
+          "metadata": {
+            "sourceId": "kelime_670",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَجِبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-02",
+            "note": "Günlük kalıp: يَجِبُ أَنْ … yapmak gerekir. Kişisel zorunluluk: يَجِبُ عَلَيَّ …"
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-13-2-03",
+      "titleTr": "Temel ve genel fiiller · Kart 7",
+      "titleAr": "الأفعال الأساسية والعامة",
+      "words": [
+        {
+          "front": "نَجَحَ",
+          "back": "başarmak; başarılı olmak",
+          "metadata": {
+            "sourceId": "kelime_671",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْجَحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-03",
+            "note": "نَجَحَ فِي …de başarılı olmak; sınavı geçmek."
+          }
+        },
+        {
+          "front": "فَشِلَ",
+          "back": "başaramamak; başarısız olmak",
+          "metadata": {
+            "sourceId": "kelime_672",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَفْشَلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-03",
+            "note": "فَشِلَ فِي …de başarısız olmak."
+          }
+        },
+        {
+          "front": "حَدَثَ",
+          "back": "olmak; meydana gelmek",
+          "metadata": {
+            "sourceId": "kelime_673",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْدُثُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-03",
+            "note": "مَاذَا حَدَثَ؟ Ne oldu?"
+          }
+        },
+        {
+          "front": "سَمَحَ",
+          "back": "izin vermek",
+          "metadata": {
+            "sourceId": "kelime_674",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْمَحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-03",
+            "note": "سَمَحَ لِشَخْصٍ بِشَيْءٍ birine bir şey için izin vermek."
+          }
+        },
+        {
+          "front": "مَنَعَ",
+          "back": "engellemek; yasaklamak",
+          "metadata": {
+            "sourceId": "kelime_675",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَمْنَعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "13-2-03",
+            "note": "مَنَعَ شَخْصًا مِنْ … birini …den alıkoymak."
+          }
+        }
+      ]
+    }
+  ]
+}

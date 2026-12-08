@@ -42,6 +42,23 @@ export interface VocabularyWord {
   front: string;
   /** Arka yüz: Türkçe karşılık. */
   back: string;
+  /** Kaynak sözlükte bulunan, kartın ileride ayrıntılı gösteriminde kullanılabilecek bilgiler. */
+  metadata?: {
+    sourceId: string;
+    mainGroup: string;
+    partOfSpeech: string;
+    plural: string | null;
+    feminine: string | null;
+    singular: string | null;
+    collective: string | null;
+    presentTense: string | null;
+    pluralStatus: string;
+    pluralAgreement: string | null;
+    additionalForms: Array<{ type: string; arabic: string }>;
+    stage: number;
+    cardCode: string;
+    note: string;
+  };
 }
 
 export interface VocabularyUnit {

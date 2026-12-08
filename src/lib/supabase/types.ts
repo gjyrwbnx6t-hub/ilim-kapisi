@@ -94,6 +94,18 @@ export interface CareerSnapshot {
   updated_at: string;
 }
 
+export interface CareerRecordRow {
+  user_id: string;
+  data: Record<string, unknown>;
+  updated_at: string;
+}
+
+export interface HabitRecordRow {
+  user_id: string;
+  data: Record<string, unknown>;
+  updated_at: string;
+}
+
 /** İstemciden /api/activity'ye gönderilen olay yükü. */
 export interface ActivityInput {
   type: ActivityType;

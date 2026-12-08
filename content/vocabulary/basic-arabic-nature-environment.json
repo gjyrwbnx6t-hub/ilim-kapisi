@@ -1,0 +1,757 @@
+{
+  "contentSlug": "basic-arabic-nature-environment",
+  "titleTr": "Doğa ve çevre",
+  "titleAr": "الطبيعة والبيئة",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-11-1-01",
+      "titleTr": "Doğa ve çevre · Kart 1",
+      "titleAr": "الطبيعة والبيئة",
+      "words": [
+        {
+          "front": "شَمْس",
+          "back": "güneş",
+          "metadata": {
+            "sourceId": "kelime_221",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شُمُوس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-01",
+            "note": "Dişil isim; günlük kullanımda çoğunlukla tekildir."
+          }
+        },
+        {
+          "front": "سَمَاء",
+          "back": "gökyüzü",
+          "metadata": {
+            "sourceId": "kelime_222",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَمَاوَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَرْض",
+          "back": "yer; toprak; yeryüzü",
+          "metadata": {
+            "sourceId": "kelime_223",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَرَاضٍ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-01",
+            "note": "Dişil isim; أَرَاضٍ özellikle araziler anlamında çoğul."
+          }
+        },
+        {
+          "front": "جَبَل",
+          "back": "dağ",
+          "metadata": {
+            "sourceId": "kelime_224",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جِبَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "بَحْر",
+          "back": "deniz",
+          "metadata": {
+            "sourceId": "kelime_225",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بِحَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-11-1-02",
+      "titleTr": "Doğa ve çevre · Kart 2",
+      "titleAr": "الطبيعة والبيئة",
+      "words": [
+        {
+          "front": "نَهْر",
+          "back": "nehir",
+          "metadata": {
+            "sourceId": "kelime_226",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَنْهَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَطَر",
+          "back": "yağmur",
+          "metadata": {
+            "sourceId": "kelime_227",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمْطَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "رِيح",
+          "back": "rüzgâr",
+          "metadata": {
+            "sourceId": "kelime_228",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رِيَاح",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "بَرْد",
+          "back": "soğuk; soğuk hava",
+          "metadata": {
+            "sourceId": "kelime_229",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-02",
+            "note": "بَرَد dolu kelimesinden farklıdır."
+          }
+        },
+        {
+          "front": "حَرّ",
+          "back": "sıcak; sıcak hava",
+          "metadata": {
+            "sourceId": "kelime_230",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-02",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-11-1-03",
+      "titleTr": "Doğa ve çevre · Kart 3",
+      "titleAr": "الطبيعة والبيئة",
+      "words": [
+        {
+          "front": "شَجَرَة",
+          "back": "ağaç",
+          "metadata": {
+            "sourceId": "kelime_231",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَشْجَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "زَهْرَة",
+          "back": "çiçek",
+          "metadata": {
+            "sourceId": "kelime_232",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "زُهُور",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَيَوَان",
+          "back": "hayvan",
+          "metadata": {
+            "sourceId": "kelime_233",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَيَوَانَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "كَلْب",
+          "back": "köpek",
+          "metadata": {
+            "sourceId": "kelime_234",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "كِلَاب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "طَقْس",
+          "back": "hava durumu",
+          "metadata": {
+            "sourceId": "kelime_235",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "11-1-03",
+            "note": "Bu anlamda genellikle tekil; طُقُوس ritüeller demektir. Hava durumu anlamındaki طَقْس için طُقُوس ritüeller çoğulu kullanılmaz."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-11-2-01",
+      "titleTr": "Doğa ve çevre · Kart 4",
+      "titleAr": "الطبيعة والبيئة",
+      "words": [
+        {
+          "front": "قِطّ",
+          "back": "kedi",
+          "metadata": {
+            "sourceId": "kelime_616",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قِطَط",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "طَائِر",
+          "back": "kuş",
+          "metadata": {
+            "sourceId": "kelime_617",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "طُيُور",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "بَقَرَة",
+          "back": "inek",
+          "metadata": {
+            "sourceId": "kelime_618",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بَقَرَات",
+            "feminine": null,
+            "singular": null,
+            "collective": "بَقَر",
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-01",
+            "note": "بَقَر topluluk adıdır."
+          }
+        },
+        {
+          "front": "خَرُوف",
+          "back": "koyun; kuzu",
+          "metadata": {
+            "sourceId": "kelime_619",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "خِرَاف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "حِصَان",
+          "back": "at; erkek at",
+          "metadata": {
+            "sourceId": "kelime_620",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَحْصِنَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-01",
+            "note": "خَيْل / خُيُول atlar için yaygın topluluk/çoğul karşılıklardır; حِصَان kelimesinin doğrudan çoğulu أَحْصِنَة."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-11-2-02",
+      "titleTr": "Doğa ve çevre · Kart 5",
+      "titleAr": "الطبيعة والبيئة",
+      "words": [
+        {
+          "front": "جَمَل",
+          "back": "deve",
+          "metadata": {
+            "sourceId": "kelime_621",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جِمَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَعْز",
+          "back": "keçi; keçiler",
+          "metadata": {
+            "sourceId": "kelime_622",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "مَاعِز",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-02",
+            "note": "مَعْز topluluk adıdır; ek biçim مَاعِز tekil karşılıktır. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "أَرْنَب",
+          "back": "tavşan",
+          "metadata": {
+            "sourceId": "kelime_623",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَرَانِب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "قَمَر",
+          "back": "ay; gökteki ay",
+          "metadata": {
+            "sourceId": "kelime_624",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَقْمَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَشَرَة",
+          "back": "böcek",
+          "metadata": {
+            "sourceId": "kelime_625",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَشَرَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-11-2-03",
+      "titleTr": "Doğa ve çevre · Kart 6",
+      "titleAr": "الطبيعة والبيئة",
+      "words": [
+        {
+          "front": "ذُبَابَة",
+          "back": "sinek",
+          "metadata": {
+            "sourceId": "kelime_626",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "ذُبَابَات",
+            "feminine": null,
+            "singular": null,
+            "collective": "ذُبَاب",
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-03",
+            "note": "ذُبَاب topluluk adıdır."
+          }
+        },
+        {
+          "front": "بَعُوضَة",
+          "back": "sivrisinek",
+          "metadata": {
+            "sourceId": "kelime_627",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بَعُوضَات",
+            "feminine": null,
+            "singular": null,
+            "collective": "بَعُوض",
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-03",
+            "note": "بَعُوض topluluk adıdır."
+          }
+        },
+        {
+          "front": "طَبِيعَة",
+          "back": "doğa",
+          "metadata": {
+            "sourceId": "kelime_628",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-03",
+            "note": "Doğa anlamında genellikle tekildir. طَبَائِع huylar/mizaçlar anlamına geldiği için burada doğanın çoğulu olarak verilmedi."
+          }
+        },
+        {
+          "front": "غَابَة",
+          "back": "orman",
+          "metadata": {
+            "sourceId": "kelime_629",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "غَابَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "صَحْرَاء",
+          "back": "çöl",
+          "metadata": {
+            "sourceId": "kelime_630",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَحَارٍ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-03",
+            "note": "Belirli çoğul: الصَّحَارِي."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-11-2-04",
+      "titleTr": "Doğa ve çevre · Kart 7",
+      "titleAr": "الطبيعة والبيئة",
+      "words": [
+        {
+          "front": "جَزِيرَة",
+          "back": "ada",
+          "metadata": {
+            "sourceId": "kelime_631",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جُزُر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "ثَلْج",
+          "back": "kar; buz",
+          "metadata": {
+            "sourceId": "kelime_632",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "ثُلُوج",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "رَمْل",
+          "back": "kum",
+          "metadata": {
+            "sourceId": "kelime_633",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رِمَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَجَر",
+          "back": "taş",
+          "metadata": {
+            "sourceId": "kelime_634",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَحْجَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "نَار",
+          "back": "ateş",
+          "metadata": {
+            "sourceId": "kelime_635",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "نِيرَان",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "11-2-04",
+            "note": "Dişil isim."
+          }
+        }
+      ]
+    }
+  ]
+}

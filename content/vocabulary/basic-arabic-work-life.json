@@ -1,0 +1,543 @@
+{
+  "contentSlug": "basic-arabic-work-life",
+  "titleTr": "Meslekler ve iş hayatı",
+  "titleAr": "المهن والحياة العملية",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-07-1-01",
+      "titleTr": "Meslekler ve iş hayatı · Kart 1",
+      "titleAr": "المهن والحياة العملية",
+      "words": [
+        {
+          "front": "عَمَل",
+          "back": "iş; çalışma",
+          "metadata": {
+            "sourceId": "kelime_136",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَعْمَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "وَظِيفَة",
+          "back": "iş; görev; kadro",
+          "metadata": {
+            "sourceId": "kelime_137",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "وَظَائِف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "مُوَظَّف",
+          "back": "çalışan; memur",
+          "metadata": {
+            "sourceId": "kelime_138",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُوَظَّفُون",
+            "feminine": "مُوَظَّفَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-01",
+            "note": "Dişil: مُوَظَّفَة."
+          }
+        },
+        {
+          "front": "مُدِير",
+          "back": "müdür; yönetici",
+          "metadata": {
+            "sourceId": "kelime_139",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُدِيرُون",
+            "feminine": "مُدِيرَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-01",
+            "note": "Dişil: مُدِيرَة."
+          }
+        },
+        {
+          "front": "طَبِيب",
+          "back": "doktor",
+          "metadata": {
+            "sourceId": "kelime_140",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَطِبَّاء",
+            "feminine": "طَبِيبَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-01",
+            "note": "Dişil: طَبِيبَة."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-07-1-02",
+      "titleTr": "Meslekler ve iş hayatı · Kart 2",
+      "titleAr": "المهن والحياة العملية",
+      "words": [
+        {
+          "front": "مُهَنْدِس",
+          "back": "mühendis",
+          "metadata": {
+            "sourceId": "kelime_141",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُهَنْدِسُون",
+            "feminine": "مُهَنْدِسَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-02",
+            "note": "Dişil: مُهَنْدِسَة."
+          }
+        },
+        {
+          "front": "سَائِق",
+          "back": "şoför; sürücü",
+          "metadata": {
+            "sourceId": "kelime_142",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَائِقُون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "بَائِع",
+          "back": "satıcı",
+          "metadata": {
+            "sourceId": "kelime_143",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بَاعَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "عَامِل",
+          "back": "işçi",
+          "metadata": {
+            "sourceId": "kelime_144",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عُمَّال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "رَاتِب",
+          "back": "maaş",
+          "metadata": {
+            "sourceId": "kelime_145",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رَوَاتِب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "07-1-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-07-2-01",
+      "titleTr": "Meslekler ve iş hayatı · Kart 3",
+      "titleAr": "المهن والحياة العملية",
+      "words": [
+        {
+          "front": "مُمَرِّض",
+          "back": "hemşire; hastabakıcı",
+          "metadata": {
+            "sourceId": "kelime_526",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُمَرِّضُون",
+            "feminine": "مُمَرِّضَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-01",
+            "note": "Dişil: مُمَرِّضَة."
+          }
+        },
+        {
+          "front": "صَيْدَلِيّ",
+          "back": "eczacı",
+          "metadata": {
+            "sourceId": "kelime_527",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَيَادِلَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "مُحَامٍ",
+          "back": "avukat",
+          "metadata": {
+            "sourceId": "kelime_528",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُحَامُون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-01",
+            "note": "Belirli tekil: الْمُحَامِي."
+          }
+        },
+        {
+          "front": "مُحَاسِب",
+          "back": "muhasebeci",
+          "metadata": {
+            "sourceId": "kelime_529",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُحَاسِبُون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "شُرْطِيّ",
+          "back": "polis",
+          "metadata": {
+            "sourceId": "kelime_530",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شُرْطِيُّون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-07-2-02",
+      "titleTr": "Meslekler ve iş hayatı · Kart 4",
+      "titleAr": "المهن والحياة العملية",
+      "words": [
+        {
+          "front": "طَبَّاخ",
+          "back": "aşçı",
+          "metadata": {
+            "sourceId": "kelime_531",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "طَبَّاخُون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "خَيَّاط",
+          "back": "terzi",
+          "metadata": {
+            "sourceId": "kelime_532",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "خَيَّاطُون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَلَّاق",
+          "back": "berber",
+          "metadata": {
+            "sourceId": "kelime_533",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَلَّاقُون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "شَرِكَة",
+          "back": "şirket",
+          "metadata": {
+            "sourceId": "kelime_534",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شَرِكَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَكْتَب",
+          "back": "ofis; çalışma masası",
+          "metadata": {
+            "sourceId": "kelime_535",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَكَاتِب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-07-2-03",
+      "titleTr": "Meslekler ve iş hayatı · Kart 5",
+      "titleAr": "المهن والحياة العملية",
+      "words": [
+        {
+          "front": "عُطْلَة",
+          "back": "tatil; izin günü",
+          "metadata": {
+            "sourceId": "kelime_536",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عُطَل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مُزَارِع",
+          "back": "çiftçi",
+          "metadata": {
+            "sourceId": "kelime_537",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُزَارِعُون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "صَحَفِيّ",
+          "back": "gazeteci",
+          "metadata": {
+            "sourceId": "kelime_538",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَحَفِيُّون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "اِجْتِمَاع",
+          "back": "toplantı",
+          "metadata": {
+            "sourceId": "kelime_539",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "اِجْتِمَاعَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "خِبْرَة",
+          "back": "deneyim",
+          "metadata": {
+            "sourceId": "kelime_540",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "خِبْرَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "07-2-03",
+            "note": ""
+          }
+        }
+      ]
+    }
+  ]
+}

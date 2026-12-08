@@ -6,6 +6,8 @@ export type CourseStatus = "empty" | "in-progress" | "ready";
 export interface Course {
   id: string;
   titleAr: string;
+  /** Türkçe müfredat başlığı (Arapça başlığın yanında gösterilir). */
+  titleTr?: string;
   slug: string;
   departments: DepartmentId[];
   domain: DomainId;
@@ -25,6 +27,28 @@ const DIN: DepartmentId = "usul-al-din";
  * `slug` ve `contentSlug` = `id` (tek ders detay sayfası: /courses/[slug]).
  */
 export const courses: Course[] = [
+  // ---- Temel Arapça (üniversite müfredatından bağımsız kelime alanları) ----
+  { id: "basic-arabic-people-family", titleTr: "İnsan ve aile", titleAr: "الإنسان والأسرة", slug: "basic-arabic-people-family", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-people-family" },
+  { id: "basic-arabic-home-belongings", titleTr: "Ev ve eşyalar", titleAr: "المنزل والأثاث", slug: "basic-arabic-home-belongings", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-home-belongings" },
+  { id: "basic-arabic-kitchen-nutrition", titleTr: "Mutfak ve beslenme", titleAr: "المطبخ والتغذية", slug: "basic-arabic-kitchen-nutrition", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-kitchen-nutrition" },
+  { id: "basic-arabic-clothing-care", titleTr: "Giyim ve kişisel bakım", titleAr: "الملابس والعناية الشخصية", slug: "basic-arabic-clothing-care", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-clothing-care" },
+  { id: "basic-arabic-body-health", titleTr: "Vücut ve sağlık", titleAr: "الجسم والصحة", slug: "basic-arabic-body-health", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-body-health" },
+  { id: "basic-arabic-education-communication", titleTr: "Eğitim, öğrenim ve iletişim araçları", titleAr: "التعليم والدراسة ووسائل الاتصال", slug: "basic-arabic-education-communication", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-education-communication" },
+  { id: "basic-arabic-work-life", titleTr: "Meslekler ve iş hayatı", titleAr: "المهن والحياة العملية", slug: "basic-arabic-work-life", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-work-life" },
+  { id: "basic-arabic-city-travel", titleTr: "Şehir, ulaşım ve yolculuk", titleAr: "المدينة والمواصلات والسفر", slug: "basic-arabic-city-travel", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-city-travel" },
+  { id: "basic-arabic-shopping-money", titleTr: "Alışveriş, para ve ölçüler", titleAr: "التسوق والنقود والمقاييس", slug: "basic-arabic-shopping-money", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-shopping-money" },
+  { id: "basic-arabic-time-numbers-colors", titleTr: "Zaman, sayılar ve renkler", titleAr: "الزمن والأعداد والألوان", slug: "basic-arabic-time-numbers-colors", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-time-numbers-colors" },
+  { id: "basic-arabic-nature-environment", titleTr: "Doğa ve çevre", titleAr: "الطبيعة والبيئة", slug: "basic-arabic-nature-environment", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-nature-environment" },
+  { id: "basic-arabic-traits-emotions-concepts", titleTr: "Özellikler, duygular ve temel kavramlar", titleAr: "الصفات والمشاعر والمفاهيم الأساسية", slug: "basic-arabic-traits-emotions-concepts", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-traits-emotions-concepts" },
+  { id: "basic-arabic-general-verbs", titleTr: "Temel ve genel fiiller", titleAr: "الأفعال الأساسية والعامة", slug: "basic-arabic-general-verbs", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-general-verbs" },
+  { id: "basic-arabic-movement-verbs", titleTr: "Hareket ve ulaşım fiilleri", titleAr: "أفعال الحركة والتنقل", slug: "basic-arabic-movement-verbs", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-movement-verbs" },
+  { id: "basic-arabic-daily-life-verbs", titleTr: "Günlük yaşam fiilleri", titleAr: "أفعال الحياة اليومية", slug: "basic-arabic-daily-life-verbs", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-daily-life-verbs" },
+  { id: "basic-arabic-social-verbs", titleTr: "İletişim ve sosyal ilişki fiilleri", titleAr: "أفعال التواصل والعلاقات الاجتماعية", slug: "basic-arabic-social-verbs", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-social-verbs" },
+  { id: "basic-arabic-thinking-verbs", titleTr: "Düşünme, öğrenme ve algılama fiilleri", titleAr: "أفعال التفكير والتعلم والإدراك", slug: "basic-arabic-thinking-verbs", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-thinking-verbs" },
+  { id: "basic-arabic-attitude-verbs", titleTr: "Duygu, istek ve tutum fiilleri", titleAr: "أفعال المشاعر والرغبات والمواقف", slug: "basic-arabic-attitude-verbs", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-attitude-verbs" },
+  { id: "basic-arabic-linking-words", titleTr: "Bağlantı ve ilişki kuran kelimeler", titleAr: "كلمات الربط والعلاقات", slug: "basic-arabic-linking-words", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-linking-words" },
+  { id: "basic-arabic-function-words", titleTr: "Soru, zamir ve diğer işlev kelimeleri", titleAr: "أدوات الاستفهام والضمائر والكلمات الوظيفية", slug: "basic-arabic-function-words", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-function-words" },
+
   // ---- Ortak / üniversite zorunlu ----
   { id: "military-sciences", titleAr: "العلوم العسكرية", slug: "military-sciences", departments: [FIQH, DIN], domain: "university-culture", aliases: [], status: "empty", contentSlug: "military-sciences" },
   { id: "communication-soft-skills-ar", titleAr: "مهارات التواصل والمهارات الناعمة باللغة العربية", slug: "communication-soft-skills-ar", departments: [FIQH], domain: "language-skills", aliases: [], status: "empty", contentSlug: "communication-soft-skills-ar" },

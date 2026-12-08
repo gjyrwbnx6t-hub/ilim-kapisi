@@ -1,0 +1,543 @@
+{
+  "contentSlug": "basic-arabic-attitude-verbs",
+  "titleTr": "Duygu, istek ve tutum fiilleri",
+  "titleAr": "أفعال المشاعر والرغبات والمواقف",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-18-1-01",
+      "titleTr": "Duygu, istek ve tutum fiilleri · Kart 1",
+      "titleAr": "أفعال المشاعر والرغبات والمواقف",
+      "words": [
+        {
+          "front": "أَرَادَ",
+          "back": "istemek",
+          "metadata": {
+            "sourceId": "kelime_351",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُرِيدُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-01",
+            "note": "أَرَادَ شَيْئًا bir şey istemek; أَرَادَ أَنْ … yapmayı istemek."
+          }
+        },
+        {
+          "front": "أَحَبَّ",
+          "back": "sevmek; hoşlanmak",
+          "metadata": {
+            "sourceId": "kelime_352",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُحِبُّ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-01",
+            "note": "Kişiyi veya şeyi doğrudan nesne alır."
+          }
+        },
+        {
+          "front": "كَرِهَ",
+          "back": "sevmemek; nefret etmek",
+          "metadata": {
+            "sourceId": "kelime_353",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَكْرَهُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-01",
+            "note": "Kişiyi veya şeyi doğrudan nesne alır."
+          }
+        },
+        {
+          "front": "شَعَرَ",
+          "back": "hissetmek",
+          "metadata": {
+            "sourceId": "kelime_354",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَشْعُرُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-01",
+            "note": "شَعَرَ بِـ … hissetmek."
+          }
+        },
+        {
+          "front": "خَافَ",
+          "back": "korkmak",
+          "metadata": {
+            "sourceId": "kelime_355",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَخَافُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-01",
+            "note": "خَافَ مِنْ …den korkmak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-18-1-02",
+      "titleTr": "Duygu, istek ve tutum fiilleri · Kart 2",
+      "titleAr": "أفعال المشاعر والرغبات والمواقف",
+      "words": [
+        {
+          "front": "فَرِحَ",
+          "back": "sevinmek",
+          "metadata": {
+            "sourceId": "kelime_356",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَفْرَحُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-02",
+            "note": "فَرِحَ بِـ …e sevinmek."
+          }
+        },
+        {
+          "front": "حَزِنَ",
+          "back": "üzülmek",
+          "metadata": {
+            "sourceId": "kelime_357",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَحْزَنُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-02",
+            "note": "حَزِنَ عَلَى …e üzülmek."
+          }
+        },
+        {
+          "front": "غَضِبَ",
+          "back": "öfkelenmek; kızmak",
+          "metadata": {
+            "sourceId": "kelime_358",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَغْضَبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-02",
+            "note": "غَضِبَ مِنْ …e kızmak; عَلَى ile de kullanılır."
+          }
+        },
+        {
+          "front": "ضَحِكَ",
+          "back": "gülmek",
+          "metadata": {
+            "sourceId": "kelime_359",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَضْحَكُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-02",
+            "note": "ضَحِكَ مِنْ …e gülmek."
+          }
+        },
+        {
+          "front": "بَكَى",
+          "back": "ağlamak",
+          "metadata": {
+            "sourceId": "kelime_360",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَبْكِي",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "18-1-02",
+            "note": "بَكَى عَلَى … için ağlamak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-18-2-01",
+      "titleTr": "Duygu, istek ve tutum fiilleri · Kart 3",
+      "titleAr": "أفعال المشاعر والرغبات والمواقف",
+      "words": [
+        {
+          "front": "تَمَنَّى",
+          "back": "dilemek; temenni etmek",
+          "metadata": {
+            "sourceId": "kelime_746",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتَمَنَّى",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-01",
+            "note": "تَمَنَّى أَنْ … olmasını/yapmayı dilemek."
+          }
+        },
+        {
+          "front": "أَمِلَ",
+          "back": "ummak; umut etmek",
+          "metadata": {
+            "sourceId": "kelime_747",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَأْمَلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-01",
+            "note": "أَمِلَ أَنْ … olmasını ummak."
+          }
+        },
+        {
+          "front": "رَجَا",
+          "back": "ummak; rica etmek",
+          "metadata": {
+            "sourceId": "kelime_748",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَرْجُو",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-01",
+            "note": "أَرْجُو الْمُسَاعَدَةَ yardım rica ediyorum; ummak anlamı da vardır."
+          }
+        },
+        {
+          "front": "اِشْتَاقَ",
+          "back": "özlemek",
+          "metadata": {
+            "sourceId": "kelime_749",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَشْتَاقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-01",
+            "note": "اِشْتَاقَ إِلَى …i özlemek."
+          }
+        },
+        {
+          "front": "وَثِقَ",
+          "back": "güvenmek",
+          "metadata": {
+            "sourceId": "kelime_750",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَثِقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-01",
+            "note": "وَثِقَ بِـ …e güvenmek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-18-2-02",
+      "titleTr": "Duygu, istek ve tutum fiilleri · Kart 4",
+      "titleAr": "أفعال المشاعر والرغبات والمواقف",
+      "words": [
+        {
+          "front": "قَلِقَ",
+          "back": "endişelenmek",
+          "metadata": {
+            "sourceId": "kelime_751",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَقْلَقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-02",
+            "note": "قَلِقَ عَلَى birisi için; قَلِقَ مِنْ bir şeyden endişelenmek."
+          }
+        },
+        {
+          "front": "اِسْتَغْرَبَ",
+          "back": "şaşırmak; garip bulmak",
+          "metadata": {
+            "sourceId": "kelime_752",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَغْرِبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-02",
+            "note": "اِسْتَغْرَبَ شَيْئًا bir şeyi garip bulmak."
+          }
+        },
+        {
+          "front": "تَعِبَ",
+          "back": "yorulmak",
+          "metadata": {
+            "sourceId": "kelime_753",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَتْعَبُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-02",
+            "note": "Fiziksel veya zihinsel yorgunluk."
+          }
+        },
+        {
+          "front": "مَلَّ",
+          "back": "sıkılmak; usanmak",
+          "metadata": {
+            "sourceId": "kelime_754",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَمَلُّ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-02",
+            "note": "مَلَّ مِنْ …den sıkılmak."
+          }
+        },
+        {
+          "front": "اِسْتَمْتَعَ",
+          "back": "keyif almak",
+          "metadata": {
+            "sourceId": "kelime_755",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَسْتَمْتِعُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-02",
+            "note": "اِسْتَمْتَعَ بِـ …den keyif almak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-18-2-03",
+      "titleTr": "Duygu, istek ve tutum fiilleri · Kart 5",
+      "titleAr": "أفعال المشاعر والرغبات والمواقف",
+      "words": [
+        {
+          "front": "اِهْتَمَّ",
+          "back": "ilgilenmek; önem vermek",
+          "metadata": {
+            "sourceId": "kelime_756",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَهْتَمُّ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-03",
+            "note": "اِهْتَمَّ بِـ … ile ilgilenmek; …e önem vermek."
+          }
+        },
+        {
+          "front": "فَضَّلَ",
+          "back": "tercih etmek",
+          "metadata": {
+            "sourceId": "kelime_757",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُفَضِّلُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-03",
+            "note": "فَضَّلَ شَيْئًا عَلَى شَيْءٍ bir şeyi diğerine tercih etmek."
+          }
+        },
+        {
+          "front": "وَافَقَ",
+          "back": "kabul etmek; onaylamak",
+          "metadata": {
+            "sourceId": "kelime_758",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يُوَافِقُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-03",
+            "note": "وَافَقَ عَلَى teklifi kabul etmek; وَافَقَ شَخْصًا birine katılmak."
+          }
+        },
+        {
+          "front": "رَفَضَ",
+          "back": "reddetmek",
+          "metadata": {
+            "sourceId": "kelime_759",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَرْفُضُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-03",
+            "note": "Teklifi, isteği vb. reddetmek."
+          }
+        },
+        {
+          "front": "نَدِمَ",
+          "back": "pişman olmak",
+          "metadata": {
+            "sourceId": "kelime_760",
+            "mainGroup": "Fiiller",
+            "partOfSpeech": "fiil",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": "يَنْدَمُ",
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "18-2-03",
+            "note": "نَدِمَ عَلَى …den pişman olmak."
+          }
+        }
+      ]
+    }
+  ]
+}

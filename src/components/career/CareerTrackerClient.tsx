@@ -30,6 +30,7 @@ import type {
   CareerCourseRisk,
   CareerSnapshotSummary,
 } from "@/lib/supabase/types";
+import { useUserRecordSync } from "@/lib/user-record-sync";
 
 const STORAGE_KEY = "ilim-kapisi-career-tracker-v1";
 
@@ -371,6 +372,10 @@ function parseStoredCareer(raw: string | null): CareerStore {
   } catch {
     return { universities: [] };
   }
+}
+
+function isEmptyCareerStore(store: CareerStore) {
+  return store.universities.length === 0;
 }
 
 function sortTerms(terms: CareerTerm[]) {
@@ -837,8 +842,13 @@ function CareerTrackerApp() {
   const { labels, direction, language, locale } = useCareerTracker();
   const shellClass = language === "ar" ? "font-arabic" : "";
 
-  const [store, setStore] = useState<CareerStore>({ universities: [] });
-  const [hasLoaded, setHasLoaded] = useState(false);
+  const { store, setStore, hasLoaded } = useUserRecordSync({
+    storageKey: STORAGE_KEY,
+    apiPath: "/api/career/record",
+    defaultStore: { universities: [] },
+    parse: parseStoredCareer,
+    isEmpty: isEmptyCareerStore,
+  });
   const [activeUniversityId, setActiveUniversityId] = useState<string | null>(null);
   const [activeTermId, setActiveTermId] = useState<string | null>(null);
   const [activeCourseId, setActiveCourseId] = useState<string | null>(null);
@@ -852,16 +862,6 @@ function CareerTrackerApp() {
   const [courseName, setCourseName] = useState("");
   const [courseMode, setCourseMode] = useState<CourseMode>("face");
   const [courseCredits, setCourseCredits] = useState<CreditWeight>(3);
-
-  useEffect(() => {
-    setStore(parseStoredCareer(window.localStorage.getItem(STORAGE_KEY)));
-    setHasLoaded(true);
-  }, []);
-
-  useEffect(() => {
-    if (!hasLoaded) return;
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
-  }, [hasLoaded, store]);
 
   useEffect(() => {
     if (!hasLoaded) return;

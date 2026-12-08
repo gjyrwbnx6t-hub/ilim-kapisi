@@ -1,0 +1,864 @@
+{
+  "contentSlug": "basic-arabic-home-belongings",
+  "titleTr": "Ev ve eşyalar",
+  "titleAr": "المنزل والأثاث",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-02-1-01",
+      "titleTr": "Ev ve eşyalar · Kart 1",
+      "titleAr": "المنزل والأثاث",
+      "words": [
+        {
+          "front": "بَيْت",
+          "back": "ev",
+          "metadata": {
+            "sourceId": "kelime_021",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بُيُوت",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "غُرْفَة",
+          "back": "oda",
+          "metadata": {
+            "sourceId": "kelime_022",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "غُرَف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "بَاب",
+          "back": "kapı",
+          "metadata": {
+            "sourceId": "kelime_023",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَبْوَاب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "نَافِذَة",
+          "back": "pencere",
+          "metadata": {
+            "sourceId": "kelime_024",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "نَوَافِذ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِفْتَاح",
+          "back": "anahtar",
+          "metadata": {
+            "sourceId": "kelime_025",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَفَاتِيح",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-02-1-02",
+      "titleTr": "Ev ve eşyalar · Kart 2",
+      "titleAr": "المنزل والأثاث",
+      "words": [
+        {
+          "front": "سَرِير",
+          "back": "yatak; karyola",
+          "metadata": {
+            "sourceId": "kelime_026",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسِرَّة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "كُرْسِيّ",
+          "back": "sandalye",
+          "metadata": {
+            "sourceId": "kelime_027",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "كَرَاسِيّ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "طَاوِلَة",
+          "back": "masa",
+          "metadata": {
+            "sourceId": "kelime_028",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "طَاوِلَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "خِزَانَة",
+          "back": "dolap",
+          "metadata": {
+            "sourceId": "kelime_029",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "خَزَائِن",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَمَّام",
+          "back": "banyo; tuvalet",
+          "metadata": {
+            "sourceId": "kelime_030",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَمَّامَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-02-1-03",
+      "titleTr": "Ev ve eşyalar · Kart 3",
+      "titleAr": "المنزل والأثاث",
+      "words": [
+        {
+          "front": "مَطْبَخ",
+          "back": "mutfak",
+          "metadata": {
+            "sourceId": "kelime_031",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَطَابِخ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "شَقَّة",
+          "back": "daire",
+          "metadata": {
+            "sourceId": "kelime_032",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شُقَق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِصْبَاح",
+          "back": "lamba",
+          "metadata": {
+            "sourceId": "kelime_033",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَصَابِيح",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَائِط",
+          "back": "duvar",
+          "metadata": {
+            "sourceId": "kelime_034",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حِيطَان",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَرْضِيَّة",
+          "back": "zemin; yer döşemesi",
+          "metadata": {
+            "sourceId": "kelime_035",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَرْضِيَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-02-1-04",
+      "titleTr": "Ev ve eşyalar · Kart 4",
+      "titleAr": "المنزل والأثاث",
+      "words": [
+        {
+          "front": "كَهْرَبَاء",
+          "back": "elektrik",
+          "metadata": {
+            "sourceId": "kelime_036",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-04",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "تِلْفَاز",
+          "back": "televizyon",
+          "metadata": {
+            "sourceId": "kelime_037",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تِلْفَازَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "غَسَّالَة",
+          "back": "çamaşır makinesi",
+          "metadata": {
+            "sourceId": "kelime_038",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "غَسَّالَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِكْنَسَة",
+          "back": "süpürge",
+          "metadata": {
+            "sourceId": "kelime_039",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَكَانِس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-04",
+            "note": "Elektrikli süpürge: مِكْنَسَة كَهْرَبَائِيَّة."
+          }
+        },
+        {
+          "front": "قُمَامَة",
+          "back": "çöp",
+          "metadata": {
+            "sourceId": "kelime_040",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "02-1-04",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-02-2-01",
+      "titleTr": "Ev ve eşyalar · Kart 5",
+      "titleAr": "المنزل والأثاث",
+      "words": [
+        {
+          "front": "غُرْفَة النَّوْم",
+          "back": "yatak odası",
+          "metadata": {
+            "sourceId": "kelime_416",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "غُرَف النَّوْم",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-01",
+            "note": "İsim tamlaması; son harekeler bağlama göre değişir."
+          }
+        },
+        {
+          "front": "غُرْفَة الْجُلُوس",
+          "back": "oturma odası",
+          "metadata": {
+            "sourceId": "kelime_417",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "غُرَف الْجُلُوس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "سَقْف",
+          "back": "tavan; çatı",
+          "metadata": {
+            "sourceId": "kelime_418",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سُقُوف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "دَرَج",
+          "back": "merdiven; basamaklar",
+          "metadata": {
+            "sourceId": "kelime_419",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "دَرَجَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-01",
+            "note": "Basamak birimi: دَرَجَة. Çekmece دُرْج ile karıştırma. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "شُرْفَة",
+          "back": "balkon",
+          "metadata": {
+            "sourceId": "kelime_420",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شُرَف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-02-2-02",
+      "titleTr": "Ev ve eşyalar · Kart 6",
+      "titleAr": "المنزل والأثاث",
+      "words": [
+        {
+          "front": "سَطْح",
+          "back": "dam; düz çatı",
+          "metadata": {
+            "sourceId": "kelime_421",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسْطُح",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِرْآة",
+          "back": "ayna",
+          "metadata": {
+            "sourceId": "kelime_422",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَرَايَا",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "سِتَارَة",
+          "back": "perde",
+          "metadata": {
+            "sourceId": "kelime_423",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَتَائِر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "سَجَّادَة",
+          "back": "halı; küçük halı",
+          "metadata": {
+            "sourceId": "kelime_424",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَجَّادَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "وِسَادَة",
+          "back": "yastık",
+          "metadata": {
+            "sourceId": "kelime_425",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "وَسَائِد",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-02-2-03",
+      "titleTr": "Ev ve eşyalar · Kart 7",
+      "titleAr": "المنزل والأثاث",
+      "words": [
+        {
+          "front": "بَطَّانِيَّة",
+          "back": "battaniye",
+          "metadata": {
+            "sourceId": "kelime_426",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بَطَّانِيَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَرِيكَة",
+          "back": "kanepe",
+          "metadata": {
+            "sourceId": "kelime_427",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَرَائِك",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مُكَيِّف",
+          "back": "klima",
+          "metadata": {
+            "sourceId": "kelime_428",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُكَيِّفَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِرْوَحَة",
+          "back": "vantilatör",
+          "metadata": {
+            "sourceId": "kelime_429",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَرَاوِح",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِدْفَأَة",
+          "back": "ısıtıcı; soba",
+          "metadata": {
+            "sourceId": "kelime_430",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَدَافِئ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-02-2-04",
+      "titleTr": "Ev ve eşyalar · Kart 8",
+      "titleAr": "المنزل والأثاث",
+      "words": [
+        {
+          "front": "مِكْوَاة",
+          "back": "ütü",
+          "metadata": {
+            "sourceId": "kelime_431",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَكَاوٍ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-04",
+            "note": "Belirli çoğul: الْمَكَاوِي."
+          }
+        },
+        {
+          "front": "صُنْبُور",
+          "back": "musluk",
+          "metadata": {
+            "sourceId": "kelime_432",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَنَابِير",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِغْسَلَة",
+          "back": "lavabo",
+          "metadata": {
+            "sourceId": "kelime_433",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَغَاسِل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-04",
+            "note": "Bağlama göre çamaşırhane anlamı da vardır."
+          }
+        },
+        {
+          "front": "رَفّ",
+          "back": "raf",
+          "metadata": {
+            "sourceId": "kelime_434",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رُفُوف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "دُرْج",
+          "back": "çekmece",
+          "metadata": {
+            "sourceId": "kelime_435",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَدْرَاج",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "02-2-04",
+            "note": "Merdiven anlamındaki دَرَج ile harekesi farklıdır."
+          }
+        }
+      ]
+    }
+  ]
+}

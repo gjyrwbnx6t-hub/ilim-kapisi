@@ -67,10 +67,6 @@ export default async function ProfilPage() {
 
   const isTeacher = profile?.role === "teacher";
 
-  if (isTeacher) {
-    redirect("/panel");
-  }
-
   // Kelime skorlarının ders+ünite bazında en yükseğini özetle.
   const bestVocab = new Map<string, { title: string; score: number }>();
   for (const e of activityEvents) {
@@ -94,7 +90,7 @@ export default async function ProfilPage() {
         <div className="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
           <div>
             <h1 className="text-2xl font-bold text-primary">
-              {profile?.full_name || "Öğrenci"}
+              {profile?.full_name || (isTeacher ? "Öğretmen" : "Öğrenci")}
             </h1>
             <p className="mt-1 text-sm text-surface-muted">{user.email}</p>
             <span className="mt-2 inline-block rounded-full bg-primary-light px-3 py-0.5 text-xs font-semibold text-primary">

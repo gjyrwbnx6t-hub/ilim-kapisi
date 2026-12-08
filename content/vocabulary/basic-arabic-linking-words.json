@@ -1,0 +1,874 @@
+{
+  "contentSlug": "basic-arabic-linking-words",
+  "titleTr": "Bağlantı ve ilişki kuran kelimeler",
+  "titleAr": "كلمات الربط والعلاقات",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-19-1-01",
+      "titleTr": "Bağlantı ve ilişki kuran kelimeler · Kart 1",
+      "titleAr": "كلمات الربط والعلاقات",
+      "words": [
+        {
+          "front": "فِي",
+          "back": "…de; …da; içinde",
+          "metadata": {
+            "sourceId": "kelime_361",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-01",
+            "note": "Harf-i cer. فِي الْبَيْتِ evde."
+          }
+        },
+        {
+          "front": "مِنْ",
+          "back": "…den; …dan",
+          "metadata": {
+            "sourceId": "kelime_362",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-01",
+            "note": "Harf-i cer. مِنْ تُرْكِيَا Türkiye'den; başlangıç veya kaynak bildirir."
+          }
+        },
+        {
+          "front": "إِلَى",
+          "back": "…e; …a; …e doğru",
+          "metadata": {
+            "sourceId": "kelime_363",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-01",
+            "note": "Harf-i cer. إِلَى الْمَدْرَسَةِ okula."
+          }
+        },
+        {
+          "front": "عَلَى",
+          "back": "üstünde; üzerinde; …e",
+          "metadata": {
+            "sourceId": "kelime_364",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-01",
+            "note": "Harf-i cer. عَلَى الطَّاوِلَةِ masanın üzerinde; fiille anlamı değişebilir."
+          }
+        },
+        {
+          "front": "عَنْ",
+          "back": "hakkında; …den",
+          "metadata": {
+            "sourceId": "kelime_365",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-01",
+            "note": "Harf-i cer. تَكَلَّمَ عَنِ الْعَمَلِ iş hakkında konuştu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-19-1-02",
+      "titleTr": "Bağlantı ve ilişki kuran kelimeler · Kart 2",
+      "titleAr": "كلمات الربط والعلاقات",
+      "words": [
+        {
+          "front": "مَعَ",
+          "back": "ile; birlikte",
+          "metadata": {
+            "sourceId": "kelime_366",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-02",
+            "note": "İsim/zarf. مَعَ صَدِيقِي arkadaşımla."
+          }
+        },
+        {
+          "front": "بِـ",
+          "back": "ile; …le; …de",
+          "metadata": {
+            "sourceId": "kelime_367",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-02",
+            "note": "Bitişik yazılan harf-i cer. بِالْقَلَمِ kalemle; anlamı bağlama göre değişir."
+          }
+        },
+        {
+          "front": "لِـ",
+          "back": "için; …e; …in",
+          "metadata": {
+            "sourceId": "kelime_368",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-02",
+            "note": "Bitişik yazılan harf-i cer. لِلطَّالِبِ öğrenci için/öğrenciye/öğrencinin."
+          }
+        },
+        {
+          "front": "كَـ",
+          "back": "gibi",
+          "metadata": {
+            "sourceId": "kelime_369",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-02",
+            "note": "Bitişik yazılan benzetme harfi. كَالْقَمَرِ ay gibi."
+          }
+        },
+        {
+          "front": "وَ",
+          "back": "ve",
+          "metadata": {
+            "sourceId": "kelime_370",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-02",
+            "note": "Bağlaç; sonraki kelimeye bitişir. أَنَا وَأَنْتَ ben ve sen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-19-1-03",
+      "titleTr": "Bağlantı ve ilişki kuran kelimeler · Kart 3",
+      "titleAr": "كلمات الربط والعلاقات",
+      "words": [
+        {
+          "front": "أَوْ",
+          "back": "veya; ya da",
+          "metadata": {
+            "sourceId": "kelime_371",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-03",
+            "note": "Seçenekleri bağlar."
+          }
+        },
+        {
+          "front": "ثُمَّ",
+          "back": "sonra; ardından",
+          "metadata": {
+            "sourceId": "kelime_372",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-03",
+            "note": "Sıralama bildirir; genellikle arada zaman bulunur."
+          }
+        },
+        {
+          "front": "لَكِنْ",
+          "back": "ama; fakat",
+          "metadata": {
+            "sourceId": "kelime_373",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "لَكِنَّ"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "19-1-03",
+            "note": "İki biçimin cümle yapısı farklıdır: لَكِنْ fiil/cümle önünde; لَكِنَّ isim veya zamirle. لَكِنَّهُ ama o."
+          }
+        },
+        {
+          "front": "لِأَنَّ",
+          "back": "çünkü",
+          "metadata": {
+            "sourceId": "kelime_374",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-03",
+            "note": "لِأَنَّهُ çünkü o; ardından isim/zamir ve yüklem gelir."
+          }
+        },
+        {
+          "front": "حَتَّى",
+          "back": "…e kadar; …mesi için",
+          "metadata": {
+            "sourceId": "kelime_375",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-03",
+            "note": "Anlamı ve dil bilgisi işlevi bağlama göre değişir. حَتَّى الْمَسَاءِ akşama kadar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-19-1-04",
+      "titleTr": "Bağlantı ve ilişki kuran kelimeler · Kart 4",
+      "titleAr": "كلمات الربط والعلاقات",
+      "words": [
+        {
+          "front": "قَبْلَ",
+          "back": "önce; …den önce",
+          "metadata": {
+            "sourceId": "kelime_376",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-04",
+            "note": "Zaman zarfı/isim. قَبْلَ الدَّرْسِ dersten önce."
+          }
+        },
+        {
+          "front": "بَعْدَ",
+          "back": "sonra; …den sonra",
+          "metadata": {
+            "sourceId": "kelime_377",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-04",
+            "note": "Zaman zarfı/isim. بَعْدَ الدَّرْسِ dersten sonra."
+          }
+        },
+        {
+          "front": "بَيْنَ",
+          "back": "arasında",
+          "metadata": {
+            "sourceId": "kelime_378",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-04",
+            "note": "İsim/zarf. بَيْنَ الْبَيْتِ وَالْمَدْرَسَةِ ev ile okul arasında."
+          }
+        },
+        {
+          "front": "عِنْدَ",
+          "back": "yanında; …de; …nin nezdinde",
+          "metadata": {
+            "sourceId": "kelime_379",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-04",
+            "note": "عِنْدَ الْبَابِ kapının yanında; عِنْدِي كِتَابٌ bir kitabım var."
+          }
+        },
+        {
+          "front": "بِدُونِ",
+          "back": "…siz; …sız; olmadan",
+          "metadata": {
+            "sourceId": "kelime_380",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "19-1-04",
+            "note": "Kalıplaşmış yapı. بِدُونِ سُكَّرٍ şekersiz."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-19-2-01",
+      "titleTr": "Bağlantı ve ilişki kuran kelimeler · Kart 5",
+      "titleAr": "كلمات الربط والعلاقات",
+      "words": [
+        {
+          "front": "دَاخِلَ",
+          "back": "içinde",
+          "metadata": {
+            "sourceId": "kelime_761",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-01",
+            "note": "Yer bildiren isim/zarf. دَاخِلَ الْغُرْفَةِ odanın içinde."
+          }
+        },
+        {
+          "front": "خَارِجَ",
+          "back": "dışında",
+          "metadata": {
+            "sourceId": "kelime_762",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-01",
+            "note": "Yer bildiren isim/zarf. خَارِجَ الْبَيْتِ evin dışında."
+          }
+        },
+        {
+          "front": "فَوْقَ",
+          "back": "üstünde; yukarısında",
+          "metadata": {
+            "sourceId": "kelime_763",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-01",
+            "note": "Yer zarfı/isim; عَلَى ile bazı bağlamlarda örtüşür."
+          }
+        },
+        {
+          "front": "تَحْتَ",
+          "back": "altında",
+          "metadata": {
+            "sourceId": "kelime_764",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-01",
+            "note": "تَحْتَ الطَّاوِلَةِ masanın altında."
+          }
+        },
+        {
+          "front": "أَمَامَ",
+          "back": "önünde",
+          "metadata": {
+            "sourceId": "kelime_765",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-01",
+            "note": "أَمَامَ الْمَدْرَسَةِ okulun önünde."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-19-2-02",
+      "titleTr": "Bağlantı ve ilişki kuran kelimeler · Kart 6",
+      "titleAr": "كلمات الربط والعلاقات",
+      "words": [
+        {
+          "front": "خَلْفَ",
+          "back": "arkasında",
+          "metadata": {
+            "sourceId": "kelime_766",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-02",
+            "note": "خَلْفَ الْبَيْتِ evin arkasında."
+          }
+        },
+        {
+          "front": "بِجَانِبِ",
+          "back": "yanında; bitişiğinde",
+          "metadata": {
+            "sourceId": "kelime_767",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-02",
+            "note": "Yer ilişkisi bildiren yapı. بِجَانِبِ الْمَسْجِدِ caminin yanında."
+          }
+        },
+        {
+          "front": "حَوْلَ",
+          "back": "çevresinde; hakkında",
+          "metadata": {
+            "sourceId": "kelime_768",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-02",
+            "note": "حَوْلَ الْبَيْتِ evin çevresinde; حَوْلَ الْمَوْضُوعِ konu hakkında."
+          }
+        },
+        {
+          "front": "ضِدَّ",
+          "back": "karşı; aleyhinde",
+          "metadata": {
+            "sourceId": "kelime_769",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-02",
+            "note": "ضِدَّ الْقَرَارِ karara karşı."
+          }
+        },
+        {
+          "front": "مُنْذُ",
+          "back": "…den beri",
+          "metadata": {
+            "sourceId": "kelime_770",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-02",
+            "note": "مُنْذُ أُسْبُوعٍ bir haftadan beri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-19-2-03",
+      "titleTr": "Bağlantı ve ilişki kuran kelimeler · Kart 7",
+      "titleAr": "كلمات الربط والعلاقات",
+      "words": [
+        {
+          "front": "خِلَالَ",
+          "back": "boyunca; içerisinde",
+          "metadata": {
+            "sourceId": "kelime_771",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-03",
+            "note": "خِلَالَ أُسْبُوعٍ bir hafta içerisinde."
+          }
+        },
+        {
+          "front": "إِلَّا",
+          "back": "hariç; dışında; ancak",
+          "metadata": {
+            "sourceId": "kelime_772",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-03",
+            "note": "İstisna bildirir. Bağlama göre sınırlama anlamı kazanır."
+          }
+        },
+        {
+          "front": "إِذَا",
+          "back": "eğer; …dığında",
+          "metadata": {
+            "sourceId": "kelime_773",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-03",
+            "note": "Koşul veya gelecekteki zaman ilişkisi. إِذَا وَصَلْتَ bağlama göre varırsan/vardığında."
+          }
+        },
+        {
+          "front": "إِنْ",
+          "back": "eğer",
+          "metadata": {
+            "sourceId": "kelime_774",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-03",
+            "note": "Şart edatı; çoğu kullanımda iki fiili cezm eder. إِنَّ ile farklıdır."
+          }
+        },
+        {
+          "front": "لَوْ",
+          "back": "eğer; …seydi",
+          "metadata": {
+            "sourceId": "kelime_775",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-03",
+            "note": "Sıklıkla varsayımsal veya gerçekleşmemiş koşul; her kullanımı aynı yapıda değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-19-2-04",
+      "titleTr": "Bağlantı ve ilişki kuran kelimeler · Kart 8",
+      "titleAr": "كلمات الربط والعلاقات",
+      "words": [
+        {
+          "front": "عِنْدَمَا",
+          "back": "…dığında; …dığı zaman",
+          "metadata": {
+            "sourceId": "kelime_776",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-04",
+            "note": "عِنْدَمَا وَصَلَ geldiğinde."
+          }
+        },
+        {
+          "front": "بَيْنَمَا",
+          "back": "…iken; o sırada",
+          "metadata": {
+            "sourceId": "kelime_777",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-04",
+            "note": "Eşzamanlılık veya karşılaştırma bildirir."
+          }
+        },
+        {
+          "front": "لِذَلِكَ",
+          "back": "bu yüzden; bundan dolayı",
+          "metadata": {
+            "sourceId": "kelime_778",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-04",
+            "note": "Sonuç bildiren kalıplaşmış yapı."
+          }
+        },
+        {
+          "front": "أَنْ",
+          "back": "…mek; …mesi",
+          "metadata": {
+            "sourceId": "kelime_779",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "19-2-04",
+            "note": "Muzâri fiille eylemi isimleştirir ve fiili nasb eder: أُرِيدُ أَنْ أَذْهَبَ gitmek istiyorum."
+          }
+        },
+        {
+          "front": "أَنَّ",
+          "back": "…olduğunu; …diğini",
+          "metadata": {
+            "sourceId": "kelime_780",
+            "mainGroup": "İşlev kelimeleri",
+            "partOfSpeech": "islev_kelimesi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "uygulanmaz",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "ilgili_bicim",
+                "arabic": "إِنَّ"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "19-2-04",
+            "note": "أَنَّ: أَعْلَمُ أَنَّهُ هُنَا onun burada olduğunu biliyorum. إِنَّ cümle başında pekiştirmede kullanılır; yerleri doğrudan değiştirilemez."
+          }
+        }
+      ]
+    }
+  ]
+}

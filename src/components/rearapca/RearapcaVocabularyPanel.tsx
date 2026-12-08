@@ -126,6 +126,7 @@ function matchesCourseSearch(item: RearapcaCourseItem, query: string): boolean {
   const { course } = item;
 
   if (course.titleAr.includes(q)) return true;
+  if (course.titleTr?.toLowerCase().includes(lower)) return true;
   if (course.slug.includes(lower)) return true;
   if (course.aliases.some((alias) => alias.includes(q))) return true;
   if (course.keywords?.some((keyword) => keyword.toLowerCase().includes(lower))) {
@@ -235,12 +236,20 @@ function CourseSearchBox({
                     </span>
 
                     <div className="min-w-0 flex-1">
-                      <span
-                        dir="rtl"
-                        className="block truncate text-right font-arabic text-sm font-bold text-slate-900"
-                      >
-                        {course.titleAr}
-                      </span>
+                      {course.titleTr ? (
+                        <>
+                          <span className="block truncate text-sm font-bold text-slate-900">
+                            {course.titleTr}
+                          </span>
+                          <span dir="rtl" className="mt-0.5 block truncate text-right font-arabic text-xs text-slate-500">
+                            {course.titleAr}
+                          </span>
+                        </>
+                      ) : (
+                        <span dir="rtl" className="block truncate text-right font-arabic text-sm font-bold text-slate-900">
+                          {course.titleAr}
+                        </span>
+                      )}
                       <span className="mt-0.5 block truncate text-xs text-slate-500">
                         {domainLabel}
                         {selectable
@@ -401,12 +410,20 @@ function CourseRow({
         onClick={() => onSelect(course.slug)}
         className="min-w-0 flex-1 text-left transition-colors hover:opacity-80"
       >
-        <span
-          dir="rtl"
-          className="block truncate text-right font-arabic text-[15px] font-bold leading-snug text-slate-900"
-        >
-          {course.titleAr}
-        </span>
+        {course.titleTr ? (
+          <>
+            <span className="block truncate text-[15px] font-bold leading-snug text-slate-900">
+              {course.titleTr}
+            </span>
+            <span dir="rtl" className="mt-0.5 block truncate text-right font-arabic text-xs text-slate-500">
+              {course.titleAr}
+            </span>
+          </>
+        ) : (
+          <span dir="rtl" className="block truncate text-right font-arabic text-[15px] font-bold leading-snug text-slate-900">
+            {course.titleAr}
+          </span>
+        )}
         <span className="mt-0.5 block text-xs text-slate-500">
           {summary.hasVocabulary
             ? `${summary.wordCount} kelime · ${summary.unitCount} ünite`
@@ -707,12 +724,20 @@ export default function RearapcaVocabularyPanel({
           <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
             Seçili ders · {DOMAIN_META[selectedItem.course.domain].labelTr}
           </p>
-          <h3
-            dir="rtl"
-            className="mt-2 text-right font-arabic text-xl font-bold text-slate-900"
-          >
-            {selectedItem.course.titleAr}
-          </h3>
+          {selectedItem.course.titleTr ? (
+            <>
+              <h3 className="mt-2 text-xl font-bold text-slate-900">
+                {selectedItem.course.titleTr}
+              </h3>
+              <p dir="rtl" className="mt-1 text-right font-arabic text-sm text-slate-500">
+                {selectedItem.course.titleAr}
+              </p>
+            </>
+          ) : (
+            <h3 dir="rtl" className="mt-2 text-right font-arabic text-xl font-bold text-slate-900">
+              {selectedItem.course.titleAr}
+            </h3>
+          )}
           <p className="mt-3 text-sm text-slate-500">
             Kelime tekrar sistemi yeniden tasarlanıyor. Bu ders için çalışma
             modu yakında burada açılacak.

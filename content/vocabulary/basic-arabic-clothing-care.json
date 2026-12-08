@@ -1,0 +1,655 @@
+{
+  "contentSlug": "basic-arabic-clothing-care",
+  "titleTr": "Giyim ve kişisel bakım",
+  "titleAr": "الملابس والعناية الشخصية",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-04-1-01",
+      "titleTr": "Giyim ve kişisel bakım · Kart 1",
+      "titleAr": "الملابس والعناية الشخصية",
+      "words": [
+        {
+          "front": "مَلَابِس",
+          "back": "giysiler",
+          "metadata": {
+            "sourceId": "kelime_076",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "مَلْبَس",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "zaten_cogul",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-01",
+            "note": "Yaygın çoğul/toplu biçim; tek parça için قِطْعَة مَلَابِس. Ana başlık zaten çoğuldur; yeniden çoğul üretilmez."
+          }
+        },
+        {
+          "front": "قَمِيص",
+          "back": "gömlek",
+          "metadata": {
+            "sourceId": "kelime_077",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قُمْصَان",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "سِرْوَال",
+          "back": "pantolon",
+          "metadata": {
+            "sourceId": "kelime_078",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَرَاوِيل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "ثَوْب",
+          "back": "elbise; giysi",
+          "metadata": {
+            "sourceId": "kelime_079",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "ثِيَاب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-01",
+            "note": "Bağlama göre uzun geleneksel giysi."
+          }
+        },
+        {
+          "front": "حِذَاء",
+          "back": "ayakkabı",
+          "metadata": {
+            "sourceId": "kelime_080",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَحْذِيَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-04-1-02",
+      "titleTr": "Giyim ve kişisel bakım · Kart 2",
+      "titleAr": "الملابس والعناية الشخصية",
+      "words": [
+        {
+          "front": "جَوْرَب",
+          "back": "çorap",
+          "metadata": {
+            "sourceId": "kelime_081",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جَوَارِب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِعْطَف",
+          "back": "palto",
+          "metadata": {
+            "sourceId": "kelime_082",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَعَاطِف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "فُسْتَان",
+          "back": "elbise; kadın elbisesi",
+          "metadata": {
+            "sourceId": "kelime_083",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "فَسَاتِين",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "حِجَاب",
+          "back": "başörtüsü; örtü",
+          "metadata": {
+            "sourceId": "kelime_084",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حُجُب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-02",
+            "note": "Burada giyim anlamı hedeflenir; sözcüğün genel örtü/perde anlamı da vardır."
+          }
+        },
+        {
+          "front": "صَابُون",
+          "back": "sabun",
+          "metadata": {
+            "sourceId": "kelime_085",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَوَابِين",
+            "feminine": null,
+            "singular": "صَابُونَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-02",
+            "note": "صَوَابِين farklı sabunlar için; صَابُونَة tek kalıp/birimdir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-04-1-03",
+      "titleTr": "Giyim ve kişisel bakım · Kart 3",
+      "titleAr": "الملابس والعناية الشخصية",
+      "words": [
+        {
+          "front": "شَامْبُو",
+          "back": "şampuan",
+          "metadata": {
+            "sourceId": "kelime_086",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "عُبْوَة شَامْبُو"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "04-1-03",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "فُرْشَاة أَسْنَان",
+          "back": "diş fırçası",
+          "metadata": {
+            "sourceId": "kelime_087",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "فُرَش أَسْنَان",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَعْجُون أَسْنَان",
+          "back": "diş macunu",
+          "metadata": {
+            "sourceId": "kelime_088",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَعَاجِين أَسْنَان",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِنْشَفَة",
+          "back": "havlu",
+          "metadata": {
+            "sourceId": "kelime_089",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَنَاشِف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِنْدِيل",
+          "back": "mendil",
+          "metadata": {
+            "sourceId": "kelime_090",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَنَادِيل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "04-1-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-04-2-01",
+      "titleTr": "Giyim ve kişisel bakım · Kart 4",
+      "titleAr": "الملابس والعناية الشخصية",
+      "words": [
+        {
+          "front": "سُتْرَة",
+          "back": "ceket",
+          "metadata": {
+            "sourceId": "kelime_471",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سُتَر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "تَنُّورَة",
+          "back": "etek",
+          "metadata": {
+            "sourceId": "kelime_472",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تَنَانِير",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "قُبَّعَة",
+          "back": "şapka",
+          "metadata": {
+            "sourceId": "kelime_473",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قُبَّعَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "حِزَام",
+          "back": "kemer",
+          "metadata": {
+            "sourceId": "kelime_474",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَحْزِمَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "وِشَاح",
+          "back": "atkı; şal",
+          "metadata": {
+            "sourceId": "kelime_475",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَوْشِحَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-04-2-02",
+      "titleTr": "Giyim ve kişisel bakım · Kart 5",
+      "titleAr": "الملابس والعناية الشخصية",
+      "words": [
+        {
+          "front": "قُفَّاز",
+          "back": "eldiven",
+          "metadata": {
+            "sourceId": "kelime_476",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قُفَّازَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "نَعْل",
+          "back": "terlik; sandalet",
+          "metadata": {
+            "sourceId": "kelime_477",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "نِعَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "نَظَّارَة",
+          "back": "gözlük",
+          "metadata": {
+            "sourceId": "kelime_478",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "نَظَّارَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "خَاتَم",
+          "back": "yüzük",
+          "metadata": {
+            "sourceId": "kelime_479",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "خَوَاتِم",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "عِطْر",
+          "back": "parfüm",
+          "metadata": {
+            "sourceId": "kelime_480",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عُطُور",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-04-2-03",
+      "titleTr": "Giyim ve kişisel bakım · Kart 6",
+      "titleAr": "الملابس والعناية الشخصية",
+      "words": [
+        {
+          "front": "مِشْط",
+          "back": "tarak",
+          "metadata": {
+            "sourceId": "kelime_481",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمْشَاط",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِقَصّ",
+          "back": "makas",
+          "metadata": {
+            "sourceId": "kelime_482",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَقَصَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مُوسَى",
+          "back": "ustura; tıraş bıçağı",
+          "metadata": {
+            "sourceId": "kelime_483",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمْوَاس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-03",
+            "note": "Başlangıç harekesi dammedir."
+          }
+        },
+        {
+          "front": "كِرِيم",
+          "back": "krem",
+          "metadata": {
+            "sourceId": "kelime_484",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "كِرِيمَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-03",
+            "note": "Kozmetik ürün; كَرِيم cömert sıfatından ilk harekesiyle ayrılır."
+          }
+        },
+        {
+          "front": "مَسْحُوق غَسِيل",
+          "back": "çamaşır deterjanı",
+          "metadata": {
+            "sourceId": "kelime_485",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَسَاحِيق غَسِيل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "04-2-03",
+            "note": ""
+          }
+        }
+      ]
+    }
+  ]
+}

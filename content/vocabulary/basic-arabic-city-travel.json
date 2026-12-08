@@ -1,0 +1,1078 @@
+{
+  "contentSlug": "basic-arabic-city-travel",
+  "titleTr": "Şehir, ulaşım ve yolculuk",
+  "titleAr": "المدينة والمواصلات والسفر",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-08-1-01",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 1",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "مَدِينَة",
+          "back": "şehir",
+          "metadata": {
+            "sourceId": "kelime_146",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُدُن",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "قَرْيَة",
+          "back": "köy",
+          "metadata": {
+            "sourceId": "kelime_147",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قُرًى",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "بَلَد",
+          "back": "ülke; memleket",
+          "metadata": {
+            "sourceId": "kelime_148",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بِلَاد",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "شَارِع",
+          "back": "cadde; sokak",
+          "metadata": {
+            "sourceId": "kelime_149",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شَوَارِع",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "طَرِيق",
+          "back": "yol",
+          "metadata": {
+            "sourceId": "kelime_150",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "طُرُق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-08-1-02",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 2",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "مَكَان",
+          "back": "yer",
+          "metadata": {
+            "sourceId": "kelime_151",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمَاكِن",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "سَيَّارَة",
+          "back": "araba",
+          "metadata": {
+            "sourceId": "kelime_152",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَيَّارَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَافِلَة",
+          "back": "otobüs",
+          "metadata": {
+            "sourceId": "kelime_153",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَافِلَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "سَيَّارَة أُجْرَة",
+          "back": "taksi",
+          "metadata": {
+            "sourceId": "kelime_154",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَيَّارَات أُجْرَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَحَطَّة",
+          "back": "istasyon; durak",
+          "metadata": {
+            "sourceId": "kelime_155",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَحَطَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-08-1-03",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 3",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "مَطَار",
+          "back": "havaalanı",
+          "metadata": {
+            "sourceId": "kelime_156",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَطَارَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "طَائِرَة",
+          "back": "uçak",
+          "metadata": {
+            "sourceId": "kelime_157",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "طَائِرَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "تَذْكِرَة",
+          "back": "bilet",
+          "metadata": {
+            "sourceId": "kelime_158",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تَذَاكِر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "جَوَاز سَفَر",
+          "back": "pasaport",
+          "metadata": {
+            "sourceId": "kelime_159",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جَوَازَات سَفَر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "فُنْدُق",
+          "back": "otel",
+          "metadata": {
+            "sourceId": "kelime_160",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "فَنَادِق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-08-1-04",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 4",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "مَطْعَم",
+          "back": "restoran",
+          "metadata": {
+            "sourceId": "kelime_161",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَطَاعِم",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "مُسْتَشْفًى",
+          "back": "hastane",
+          "metadata": {
+            "sourceId": "kelime_162",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُسْتَشْفَيَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "صَيْدَلِيَّة",
+          "back": "eczane",
+          "metadata": {
+            "sourceId": "kelime_163",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَيْدَلِيَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَسْجِد",
+          "back": "cami",
+          "metadata": {
+            "sourceId": "kelime_164",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَسَاجِد",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَدِيقَة",
+          "back": "park; bahçe",
+          "metadata": {
+            "sourceId": "kelime_165",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَدَائِق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-04",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-08-1-05",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 5",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "يَمِين",
+          "back": "sağ taraf",
+          "metadata": {
+            "sourceId": "kelime_166",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-05",
+            "note": "Yemin anlamı da vardır; burada yön."
+          }
+        },
+        {
+          "front": "يَسَار",
+          "back": "sol taraf",
+          "metadata": {
+            "sourceId": "kelime_167",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-05",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "خَرِيطَة",
+          "back": "harita",
+          "metadata": {
+            "sourceId": "kelime_168",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "خَرَائِط",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَدْخَل",
+          "back": "giriş; giriş yeri",
+          "metadata": {
+            "sourceId": "kelime_169",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَدَاخِل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَخْرَج",
+          "back": "çıkış; çıkış yeri",
+          "metadata": {
+            "sourceId": "kelime_170",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَخَارِج",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "08-1-05",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-08-2-01",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 6",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "حَيّ",
+          "back": "mahalle",
+          "metadata": {
+            "sourceId": "kelime_541",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَحْيَاء",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-01",
+            "note": "حَيّ canlı sıfatıyla aynı yazılıştır; burada mahalle."
+          }
+        },
+        {
+          "front": "مَبْنًى",
+          "back": "bina",
+          "metadata": {
+            "sourceId": "kelime_542",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَبَانٍ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-01",
+            "note": "Belirli çoğul: الْمَبَانِي."
+          }
+        },
+        {
+          "front": "جِسْر",
+          "back": "köprü",
+          "metadata": {
+            "sourceId": "kelime_543",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جُسُور",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "تَقَاطُع",
+          "back": "kavşak",
+          "metadata": {
+            "sourceId": "kelime_544",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تَقَاطُعَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "إِشَارَة مُرُور",
+          "back": "trafik ışığı; trafik işareti",
+          "metadata": {
+            "sourceId": "kelime_545",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "إِشَارَات مُرُور",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-08-2-02",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 7",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "رَصِيف",
+          "back": "kaldırım",
+          "metadata": {
+            "sourceId": "kelime_546",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَرْصِفَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَوْقِف",
+          "back": "park yeri; durak",
+          "metadata": {
+            "sourceId": "kelime_547",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَوَاقِف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-02",
+            "note": "مَوْقِف سَيَّارَات otopark; مَوْقِف حَافِلَات otobüs durağı."
+          }
+        },
+        {
+          "front": "قِطَار",
+          "back": "tren",
+          "metadata": {
+            "sourceId": "kelime_548",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قِطَارَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "دَرَّاجَة",
+          "back": "bisiklet",
+          "metadata": {
+            "sourceId": "kelime_549",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "دَرَّاجَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "دَرَّاجَة نَارِيَّة",
+          "back": "motosiklet",
+          "metadata": {
+            "sourceId": "kelime_550",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "دَرَّاجَات نَارِيَّة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-08-2-03",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 8",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "سَفِينَة",
+          "back": "gemi",
+          "metadata": {
+            "sourceId": "kelime_551",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سُفُن",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِينَاء",
+          "back": "liman",
+          "metadata": {
+            "sourceId": "kelime_552",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَوَانِئ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "رِحْلَة",
+          "back": "yolculuk; gezi",
+          "metadata": {
+            "sourceId": "kelime_553",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رِحْلَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَجْز",
+          "back": "rezervasyon",
+          "metadata": {
+            "sourceId": "kelime_554",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حُجُوزَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَمْتِعَة",
+          "back": "bagaj; eşyalar",
+          "metadata": {
+            "sourceId": "kelime_555",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "مَتَاع",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "zaten_cogul",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-03",
+            "note": "Başlık çoğul biçimdedir; مَتَاع tekil/toplu karşılık. Ana başlık zaten çoğuldur; yeniden çoğul üretilmez."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-08-2-04",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 9",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "تَأْشِيرَة",
+          "back": "vize",
+          "metadata": {
+            "sourceId": "kelime_556",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تَأْشِيرَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "حُدُود",
+          "back": "sınır; ülke sınırları",
+          "metadata": {
+            "sourceId": "kelime_557",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "حَدّ",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "zaten_cogul",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-04",
+            "note": "Başlık bu anlamda yaygın çoğul biçimiyle verildi. Ana başlık zaten çoğuldur; yeniden çoğul üretilmez."
+          }
+        },
+        {
+          "front": "مَسَافَة",
+          "back": "mesafe",
+          "metadata": {
+            "sourceId": "kelime_558",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَسَافَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "اِتِّجَاه",
+          "back": "yön; istikamet",
+          "metadata": {
+            "sourceId": "kelime_559",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "اِتِّجَاهَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "شَمَال",
+          "back": "kuzey",
+          "metadata": {
+            "sourceId": "kelime_560",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-04",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-08-2-05",
+      "titleTr": "Şehir, ulaşım ve yolculuk · Kart 10",
+      "titleAr": "المدينة والمواصلات والسفر",
+      "words": [
+        {
+          "front": "جَنُوب",
+          "back": "güney",
+          "metadata": {
+            "sourceId": "kelime_561",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-05",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "شَرْق",
+          "back": "doğu",
+          "metadata": {
+            "sourceId": "kelime_562",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-05",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "غَرْب",
+          "back": "batı",
+          "metadata": {
+            "sourceId": "kelime_563",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-05",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "بَعِيد",
+          "back": "uzak",
+          "metadata": {
+            "sourceId": "kelime_564",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "بَعِيدُون",
+            "feminine": "بَعِيدَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "بَعِيدَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-05",
+            "note": "Sıfat; ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "مُسَافِر",
+          "back": "yolcu; seyahat eden kişi",
+          "metadata": {
+            "sourceId": "kelime_565",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُسَافِرُون",
+            "feminine": "مُسَافِرَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "08-2-05",
+            "note": "Dişil: مُسَافِرَة."
+          }
+        }
+      ]
+    }
+  ]
+}

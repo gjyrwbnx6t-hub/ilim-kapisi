@@ -1,0 +1,869 @@
+{
+  "contentSlug": "basic-arabic-body-health",
+  "titleTr": "Vücut ve sağlık",
+  "titleAr": "الجسم والصحة",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-05-1-01",
+      "titleTr": "Vücut ve sağlık · Kart 1",
+      "titleAr": "الجسم والصحة",
+      "words": [
+        {
+          "front": "جِسْم",
+          "back": "vücut",
+          "metadata": {
+            "sourceId": "kelime_091",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَجْسَام",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "رَأْس",
+          "back": "baş",
+          "metadata": {
+            "sourceId": "kelime_092",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رُؤُوس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "وَجْه",
+          "back": "yüz",
+          "metadata": {
+            "sourceId": "kelime_093",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "وُجُوه",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "عَيْن",
+          "back": "göz",
+          "metadata": {
+            "sourceId": "kelime_094",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عُيُون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-01",
+            "note": "Dişil isim."
+          }
+        },
+        {
+          "front": "أُذُن",
+          "back": "kulak",
+          "metadata": {
+            "sourceId": "kelime_095",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "آذَان",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-01",
+            "note": "Dişil isim."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-05-1-02",
+      "titleTr": "Vücut ve sağlık · Kart 2",
+      "titleAr": "الجسم والصحة",
+      "words": [
+        {
+          "front": "أَنْف",
+          "back": "burun",
+          "metadata": {
+            "sourceId": "kelime_096",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أُنُوف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "فَم",
+          "back": "ağız",
+          "metadata": {
+            "sourceId": "kelime_097",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَفْوَاه",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "سِنّ",
+          "back": "diş",
+          "metadata": {
+            "sourceId": "kelime_098",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسْنَان",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-02",
+            "note": "Burada diş; yaş anlamındaki kullanım ayrı bağlamdır."
+          }
+        },
+        {
+          "front": "يَد",
+          "back": "el",
+          "metadata": {
+            "sourceId": "kelime_099",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَيْدٍ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-02",
+            "note": "Dişil isim; belirli çoğul: الْأَيْدِي."
+          }
+        },
+        {
+          "front": "رِجْل",
+          "back": "bacak; ayak",
+          "metadata": {
+            "sourceId": "kelime_100",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَرْجُل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-02",
+            "note": "Dişil isim; رَجُل adam kelimesinden farklıdır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-05-1-03",
+      "titleTr": "Vücut ve sağlık · Kart 3",
+      "titleAr": "الجسم والصحة",
+      "words": [
+        {
+          "front": "بَطْن",
+          "back": "karın",
+          "metadata": {
+            "sourceId": "kelime_101",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بُطُون",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "ظَهْر",
+          "back": "sırt",
+          "metadata": {
+            "sourceId": "kelime_102",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "ظُهُور",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "قَلْب",
+          "back": "kalp",
+          "metadata": {
+            "sourceId": "kelime_103",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قُلُوب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَلَم",
+          "back": "ağrı; acı",
+          "metadata": {
+            "sourceId": "kelime_104",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "آلَام",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَرَض",
+          "back": "hastalık",
+          "metadata": {
+            "sourceId": "kelime_105",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمْرَاض",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-05-1-04",
+      "titleTr": "Vücut ve sağlık · Kart 4",
+      "titleAr": "الجسم والصحة",
+      "words": [
+        {
+          "front": "دَوَاء",
+          "back": "ilaç",
+          "metadata": {
+            "sourceId": "kelime_106",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَدْوِيَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "صُدَاع",
+          "back": "baş ağrısı",
+          "metadata": {
+            "sourceId": "kelime_107",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-04",
+            "note": "Belirti adı olarak genellikle tekil kullanılır; nöbetler için نَوْبَات صُدَاع denebilir."
+          }
+        },
+        {
+          "front": "حُمَّى",
+          "back": "ateş; yüksek vücut ısısı",
+          "metadata": {
+            "sourceId": "kelime_108",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حُمَّيَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-04",
+            "note": "حُمَّيَات farklı ateşli hastalıklar/türler için kullanılır."
+          }
+        },
+        {
+          "front": "سُعَال",
+          "back": "öksürük",
+          "metadata": {
+            "sourceId": "kelime_109",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-04",
+            "note": "Belirti adı olarak genellikle tekil kullanılır; nöbetler için نَوْبَات سُعَال denebilir."
+          }
+        },
+        {
+          "front": "صِحَّة",
+          "back": "sağlık",
+          "metadata": {
+            "sourceId": "kelime_110",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "05-1-04",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-05-2-01",
+      "titleTr": "Vücut ve sağlık · Kart 5",
+      "titleAr": "الجسم والصحة",
+      "words": [
+        {
+          "front": "قَدَم",
+          "back": "ayak",
+          "metadata": {
+            "sourceId": "kelime_486",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَقْدَام",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-01",
+            "note": "Dişil isim."
+          }
+        },
+        {
+          "front": "إِصْبَع",
+          "back": "parmak",
+          "metadata": {
+            "sourceId": "kelime_487",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَصَابِع",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "رَقَبَة",
+          "back": "boyun",
+          "metadata": {
+            "sourceId": "kelime_488",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رِقَاب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "كَتِف",
+          "back": "omuz",
+          "metadata": {
+            "sourceId": "kelime_489",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَكْتَاف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "ذِرَاع",
+          "back": "kol",
+          "metadata": {
+            "sourceId": "kelime_490",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَذْرُع",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-05-2-02",
+      "titleTr": "Vücut ve sağlık · Kart 6",
+      "titleAr": "الجسم والصحة",
+      "words": [
+        {
+          "front": "رُكْبَة",
+          "back": "diz",
+          "metadata": {
+            "sourceId": "kelime_491",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رُكَب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "شَعْر",
+          "back": "saç; kıl",
+          "metadata": {
+            "sourceId": "kelime_492",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "شَعْرَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-02",
+            "note": "شِعْر şiir kelimesinden farklıdır. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "جِلْد",
+          "back": "deri; cilt",
+          "metadata": {
+            "sourceId": "kelime_493",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جُلُود",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "دَم",
+          "back": "kan",
+          "metadata": {
+            "sourceId": "kelime_494",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "دِمَاء",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَعِدَة",
+          "back": "mide",
+          "metadata": {
+            "sourceId": "kelime_495",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مِعَد",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-05-2-03",
+      "titleTr": "Vücut ve sağlık · Kart 7",
+      "titleAr": "الجسم والصحة",
+      "words": [
+        {
+          "front": "حَلْق",
+          "back": "boğaz",
+          "metadata": {
+            "sourceId": "kelime_496",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حُلُوق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "نَفَس",
+          "back": "nefes",
+          "metadata": {
+            "sourceId": "kelime_497",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَنْفَاس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "جُرْح",
+          "back": "yara",
+          "metadata": {
+            "sourceId": "kelime_498",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جُرُوح",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَسَاسِيَّة",
+          "back": "alerji; hassasiyet",
+          "metadata": {
+            "sourceId": "kelime_499",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَسَاسِيَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "alternatif_harekeleme",
+                "arabic": "حَسَّاسِيَّة"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "05-2-03",
+            "note": "Farklı alerjiler için حَسَاسِيَّات. Sin harfinin şeddeli حَسَّاسِيَّة biçimi de kabul edilir."
+          }
+        },
+        {
+          "front": "زُكَام",
+          "back": "nezle",
+          "metadata": {
+            "sourceId": "kelime_500",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-03",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-05-2-04",
+      "titleTr": "Vücut ve sağlık · Kart 8",
+      "titleAr": "الجسم والصحة",
+      "words": [
+        {
+          "front": "عِلَاج",
+          "back": "tedavi",
+          "metadata": {
+            "sourceId": "kelime_501",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عِلَاجَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "فَحْص",
+          "back": "muayene; tetkik",
+          "metadata": {
+            "sourceId": "kelime_502",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "فُحُوص",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "حُقْنَة",
+          "back": "iğne; enjeksiyon",
+          "metadata": {
+            "sourceId": "kelime_503",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حُقَن",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "وَصْفَة طِبِّيَّة",
+          "back": "reçete",
+          "metadata": {
+            "sourceId": "kelime_504",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "وَصَفَات طِبِّيَّة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَالَة طَارِئَة",
+          "back": "acil durum",
+          "metadata": {
+            "sourceId": "kelime_505",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَالَات طَارِئَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "05-2-04",
+            "note": ""
+          }
+        }
+      ]
+    }
+  ]
+}

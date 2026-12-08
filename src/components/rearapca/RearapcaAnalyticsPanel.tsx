@@ -119,7 +119,7 @@ export default function RearapcaAnalyticsPanel({
       <div className="border-b border-slate-100 px-4 py-4 sm:px-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <p className="text-sm font-semibold text-slate-900">Kelime istatistikleri</p>
-          <div className="flex gap-1 rounded-full bg-[#d8d8de] p-1">
+          <div className="rearapca-segmented flex gap-1 rounded-full bg-[#d8d8de] p-1">
             {RANGE_OPTIONS.map((option) => (
               <button
                 key={option.value}

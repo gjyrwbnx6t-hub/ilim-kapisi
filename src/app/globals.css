@@ -143,6 +143,15 @@
     box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.35);
   }
 
+  html.theme-dark .rearapca-shell,
+  html.theme-dark .rearapca-footer {
+    background-color: rgb(2 6 23 / 0.96);
+  }
+
+  html.theme-dark .rearapca-segmented {
+    background-color: rgb(51 65 85);
+  }
+
   html.theme-dark .hover\:bg-slate-50:hover {
     background-color: rgb(30 41 59);
   }

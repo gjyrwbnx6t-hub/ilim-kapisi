@@ -1,0 +1,757 @@
+{
+  "contentSlug": "basic-arabic-people-family",
+  "titleTr": "İnsan ve aile",
+  "titleAr": "الإنسان والأسرة",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-01-1-01",
+      "titleTr": "İnsan ve aile · Kart 1",
+      "titleAr": "الإنسان والأسرة",
+      "words": [
+        {
+          "front": "إِنْسَان",
+          "back": "insan",
+          "metadata": {
+            "sourceId": "kelime_001",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَنَاسِيّ",
+            "feminine": null,
+            "singular": null,
+            "collective": "نَاس",
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-01",
+            "note": "نَاس insanlar anlamında yaygın topluluk karşılığıdır; düzenli bir çoğul çekimi değildir. Sözlük çoğulu أَنَاسِيّ; günlük dilde insan topluluğu için نَاس daha yaygındır."
+          }
+        },
+        {
+          "front": "شَخْص",
+          "back": "kişi",
+          "metadata": {
+            "sourceId": "kelime_002",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَشْخَاص",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "رَجُل",
+          "back": "erkek; adam",
+          "metadata": {
+            "sourceId": "kelime_003",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رِجَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "اِمْرَأَة",
+          "back": "kadın",
+          "metadata": {
+            "sourceId": "kelime_004",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "نِسَاء",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "طِفْل",
+          "back": "çocuk",
+          "metadata": {
+            "sourceId": "kelime_005",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَطْفَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-01-1-02",
+      "titleTr": "İnsan ve aile · Kart 2",
+      "titleAr": "الإنسان والأسرة",
+      "words": [
+        {
+          "front": "وَلَد",
+          "back": "erkek çocuk; oğlan",
+          "metadata": {
+            "sourceId": "kelime_006",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَوْلَاد",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-02",
+            "note": "Bağlama göre çocuk/evlat anlamı da vardır."
+          }
+        },
+        {
+          "front": "بِنْت",
+          "back": "kız; kız evlat",
+          "metadata": {
+            "sourceId": "kelime_007",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "بَنَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَب",
+          "back": "baba",
+          "metadata": {
+            "sourceId": "kelime_008",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "آبَاء",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "أُمّ",
+          "back": "anne",
+          "metadata": {
+            "sourceId": "kelime_009",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أُمَّهَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَخ",
+          "back": "erkek kardeş",
+          "metadata": {
+            "sourceId": "kelime_010",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "إِخْوَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-01-1-03",
+      "titleTr": "İnsan ve aile · Kart 3",
+      "titleAr": "الإنسان والأسرة",
+      "words": [
+        {
+          "front": "أُخْت",
+          "back": "kız kardeş",
+          "metadata": {
+            "sourceId": "kelime_011",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَخَوَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "اِبْن",
+          "back": "oğul",
+          "metadata": {
+            "sourceId": "kelime_012",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَبْنَاء",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "زَوْج",
+          "back": "koca; eş",
+          "metadata": {
+            "sourceId": "kelime_013",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَزْوَاج",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-03",
+            "note": "Burada erkek eş anlamı hedeflenir."
+          }
+        },
+        {
+          "front": "زَوْجَة",
+          "back": "kadın eş",
+          "metadata": {
+            "sourceId": "kelime_014",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "زَوْجَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "عَائِلَة",
+          "back": "aile",
+          "metadata": {
+            "sourceId": "kelime_015",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عَائِلَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-01-1-04",
+      "titleTr": "İnsan ve aile · Kart 4",
+      "titleAr": "الإنسان والأسرة",
+      "words": [
+        {
+          "front": "جَدّ",
+          "back": "dede",
+          "metadata": {
+            "sourceId": "kelime_016",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَجْدَاد",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "جَدَّة",
+          "back": "nine; büyükanne",
+          "metadata": {
+            "sourceId": "kelime_017",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جَدَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "صَدِيق",
+          "back": "arkadaş",
+          "metadata": {
+            "sourceId": "kelime_018",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَصْدِقَاء",
+            "feminine": "صَدِيقَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-04",
+            "note": "Dişil: صَدِيقَة."
+          }
+        },
+        {
+          "front": "اِسْم",
+          "back": "isim; ad",
+          "metadata": {
+            "sourceId": "kelime_019",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسْمَاء",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "عُمْر",
+          "back": "yaş; ömür",
+          "metadata": {
+            "sourceId": "kelime_020",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَعْمَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "01-1-04",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-01-2-01",
+      "titleTr": "İnsan ve aile · Kart 5",
+      "titleAr": "الإنسان والأسرة",
+      "words": [
+        {
+          "front": "عَمّ",
+          "back": "amca",
+          "metadata": {
+            "sourceId": "kelime_401",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَعْمَام",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "عَمَّة",
+          "back": "hala",
+          "metadata": {
+            "sourceId": "kelime_402",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عَمَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "خَال",
+          "back": "dayı",
+          "metadata": {
+            "sourceId": "kelime_403",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَخْوَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "خَالَة",
+          "back": "teyze",
+          "metadata": {
+            "sourceId": "kelime_404",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "خَالَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَفِيد",
+          "back": "erkek torun",
+          "metadata": {
+            "sourceId": "kelime_405",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَحْفَاد",
+            "feminine": "حَفِيدَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-01",
+            "note": "Dişil: حَفِيدَة."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-01-2-02",
+      "titleTr": "İnsan ve aile · Kart 6",
+      "titleAr": "الإنسان والأسرة",
+      "words": [
+        {
+          "front": "قَرِيب",
+          "back": "akraba; yakın",
+          "metadata": {
+            "sourceId": "kelime_406",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَقَارِب",
+            "feminine": "قَرِيبَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-02",
+            "note": "İsim olarak akraba; sıfat olarak قَرِيب مِنْ …e yakın. Sıfatın dişili قَرِيبَة."
+          }
+        },
+        {
+          "front": "جَار",
+          "back": "komşu",
+          "metadata": {
+            "sourceId": "kelime_407",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جِيرَان",
+            "feminine": "جَارَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-02",
+            "note": "Dişil: جَارَة."
+          }
+        },
+        {
+          "front": "ضَيْف",
+          "back": "misafir",
+          "metadata": {
+            "sourceId": "kelime_408",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "ضُيُوف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "شَابّ",
+          "back": "genç erkek",
+          "metadata": {
+            "sourceId": "kelime_409",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شَبَاب",
+            "feminine": "شَابَّة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-02",
+            "note": "Dişil: شَابَّة."
+          }
+        },
+        {
+          "front": "رَضِيع",
+          "back": "bebek; süt çocuğu",
+          "metadata": {
+            "sourceId": "kelime_410",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "رُضَّع",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-02",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-01-2-03",
+      "titleTr": "İnsan ve aile · Kart 7",
+      "titleAr": "الإنسان والأسرة",
+      "words": [
+        {
+          "front": "تَوْأَم",
+          "back": "ikiz",
+          "metadata": {
+            "sourceId": "kelime_411",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تَوَائِم",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "زَمِيل",
+          "back": "iş veya okul arkadaşı",
+          "metadata": {
+            "sourceId": "kelime_412",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "زُمَلَاء",
+            "feminine": "زَمِيلَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-03",
+            "note": "Dişil: زَمِيلَة."
+          }
+        },
+        {
+          "front": "عُرْس",
+          "back": "düğün",
+          "metadata": {
+            "sourceId": "kelime_413",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَعْرَاس",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "جِنْسِيَّة",
+          "back": "uyruk; vatandaşlık",
+          "metadata": {
+            "sourceId": "kelime_414",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "جِنْسِيَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "عُنْوَان",
+          "back": "adres",
+          "metadata": {
+            "sourceId": "kelime_415",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عَنَاوِين",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "01-2-03",
+            "note": "Kitap başlığı anlamı da vardır; burada adres hedeflenir."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1651 @@
+{
+  "contentSlug": "basic-arabic-time-numbers-colors",
+  "titleTr": "Zaman, sayılar ve renkler",
+  "titleAr": "الزمن والأعداد والألوان",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-10-1-01",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 1",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "صِفْر",
+          "back": "sıfır",
+          "metadata": {
+            "sourceId": "kelime_186",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": "أَصْفَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-01",
+            "note": "أَصْفَار sıfır rakamının birden çok örneğidir; sayısal değer yine sıfırdır."
+          }
+        },
+        {
+          "front": "وَاحِد",
+          "back": "bir",
+          "metadata": {
+            "sourceId": "kelime_187",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "وَاحِدَة"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-01",
+            "note": "Sayı; ek biçim dişildir."
+          }
+        },
+        {
+          "front": "اِثْنَان",
+          "back": "iki",
+          "metadata": {
+            "sourceId": "kelime_188",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "اِثْنَيْن؛ اِثْنَتَان"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-01",
+            "note": "اِثْنَيْن nasb/cer; اِثْنَتَان dişil merfû biçim."
+          }
+        },
+        {
+          "front": "ثَلَاثَة",
+          "back": "üç",
+          "metadata": {
+            "sourceId": "kelime_189",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "ثَلَاث"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-01",
+            "note": "Sayılana göre cinsiyet biçimi değişir."
+          }
+        },
+        {
+          "front": "أَرْبَعَة",
+          "back": "dört",
+          "metadata": {
+            "sourceId": "kelime_190",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "أَرْبَع"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-01",
+            "note": "Sayılana göre cinsiyet biçimi değişir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-1-02",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 2",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "خَمْسَة",
+          "back": "beş",
+          "metadata": {
+            "sourceId": "kelime_191",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "خَمْس"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-02",
+            "note": "Sayılana göre cinsiyet biçimi değişir."
+          }
+        },
+        {
+          "front": "سِتَّة",
+          "back": "altı",
+          "metadata": {
+            "sourceId": "kelime_192",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "سِتّ"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-02",
+            "note": "Sayılana göre cinsiyet biçimi değişir."
+          }
+        },
+        {
+          "front": "سَبْعَة",
+          "back": "yedi",
+          "metadata": {
+            "sourceId": "kelime_193",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "سَبْع"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-02",
+            "note": "Sayılana göre cinsiyet biçimi değişir."
+          }
+        },
+        {
+          "front": "ثَمَانِيَة",
+          "back": "sekiz",
+          "metadata": {
+            "sourceId": "kelime_194",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "ثَمَانٍ"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-02",
+            "note": "Diğer biçim, iraba ve tamlamaya göre ثَمَانٍ / ثَمَانِي olur."
+          }
+        },
+        {
+          "front": "تِسْعَة",
+          "back": "dokuz",
+          "metadata": {
+            "sourceId": "kelime_195",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "تِسْع"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-02",
+            "note": "Sayılana göre cinsiyet biçimi değişir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-1-03",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 3",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "عَشَرَة",
+          "back": "on",
+          "metadata": {
+            "sourceId": "kelime_196",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "عَشْر"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-03",
+            "note": "Sayılana göre cinsiyet biçimi değişir."
+          }
+        },
+        {
+          "front": "سَاعَة",
+          "back": "saat",
+          "metadata": {
+            "sourceId": "kelime_197",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَاعَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-03",
+            "note": "Hem süre hem saat aleti."
+          }
+        },
+        {
+          "front": "دَقِيقَة",
+          "back": "dakika",
+          "metadata": {
+            "sourceId": "kelime_198",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "دَقَائِق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "يَوْم",
+          "back": "gün",
+          "metadata": {
+            "sourceId": "kelime_199",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَيَّام",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "أُسْبُوع",
+          "back": "hafta",
+          "metadata": {
+            "sourceId": "kelime_200",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسَابِيع",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-03",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-1-04",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 4",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "شَهْر",
+          "back": "ay; takvim ayı",
+          "metadata": {
+            "sourceId": "kelime_201",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَشْهُر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "سَنَة",
+          "back": "yıl",
+          "metadata": {
+            "sourceId": "kelime_202",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَنَوَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "الْيَوْم",
+          "back": "bugün",
+          "metadata": {
+            "sourceId": "kelime_203",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "zaman_zarfi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-04",
+            "note": "يَوْم gün; الْيَوْم burada bugün anlamında zaman kullanımı."
+          }
+        },
+        {
+          "front": "أَمْس",
+          "back": "dün",
+          "metadata": {
+            "sourceId": "kelime_204",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "zaman_zarfi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "غَدًا",
+          "back": "yarın",
+          "metadata": {
+            "sourceId": "kelime_205",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "zaman_zarfi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-04",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-1-05",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 5",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "الْآن",
+          "back": "şimdi",
+          "metadata": {
+            "sourceId": "kelime_206",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "zaman_zarfi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "صَبَاح",
+          "back": "sabah",
+          "metadata": {
+            "sourceId": "kelime_207",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَبَاحَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَسَاء",
+          "back": "akşam",
+          "metadata": {
+            "sourceId": "kelime_208",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمْسِيَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "لَيْل",
+          "back": "gece",
+          "metadata": {
+            "sourceId": "kelime_209",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "لَيَالٍ",
+            "feminine": null,
+            "singular": "لَيْلَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-05",
+            "note": "Tek gece: لَيْلَة."
+          }
+        },
+        {
+          "front": "وَقْت",
+          "back": "zaman; vakit",
+          "metadata": {
+            "sourceId": "kelime_210",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَوْقَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-05",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-1-06",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 6",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "مَوْعِد",
+          "back": "randevu; belirlenmiş zaman",
+          "metadata": {
+            "sourceId": "kelime_211",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَوَاعِيد",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-06",
+            "note": ""
+          }
+        },
+        {
+          "front": "عِشْرُون",
+          "back": "yirmi",
+          "metadata": {
+            "sourceId": "kelime_212",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "عِشْرِين"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-06",
+            "note": "Ek biçim nasb/cer; bu biçimler ayrı madde sayılmaz."
+          }
+        },
+        {
+          "front": "مِئَة",
+          "back": "yüz",
+          "metadata": {
+            "sourceId": "kelime_213",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": "مِئَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "مِائَة"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "10-1-06",
+            "note": "İki yazım da kullanılır; tek madde sayıldı. مِئَات yüzler/yüzlerce; مِائَة tekilin alternatif yazımıdır, çoğul değildir."
+          }
+        },
+        {
+          "front": "أَلْف",
+          "back": "bin",
+          "metadata": {
+            "sourceId": "kelime_214",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": "آلَاف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-06",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَبْيَض",
+          "back": "beyaz",
+          "metadata": {
+            "sourceId": "kelime_215",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "بِيض",
+            "feminine": "بَيْضَاء",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "بَيْضَاء",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-06",
+            "note": "Renk sıfatı; ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-1-07",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 7",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "أَسْوَد",
+          "back": "siyah",
+          "metadata": {
+            "sourceId": "kelime_216",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "سُود",
+            "feminine": "سَوْدَاء",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "سَوْدَاء",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-07",
+            "note": "Renk sıfatı; ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "أَحْمَر",
+          "back": "kırmızı",
+          "metadata": {
+            "sourceId": "kelime_217",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "حُمْر",
+            "feminine": "حَمْرَاء",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "حَمْرَاء",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-07",
+            "note": "Renk sıfatı; ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "أَزْرَق",
+          "back": "mavi",
+          "metadata": {
+            "sourceId": "kelime_218",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "زُرْق",
+            "feminine": "زَرْقَاء",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "زَرْقَاء",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-07",
+            "note": "Renk sıfatı; ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "أَخْضَر",
+          "back": "yeşil",
+          "metadata": {
+            "sourceId": "kelime_219",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "خُضْر",
+            "feminine": "خَضْرَاء",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "خَضْرَاء",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-07",
+            "note": "Renk sıfatı; ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "ثَانِيَة",
+          "back": "saniye",
+          "metadata": {
+            "sourceId": "kelime_220",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "ثَوَانٍ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "10-1-07",
+            "note": "Belirli çoğul: الثَّوَانِي."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-2-01",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 8",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "تَارِيخ",
+          "back": "tarih",
+          "metadata": {
+            "sourceId": "kelime_581",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تَوَارِيخ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "تَقْوِيم",
+          "back": "takvim",
+          "metadata": {
+            "sourceId": "kelime_582",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تَقَاوِيم",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "السَّبْت",
+          "back": "cumartesi",
+          "metadata": {
+            "sourceId": "kelime_583",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birden_cok_gun_ifadesi",
+                "arabic": "أَيَّام السَّبْت"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-01",
+            "note": "Gün adının birden çok örneği için أَيَّام ile kurulan ifade verildi; bu ifade tek sözcüklü çekim değildir."
+          }
+        },
+        {
+          "front": "الْأَحَد",
+          "back": "pazar",
+          "metadata": {
+            "sourceId": "kelime_584",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birden_cok_gun_ifadesi",
+                "arabic": "أَيَّام الْأَحَد"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-01",
+            "note": "Gün adının birden çok örneği için أَيَّام ile kurulan ifade verildi; bu ifade tek sözcüklü çekim değildir."
+          }
+        },
+        {
+          "front": "الِاثْنَيْن",
+          "back": "pazartesi",
+          "metadata": {
+            "sourceId": "kelime_585",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birden_cok_gun_ifadesi",
+                "arabic": "أَيَّام الِاثْنَيْن"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-01",
+            "note": "Hafta günü adı. Gün adının birden çok örneği için أَيَّام ile kurulan ifade verildi; bu ifade tek sözcüklü çekim değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-2-02",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 9",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "الثُّلَاثَاء",
+          "back": "salı",
+          "metadata": {
+            "sourceId": "kelime_586",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birden_cok_gun_ifadesi",
+                "arabic": "أَيَّام الثُّلَاثَاء"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-02",
+            "note": "Gün adının birden çok örneği için أَيَّام ile kurulan ifade verildi; bu ifade tek sözcüklü çekim değildir."
+          }
+        },
+        {
+          "front": "الْأَرْبِعَاء",
+          "back": "çarşamba",
+          "metadata": {
+            "sourceId": "kelime_587",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birden_cok_gun_ifadesi",
+                "arabic": "أَيَّام الْأَرْبِعَاء"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-02",
+            "note": "Gün adının birden çok örneği için أَيَّام ile kurulan ifade verildi; bu ifade tek sözcüklü çekim değildir."
+          }
+        },
+        {
+          "front": "الْخَمِيس",
+          "back": "perşembe",
+          "metadata": {
+            "sourceId": "kelime_588",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birden_cok_gun_ifadesi",
+                "arabic": "أَيَّام الْخَمِيس"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-02",
+            "note": "Gün adının birden çok örneği için أَيَّام ile kurulan ifade verildi; bu ifade tek sözcüklü çekim değildir."
+          }
+        },
+        {
+          "front": "الْجُمُعَة",
+          "back": "cuma",
+          "metadata": {
+            "sourceId": "kelime_589",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birden_cok_gun_ifadesi",
+                "arabic": "أَيَّام الْجُمُعَة"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-02",
+            "note": "Gün adının birden çok örneği için أَيَّام ile kurulan ifade verildi; bu ifade tek sözcüklü çekim değildir."
+          }
+        },
+        {
+          "front": "أَحَدَ عَشَرَ",
+          "back": "on bir",
+          "metadata": {
+            "sourceId": "kelime_590",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "إِحْدَى عَشْرَةَ"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-02",
+            "note": "Erkek/dişil sayılana göre iki biçim."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-2-03",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 10",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "اِثْنَا عَشَرَ",
+          "back": "on iki",
+          "metadata": {
+            "sourceId": "kelime_591",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "اِثْنَيْ عَشَرَ"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-03",
+            "note": "Ek biçim nasb/cer; dişili اِثْنَتَا عَشْرَةَ / اِثْنَتَيْ عَشْرَةَ."
+          }
+        },
+        {
+          "front": "ثَلَاثَةَ عَشَرَ",
+          "back": "on üç",
+          "metadata": {
+            "sourceId": "kelime_592",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-03",
+            "note": "Burada eril sayılanla kullanılan biçim."
+          }
+        },
+        {
+          "front": "أَرْبَعَةَ عَشَرَ",
+          "back": "on dört",
+          "metadata": {
+            "sourceId": "kelime_593",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-03",
+            "note": "Burada eril sayılanla kullanılan biçim."
+          }
+        },
+        {
+          "front": "خَمْسَةَ عَشَرَ",
+          "back": "on beş",
+          "metadata": {
+            "sourceId": "kelime_594",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-03",
+            "note": "Burada eril sayılanla kullanılan biçim."
+          }
+        },
+        {
+          "front": "سِتَّةَ عَشَرَ",
+          "back": "on altı",
+          "metadata": {
+            "sourceId": "kelime_595",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-03",
+            "note": "Burada eril sayılanla kullanılan biçim."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-2-04",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 11",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "سَبْعَةَ عَشَرَ",
+          "back": "on yedi",
+          "metadata": {
+            "sourceId": "kelime_596",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-04",
+            "note": "Burada eril sayılanla kullanılan biçim."
+          }
+        },
+        {
+          "front": "ثَمَانِيَةَ عَشَرَ",
+          "back": "on sekiz",
+          "metadata": {
+            "sourceId": "kelime_597",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-04",
+            "note": "Burada eril sayılanla kullanılan biçim."
+          }
+        },
+        {
+          "front": "تِسْعَةَ عَشَرَ",
+          "back": "on dokuz",
+          "metadata": {
+            "sourceId": "kelime_598",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-04",
+            "note": "Burada eril sayılanla kullanılan biçim."
+          }
+        },
+        {
+          "front": "ثَلَاثُون",
+          "back": "otuz",
+          "metadata": {
+            "sourceId": "kelime_599",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "ثَلَاثِين"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَرْبَعُون",
+          "back": "kırk",
+          "metadata": {
+            "sourceId": "kelime_600",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "أَرْبَعِين"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-04",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-2-05",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 12",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "خَمْسُون",
+          "back": "elli",
+          "metadata": {
+            "sourceId": "kelime_601",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "خَمْسِين"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "سِتُّون",
+          "back": "altmış",
+          "metadata": {
+            "sourceId": "kelime_602",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "سِتِّين"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "سَبْعُون",
+          "back": "yetmiş",
+          "metadata": {
+            "sourceId": "kelime_603",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "سَبْعِين"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "ثَمَانُون",
+          "back": "seksen",
+          "metadata": {
+            "sourceId": "kelime_604",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "ثَمَانِين"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "تِسْعُون",
+          "back": "doksan",
+          "metadata": {
+            "sourceId": "kelime_605",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sayi",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sayi_veya_zaman",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "sayi_bicimi",
+                "arabic": "تِسْعِين"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-05",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-2-06",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 13",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "أَصْفَر",
+          "back": "sarı",
+          "metadata": {
+            "sourceId": "kelime_606",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "صُفْر",
+            "feminine": "صَفْرَاء",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "صَفْرَاء",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-06",
+            "note": "Renk sıfatı; ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "بُنِّيّ",
+          "back": "kahverengi",
+          "metadata": {
+            "sourceId": "kelime_607",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "بُنِّيَّة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "بُنِّيَّة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-06",
+            "note": "Ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        },
+        {
+          "front": "بُرْتُقَالِيّ",
+          "back": "turuncu",
+          "metadata": {
+            "sourceId": "kelime_608",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "بُرْتُقَالِيَّة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "بُرْتُقَالِيَّة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-06",
+            "note": "Ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        },
+        {
+          "front": "رَمَادِيّ",
+          "back": "gri",
+          "metadata": {
+            "sourceId": "kelime_609",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "رَمَادِيَّة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "رَمَادِيَّة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-06",
+            "note": "Ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        },
+        {
+          "front": "بَنَفْسَجِيّ",
+          "back": "mor",
+          "metadata": {
+            "sourceId": "kelime_610",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "بَنَفْسَجِيَّة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "بَنَفْسَجِيَّة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-06",
+            "note": "Ek biçim dişildir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-10-2-07",
+      "titleTr": "Zaman, sayılar ve renkler · Kart 14",
+      "titleAr": "الزمن والأعداد والألوان",
+      "words": [
+        {
+          "front": "رَبِيع",
+          "back": "ilkbahar",
+          "metadata": {
+            "sourceId": "kelime_611",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَرْبِعَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-07",
+            "note": "أَرْبِعَة ilkbahar mevsimlerinin çoğuludur; أَرْبَعَة dört sayısından harekesiyle ayrılır. Günlük kullanımda çoğunlukla رَبِيع denir."
+          }
+        },
+        {
+          "front": "صَيْف",
+          "back": "yaz",
+          "metadata": {
+            "sourceId": "kelime_612",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَصْيَاف",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-07",
+            "note": ""
+          }
+        },
+        {
+          "front": "خَرِيف",
+          "back": "sonbahar",
+          "metadata": {
+            "sourceId": "kelime_613",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birden_cok_mevsim_ifadesi",
+                "arabic": "فُصُول الْخَرِيف"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "10-2-07",
+            "note": "Mevsim adı bu başlangıç listesinde tekil öğretilir; birden çok mevsim için فُصُول الْخَرِيف kullanılabilir."
+          }
+        },
+        {
+          "front": "شِتَاء",
+          "back": "kış",
+          "metadata": {
+            "sourceId": "kelime_614",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَشْتِيَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-07",
+            "note": ""
+          }
+        },
+        {
+          "front": "لَحْظَة",
+          "back": "an; kısa süre",
+          "metadata": {
+            "sourceId": "kelime_615",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "لَحَظَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "10-2-07",
+            "note": ""
+          }
+        }
+      ]
+    }
+  ]
+}

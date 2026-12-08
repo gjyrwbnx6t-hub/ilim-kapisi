@@ -1,0 +1,1088 @@
+{
+  "contentSlug": "basic-arabic-traits-emotions-concepts",
+  "titleTr": "Özellikler, duygular ve temel kavramlar",
+  "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-12-1-01",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 1",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "كَبِير",
+          "back": "büyük",
+          "metadata": {
+            "sourceId": "kelime_236",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "كِبَار",
+            "feminine": "كَبِيرَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "كَبِيرَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-01",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "صَغِير",
+          "back": "küçük",
+          "metadata": {
+            "sourceId": "kelime_237",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "صِغَار",
+            "feminine": "صَغِيرَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "صَغِيرَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-01",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "جَدِيد",
+          "back": "yeni",
+          "metadata": {
+            "sourceId": "kelime_238",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "جُدُد",
+            "feminine": "جَدِيدَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "جَدِيدَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-01",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "قَدِيم",
+          "back": "eski",
+          "metadata": {
+            "sourceId": "kelime_239",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "قُدَمَاء",
+            "feminine": "قَدِيمَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "قَدِيمَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-01",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. قُدَمَاء özellikle insanlar için: eski/önceki kişiler. Eski eşyaların çoğulunu nitelerken قَدِيمَة kullanılır."
+          }
+        },
+        {
+          "front": "جَيِّد",
+          "back": "iyi",
+          "metadata": {
+            "sourceId": "kelime_240",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "جَيِّدُون",
+            "feminine": "جَيِّدَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "جَيِّدَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-01",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-12-1-02",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 2",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "سَيِّئ",
+          "back": "kötü",
+          "metadata": {
+            "sourceId": "kelime_241",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "سَيِّئُون",
+            "feminine": "سَيِّئَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "سَيِّئَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-02",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "جَمِيل",
+          "back": "güzel",
+          "metadata": {
+            "sourceId": "kelime_242",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "جَمِيلُون",
+            "feminine": "جَمِيلَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "جَمِيلَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-02",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "سَهْل",
+          "back": "kolay",
+          "metadata": {
+            "sourceId": "kelime_243",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "سَهْلَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "سَهْلَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-02",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi. Kolay anlamındaki sıfat için insan dışı çoğullarda سَهْلَة kullanılır: دُرُوس سَهْلَة. سُهُول ise ovalar anlamındadır."
+          }
+        },
+        {
+          "front": "صَعْب",
+          "back": "zor",
+          "metadata": {
+            "sourceId": "kelime_244",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "صِعَاب",
+            "feminine": "صَعْبَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "صَعْبَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-02",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "مُهِمّ",
+          "back": "önemli",
+          "metadata": {
+            "sourceId": "kelime_245",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "مُهِمُّون",
+            "feminine": "مُهِمَّة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "مُهِمَّة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-02",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-12-1-03",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 3",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "شَيْء",
+          "back": "şey",
+          "metadata": {
+            "sourceId": "kelime_246",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَشْيَاء",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "سَعِيد",
+          "back": "mutlu",
+          "metadata": {
+            "sourceId": "kelime_247",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "سُعَدَاء",
+            "feminine": "سَعِيدَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "سَعِيدَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-03",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "حَزِين",
+          "back": "üzgün",
+          "metadata": {
+            "sourceId": "kelime_248",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "حَزَانَى",
+            "feminine": "حَزِينَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "حَزِينَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-03",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "مُتْعَب",
+          "back": "yorgun",
+          "metadata": {
+            "sourceId": "kelime_249",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "مُتْعَبُون",
+            "feminine": "مُتْعَبَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "مُتْعَبَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-03",
+            "note": "مُتْعِب yorucu anlamından farklıdır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "جَائِع",
+          "back": "aç",
+          "metadata": {
+            "sourceId": "kelime_250",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "جِيَاع",
+            "feminine": "جَائِعَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "جَائِعَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-03",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-12-1-04",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 4",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "عَطْشَان",
+          "back": "susamış",
+          "metadata": {
+            "sourceId": "kelime_251",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "عِطَاش",
+            "feminine": "عَطْشَى",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "عَطْشَى",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-04",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "مَرِيض",
+          "back": "hasta",
+          "metadata": {
+            "sourceId": "kelime_252",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "مَرْضَى",
+            "feminine": "مَرِيضَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "مَرِيضَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-04",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "مَشْغُول",
+          "back": "meşgul",
+          "metadata": {
+            "sourceId": "kelime_253",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "مَشْغُولُون",
+            "feminine": "مَشْغُولَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "مَشْغُولَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-04",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "جَاهِز",
+          "back": "hazır",
+          "metadata": {
+            "sourceId": "kelime_254",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "جَاهِزُون",
+            "feminine": "جَاهِزَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "جَاهِزَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-04",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "مَفْتُوح",
+          "back": "açık",
+          "metadata": {
+            "sourceId": "kelime_255",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "مَفْتُوحَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "مَفْتُوحَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-04",
+            "note": "Kapı, mağaza vb. için. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-12-1-05",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 5",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "مُغْلَق",
+          "back": "kapalı",
+          "metadata": {
+            "sourceId": "kelime_256",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "مُغْلَقَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "مُغْلَقَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-05",
+            "note": "Kapı, mağaza vb. için. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        },
+        {
+          "front": "نَظِيف",
+          "back": "temiz",
+          "metadata": {
+            "sourceId": "kelime_257",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "نُظَفَاء",
+            "feminine": "نَظِيفَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "نَظِيفَة",
+            "additionalForms": [
+              {
+                "type": "cogul_alternatifi",
+                "arabic": "نِظَاف"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "12-1-05",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. نُظَفَاء insanlar için bir çoğuldur; نِظَاف da kullanılır."
+          }
+        },
+        {
+          "front": "مُتَّسِخ",
+          "back": "kirli",
+          "metadata": {
+            "sourceId": "kelime_258",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "مُتَّسِخُون",
+            "feminine": "مُتَّسِخَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "مُتَّسِخَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-05",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "حَارّ",
+          "back": "sıcak",
+          "metadata": {
+            "sourceId": "kelime_259",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "حَارَّة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "حَارَّة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-05",
+            "note": "Yemek bağlamında acı/baharatlı anlamına da gelebilir. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        },
+        {
+          "front": "بَارِد",
+          "back": "soğuk",
+          "metadata": {
+            "sourceId": "kelime_260",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "بَارِدَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "بَارِدَة",
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "12-1-05",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-12-2-01",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 6",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "طَوِيل",
+          "back": "uzun",
+          "metadata": {
+            "sourceId": "kelime_636",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "طِوَال",
+            "feminine": "طَوِيلَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "طَوِيلَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-01",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "قَصِير",
+          "back": "kısa",
+          "metadata": {
+            "sourceId": "kelime_637",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "قِصَار",
+            "feminine": "قَصِيرَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "قَصِيرَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-01",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "سَرِيع",
+          "back": "hızlı",
+          "metadata": {
+            "sourceId": "kelime_638",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "سِرَاع",
+            "feminine": "سَرِيعَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "سَرِيعَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-01",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        },
+        {
+          "front": "بَطِيء",
+          "back": "yavaş",
+          "metadata": {
+            "sourceId": "kelime_639",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "بَطِيئُون",
+            "feminine": "بَطِيئَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "بَطِيئَة",
+            "additionalForms": [
+              {
+                "type": "cogul_alternatifi",
+                "arabic": "بِطَاء"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "12-2-01",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "مُشْكِلَة",
+          "back": "sorun; problem",
+          "metadata": {
+            "sourceId": "kelime_640",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَشَاكِل",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-01",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-12-2-02",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 7",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "سَبَب",
+          "back": "sebep; neden",
+          "metadata": {
+            "sourceId": "kelime_641",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسْبَاب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "فِكْرَة",
+          "back": "fikir; düşünce",
+          "metadata": {
+            "sourceId": "kelime_642",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَفْكَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَيَاة",
+          "back": "hayat; yaşam",
+          "metadata": {
+            "sourceId": "kelime_643",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَيَوَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-02",
+            "note": "حَيَوَات ayrı yaşamlar için; genel hayat kavramında حَيَاة kullanılır."
+          }
+        },
+        {
+          "front": "غَالٍ",
+          "back": "pahalı",
+          "metadata": {
+            "sourceId": "kelime_644",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "غَالِيَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "غَالِيَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-02",
+            "note": "Belirli eril: الْغَالِي. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        },
+        {
+          "front": "رَخِيص",
+          "back": "ucuz",
+          "metadata": {
+            "sourceId": "kelime_645",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "رِخَاص",
+            "feminine": "رَخِيصَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "رَخِيصَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-02",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-12-2-03",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 8",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "مُمْتَلِئ",
+          "back": "dolu",
+          "metadata": {
+            "sourceId": "kelime_646",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "مُمْتَلِئَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "مُمْتَلِئَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-03",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        },
+        {
+          "front": "فَارِغ",
+          "back": "boş",
+          "metadata": {
+            "sourceId": "kelime_647",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "فَارِغَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "فَارِغَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-03",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        },
+        {
+          "front": "أَمْر",
+          "back": "iş; mesele; durum",
+          "metadata": {
+            "sourceId": "kelime_648",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أُمُور",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-03",
+            "note": "Emir anlamındaki kullanımının çoğulu أَوَامِر olur; burada mesele anlamı hedeflenir."
+          }
+        },
+        {
+          "front": "خَطِير",
+          "back": "tehlikeli",
+          "metadata": {
+            "sourceId": "kelime_649",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "خَطِيرُون",
+            "feminine": "خَطِيرَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "خَطِيرَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-03",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "صَحِيح",
+          "back": "doğru; sağlam",
+          "metadata": {
+            "sourceId": "kelime_650",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "صِحَاح",
+            "feminine": "صَحِيحَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "صَحِيحَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-03",
+            "note": "Bağlama göre iki anlam. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-12-2-04",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 9",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "خَاطِئ",
+          "back": "yanlış; hatalı",
+          "metadata": {
+            "sourceId": "kelime_651",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": "خَاطِئُون",
+            "feminine": "خَاطِئَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": "خَاطِئَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-04",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Verilen -ون çoğulu eril insan topluluğu içindir; dişil insan çoğulunda -ات kullanılır."
+          }
+        },
+        {
+          "front": "مُمْكِن",
+          "back": "mümkün",
+          "metadata": {
+            "sourceId": "kelime_652",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "sifat",
+            "plural": null,
+            "feminine": "مُمْكِنَة",
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "sifat_uyumu",
+            "pluralAgreement": "مُمْكِنَة",
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-04",
+            "note": "Ek biçim dişil sıfattır. İnsan dışı çoğul isimleri nitelerken genellikle dişil tekil biçim kullanılır. Bu maddede günlük nesne nitelemesi için bu uyum biçimi gösterildi; dişil tekil, sözlük çoğulu olarak kaydedilmedi."
+          }
+        },
+        {
+          "front": "حَاجَة",
+          "back": "ihtiyaç; gereksinim",
+          "metadata": {
+            "sourceId": "kelime_653",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَاجَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-04",
+            "note": ""
+          }
+        },
+        {
+          "front": "حُبّ",
+          "back": "sevgi",
+          "metadata": {
+            "sourceId": "kelime_654",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-04",
+            "note": "Sevgi kavramı genellikle tekildir. أَحِبَّاء sevilen kişiler anlamındadır; sevginin doğrudan çoğulu değildir."
+          }
+        },
+        {
+          "front": "خَبَر",
+          "back": "haber",
+          "metadata": {
+            "sourceId": "kelime_655",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَخْبَار",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-04",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-12-2-05",
+      "titleTr": "Özellikler, duygular ve temel kavramlar · Kart 10",
+      "titleAr": "الصفات والمشاعر والمفاهيم الأساسية",
+      "words": [
+        {
+          "front": "فُرْصَة",
+          "back": "fırsat",
+          "metadata": {
+            "sourceId": "kelime_656",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "فُرَص",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "عَلَاقَة",
+          "back": "ilişki",
+          "metadata": {
+            "sourceId": "kelime_657",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عَلَاقَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَقّ",
+          "back": "hak",
+          "metadata": {
+            "sourceId": "kelime_658",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حُقُوق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-05",
+            "note": "Bir kişinin hakkı; bağlama göre gerçek/doğru anlamı da vardır."
+          }
+        },
+        {
+          "front": "أَمَل",
+          "back": "umut",
+          "metadata": {
+            "sourceId": "kelime_659",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "آمَال",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "صَدَاقَة",
+          "back": "arkadaşlık",
+          "metadata": {
+            "sourceId": "kelime_660",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَدَاقَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "12-2-05",
+            "note": ""
+          }
+        }
+      ]
+    }
+  ]
+}

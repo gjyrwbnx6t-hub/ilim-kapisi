@@ -1,0 +1,1596 @@
+{
+  "contentSlug": "basic-arabic-kitchen-nutrition",
+  "titleTr": "Mutfak ve beslenme",
+  "titleAr": "المطبخ والتغذية",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "card-03-1-01",
+      "titleTr": "Mutfak ve beslenme · Kart 1",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "طَعَام",
+          "back": "yemek; yiyecek",
+          "metadata": {
+            "sourceId": "kelime_041",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَطْعِمَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "مَاء",
+          "back": "su",
+          "metadata": {
+            "sourceId": "kelime_042",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مِيَاه",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "خُبْز",
+          "back": "ekmek",
+          "metadata": {
+            "sourceId": "kelime_043",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَخْبَاز",
+            "feminine": null,
+            "singular": "خُبْزَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-01",
+            "note": "Genellikle madde adı olarak kullanılır. أَخْبَاز ekmekler/türler; خُبْز topluluk-madde adı, خُبْزَة birim adıdır."
+          }
+        },
+        {
+          "front": "حَلِيب",
+          "back": "süt",
+          "metadata": {
+            "sourceId": "kelime_044",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "كُوب حَلِيب"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "03-1-01",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "شَاي",
+          "back": "çay",
+          "metadata": {
+            "sourceId": "kelime_045",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "كُوب شَاي"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "03-1-01",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-1-02",
+      "titleTr": "Mutfak ve beslenme · Kart 2",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "قَهْوَة",
+          "back": "kahve",
+          "metadata": {
+            "sourceId": "kelime_046",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "فِنْجَان قَهْوَة"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "03-1-02",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "سُكَّر",
+          "back": "şeker",
+          "metadata": {
+            "sourceId": "kelime_047",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "مِلْعَقَة سُكَّر"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "03-1-02",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "مِلْح",
+          "back": "tuz",
+          "metadata": {
+            "sourceId": "kelime_048",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَمْلَاح",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-02",
+            "note": "أَمْلَاح farklı tuzlar veya tuz türleri için; yemek tuzu miktar olarak kullanıldığında مِلْح tekil kalır."
+          }
+        },
+        {
+          "front": "زَيْت",
+          "back": "yağ; sıvı yağ",
+          "metadata": {
+            "sourceId": "kelime_049",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "زُيُوت",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-02",
+            "note": ""
+          }
+        },
+        {
+          "front": "أَرُزّ",
+          "back": "pirinç",
+          "metadata": {
+            "sourceId": "kelime_050",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "حَبَّة أَرُزّ"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "03-1-02",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-1-03",
+      "titleTr": "Mutfak ve beslenme · Kart 3",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "لَحْم",
+          "back": "et",
+          "metadata": {
+            "sourceId": "kelime_051",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "لُحُوم",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "دَجَاج",
+          "back": "tavuk; tavuk eti",
+          "metadata": {
+            "sourceId": "kelime_052",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "دَجَاجَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-03",
+            "note": "Tek hayvan: دَجَاجَة. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "سَمَك",
+          "back": "balık",
+          "metadata": {
+            "sourceId": "kelime_053",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَسْمَاك",
+            "feminine": null,
+            "singular": "سَمَكَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "بَيْض",
+          "back": "yumurta",
+          "metadata": {
+            "sourceId": "kelime_054",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "بَيْضَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-03",
+            "note": "Topluluk adı; bir yumurta: بَيْضَة. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "جُبْن",
+          "back": "peynir",
+          "metadata": {
+            "sourceId": "kelime_055",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَجْبَان",
+            "feminine": null,
+            "singular": "جُبْنَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-03",
+            "note": "أَجْبَان peynir türleri için de kullanılır; جُبْن madde/topluluk adıdır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-1-04",
+      "titleTr": "Mutfak ve beslenme · Kart 4",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "تُفَّاح",
+          "back": "elma",
+          "metadata": {
+            "sourceId": "kelime_056",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "تُفَّاحَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-04",
+            "note": "Bir adet: تُفَّاحَة. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "مَوْز",
+          "back": "muz",
+          "metadata": {
+            "sourceId": "kelime_057",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "مَوْزَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-04",
+            "note": "Bir adet: مَوْزَة. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "بُرْتُقَال",
+          "back": "portakal",
+          "metadata": {
+            "sourceId": "kelime_058",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "بُرْتُقَالَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-04",
+            "note": "Bir adet: بُرْتُقَالَة. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "طَمَاطِم",
+          "back": "domates",
+          "metadata": {
+            "sourceId": "kelime_059",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "حَبَّة طَمَاطِم"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "03-1-04",
+            "note": "طماطم topluluk adıdır. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "بَطَاطِس",
+          "back": "patates",
+          "metadata": {
+            "sourceId": "kelime_060",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "حَبَّة بَطَاطِس"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "03-1-04",
+            "note": "Ürdün'de بطاطا biçimi de yaygındır. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-1-05",
+      "titleTr": "Mutfak ve beslenme · Kart 5",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "بَصَل",
+          "back": "soğan",
+          "metadata": {
+            "sourceId": "kelime_061",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "بَصَلَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-05",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "خِيَار",
+          "back": "salatalık",
+          "metadata": {
+            "sourceId": "kelime_062",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "خِيَارَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-05",
+            "note": "Aynı yazılışla seçenek anlamı da vardır; burada sebze. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "فَاكِهَة",
+          "back": "meyve",
+          "metadata": {
+            "sourceId": "kelime_063",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "فَوَاكِه",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "خُضْرَاوَات",
+          "back": "sebzeler",
+          "metadata": {
+            "sourceId": "kelime_064",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "zaten_cogul",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-05",
+            "note": "Başlık yaygın çoğul biçimiyle verildi. Ana başlık zaten çoğuldur; yeniden çoğul üretilmez."
+          }
+        },
+        {
+          "front": "طَبَق",
+          "back": "tabak",
+          "metadata": {
+            "sourceId": "kelime_065",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَطْبَاق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-05",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-1-06",
+      "titleTr": "Mutfak ve beslenme · Kart 6",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "كُوب",
+          "back": "bardak; kupa",
+          "metadata": {
+            "sourceId": "kelime_066",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَكْوَاب",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-06",
+            "note": ""
+          }
+        },
+        {
+          "front": "مِلْعَقَة",
+          "back": "kaşık",
+          "metadata": {
+            "sourceId": "kelime_067",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَلَاعِق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-06",
+            "note": ""
+          }
+        },
+        {
+          "front": "شَوْكَة",
+          "back": "çatal",
+          "metadata": {
+            "sourceId": "kelime_068",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "شَوْكَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-06",
+            "note": ""
+          }
+        },
+        {
+          "front": "سِكِّين",
+          "back": "bıçak",
+          "metadata": {
+            "sourceId": "kelime_069",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَكَاكِين",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-06",
+            "note": ""
+          }
+        },
+        {
+          "front": "قِدْر",
+          "back": "tencere",
+          "metadata": {
+            "sourceId": "kelime_070",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "قُدُور",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-06",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-1-07",
+      "titleTr": "Mutfak ve beslenme · Kart 7",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "ثَلَّاجَة",
+          "back": "buzdolabı",
+          "metadata": {
+            "sourceId": "kelime_071",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "ثَلَّاجَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-07",
+            "note": ""
+          }
+        },
+        {
+          "front": "فُرْن",
+          "back": "fırın",
+          "metadata": {
+            "sourceId": "kelime_072",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَفْرَان",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-07",
+            "note": ""
+          }
+        },
+        {
+          "front": "فُطُور",
+          "back": "kahvaltı",
+          "metadata": {
+            "sourceId": "kelime_073",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "وَجَبَة فُطُور"
+              }
+            ],
+            "stage": 1,
+            "cardCode": "03-1-07",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "غَدَاء",
+          "back": "öğle yemeği",
+          "metadata": {
+            "sourceId": "kelime_074",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَغْدِيَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-07",
+            "note": "غِذَاء besin kelimesinden farklıdır. أَغْدِيَة öğle yemekleri; أَغْذِيَة besinler sözcüğüyle karıştırılmamalıdır."
+          }
+        },
+        {
+          "front": "عَشَاء",
+          "back": "akşam yemeği",
+          "metadata": {
+            "sourceId": "kelime_075",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَعْشِيَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 1,
+            "cardCode": "03-1-07",
+            "note": "عِشَاء yatsı vaktinden harekesiyle ayrılır. Çoğul akşam yemekleri anlamındadır; öğünleri sayarken وَجَبَات عَشَاء da kullanılır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-2-01",
+      "titleTr": "Mutfak ve beslenme · Kart 8",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "عَصِير",
+          "back": "meyve suyu",
+          "metadata": {
+            "sourceId": "kelime_436",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "عَصَائِر",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-01",
+            "note": ""
+          }
+        },
+        {
+          "front": "زَبَادِي",
+          "back": "yoğurt",
+          "metadata": {
+            "sourceId": "kelime_437",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "عُلْبَة زَبَادِي"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-01",
+            "note": "Fusha karşılık; Ürdün'de yoğurt için لبن de kullanılır."
+          }
+        },
+        {
+          "front": "زُبْدَة",
+          "back": "tereyağı",
+          "metadata": {
+            "sourceId": "kelime_438",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "قِطْعَة زُبْدَة"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-01",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "دَقِيق",
+          "back": "un",
+          "metadata": {
+            "sourceId": "kelime_439",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "كِيلُوغْرَام دَقِيق"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-01",
+            "note": "Burada isim; ince veya dakik sıfatıyla karıştırma."
+          }
+        },
+        {
+          "front": "مَعْكَرُونَة",
+          "back": "makarna",
+          "metadata": {
+            "sourceId": "kelime_440",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "طَبَق مَعْكَرُونَة"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-01",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-2-02",
+      "titleTr": "Mutfak ve beslenme · Kart 9",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "عَدَس",
+          "back": "mercimek",
+          "metadata": {
+            "sourceId": "kelime_441",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "عَدَسَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-02",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "فُول",
+          "back": "bakla",
+          "metadata": {
+            "sourceId": "kelime_442",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "فُولَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-02",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "حُمُّص",
+          "back": "nohut; humus",
+          "metadata": {
+            "sourceId": "kelime_443",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "حُمُّصَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-02",
+            "note": "Bağlama göre bakliyat veya ondan yapılan yiyecek. Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "عِنَب",
+          "back": "üzüm",
+          "metadata": {
+            "sourceId": "kelime_444",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "عِنَبَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-02",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "لَيْمُون",
+          "back": "limon",
+          "metadata": {
+            "sourceId": "kelime_445",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "لَيْمُونَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-02",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-2-03",
+      "titleTr": "Mutfak ve beslenme · Kart 10",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "تَمْر",
+          "back": "hurma",
+          "metadata": {
+            "sourceId": "kelime_446",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "تُمُور",
+            "feminine": null,
+            "singular": "تَمْرَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-03",
+            "note": ""
+          }
+        },
+        {
+          "front": "فَرَاوِلَة",
+          "back": "çilek",
+          "metadata": {
+            "sourceId": "kelime_447",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "حَبَّة فَرَاوِلَة"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-03",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "بِطِّيخ",
+          "back": "karpuz",
+          "metadata": {
+            "sourceId": "kelime_448",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "بِطِّيخَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-03",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "خَوْخ",
+          "back": "şeftali",
+          "metadata": {
+            "sourceId": "kelime_449",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "خَوْخَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-03",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "كُمَّثْرَى",
+          "back": "armut",
+          "metadata": {
+            "sourceId": "kelime_450",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "كُمَّثْرَاة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-03",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-2-04",
+      "titleTr": "Mutfak ve beslenme · Kart 11",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "جَزَر",
+          "back": "havuç",
+          "metadata": {
+            "sourceId": "kelime_451",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "جَزَرَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-04",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "ثُوم",
+          "back": "sarımsak",
+          "metadata": {
+            "sourceId": "kelime_452",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "فَصّ ثُوم"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-04",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "فِلْفِل",
+          "back": "biber",
+          "metadata": {
+            "sourceId": "kelime_453",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "فِلْفِلَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-04",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "خَسّ",
+          "back": "marul",
+          "metadata": {
+            "sourceId": "kelime_454",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "رَأْس خَسّ"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-04",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "بَاذِنْجَان",
+          "back": "patlıcan",
+          "metadata": {
+            "sourceId": "kelime_455",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "بَاذِنْجَانَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-04",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-2-05",
+      "titleTr": "Mutfak ve beslenme · Kart 12",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "سَبَانِخ",
+          "back": "ıspanak",
+          "metadata": {
+            "sourceId": "kelime_456",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "وَرَقَة سَبَانِخ"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-05",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "زَيْتُون",
+          "back": "zeytin",
+          "metadata": {
+            "sourceId": "kelime_457",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": "زَيْتُونَة",
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "topluluk_adi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-05",
+            "note": "Başlık bir topluluk/madde adıdır; varsa tekil alanı birim adını gösterir."
+          }
+        },
+        {
+          "front": "سَلَطَة",
+          "back": "salata",
+          "metadata": {
+            "sourceId": "kelime_458",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "سَلَطَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَسَاء",
+          "back": "çorba",
+          "metadata": {
+            "sourceId": "kelime_459",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَحْسِيَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-05",
+            "note": ""
+          }
+        },
+        {
+          "front": "حَلْوَى",
+          "back": "tatlı; şekerleme",
+          "metadata": {
+            "sourceId": "kelime_460",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "حَلَوِيَّات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-05",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-2-06",
+      "titleTr": "Mutfak ve beslenme · Kart 13",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "عَسَل",
+          "back": "bal",
+          "metadata": {
+            "sourceId": "kelime_461",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "مِلْعَقَة عَسَل"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-06",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "مُرَبًّى",
+          "back": "reçel",
+          "metadata": {
+            "sourceId": "kelime_462",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مُرَبَّيَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-06",
+            "note": "Son elif maksûreye yazılan tenvin korundu. مُرَبَّيَات farklı reçeller/türler için kullanılır."
+          }
+        },
+        {
+          "front": "بُرْغُل",
+          "back": "bulgur",
+          "metadata": {
+            "sourceId": "kelime_463",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": null,
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "bu_anlamda_genellikle_tekil",
+            "pluralAgreement": null,
+            "additionalForms": [
+              {
+                "type": "birim_ifadesi",
+                "arabic": "كِيلُوغْرَام بُرْغُل"
+              }
+            ],
+            "stage": 2,
+            "cardCode": "03-2-06",
+            "note": "Bu anlamda günlük kullanım genellikle tekildir; birim veya tür belirtilerek sayılabilir. Boş çoğul alanı kayıt eksiği değildir."
+          }
+        },
+        {
+          "front": "صَلْصَة",
+          "back": "sos",
+          "metadata": {
+            "sourceId": "kelime_464",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "صَلْصَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-06",
+            "note": ""
+          }
+        },
+        {
+          "front": "وَجْبَة",
+          "back": "öğün",
+          "metadata": {
+            "sourceId": "kelime_465",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "وَجَبَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-06",
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-03-2-07",
+      "titleTr": "Mutfak ve beslenme · Kart 14",
+      "titleAr": "المطبخ والتغذية",
+      "words": [
+        {
+          "front": "مِقْلَاة",
+          "back": "tava",
+          "metadata": {
+            "sourceId": "kelime_466",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "مَقَالٍ",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-07",
+            "note": "Belirli çoğul: الْمَقَالِي."
+          }
+        },
+        {
+          "front": "إِبْرِيق",
+          "back": "ibrik; demlik",
+          "metadata": {
+            "sourceId": "kelime_467",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَبَارِيق",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-07",
+            "note": ""
+          }
+        },
+        {
+          "front": "فِنْجَان",
+          "back": "fincan",
+          "metadata": {
+            "sourceId": "kelime_468",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "فَنَاجِين",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-07",
+            "note": ""
+          }
+        },
+        {
+          "front": "زُجَاجَة",
+          "back": "şişe",
+          "metadata": {
+            "sourceId": "kelime_469",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "زُجَاجَات",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-07",
+            "note": ""
+          }
+        },
+        {
+          "front": "غِطَاء",
+          "back": "kapak; örtü",
+          "metadata": {
+            "sourceId": "kelime_470",
+            "mainGroup": "İsimler",
+            "partOfSpeech": "isim",
+            "plural": "أَغْطِيَة",
+            "feminine": null,
+            "singular": null,
+            "collective": null,
+            "presentTense": null,
+            "pluralStatus": "verildi",
+            "pluralAgreement": null,
+            "additionalForms": [],
+            "stage": 2,
+            "cardCode": "03-2-07",
+            "note": "Burada kap kapağı anlamı hedeflenir."
+          }
+        }
+      ]
+    }
+  ]
+}
