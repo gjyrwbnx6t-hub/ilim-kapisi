@@ -68,6 +68,14 @@ const siteCopy = {
       gamificationDisabled: "Kapalı",
       gamificationTurnOn: "Bildirimleri Aç",
       gamificationTurnOff: "Bildirimleri Kapat",
+      transitionTitle: "Sayfa Geçiş Perdesi",
+      transitionDescription:
+        "Bölümler arası geçişlerde sisli oyun perdesi animasyonunu göster.",
+      transitionCurrent: "Geçiş efekti",
+      transitionEnabled: "Açık",
+      transitionDisabled: "Kapalı",
+      transitionTurnOn: "Efekti Aç",
+      transitionTurnOff: "Efekti Kapat",
       accountTitle: "Hesap",
       accountDescription:
         "Şifreni değiştirebilir veya hesabından güvenli şekilde çıkış yapabilirsin.",
@@ -135,6 +143,14 @@ const siteCopy = {
       gamificationDisabled: "موقوفة",
       gamificationTurnOn: "تفعيل الإشعارات",
       gamificationTurnOff: "إيقاف الإشعارات",
+      transitionTitle: "ستارة انتقال الصفحات",
+      transitionDescription:
+        "اعرض تأثير الستارة الضبابية عند الانتقال بين أقسام الموقع.",
+      transitionCurrent: "تأثير الانتقال",
+      transitionEnabled: "مفعّل",
+      transitionDisabled: "موقوف",
+      transitionTurnOn: "تفعيل التأثير",
+      transitionTurnOff: "إيقاف التأثير",
       accountTitle: "الحساب",
       accountDescription:
         "يمكنك تغيير كلمة المرور أو تسجيل الخروج بأمان.",

@@ -8,7 +8,7 @@ import RearapcaAnalyticsPanel from "@/components/rearapca/RearapcaAnalyticsPanel
 import { signOut } from "@/app/auth/actions";
 import { fetchGamificationSummary } from "@/lib/gamification-store";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
-import { createClient } from "@/lib/supabase/server";
+import { getRequestAuth } from "@/lib/supabase/server";
 import { getCourseBySlug } from "@/data/courses";
 import type {
   ActivityEvent,
@@ -39,12 +39,9 @@ export default async function ProfilPage() {
     );
   }
 
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const { supabase, user } = await getRequestAuth();
 
-  if (!user) redirect("/giris");
+  if (!supabase || !user) redirect("/giris");
 
   const [
     { data: profileData },

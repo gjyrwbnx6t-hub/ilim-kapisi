@@ -1,6 +1,27 @@
 import { courses } from "@/data/courses";
 import { getVocabulary } from "@/lib/content";
-import { buildLearnWordPool, type LearnWordEntry, type RearapcaReadySet } from "@/lib/rearapca-learn";
+import {
+  buildLearnWordPool,
+  type LearnWordEntry,
+  type RearapcaReadySet,
+} from "@/lib/rearapca-learn";
+
+let cachedFullPool: LearnWordEntry[] | null = null;
+let cachedWordById: Map<string, LearnWordEntry> | null = null;
+
+function ensureFullPoolCache(): {
+  pool: LearnWordEntry[];
+  byId: Map<string, LearnWordEntry>;
+} {
+  if (!cachedFullPool || !cachedWordById) {
+    const sets = getRearapcaReadySets();
+    cachedFullPool = buildLearnWordPool(sets);
+    cachedWordById = new Map(
+      cachedFullPool.map((word) => [word.key, word]),
+    );
+  }
+  return { pool: cachedFullPool, byId: cachedWordById };
+}
 
 export function getRearapcaReadySets(courseSlugs?: string[]): RearapcaReadySet[] {
   const selected = courseSlugs?.length ? new Set(courseSlugs) : null;
@@ -22,9 +43,15 @@ export function getRearapcaReadySets(courseSlugs?: string[]): RearapcaReadySet[]
 }
 
 export function getRearapcaWordPool(courseSlugs?: string[]): LearnWordEntry[] {
-  return buildLearnWordPool(getRearapcaReadySets(courseSlugs));
+  if (!courseSlugs?.length) {
+    return ensureFullPoolCache().pool;
+  }
+  const selected = new Set(courseSlugs);
+  return ensureFullPoolCache().pool.filter((word) =>
+    selected.has(word.courseSlug),
+  );
 }
 
 export function getRearapcaWordById(wordId: string): LearnWordEntry | undefined {
-  return getRearapcaWordPool().find((word) => word.key === wordId);
+  return ensureFullPoolCache().byId.get(wordId);
 }

@@ -6,7 +6,7 @@ import {
   saveTeacherPermission,
 } from "@/app/ayarlar/actions";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
-import { createClient } from "@/lib/supabase/server";
+import { getRequestAuth } from "@/lib/supabase/server";
 import type {
   Profile,
   TeacherFeedback,
@@ -44,12 +44,9 @@ export default async function AyarlarPage() {
   let profile: Profile | null = null;
 
   if (accountAvailable) {
-    const supabase = await createClient();
-    const {
-      data: { user },
-    } = await supabase.auth.getUser();
+    const { supabase, user } = await getRequestAuth();
 
-    if (user) {
+    if (supabase && user) {
       isAuthed = true;
       email = user.email;
 

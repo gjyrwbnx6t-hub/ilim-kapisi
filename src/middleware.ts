@@ -12,6 +12,6 @@ export const config = {
      * - _next/static, _next/image (statik dosyalar)
      * - favicon.ico ve yaygın görsel uzantıları
      */
-    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|webmanifest)$).*)",
   ],
 };

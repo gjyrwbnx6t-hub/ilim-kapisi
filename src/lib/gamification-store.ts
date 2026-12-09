@@ -440,6 +440,82 @@ export async function fetchGamificationCompactSummary(
 }
 
 /**
+ * Ana sayfa lobisi için çok hafif özet: yalnızca `user_gamification` (1 satır)
+ * ve açılmış `user_badges` (en fazla 23 ID) okur; ağır `xp_ledger` veya
+ * 27 JSON'luk paket taraması yapmaz.
+ */
+export async function fetchGamificationLobbySnapshot(
+  supabase: SupabaseServerClient,
+  targetUserId: string,
+  options: { canWrite?: boolean; todayKey?: string } = {},
+) {
+  const { canWrite = true, todayKey = normalizeDateKey(undefined) } = options;
+
+  const ensured = await ensureUserGamificationRow(
+    supabase,
+    targetUserId,
+    canWrite,
+  );
+
+  if (!ensured.available || ensured.error) {
+    return {
+      level: 1,
+      totalXp: 0,
+      xpInCurrentLevel: 0,
+      xpForNextLevel: 100,
+      progressPercent: 0,
+      effectiveStreak: 0,
+      longestStreak: 0,
+      freezeAvailableThisWeek: true,
+      atRiskWithFreeze: false,
+      unlockedBadgeCount: 0,
+      totalBadgeCount: BADGES.length,
+      unlockedBadges: [] as Array<NonNullable<ReturnType<typeof getBadgeById>>>,
+    };
+  }
+
+  const { data: badgeRows } = await supabase
+    .from(USER_BADGES_TABLE)
+    .select("badge_id")
+    .eq("user_id", targetUserId)
+    .order("unlocked_at", { ascending: false })
+    .limit(BADGES.length);
+
+  const unlockedBadges = ((badgeRows ?? []) as Array<{ badge_id: string }>)
+    .map((entry) => getBadgeById(entry.badge_id))
+    .filter((badge): badge is NonNullable<typeof badge> => Boolean(badge));
+
+  const row = ensured.row;
+  const totalXp = row?.total_xp ?? 0;
+  const levelInfo = getLevelProgress(totalXp);
+  const streakView = getEffectiveStreakView(
+    {
+      currentStreak: row?.current_streak ?? 0,
+      longestStreak: row?.longest_streak ?? 0,
+      lastActiveDate: row?.last_active_date ?? null,
+      freezeUsedWeek: row?.freeze_used_week ?? null,
+      lastFreezeDate: row?.last_freeze_date ?? null,
+    },
+    todayKey,
+  );
+
+  return {
+    level: levelInfo.level,
+    totalXp,
+    xpInCurrentLevel: levelInfo.xpInCurrentLevel,
+    xpForNextLevel: levelInfo.xpForNextLevel,
+    progressPercent: levelInfo.progressPercent,
+    effectiveStreak: streakView.effectiveStreak,
+    longestStreak: streakView.longestStreak,
+    freezeAvailableThisWeek: streakView.freezeAvailableThisWeek,
+    atRiskWithFreeze: streakView.atRiskWithFreeze,
+    unlockedBadgeCount: unlockedBadges.length,
+    totalBadgeCount: BADGES.length,
+    unlockedBadges,
+  };
+}
+
+/**
  * Birden fazla izinli öğrencinin oyunlaştırma özetlerini öğretmen paneli için toplu okur.
  */
 export async function fetchGamificationCompactMap(

@@ -29,6 +29,7 @@ import {
 import type { BadgeIconName, BadgeTier } from "@/data/badges";
 import { getCourseBySlug } from "@/data/courses";
 import { useGamification } from "@/components/gamification/GamificationProvider";
+import MadrasaVerticalCarousel from "@/components/home/MadrasaVerticalCarousel";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
 import { useFavorites } from "@/hooks/useFavorites";
 import type { HomeLobbyData } from "@/lib/home-lobby-data";
@@ -489,65 +490,9 @@ export default function HomeGameLobby({ data }: { data: HomeLobbyData }) {
         </section>
 
         {/* ============================================================
-            3. MERKEZ İZNİK MADALYONU ("Şimdilik yeri hazır")
+            3. MERKEZ 7 MİNYATÜR MEDRESE KARUSELİ (Dikey Kaydırma)
            ============================================================ */}
-        <section
-          aria-label={isAr ? "بوابة العلم" : "İlim Kapısı Meydanı"}
-          className="my-auto flex flex-col items-center justify-center py-2 text-center"
-        >
-          {/* 8 Köşeli İznik Yıldız Madalyonu */}
-          <div className="relative flex h-36 w-36 items-center justify-center sm:h-40 sm:w-40">
-            <svg
-              viewBox="0 0 160 160"
-              className="h-full w-full drop-shadow-[0_10px_18px_rgba(15,42,74,0.18)]"
-              aria-hidden="true"
-            >
-              {/* Dış krem yıldız */}
-              <polygon
-                points="80,6 102,22 132,28 138,58 154,80 138,102 132,132 102,138 80,154 58,138 28,132 22,102 6,80 22,58 28,28 58,22"
-                fill="#FFFDF9"
-                stroke="#C9B387"
-                strokeWidth="2.5"
-              />
-              {/* İznik çini mavisi şerit */}
-              <polygon
-                points="80,16 99,30 124,36 130,61 144,80 130,99 124,124 99,130 80,144 61,130 36,124 30,99 16,80 30,61 36,36 61,30"
-                fill="#1D4E89"
-                stroke="#E5A93C"
-                strokeWidth="2.5"
-              />
-              {/* İç sıcak krem zemin */}
-              <polygon
-                points="80,28 95,40 115,45 120,65 132,80 120,95 115,115 95,120 80,132 65,120 45,115 40,95 28,80 40,65 45,45 65,40"
-                fill="#FAF6EE"
-                stroke="#E5A93C"
-                strokeWidth="1.5"
-              />
-            </svg>
-
-            <div className="absolute inset-0 flex flex-col items-center justify-center">
-              <Compass
-                className="h-10 w-10 text-[#1D4E89]"
-                strokeWidth={2}
-                aria-hidden="true"
-              />
-              <BookOpen
-                className="-mt-1 h-6 w-6 text-[#D99B2B]"
-                strokeWidth={2.2}
-                aria-hidden="true"
-              />
-            </div>
-          </div>
-
-          <h1 className="mt-2.5 text-2xl font-black tracking-tight text-ink sm:text-3xl">
-            {isAr ? "بوابة العلم" : "İlim Kapısı"}
-          </h1>
-
-          <span className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-[#163B68] px-4 py-1 text-xs font-extrabold text-[#FAF6EE] shadow-sm">
-            <Trophy className="h-3.5 w-3.5 text-[#F4CC76]" aria-hidden="true" />
-            {isAr ? "الموسم ١ · الساحة جاهزة" : "Sezon 1 · Alan Hazır"}
-          </span>
-        </section>
+        <MadrasaVerticalCarousel />
 
         {/* ============================================================
             4. ALT AKSİYON ALANI: 4'LÜ FAVORİ YUVASI + 3'LÜ ÇİNİ & ALTIN DOCK

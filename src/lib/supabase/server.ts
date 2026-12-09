@@ -1,5 +1,7 @@
+import { cache } from "react";
 import { cookies } from "next/headers";
 import { createServerClient } from "@supabase/ssr";
+import { isSupabaseConfigured } from "@/lib/supabase/config";
 
 /**
  * Sunucu (server component / route handler / server action) tarafında
@@ -32,3 +34,20 @@ export async function createClient() {
     },
   );
 }
+
+/**
+ * Aynı sunucu render isteği içinde (Header, AppBottomNav, Page) oturum
+ * bilgisini `React.cache()` ile tek bir `getUser()` çağrısında paylaşır.
+ */
+export const getRequestAuth = cache(async () => {
+  if (!isSupabaseConfigured()) {
+    return { supabase: null, user: null };
+  }
+
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  return { supabase, user };
+});

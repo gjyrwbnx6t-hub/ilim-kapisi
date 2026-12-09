@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
@@ -64,6 +65,13 @@ export default function BottomGameNav({
   const pathname = usePathname();
   const { language, direction } = useSitePreferences();
   const isAr = language === "ar";
+  const [pendingHref, setPendingHref] = useState<string | null>(null);
+
+  useEffect(() => {
+    setPendingHref(null);
+  }, [pathname]);
+
+  const effectivePath = pendingHref ?? pathname;
 
   return (
     <nav
@@ -78,14 +86,20 @@ export default function BottomGameNav({
           const Icon = tab.icon;
           const active =
             tab.href === "/"
-              ? pathname === "/"
-              : pathname.startsWith(tab.href);
+              ? effectivePath === "/"
+              : effectivePath.startsWith(tab.href);
           const label = isAr ? tab.labelAr : tab.labelTr;
 
           return (
             <Link
               key={tab.href}
               href={tab.href}
+              prefetch
+              onClick={() => {
+                if (tab.href !== pathname) {
+                  setPendingHref(tab.href);
+                }
+              }}
               className={`group relative flex flex-col items-center justify-center rounded-2xl px-1 py-1.5 transition-all duration-150 ${
                 active
                   ? tab.isCenter

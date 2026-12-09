@@ -12,25 +12,59 @@ export function getCategoryBySlug(slug: string): Category | undefined {
 }
 
 const MINDMAPS_DIR = path.join(process.cwd(), "content", "mindmaps");
+const VOCABULARY_DIR = path.join(process.cwd(), "content", "vocabulary");
+const IS_PROD = process.env.NODE_ENV === "production";
 
-/**
- * Bir dersin zihin şeması verisini okur. Şema dosyası yoksa `undefined`
- * döner (henüz eklenmemiş demektir, "Yakında" davranışı korunur).
- * Şemalar XMind gibi araçlardan dönüştürülen hafif JSON metin
- * yapılarıdır; görsel (fotoğraf/SVG) değildir.
- */
-export function getMindMap(contentSlug: string): MindMap | undefined {
-  const filePath = path.join(MINDMAPS_DIR, `${contentSlug}.json`);
+interface CachedFile<T> {
+  mtimeMs: number;
+  value: T | undefined;
+}
 
-  if (!fs.existsSync(filePath)) {
+const mindMapCache = new Map<string, CachedFile<MindMap>>();
+const vocabularyCache = new Map<string, CachedFile<VocabularySet>>();
+const vocabularySummaryCache = new Map<string, CachedFile<VocabularySummary>>();
+
+function readJsonCached<T>(
+  dir: string,
+  contentSlug: string,
+  cacheMap: Map<string, CachedFile<T>>,
+): T | undefined {
+  const existing = cacheMap.get(contentSlug);
+  if (IS_PROD && existing) {
+    return existing.value;
+  }
+
+  const filePath = path.join(dir, `${contentSlug}.json`);
+  let mtimeMs: number;
+
+  try {
+    mtimeMs = fs.statSync(filePath).mtimeMs;
+  } catch {
+    if (IS_PROD) {
+      cacheMap.set(contentSlug, { mtimeMs: -1, value: undefined });
+    } else {
+      cacheMap.delete(contentSlug);
+    }
     return undefined;
   }
 
+  if (existing && existing.mtimeMs === mtimeMs) {
+    return existing.value;
+  }
+
   const raw = fs.readFileSync(filePath, "utf-8");
-  return JSON.parse(raw) as MindMap;
+  const parsed = JSON.parse(raw) as T;
+  cacheMap.set(contentSlug, { mtimeMs, value: parsed });
+  return parsed;
 }
 
-const VOCABULARY_DIR = path.join(process.cwd(), "content", "vocabulary");
+/**
+ * Bir dersin zihin şeması verisini bellek önbellekli olarak okur. Şema dosyası
+ * yoksa `undefined` döner ("Yakında" davranışı korunur).
+ */
+export function getMindMap(contentSlug: string): MindMap | undefined {
+  return readJsonCached<MindMap>(MINDMAPS_DIR, contentSlug, mindMapCache);
+}
 
 export interface VocabularySummary {
   hasVocabulary: boolean;
@@ -41,39 +75,53 @@ export interface VocabularySummary {
   titleAr?: string;
 }
 
+const EMPTY_VOCAB_SUMMARY: VocabularySummary = {
+  hasVocabulary: false,
+  unitCount: 0,
+  wordCount: 0,
+  frontDir: "rtl",
+};
+
 /**
- * Bir dersin kelime kartı setini okur. Dosya yoksa `undefined` döner
- * ("Yakında" davranışı korunur). Set, üniteler halinde gruplanmış
- * Arapça/İngilizce ↔ Türkçe kelime çiftlerinden oluşur.
+ * Bir dersin kelime kartı setini bellek önbellekli olarak okur. Dosya yoksa
+ * `undefined` döner ("Yakında" davranışı korunur).
  */
 export function getVocabulary(contentSlug: string): VocabularySet | undefined {
-  const filePath = path.join(VOCABULARY_DIR, `${contentSlug}.json`);
-
-  if (!fs.existsSync(filePath)) {
-    return undefined;
-  }
-
-  const raw = fs.readFileSync(filePath, "utf-8");
-  return JSON.parse(raw) as VocabularySet;
+  return readJsonCached<VocabularySet>(
+    VOCABULARY_DIR,
+    contentSlug,
+    vocabularyCache,
+  );
 }
 
 /**
  * Kelime arşivini kopyalamadan ders listeleri için hafif özet üretir.
- * Dosya yoksa "bekliyor" durumunu temsil eden boş değerler döner.
+ * Özet de dosya değişim zamanına göre bellekte önbelleklenir.
  */
 export function getVocabularySummary(contentSlug: string): VocabularySummary {
-  const set = getVocabulary(contentSlug);
-
-  if (!set) {
-    return {
-      hasVocabulary: false,
-      unitCount: 0,
-      wordCount: 0,
-      frontDir: "rtl",
-    };
+  const cachedSummary = vocabularySummaryCache.get(contentSlug);
+  if (IS_PROD && cachedSummary?.value) {
+    return cachedSummary.value;
   }
 
-  return {
+  const set = getVocabulary(contentSlug);
+  if (!set) {
+    if (IS_PROD) {
+      vocabularySummaryCache.set(contentSlug, {
+        mtimeMs: -1,
+        value: EMPTY_VOCAB_SUMMARY,
+      });
+    }
+    return EMPTY_VOCAB_SUMMARY;
+  }
+
+  const vocabEntry = vocabularyCache.get(contentSlug);
+  const mtimeMs = vocabEntry?.mtimeMs ?? 0;
+  if (cachedSummary?.value && cachedSummary.mtimeMs === mtimeMs) {
+    return cachedSummary.value;
+  }
+
+  const summary: VocabularySummary = {
     hasVocabulary: true,
     unitCount: set.units.length,
     wordCount: set.units.reduce((sum, unit) => sum + unit.words.length, 0),
@@ -81,4 +129,7 @@ export function getVocabularySummary(contentSlug: string): VocabularySummary {
     titleTr: set.titleTr,
     titleAr: set.titleAr,
   };
+
+  vocabularySummaryCache.set(contentSlug, { mtimeMs, value: summary });
+  return summary;
 }

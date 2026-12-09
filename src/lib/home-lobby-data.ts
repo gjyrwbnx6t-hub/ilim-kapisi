@@ -1,5 +1,6 @@
+import { cache } from "react";
 import type { BadgeIconName, BadgeTier } from "@/data/badges";
-import { fetchGamificationSummary } from "@/lib/gamification-store";
+import { fetchGamificationLobbySnapshot } from "@/lib/gamification-store";
 import {
   REARAPCA_DAILY_GOAL_COURSE,
   REARAPCA_DAILY_GOAL_MODULE,
@@ -7,8 +8,7 @@ import {
 } from "@/lib/rearapca-daily-goal";
 import { fetchRearapcaProgressSnapshots } from "@/lib/rearapca-progress-store";
 import { DEFAULT_REARAPCA_DAILY_GOAL, isProgressDue } from "@/lib/rearapca-srs.mjs";
-import { isSupabaseConfigured } from "@/lib/supabase/config";
-import { createClient } from "@/lib/supabase/server";
+import { createClient, getRequestAuth } from "@/lib/supabase/server";
 import { isBootstrapTeacherEmail } from "@/lib/teacher-accounts";
 
 type SupabaseServerClient = Awaited<ReturnType<typeof createClient>>;
@@ -94,19 +94,22 @@ export async function fetchRearapcaDueCount(
 }
 
 /**
- * Ana sayfa oyun lobisi için sunucu tarafında tüm özet verileri toplar.
+ * Aynı sunucu render isteği içinde (AppBottomNav + HomePage) tekrar sayısını
+ * tek sorguda paylaşır.
+ */
+export const getRequestRearapcaDueCount = cache(async (): Promise<number> => {
+  const { supabase, user } = await getRequestAuth();
+  if (!supabase || !user) return 0;
+  return fetchRearapcaDueCount(supabase, user.id);
+});
+
+/**
+ * Ana sayfa oyun lobisi için sunucu tarafında yalnızca gerekli hafif özetleri
+ * paralel ve paylaşımlı oturumla toplar.
  */
 export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
-  if (!isSupabaseConfigured()) {
-    return DEFAULT_LOBBY_DATA;
-  }
-
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  if (!user) {
+  const { supabase, user } = await getRequestAuth();
+  if (!supabase || !user) {
     return DEFAULT_LOBBY_DATA;
   }
 
@@ -117,9 +120,9 @@ export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
 
   const [
     profileRes,
-    gamificationRes,
+    gamification,
     dailyGoalRes,
-    dueCountRes,
+    dueCount,
     learnedTodayRes,
     totalLearnedRes,
   ] = await Promise.all([
@@ -128,7 +131,7 @@ export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
       .select("full_name,role")
       .eq("id", user.id)
       .single(),
-    fetchGamificationSummary(supabase, user.id, { canWrite: true }),
+    fetchGamificationLobbySnapshot(supabase, user.id, { canWrite: true }),
     supabase
       .from("study_progress")
       .select("percent")
@@ -136,13 +139,7 @@ export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
       .eq("course_slug", REARAPCA_DAILY_GOAL_COURSE)
       .eq("module", REARAPCA_DAILY_GOAL_MODULE)
       .maybeSingle(),
-    supabase
-      .from("rearapca_word_progress")
-      .select("*", { count: "exact", head: true })
-      .eq("user_id", user.id)
-      .eq("status", "learning")
-      .not("next_review_at", "is", null)
-      .lte("next_review_at", now.toISOString()),
+    getRequestRearapcaDueCount(),
     supabase
       .from("rearapca_word_progress")
       .select("*", { count: "exact", head: true })
@@ -165,20 +162,17 @@ export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
     isTeacher = true;
   }
 
-  const summary = gamificationRes.summary;
   const dailyGoal =
     typeof dailyGoalRes.data?.percent === "number"
       ? clampDailyGoal(dailyGoalRes.data.percent)
       : DEFAULT_REARAPCA_DAILY_GOAL;
 
-  let dueCount = dueCountRes.count ?? 0;
   let learnedToday = learnedTodayRes.count ?? 0;
   let totalLearnedWords = totalLearnedRes.count ?? 0;
 
-  if (dueCountRes.error || learnedTodayRes.error || totalLearnedRes.error) {
+  if (learnedTodayRes.error || totalLearnedRes.error) {
     const fallback = await fetchRearapcaProgressSnapshots(supabase, user.id);
     const startMs = new Date(utcDayStart).getTime();
-    dueCount = fallback.snapshots.filter((s) => isProgressDue(s, now)).length;
     totalLearnedWords = fallback.snapshots.filter(
       (s) => s.first_learned_at !== null,
     ).length;
@@ -189,8 +183,7 @@ export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
     ).length;
   }
 
-  const featuredBadges: LobbyBadgePreview[] = summary.badges
-    .filter((badge) => badge.unlocked)
+  const featuredBadges: LobbyBadgePreview[] = gamification.unlockedBadges
     .slice(0, 5)
     .map((badge) => ({
       id: badge.id,
@@ -209,17 +202,17 @@ export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
     isAuthed: true,
     isTeacher,
     fullName: profile?.full_name || fallbackName,
-    level: summary.level,
-    totalXp: summary.totalXp,
-    xpInCurrentLevel: summary.xpInCurrentLevel,
-    xpForNextLevel: summary.xpForNextLevel,
-    progressPercent: summary.progressPercent,
-    effectiveStreak: summary.effectiveStreak,
-    longestStreak: summary.longestStreak,
-    freezeAvailableThisWeek: summary.freezeAvailableThisWeek,
-    atRiskWithFreeze: summary.atRiskWithFreeze,
-    unlockedBadgeCount: summary.unlockedBadgeCount,
-    totalBadgeCount: summary.totalBadgeCount,
+    level: gamification.level,
+    totalXp: gamification.totalXp,
+    xpInCurrentLevel: gamification.xpInCurrentLevel,
+    xpForNextLevel: gamification.xpForNextLevel,
+    progressPercent: gamification.progressPercent,
+    effectiveStreak: gamification.effectiveStreak,
+    longestStreak: gamification.longestStreak,
+    freezeAvailableThisWeek: gamification.freezeAvailableThisWeek,
+    atRiskWithFreeze: gamification.atRiskWithFreeze,
+    unlockedBadgeCount: gamification.unlockedBadgeCount,
+    totalBadgeCount: gamification.totalBadgeCount,
     featuredBadges,
     learnedToday,
     dailyGoal,

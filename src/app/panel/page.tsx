@@ -6,7 +6,7 @@ import Breadcrumb from "@/components/layout/Breadcrumb";
 import StudentPanelCard from "@/components/panel/StudentPanelCard";
 import SupabaseNotice from "@/components/auth/SupabaseNotice";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
-import { createClient } from "@/lib/supabase/server";
+import { getRequestAuth } from "@/lib/supabase/server";
 import { getCourseBySlug } from "@/data/courses";
 import type {
   ActivityEvent,
@@ -102,12 +102,9 @@ export default async function PanelPage() {
     );
   }
 
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const { supabase, user } = await getRequestAuth();
 
-  if (!user) redirect("/ogretmen/giris");
+  if (!supabase || !user) redirect("/ogretmen/giris");
 
   const { data: myProfile } = await supabase
     .from("profiles")
