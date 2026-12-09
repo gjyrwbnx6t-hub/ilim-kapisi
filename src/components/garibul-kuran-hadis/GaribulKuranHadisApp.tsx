@@ -163,7 +163,7 @@ function SourceBadge({ kind }: { kind: GaribulSourceKind }) {
       className={cx(
         "inline-flex items-center rounded-lg border px-2.5 py-1 text-xs font-semibold",
         isQuran
-          ? "border-emerald-200 bg-emerald-50 text-emerald-800"
+          ? "border-primary/25 bg-primary-light text-primary"
           : "border-sky-200 bg-sky-50 text-sky-700",
       )}
     >
@@ -233,7 +233,7 @@ function LearnPanel({
         />
         <ListRow
           icon={
-            <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-emerald-100 text-emerald-800">
+            <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-primary-light text-primary">
               <RefreshCw className="h-5 w-5" strokeWidth={2.2} />
             </span>
           }

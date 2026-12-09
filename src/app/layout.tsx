@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
+import AppBottomNav from "@/components/layout/AppBottomNav";
 import Header from "@/components/layout/Header";
+import {
+  RouteHeaderShell,
+  RouteMainShell,
+} from "@/components/layout/RouteShells";
+import GamificationProvider from "@/components/gamification/GamificationProvider";
 import SitePreferencesProvider from "@/components/settings/SitePreferencesProvider";
 import "./globals.css";
 
@@ -36,8 +42,13 @@ export default function RootLayout({
       <body className="flex min-h-screen flex-col" suppressHydrationWarning>
         <script dangerouslySetInnerHTML={{ __html: preferenceScript }} />
         <SitePreferencesProvider>
-          <Header />
-          <main className="flex flex-1 flex-col">{children}</main>
+          <GamificationProvider>
+            <RouteHeaderShell>
+              <Header />
+            </RouteHeaderShell>
+            <RouteMainShell>{children}</RouteMainShell>
+            <AppBottomNav />
+          </GamificationProvider>
         </SitePreferencesProvider>
       </body>
     </html>

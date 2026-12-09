@@ -9,7 +9,7 @@ export default function Breadcrumb({ items }: BreadcrumbProps) {
   return (
     <nav
       aria-label="Breadcrumb"
-      className="bg-slate-100 px-[5%] py-6 text-sm text-surface-muted"
+      className="border-b border-cream-border bg-cream/70 px-[5%] py-5 text-sm text-surface-muted"
     >
       <ol className="flex flex-wrap items-center gap-2">
         {items.map((item, index) => {

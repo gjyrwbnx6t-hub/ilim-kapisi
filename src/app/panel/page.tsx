@@ -21,6 +21,10 @@ import {
   aggregateStudyTimeByModule,
   aggregateStudyTimeTotalsByModuleLabel,
 } from "@/lib/study-time";
+import { fetchAllActivityEvents } from "@/lib/rearapca-progress-store";
+import { fetchGamificationCompactMap } from "@/lib/gamification-store";
+import type { GamificationCompactSummary } from "@/lib/gamification-types";
+import { fetchAllPages } from "@/lib/supabase/paginate.mjs";
 
 export const metadata: Metadata = { title: "Öğretmen Paneli" };
 
@@ -85,6 +89,7 @@ interface StudentPanelData {
     totalSeconds: number;
   }[];
   career: CareerSnapshotSummary | null;
+  gamification: GamificationCompactSummary | null;
   feedback: TeacherFeedback[];
 }
 
@@ -114,35 +119,74 @@ export default async function PanelPage() {
     redirect("/profil");
   }
 
+  const { data: permissionsData } = await supabase
+    .from("teacher_permissions")
+    .select("*")
+    .eq("teacher_id", user.id)
+    .order("updated_at", { ascending: false });
+
+  const permissions = (permissionsData ?? []) as TeacherPermission[];
+  const permittedStudentIds = permissions.map(
+    (permission) => permission.student_id,
+  );
+
   const [
-    { data: permissionsData },
     { data: profilesData },
     { data: eventsData },
     { data: progressData },
     { data: careerData },
     { data: feedbackData },
-  ] = await Promise.all([
-    supabase
-      .from("teacher_permissions")
-      .select("*")
-      .eq("teacher_id", user.id)
-      .order("updated_at", { ascending: false }),
-    supabase.from("profiles").select("*"),
-    supabase
-      .from("activity_events")
-      .select("*")
-      .order("created_at", { ascending: false }),
-    supabase.from("study_progress").select("*"),
-    supabase.from("career_snapshots").select("*"),
-    supabase
-      .from("teacher_feedback")
-      .select("*")
-      .eq("teacher_id", user.id)
-      .order("created_at", { ascending: false })
-      .limit(100),
-  ]);
+    gamificationByStudent,
+  ] =
+    permittedStudentIds.length === 0
+      ? [
+          { data: [] as Profile[] },
+          { data: [] as ActivityEvent[] },
+          { data: [] as StudyProgress[] },
+          { data: [] as CareerSnapshot[] },
+          { data: [] as TeacherFeedback[] },
+          new Map<string, GamificationCompactSummary>(),
+        ]
+      : await Promise.all([
+          fetchAllPages<Profile>((from, to) =>
+            supabase
+              .from("profiles")
+              .select("*")
+              .in("id", permittedStudentIds)
+              .order("id", { ascending: true })
+              .range(from, to),
+          ),
+          fetchAllActivityEvents(supabase, {
+            userIds: permittedStudentIds,
+            ascending: false,
+          }),
+          fetchAllPages<StudyProgress>((from, to) =>
+            supabase
+              .from("study_progress")
+              .select("*")
+              .in("user_id", permittedStudentIds)
+              .order("user_id", { ascending: true })
+              .order("course_slug", { ascending: true })
+              .order("module", { ascending: true })
+              .range(from, to),
+          ),
+          fetchAllPages<CareerSnapshot>((from, to) =>
+            supabase
+              .from("career_snapshots")
+              .select("*")
+              .in("user_id", permittedStudentIds)
+              .order("user_id", { ascending: true })
+              .range(from, to),
+          ),
+          supabase
+            .from("teacher_feedback")
+            .select("*")
+            .eq("teacher_id", user.id)
+            .order("created_at", { ascending: false })
+            .limit(100),
+          fetchGamificationCompactMap(supabase, permittedStudentIds),
+        ]);
 
-  const permissions = (permissionsData ?? []) as TeacherPermission[];
   const profiles = (profilesData ?? []) as Profile[];
   const events = (eventsData ?? []) as ActivityEvent[];
   const progress = (progressData ?? []) as StudyProgress[];
@@ -195,6 +239,9 @@ export default async function PanelPage() {
         moduleStudyTimes,
         studyTimeByCourse,
         career: careerByStudent.get(student.id) ?? null,
+        gamification: permission.allow_rearapca
+          ? (gamificationByStudent.get(student.id) ?? null)
+          : null,
         feedback: feedbackByStudent.get(student.id) ?? [],
       };
     });

@@ -79,6 +79,209 @@ create table if not exists public.activity_events (
 create index if not exists activity_events_user_idx
   on public.activity_events (user_id, created_at desc);
 
+create index if not exists activity_events_rearapca_user_idx
+  on public.activity_events (user_id, created_at desc)
+  where type = 'vocab' and metadata ->> 'source' = 'rearapca';
+
+-- ============================================================
+-- 2b. Rearapça kelime ilerlemesi (kullanıcı + kelime başına 1 satır, upsert)
+-- ============================================================
+
+create table if not exists public.rearapca_word_progress (
+  user_id uuid not null references auth.users (id) on delete cascade,
+  word_id text not null,
+  course_slug text not null,
+  status text not null check (status in ('learning', 'mastered')),
+  review_stage integer not null default 0,
+  next_review_at timestamptz,
+  first_learned_at timestamptz,
+  last_reviewed_at timestamptz,
+  correct_count integer not null default 0,
+  incorrect_count integer not null default 0,
+  updated_at timestamptz not null default now(),
+  primary key (user_id, word_id)
+);
+
+create index if not exists rearapca_word_progress_user_course_idx
+  on public.rearapca_word_progress (user_id, course_slug);
+
+create index if not exists rearapca_word_progress_user_due_idx
+  on public.rearapca_word_progress (user_id, status, next_review_at);
+
+-- Mevcut activity_events geçmişinden henüz aktarılmamış (user_id, word_id)
+-- kayıtlarını kronolojik olarak rearapca_word_progress tablosuna doldurur.
+-- Tekrar çalıştırıldığında mevcut satırları etkilemez (idempotent).
+do $$
+declare
+  ev record;
+  existing_row public.rearapca_word_progress%rowtype;
+  has_existing boolean;
+  ev_action text;
+  ev_word_id text;
+  ev_status text;
+  ev_stage integer;
+  ev_next_review timestamptz;
+  ev_first_learned timestamptz;
+  ev_last_reviewed timestamptz;
+  ev_correct_delta integer;
+  ev_incorrect_delta integer;
+begin
+  for ev in
+    select
+      ae.user_id,
+      ae.course_slug,
+      ae.metadata,
+      ae.created_at
+    from public.activity_events ae
+    where ae.type = 'vocab'
+      and ae.metadata ->> 'source' = 'rearapca'
+      and ae.metadata ->> 'wordId' is not null
+      and not exists (
+        select 1
+        from public.rearapca_word_progress wp
+        where wp.user_id = ae.user_id
+          and wp.word_id = ae.metadata ->> 'wordId'
+      )
+    order by ae.created_at asc, ae.id asc
+  loop
+    ev_word_id := ev.metadata ->> 'wordId';
+    ev_action := ev.metadata ->> 'action';
+
+    select *
+    into existing_row
+    from public.rearapca_word_progress
+    where user_id = ev.user_id
+      and word_id = ev_word_id;
+    has_existing := found;
+
+    if not has_existing and ev_action = 'incorrect' then
+      continue;
+    end if;
+
+    ev_status := case
+      when ev.metadata ->> 'status' in ('learning', 'mastered')
+        then ev.metadata ->> 'status'
+      when has_existing then existing_row.status
+      else 'learning'
+    end;
+
+    ev_stage := coalesce(
+      nullif(ev.metadata ->> 'reviewStage', '')::integer,
+      case when has_existing then existing_row.review_stage else 0 end
+    );
+
+    if ev.metadata ? 'nextReviewAt' then
+      ev_next_review := nullif(ev.metadata ->> 'nextReviewAt', '')::timestamptz;
+    else
+      ev_next_review := case when has_existing then existing_row.next_review_at else null end;
+    end if;
+
+    ev_first_learned := coalesce(
+      nullif(ev.metadata ->> 'firstLearnedAt', '')::timestamptz,
+      case when has_existing then existing_row.first_learned_at else null end
+    );
+
+    ev_last_reviewed := coalesce(
+      nullif(ev.metadata ->> 'lastReviewedAt', '')::timestamptz,
+      ev.created_at,
+      case when has_existing then existing_row.last_reviewed_at else null end
+    );
+
+    ev_correct_delta := coalesce(nullif(ev.metadata ->> 'correctDelta', '')::integer, 0);
+    ev_incorrect_delta := coalesce(nullif(ev.metadata ->> 'incorrectDelta', '')::integer, 0);
+
+    insert into public.rearapca_word_progress (
+      user_id,
+      word_id,
+      course_slug,
+      status,
+      review_stage,
+      next_review_at,
+      first_learned_at,
+      last_reviewed_at,
+      correct_count,
+      incorrect_count,
+      updated_at
+    )
+    values (
+      ev.user_id,
+      ev_word_id,
+      coalesce(nullif(ev.course_slug, ''), nullif(split_part(ev_word_id, ':', 1), ''), 'rearapca'),
+      ev_status,
+      ev_stage,
+      ev_next_review,
+      ev_first_learned,
+      ev_last_reviewed,
+      ev_correct_delta,
+      ev_incorrect_delta,
+      ev.created_at
+    )
+    on conflict (user_id, word_id) do update
+      set course_slug = excluded.course_slug,
+          status = excluded.status,
+          review_stage = excluded.review_stage,
+          next_review_at = excluded.next_review_at,
+          first_learned_at = excluded.first_learned_at,
+          last_reviewed_at = excluded.last_reviewed_at,
+          correct_count = public.rearapca_word_progress.correct_count + ev_correct_delta,
+          incorrect_count = public.rearapca_word_progress.incorrect_count + ev_incorrect_delta,
+          updated_at = excluded.updated_at;
+  end loop;
+end$$;
+
+-- ============================================================
+-- 2c. Oyunlaştırma: XP, seviye, haftalık freeze'li seri ve rozetler
+-- ============================================================
+
+create table if not exists public.user_gamification (
+  user_id uuid primary key references auth.users (id) on delete cascade,
+  total_xp integer not null default 0 check (total_xp >= 0),
+  level integer not null default 1 check (level >= 1),
+  current_streak integer not null default 0 check (current_streak >= 0),
+  longest_streak integer not null default 0 check (longest_streak >= 0),
+  last_active_date date,
+  freeze_used_week text,
+  last_freeze_date date,
+  backfilled_at timestamptz,
+  updated_at timestamptz not null default now()
+);
+
+create table if not exists public.xp_ledger (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users (id) on delete cascade,
+  source text not null,
+  action text not null,
+  amount integer not null check (amount > 0),
+  dedupe_key text not null,
+  metadata jsonb,
+  created_at timestamptz not null default now(),
+  constraint xp_ledger_user_dedupe_key unique (user_id, dedupe_key)
+);
+
+create index if not exists xp_ledger_user_created_idx
+  on public.xp_ledger (user_id, created_at desc);
+
+create table if not exists public.user_badges (
+  user_id uuid not null references auth.users (id) on delete cascade,
+  badge_id text not null,
+  unlocked_at timestamptz not null default now(),
+  primary key (user_id, badge_id)
+);
+
+create index if not exists user_badges_user_unlocked_idx
+  on public.user_badges (user_id, unlocked_at desc);
+
+create or replace function public.get_my_total_xp()
+returns integer
+language sql
+stable
+set search_path = public
+as $$
+  select coalesce(sum(amount), 0)::integer
+  from public.xp_ledger
+  where user_id = auth.uid();
+$$;
+
 -- ============================================================
 -- 3. Ders ilerlemesi (upsert edilir)
 -- ============================================================
@@ -162,6 +365,18 @@ drop trigger if exists touch_teacher_permissions_updated_at
   on public.teacher_permissions;
 create trigger touch_teacher_permissions_updated_at
   before update on public.teacher_permissions
+  for each row execute function public.touch_updated_at();
+
+drop trigger if exists touch_rearapca_word_progress_updated_at
+  on public.rearapca_word_progress;
+create trigger touch_rearapca_word_progress_updated_at
+  before update on public.rearapca_word_progress
+  for each row execute function public.touch_updated_at();
+
+drop trigger if exists touch_user_gamification_updated_at
+  on public.user_gamification;
+create trigger touch_user_gamification_updated_at
+  before update on public.user_gamification
   for each row execute function public.touch_updated_at();
 
 -- ============================================================
@@ -353,6 +568,10 @@ create trigger on_auth_user_created
 
 alter table public.profiles enable row level security;
 alter table public.activity_events enable row level security;
+alter table public.rearapca_word_progress enable row level security;
+alter table public.user_gamification enable row level security;
+alter table public.xp_ledger enable row level security;
+alter table public.user_badges enable row level security;
 alter table public.study_progress enable row level security;
 alter table public.teacher_permissions enable row level security;
 alter table public.career_snapshots enable row level security;
@@ -393,6 +612,70 @@ create policy activity_select_own_or_teacher on public.activity_events
 drop policy if exists activity_delete_own on public.activity_events;
 create policy activity_delete_own on public.activity_events
   for delete using (user_id = auth.uid());
+
+-- rearapca_word_progress: öğrenci kendi kelime ilerlemesini okur/yazar/siler;
+-- öğretmen yalnız Rearapça izni olan öğrencilerin ilerlemesini okuyabilir.
+drop policy if exists rearapca_word_progress_select_own_or_teacher on public.rearapca_word_progress;
+create policy rearapca_word_progress_select_own_or_teacher on public.rearapca_word_progress
+  for select using (
+    user_id = auth.uid()
+    or public.can_teacher_access_student(user_id, 'rearapca')
+  );
+
+drop policy if exists rearapca_word_progress_insert_own on public.rearapca_word_progress;
+create policy rearapca_word_progress_insert_own on public.rearapca_word_progress
+  for insert with check (user_id = auth.uid());
+
+drop policy if exists rearapca_word_progress_update_own on public.rearapca_word_progress;
+create policy rearapca_word_progress_update_own on public.rearapca_word_progress
+  for update using (user_id = auth.uid())
+  with check (user_id = auth.uid());
+
+drop policy if exists rearapca_word_progress_delete_own on public.rearapca_word_progress;
+create policy rearapca_word_progress_delete_own on public.rearapca_word_progress
+  for delete using (user_id = auth.uid());
+
+-- user_gamification: öğrenci kendi XP/seri özetini okur/yazar;
+-- öğretmen yalnız Rearapça izni olan öğrencilerin özetini okuyabilir.
+drop policy if exists user_gamification_select_own_or_teacher on public.user_gamification;
+create policy user_gamification_select_own_or_teacher on public.user_gamification
+  for select using (
+    user_id = auth.uid()
+    or public.can_teacher_access_student(user_id, 'rearapca')
+  );
+
+drop policy if exists user_gamification_insert_own on public.user_gamification;
+create policy user_gamification_insert_own on public.user_gamification
+  for insert with check (user_id = auth.uid());
+
+drop policy if exists user_gamification_update_own on public.user_gamification;
+create policy user_gamification_update_own on public.user_gamification
+  for update using (user_id = auth.uid())
+  with check (user_id = auth.uid());
+
+-- xp_ledger: öğrenci kendi XP defterini okur/ekler; izinli öğretmen okuyabilir.
+drop policy if exists xp_ledger_select_own_or_teacher on public.xp_ledger;
+create policy xp_ledger_select_own_or_teacher on public.xp_ledger
+  for select using (
+    user_id = auth.uid()
+    or public.can_teacher_access_student(user_id, 'rearapca')
+  );
+
+drop policy if exists xp_ledger_insert_own on public.xp_ledger;
+create policy xp_ledger_insert_own on public.xp_ledger
+  for insert with check (user_id = auth.uid());
+
+-- user_badges: öğrenci kendi rozetlerini okur/ekler; izinli öğretmen okuyabilir.
+drop policy if exists user_badges_select_own_or_teacher on public.user_badges;
+create policy user_badges_select_own_or_teacher on public.user_badges
+  for select using (
+    user_id = auth.uid()
+    or public.can_teacher_access_student(user_id, 'rearapca')
+  );
+
+drop policy if exists user_badges_insert_own on public.user_badges;
+create policy user_badges_insert_own on public.user_badges
+  for insert with check (user_id = auth.uid());
 
 -- study_progress: öğrenci kendi ilerlemesini yazar/görür; öğretmen yalnız
 -- Rearapça izni olan öğrencilerin ilerlemesini görür.

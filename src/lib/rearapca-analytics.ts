@@ -1,5 +1,9 @@
 import type { ActivityEvent } from "@/lib/supabase/types";
-import { buildProgressSnapshots, isRearapcaEvent } from "@/lib/rearapca-progress-events";
+import {
+  buildProgressSnapshots,
+  isRearapcaEvent,
+  type RearapcaProgressSnapshot,
+} from "@/lib/rearapca-progress-events";
 
 export type AnalyticsRange = "7" | "30" | "90" | "all";
 
@@ -172,12 +176,23 @@ function bucketIndexForEvent(
   return buckets.findIndex((bucket) => bucket.key === key);
 }
 
+export function getAnalyticsRangeStartIso(
+  range: AnalyticsRange,
+  now = new Date(),
+): string | undefined {
+  if (range === "all") return undefined;
+  const days = range === "7" ? 8 : range === "30" ? 40 : 100;
+  return new Date(now.getTime() - days * 24 * 60 * 60 * 1000).toISOString();
+}
+
 export function buildRearapcaAnalytics({
   events,
+  snapshots,
   range,
   now = new Date(),
 }: {
   events: ActivityEvent[];
+  snapshots?: RearapcaProgressSnapshot[];
   range: AnalyticsRange;
   now?: Date;
 }): RearapcaAnalytics {
@@ -234,8 +249,8 @@ export function buildRearapcaAnalytics({
     { alreadyKnown: 0, newWords: 0, reviewed: 0, mastered: 0 },
   );
 
-  const snapshots = buildProgressSnapshots(events);
-  const learningNow = snapshots.filter(
+  const resolvedSnapshots = snapshots ?? buildProgressSnapshots(events);
+  const learningNow = resolvedSnapshots.filter(
     (progress) =>
       progress.status === "learning" &&
       progress.first_learned_at !== null &&

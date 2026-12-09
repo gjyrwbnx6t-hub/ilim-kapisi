@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import type { ActivityInput } from "@/lib/supabase/types";
+import { awardGamificationForActivity } from "@/lib/gamification-store";
 
 /**
  * Aktivite olayı kaydı. Giriş yoksa veya Supabase kurulu değilse sessizce
@@ -62,5 +63,16 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: eventError.message }, { status: 500 });
   }
 
-  return NextResponse.json({ ok: true });
+  const gamification = await awardGamificationForActivity(supabase, {
+    userId: user.id,
+    type: body.type,
+    courseSlug: body.courseSlug ?? null,
+    unitId: body.unitId ?? null,
+    score: typeof body.score === "number" ? body.score : null,
+    metadata: body.metadata ?? null,
+    progress: body.progress,
+    localDate: body.localDate,
+  });
+
+  return NextResponse.json({ ok: true, gamification });
 }

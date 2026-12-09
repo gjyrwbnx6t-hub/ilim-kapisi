@@ -14,10 +14,10 @@ const RANGE_OPTIONS: { value: AnalyticsRange; label: string }[] = [
 ];
 
 const SERIES = [
-  { key: "newWords" as const, label: "Yeni öğrenilen", color: "#f9a8d4" },
-  { key: "reviewed" as const, label: "Tekrar edilen (benzersiz)", color: "#fdba74" },
-  { key: "mastered" as const, label: "Ezberlenen", color: "#4ade80" },
-  { key: "alreadyKnown" as const, label: "Önceden bilinen", color: "#d1d5db" },
+  { key: "newWords" as const, label: "Yeni öğrenilen", color: "#3B82C4" },
+  { key: "reviewed" as const, label: "Tekrar edilen (benzersiz)", color: "#E5A93C" },
+  { key: "mastered" as const, label: "Ezberlenen", color: "#1D4E89" },
+  { key: "alreadyKnown" as const, label: "Önceden bilinen", color: "#CFC4B0" },
 ];
 
 function emptyAnalytics(range: AnalyticsRange): RearapcaAnalytics {
@@ -119,7 +119,7 @@ export default function RearapcaAnalyticsPanel({
       <div className="border-b border-slate-100 px-4 py-4 sm:px-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <p className="text-sm font-semibold text-slate-900">Kelime istatistikleri</p>
-          <div className="rearapca-segmented flex gap-1 rounded-full bg-[#d8d8de] p-1">
+          <div className="rearapca-segmented flex gap-1 rounded-full bg-cream p-1">
             {RANGE_OPTIONS.map((option) => (
               <button
                 key={option.value}

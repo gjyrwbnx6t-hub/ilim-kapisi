@@ -39,8 +39,9 @@ export function buildLearnWordPool(sets: RearapcaReadySet[]): LearnWordEntry[] {
   for (const set of sets) {
     for (const unit of set.units) {
       for (const word of unit.words) {
+        const wordKey = word.id?.trim() || word.front;
         pool.push({
-          key: `${set.courseSlug}:${unit.id}:${word.front}`,
+          key: `${set.courseSlug}:${unit.id}:${wordKey}`,
           courseSlug: set.courseSlug,
           courseTitleAr: set.courseTitleAr,
           lessonTitleTr: set.titleTr,

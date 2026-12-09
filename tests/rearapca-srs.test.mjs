@@ -10,6 +10,12 @@ import {
   recordIncorrectReview,
   requeueWord,
 } from "../src/lib/rearapca-srs.mjs";
+import { resolveRearapcaSwipeOutcome } from "../src/lib/rearapca-swipe.mjs";
+import {
+  fetchAllPages,
+  isMissingTableError,
+  SUPABASE_PAGE_SIZE,
+} from "../src/lib/supabase/paginate.mjs";
 
 const baseNow = new Date("2026-07-13T00:00:00.000Z");
 const userId = "00000000-0000-0000-0000-000000000001";
@@ -205,15 +211,123 @@ describe("Rearapça spaced repetition", () => {
     assert.equal(reviewRoute.includes("vocabulary_progress"), false);
   });
 
-  it("Rearapça ilerlemesi mevcut activity_events RLS ve kullanıcı filtresiyle okunur", () => {
+  it("Rearapça ilerlemesi rearapca_word_progress ve activity_events RLS politikalarıyla okunur", () => {
     const schema = fs.readFileSync("supabase/schema.sql", "utf-8");
-    const sessionRoute = fs.readFileSync(
-      "src/app/api/rearapca/session/route.ts",
+    const store = fs.readFileSync(
+      "src/lib/rearapca-progress-store.ts",
       "utf-8",
     );
+    assert.match(schema, /create table if not exists public\.rearapca_word_progress/);
+    assert.match(schema, /primary key \(user_id, word_id\)/);
+    assert.match(schema, /rearapca_word_progress_select_own_or_teacher/);
     assert.match(schema, /activity_select_own_or_teacher/);
     assert.match(schema, /for insert with check \(user_id = auth\.uid\(\)\)/);
-    assert.match(sessionRoute, /\.eq\("user_id", user\.id\)/);
+    assert.match(store, /\.eq\("user_id", userId\)/);
+  });
+
+  it("Rearapça rotaları, profil ve öğretmen panelinde 5000/10000 satır kesme limiti yoktur", () => {
+    const files = [
+      "src/app/api/rearapca/session/route.ts",
+      "src/app/api/rearapca/review/route.ts",
+      "src/app/api/rearapca/browse/route.ts",
+      "src/app/api/rearapca/course-progress/route.ts",
+      "src/app/api/rearapca/analytics/route.ts",
+      "src/app/panel/page.tsx",
+      "src/app/profil/page.tsx",
+    ];
+    for (const file of files) {
+      const content = fs.readFileSync(file, "utf-8");
+      assert.equal(
+        /\.limit\((5000|10000)\)/.test(content),
+        false,
+        `${file} hâlâ sabit 5000/10000 satır limiti içeriyor`,
+      );
+    }
+  });
+
+  it("fetchAllPages 5000 satırdan fazla veriyi PostgREST dilimleriyle eksiksiz çeker", async () => {
+    const total = 5342;
+    const rows = Array.from({ length: total }, (_, index) => ({ id: index + 1 }));
+    const calls = [];
+
+    const result = await fetchAllPages(async (from, to) => {
+      calls.push([from, to]);
+      return { data: rows.slice(from, to + 1), error: null };
+    });
+
+    assert.equal(result.error, null);
+    assert.equal(result.data.length, total);
+    assert.equal(result.data[0].id, 1);
+    assert.equal(result.data[total - 1].id, total);
+    assert.deepEqual(calls, [
+      [0, SUPABASE_PAGE_SIZE - 1],
+      [1000, 1999],
+      [2000, 2999],
+      [3000, 3999],
+      [4000, 4999],
+      [5000, 5999],
+    ]);
+  });
+
+  it("fetchAllPages sayfa katı kadar satırda tüm veriyi döner ve hata halinde durur", async () => {
+    const exactRows = Array.from({ length: 2000 }, (_, index) => ({ id: index }));
+    const exactResult = await fetchAllPages(async (from, to) => ({
+      data: exactRows.slice(from, to + 1),
+      error: null,
+    }));
+    assert.equal(exactResult.error, null);
+    assert.equal(exactResult.data.length, 2000);
+
+    let attempts = 0;
+    const errorResult = await fetchAllPages(async (from, to) => {
+      attempts += 1;
+      if (from === 1000) {
+        return { data: null, error: { code: "500", message: "db error" } };
+      }
+      return { data: exactRows.slice(from, to + 1), error: null };
+    });
+    assert.equal(attempts, 2);
+    assert.equal(errorResult.data.length, 0);
+    assert.equal(errorResult.error?.message, "db error");
+  });
+
+  it("isMissingTableError eksik tablo hatasını yetki/RLS hatalarından ayırır", () => {
+    assert.equal(
+      isMissingTableError(
+        {
+          code: "PGRST205",
+          message:
+            "Could not find the table 'public.rearapca_word_progress' in the schema cache",
+        },
+        "rearapca_word_progress",
+      ),
+      true,
+    );
+    assert.equal(
+      isMissingTableError(
+        {
+          code: "42P01",
+          message: 'relation "public.rearapca_word_progress" does not exist',
+        },
+        "rearapca_word_progress",
+      ),
+      true,
+    );
+    assert.equal(
+      isMissingTableError(
+        { code: "42501", message: "permission denied for table rearapca_word_progress" },
+        "rearapca_word_progress",
+      ),
+      false,
+    );
+    assert.equal(
+      isMissingTableError(
+        { code: "42P01", message: 'relation "public.other_table" does not exist' },
+        "rearapca_word_progress",
+      ),
+      false,
+    );
+    assert.equal(isMissingTableError(null, "rearapca_word_progress"), false);
   });
 
   it("günlük yeni kelime sayısı tekrar cevaplarında artacak yeni kelime kuyruğuna dönmez", () => {
@@ -236,5 +350,50 @@ describe("Rearapça spaced repetition", () => {
       dailyGoal: 15,
     });
     assert.equal(queue[0].key, "course:u1:alpha");
+  });
+
+  it("yeni kelime kartı açıldıktan sonra da kaydırma karar butonlarını çalıştırır", () => {
+    assert.deepEqual(
+      resolveRearapcaSwipeOutcome({
+        direction: "left",
+        sessionKind: "new",
+        isInLearningPhase: false,
+      }),
+      { kind: "submit", action: "already_known" },
+    );
+    assert.deepEqual(
+      resolveRearapcaSwipeOutcome({
+        direction: "right",
+        sessionKind: "new",
+        isInLearningPhase: false,
+      }),
+      { kind: "defer" },
+    );
+  });
+
+  it("öğrenme ve tekrar kartlarında kaydırma yönleri doğru kararı üretir", () => {
+    assert.deepEqual(
+      resolveRearapcaSwipeOutcome({
+        direction: "left",
+        sessionKind: "new",
+        isInLearningPhase: true,
+      }),
+      { kind: "submit", action: "know" },
+    );
+    assert.deepEqual(
+      resolveRearapcaSwipeOutcome({
+        direction: "right",
+        sessionKind: "review",
+      }),
+      { kind: "submit", action: "unknown" },
+    );
+    assert.deepEqual(
+      resolveRearapcaSwipeOutcome({
+        direction: "left",
+        invertSwipe: true,
+        sessionKind: "review",
+      }),
+      { kind: "submit", action: "unknown" },
+    );
   });
 });

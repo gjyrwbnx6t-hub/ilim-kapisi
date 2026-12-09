@@ -3,8 +3,10 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import SupabaseNotice from "@/components/auth/SupabaseNotice";
+import ProfileGamificationSection from "@/components/gamification/ProfileGamificationSection";
 import RearapcaAnalyticsPanel from "@/components/rearapca/RearapcaAnalyticsPanel";
 import { signOut } from "@/app/auth/actions";
+import { fetchGamificationSummary } from "@/lib/gamification-store";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { createClient } from "@/lib/supabase/server";
 import { getCourseBySlug } from "@/data/courses";
@@ -17,6 +19,8 @@ import {
   aggregateStudyTimeTotalsByModuleLabel,
   formatStudyDuration,
 } from "@/lib/study-time";
+import { fetchAllActivityEvents } from "@/lib/rearapca-progress-store";
+import { fetchAllPages } from "@/lib/supabase/paginate.mjs";
 
 export const metadata: Metadata = { title: "Profilim" };
 
@@ -42,20 +46,29 @@ export default async function ProfilPage() {
 
   if (!user) redirect("/giris");
 
-  const [{ data: profileData }, { data: progress }, { data: timeEvents }] =
-    await Promise.all([
-      supabase.from("profiles").select("*").eq("id", user.id).single(),
+  const [
+    { data: profileData },
+    { data: progress },
+    { data: timeEvents },
+    { summary: gamificationSummary },
+  ] = await Promise.all([
+    supabase.from("profiles").select("*").eq("id", user.id).single(),
+    fetchAllPages<StudyProgress>((from, to) =>
       supabase
         .from("study_progress")
         .select("*")
-        .order("updated_at", { ascending: false }),
-      supabase
-        .from("activity_events")
-        .select("*")
         .eq("user_id", user.id)
-        .order("created_at", { ascending: false })
-        .limit(5000),
-    ]);
+        .order("updated_at", { ascending: false })
+        .order("course_slug", { ascending: true })
+        .order("module", { ascending: true })
+        .range(from, to),
+    ),
+    fetchAllActivityEvents(supabase, {
+      userId: user.id,
+      ascending: false,
+    }),
+    fetchGamificationSummary(supabase, user.id, { canWrite: true }),
+  ]);
 
   const profile = profileData as Profile | null;
   const activityEvents = (timeEvents ?? []) as ActivityEvent[];
@@ -117,6 +130,8 @@ export default async function ProfilPage() {
           </div>
         </div>
 
+        <ProfileGamificationSection summary={gamificationSummary} />
+
         <section className="mb-6">
           <RearapcaAnalyticsPanel />
         </section>
@@ -140,7 +155,7 @@ export default async function ProfilPage() {
                     className="flex items-center justify-between gap-3 rounded-lg bg-surface px-3 py-2 text-sm"
                   >
                     <span className="truncate text-slate-700">{v.title}</span>
-                    <span className="shrink-0 font-bold text-emerald-600">
+                    <span className="shrink-0 font-bold text-primary">
                       {v.score}
                     </span>
                   </li>

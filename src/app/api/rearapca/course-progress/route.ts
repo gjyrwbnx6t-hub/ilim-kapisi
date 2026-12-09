@@ -1,8 +1,11 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
-import type { ActivityEvent } from "@/lib/supabase/types";
-import { buildCourseProgressStats } from "@/lib/rearapca-course-progress";
+import { buildCourseProgressStatsFromSnapshots } from "@/lib/rearapca-course-progress";
+import {
+  deleteRearapcaCourseProgress,
+  fetchRearapcaProgressSnapshots,
+} from "@/lib/rearapca-progress-store";
 import { courses as courseCatalog } from "@/data/courses";
 import { getVocabulary } from "@/lib/content";
 
@@ -23,19 +26,16 @@ export async function GET() {
     );
   }
 
-  const { data, error } = await supabase
-    .from("activity_events")
-    .select("*")
-    .eq("user_id", user.id)
-    .eq("type", "vocab")
-    .order("created_at", { ascending: true })
-    .limit(10000);
+  const { snapshots, error } = await fetchRearapcaProgressSnapshots(
+    supabase,
+    user.id,
+  );
 
   if (error) {
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
 
-  const courseStats = buildCourseProgressStats((data ?? []) as ActivityEvent[]);
+  const courseStats = buildCourseProgressStatsFromSnapshots(snapshots);
   return NextResponse.json({ courses: courseStats });
 }
 
@@ -71,13 +71,11 @@ export async function DELETE(request: NextRequest) {
     );
   }
 
-  const { error } = await supabase
-    .from("activity_events")
-    .delete()
-    .eq("user_id", user.id)
-    .eq("type", "vocab")
-    .eq("course_slug", courseSlug)
-    .eq("metadata->>source", "rearapca");
+  const { error } = await deleteRearapcaCourseProgress(
+    supabase,
+    user.id,
+    courseSlug,
+  );
 
   if (error) {
     return NextResponse.json({ error: error.message }, { status: 500 });

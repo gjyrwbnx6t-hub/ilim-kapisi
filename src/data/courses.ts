@@ -49,6 +49,13 @@ export const courses: Course[] = [
   { id: "basic-arabic-linking-words", titleTr: "Bağlantı ve ilişki kuran kelimeler", titleAr: "كلمات الربط والعلاقات", slug: "basic-arabic-linking-words", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-linking-words" },
   { id: "basic-arabic-function-words", titleTr: "Soru, zamir ve diğer işlev kelimeleri", titleAr: "أدوات الاستفهام والضمائر والكلمات الوظيفية", slug: "basic-arabic-function-words", departments: [], domain: "basic-arabic", aliases: [], status: "empty", contentSlug: "basic-arabic-function-words" },
 
+  // ---- 5.000 Arapça Kelime (1.000'lik ayrı öğrenme grupları) ----
+  { id: "arabic-5000-0001-1000", titleTr: "1–1000. kelimeler", titleAr: "الكلمات من ١ إلى ١٠٠٠", slug: "arabic-5000-0001-1000", departments: [], domain: "arabic-5000", aliases: [], keywords: ["ilk 1000", "1-1000", "5000 kelime"], status: "empty", contentSlug: "arabic-5000-0001-1000" },
+  { id: "arabic-5000-1001-2000", titleTr: "1001–2000. kelimeler", titleAr: "الكلمات من ١٠٠١ إلى ٢٠٠٠", slug: "arabic-5000-1001-2000", departments: [], domain: "arabic-5000", aliases: [], keywords: ["ikinci 1000", "1001-2000", "5000 kelime"], status: "empty", contentSlug: "arabic-5000-1001-2000" },
+  { id: "arabic-5000-2001-3000", titleTr: "2001–3000. kelimeler", titleAr: "الكلمات من ٢٠٠١ إلى ٣٠٠٠", slug: "arabic-5000-2001-3000", departments: [], domain: "arabic-5000", aliases: [], keywords: ["üçüncü 1000", "2001-3000", "5000 kelime"], status: "empty", contentSlug: "arabic-5000-2001-3000" },
+  { id: "arabic-5000-3001-4000", titleTr: "3001–4000. kelimeler", titleAr: "الكلمات من ٣٠٠١ إلى ٤٠٠٠", slug: "arabic-5000-3001-4000", departments: [], domain: "arabic-5000", aliases: [], keywords: ["dördüncü 1000", "3001-4000", "5000 kelime"], status: "empty", contentSlug: "arabic-5000-3001-4000" },
+  { id: "arabic-5000-4001-5000", titleTr: "4001–5000. kelimeler", titleAr: "الكلمات من ٤٠٠١ إلى ٥٠٠٠", slug: "arabic-5000-4001-5000", departments: [], domain: "arabic-5000", aliases: [], keywords: ["beşinci 1000", "4001-5000", "5000 kelime"], status: "empty", contentSlug: "arabic-5000-4001-5000" },
+
   // ---- Ortak / üniversite zorunlu ----
   { id: "military-sciences", titleAr: "العلوم العسكرية", slug: "military-sciences", departments: [FIQH, DIN], domain: "university-culture", aliases: [], status: "empty", contentSlug: "military-sciences" },
   { id: "communication-soft-skills-ar", titleAr: "مهارات التواصل والمهارات الناعمة باللغة العربية", slug: "communication-soft-skills-ar", departments: [FIQH], domain: "language-skills", aliases: [], status: "empty", contentSlug: "communication-soft-skills-ar" },

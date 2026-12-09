@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "import:rearapca-800": "node scripts/import-rearapca-800.mjs",
+    "import:rearapca-5000": "node scripts/import-rearapca-5000.mjs",
     "lint": "next lint",
     "test": "node --test tests/*.test.mjs"
   },

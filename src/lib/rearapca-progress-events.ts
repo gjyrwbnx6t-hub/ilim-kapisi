@@ -141,18 +141,19 @@ export function findProgressSnapshot(
   );
 }
 
-export function summarizeRearapcaEvents({
-  events,
+export function summarizeRearapcaStats({
+  snapshots,
+  reviewEvents,
   now,
   dayStart,
   dayEnd,
 }: {
-  events: ActivityEvent[];
+  snapshots: RearapcaProgressSnapshot[];
+  reviewEvents: ActivityEvent[];
   now: Date;
   dayStart: Date | null;
   dayEnd: Date | null;
 }): RearapcaStats {
-  const snapshots = buildProgressSnapshots(events);
   const inToday = (iso: string | null) => {
     if (!iso || !dayStart || !dayEnd) return false;
     const time = new Date(iso).getTime();
@@ -168,7 +169,7 @@ export function summarizeRearapcaEvents({
     learnedToday: snapshots.filter((progress) =>
       inToday(progress.first_learned_at),
     ).length,
-    reviewedToday: events.filter((event) => {
+    reviewedToday: reviewEvents.filter((event) => {
       const action = actionOf(event);
       return (
         isRearapcaEvent(event) &&
@@ -181,6 +182,26 @@ export function summarizeRearapcaEvents({
       .length,
     totalProgress: snapshots.length,
   };
+}
+
+export function summarizeRearapcaEvents({
+  events,
+  now,
+  dayStart,
+  dayEnd,
+}: {
+  events: ActivityEvent[];
+  now: Date;
+  dayStart: Date | null;
+  dayEnd: Date | null;
+}): RearapcaStats {
+  return summarizeRearapcaStats({
+    snapshots: buildProgressSnapshots(events),
+    reviewEvents: events,
+    now,
+    dayStart,
+    dayEnd,
+  });
 }
 
 export function toProgressEventMetadata({

@@ -1,0 +1,5068 @@
+{
+  "contentSlug": "arabic-5000-0001-1000",
+  "titleTr": "1–1000. kelimeler",
+  "titleAr": "الكلمات من ١ إلى ١٠٠٠",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "words-0001-0100",
+      "titleTr": "1–100. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0001",
+          "front": "مَرْحَبًا",
+          "back": "Merhaba"
+        },
+        {
+          "id": "arabic-5000-0002",
+          "front": "نَعَمْ",
+          "back": "Evet"
+        },
+        {
+          "id": "arabic-5000-0003",
+          "front": "لَا",
+          "back": "Hayır"
+        },
+        {
+          "id": "arabic-5000-0004",
+          "front": "شُكْرًا",
+          "back": "Teşekkürler"
+        },
+        {
+          "id": "arabic-5000-0005",
+          "front": "عَفْوًا",
+          "back": "Rica ederim / Affedersiniz"
+        },
+        {
+          "id": "arabic-5000-0006",
+          "front": "مِنْ فَضْلِكَ",
+          "back": "Lütfen"
+        },
+        {
+          "id": "arabic-5000-0007",
+          "front": "صَبَاحٌ",
+          "back": "Sabah"
+        },
+        {
+          "id": "arabic-5000-0008",
+          "front": "مَسَاءٌ",
+          "back": "Akşam"
+        },
+        {
+          "id": "arabic-5000-0009",
+          "front": "يَوْمٌ",
+          "back": "Gün"
+        },
+        {
+          "id": "arabic-5000-0010",
+          "front": "لَيْلَةٌ",
+          "back": "Gece"
+        },
+        {
+          "id": "arabic-5000-0011",
+          "front": "الْيَوْمَ",
+          "back": "Bugün"
+        },
+        {
+          "id": "arabic-5000-0012",
+          "front": "غَدًا",
+          "back": "Yarın"
+        },
+        {
+          "id": "arabic-5000-0013",
+          "front": "أَمْسِ",
+          "back": "Dün"
+        },
+        {
+          "id": "arabic-5000-0014",
+          "front": "الْآنَ",
+          "back": "Şimdi"
+        },
+        {
+          "id": "arabic-5000-0015",
+          "front": "وَقْتٌ",
+          "back": "Zaman"
+        },
+        {
+          "id": "arabic-5000-0016",
+          "front": "سَاعَةٌ",
+          "back": "Saat"
+        },
+        {
+          "id": "arabic-5000-0017",
+          "front": "دَقِيقَةٌ",
+          "back": "Dakika"
+        },
+        {
+          "id": "arabic-5000-0018",
+          "front": "ثَانِيَةٌ",
+          "back": "Saniye"
+        },
+        {
+          "id": "arabic-5000-0019",
+          "front": "بَيْتٌ",
+          "back": "Ev"
+        },
+        {
+          "id": "arabic-5000-0020",
+          "front": "غُرْفَةٌ",
+          "back": "Oda"
+        },
+        {
+          "id": "arabic-5000-0021",
+          "front": "بَابٌ",
+          "back": "Kapı"
+        },
+        {
+          "id": "arabic-5000-0022",
+          "front": "نَافِذَةٌ",
+          "back": "Pencere"
+        },
+        {
+          "id": "arabic-5000-0023",
+          "front": "شَارِعٌ",
+          "back": "Sokak"
+        },
+        {
+          "id": "arabic-5000-0024",
+          "front": "طَرِيقٌ",
+          "back": "Yol"
+        },
+        {
+          "id": "arabic-5000-0025",
+          "front": "سَيَّارَةٌ",
+          "back": "Araba"
+        },
+        {
+          "id": "arabic-5000-0026",
+          "front": "حَافِلَةٌ",
+          "back": "Otobüs"
+        },
+        {
+          "id": "arabic-5000-0027",
+          "front": "مَدْرَسَةٌ",
+          "back": "Okul"
+        },
+        {
+          "id": "arabic-5000-0028",
+          "front": "جَامِعَةٌ",
+          "back": "Üniversite"
+        },
+        {
+          "id": "arabic-5000-0029",
+          "front": "دَرْسٌ",
+          "back": "Ders"
+        },
+        {
+          "id": "arabic-5000-0030",
+          "front": "كِتَابٌ",
+          "back": "Kitap"
+        },
+        {
+          "id": "arabic-5000-0031",
+          "front": "قَلَمٌ",
+          "back": "Kalem"
+        },
+        {
+          "id": "arabic-5000-0032",
+          "front": "طَالِبٌ",
+          "back": "Öğrenci"
+        },
+        {
+          "id": "arabic-5000-0033",
+          "front": "أُسْتَاذٌ",
+          "back": "Hoca"
+        },
+        {
+          "id": "arabic-5000-0034",
+          "front": "صَدِيقٌ",
+          "back": "Arkadaş"
+        },
+        {
+          "id": "arabic-5000-0035",
+          "front": "عَائِلَةٌ",
+          "back": "Aile"
+        },
+        {
+          "id": "arabic-5000-0036",
+          "front": "أَبٌ",
+          "back": "Baba"
+        },
+        {
+          "id": "arabic-5000-0037",
+          "front": "أُمٌّ",
+          "back": "Anne"
+        },
+        {
+          "id": "arabic-5000-0038",
+          "front": "أَخٌ",
+          "back": "Erkek kardeş"
+        },
+        {
+          "id": "arabic-5000-0039",
+          "front": "أُخْتٌ",
+          "back": "Kız kardeş"
+        },
+        {
+          "id": "arabic-5000-0040",
+          "front": "رَجُلٌ",
+          "back": "Adam"
+        },
+        {
+          "id": "arabic-5000-0041",
+          "front": "اِمْرَأَةٌ",
+          "back": "Kadın"
+        },
+        {
+          "id": "arabic-5000-0042",
+          "front": "طِفْلٌ",
+          "back": "Çocuk"
+        },
+        {
+          "id": "arabic-5000-0043",
+          "front": "مَاءٌ",
+          "back": "Su"
+        },
+        {
+          "id": "arabic-5000-0044",
+          "front": "طَعَامٌ",
+          "back": "Yemek"
+        },
+        {
+          "id": "arabic-5000-0045",
+          "front": "خُبْزٌ",
+          "back": "Ekmek"
+        },
+        {
+          "id": "arabic-5000-0046",
+          "front": "شَايٌ",
+          "back": "Çay"
+        },
+        {
+          "id": "arabic-5000-0047",
+          "front": "قَهْوَةٌ",
+          "back": "Kahve"
+        },
+        {
+          "id": "arabic-5000-0048",
+          "front": "حَلِيبٌ",
+          "back": "Süt"
+        },
+        {
+          "id": "arabic-5000-0049",
+          "front": "لَحْمٌ",
+          "back": "Et"
+        },
+        {
+          "id": "arabic-5000-0050",
+          "front": "دَجَاجٌ",
+          "back": "Tavuk"
+        },
+        {
+          "id": "arabic-5000-0051",
+          "front": "فَاكِهَةٌ",
+          "back": "Meyve"
+        },
+        {
+          "id": "arabic-5000-0052",
+          "front": "سُوقٌ",
+          "back": "Pazar / Çarşı"
+        },
+        {
+          "id": "arabic-5000-0053",
+          "front": "مَتْجَرٌ",
+          "back": "Mağaza"
+        },
+        {
+          "id": "arabic-5000-0054",
+          "front": "مَطْعَمٌ",
+          "back": "Restoran"
+        },
+        {
+          "id": "arabic-5000-0055",
+          "front": "مُسْتَشْفًى",
+          "back": "Hastane"
+        },
+        {
+          "id": "arabic-5000-0056",
+          "front": "مَسْجِدٌ",
+          "back": "Cami"
+        },
+        {
+          "id": "arabic-5000-0057",
+          "front": "مَالٌ",
+          "back": "Para"
+        },
+        {
+          "id": "arabic-5000-0058",
+          "front": "سِعْرٌ",
+          "back": "Fiyat"
+        },
+        {
+          "id": "arabic-5000-0059",
+          "front": "كَثِيرٌ",
+          "back": "Çok"
+        },
+        {
+          "id": "arabic-5000-0060",
+          "front": "قَلِيلٌ",
+          "back": "Az"
+        },
+        {
+          "id": "arabic-5000-0061",
+          "front": "كَبِيرٌ",
+          "back": "Büyük"
+        },
+        {
+          "id": "arabic-5000-0062",
+          "front": "صَغِيرٌ",
+          "back": "Küçük"
+        },
+        {
+          "id": "arabic-5000-0063",
+          "front": "جَمِيلٌ",
+          "back": "Güzel"
+        },
+        {
+          "id": "arabic-5000-0064",
+          "front": "جَيِّدٌ",
+          "back": "İyi"
+        },
+        {
+          "id": "arabic-5000-0065",
+          "front": "سَيِّئٌ",
+          "back": "Kötü"
+        },
+        {
+          "id": "arabic-5000-0066",
+          "front": "جَدِيدٌ",
+          "back": "Yeni"
+        },
+        {
+          "id": "arabic-5000-0067",
+          "front": "قَدِيمٌ",
+          "back": "Eski"
+        },
+        {
+          "id": "arabic-5000-0068",
+          "front": "قَرِيبٌ",
+          "back": "Yakın"
+        },
+        {
+          "id": "arabic-5000-0069",
+          "front": "بَعِيدٌ",
+          "back": "Uzak"
+        },
+        {
+          "id": "arabic-5000-0070",
+          "front": "سَرِيعٌ",
+          "back": "Hızlı"
+        },
+        {
+          "id": "arabic-5000-0071",
+          "front": "بَطِيءٌ",
+          "back": "Yavaş"
+        },
+        {
+          "id": "arabic-5000-0072",
+          "front": "أُرِيدُ",
+          "back": "İstiyorum"
+        },
+        {
+          "id": "arabic-5000-0073",
+          "front": "أُحِبُّ",
+          "back": "Seviyorum"
+        },
+        {
+          "id": "arabic-5000-0074",
+          "front": "أَعْرِفُ",
+          "back": "Biliyorum"
+        },
+        {
+          "id": "arabic-5000-0075",
+          "front": "أَفْهَمُ",
+          "back": "Anlıyorum"
+        },
+        {
+          "id": "arabic-5000-0076",
+          "front": "أَتَكَلَّمُ",
+          "back": "Konuşuyorum"
+        },
+        {
+          "id": "arabic-5000-0077",
+          "front": "أَذْهَبُ",
+          "back": "Gidiyorum"
+        },
+        {
+          "id": "arabic-5000-0078",
+          "front": "آتِي",
+          "back": "Geliyorum"
+        },
+        {
+          "id": "arabic-5000-0079",
+          "front": "آكُلُ",
+          "back": "Yiyorum"
+        },
+        {
+          "id": "arabic-5000-0080",
+          "front": "أَشْرَبُ",
+          "back": "İçiyorum"
+        },
+        {
+          "id": "arabic-5000-0081",
+          "front": "أَدْرُسُ",
+          "back": "Ders çalışıyorum"
+        },
+        {
+          "id": "arabic-5000-0082",
+          "front": "أَعْمَلُ",
+          "back": "Çalışıyorum"
+        },
+        {
+          "id": "arabic-5000-0083",
+          "front": "أَنَامُ",
+          "back": "Uyuyorum"
+        },
+        {
+          "id": "arabic-5000-0084",
+          "front": "أَرَى",
+          "back": "Görüyorum"
+        },
+        {
+          "id": "arabic-5000-0085",
+          "front": "أَسْمَعُ",
+          "back": "Duyuyorum"
+        },
+        {
+          "id": "arabic-5000-0086",
+          "front": "أَقْرَأُ",
+          "back": "Okuyorum"
+        },
+        {
+          "id": "arabic-5000-0087",
+          "front": "أَكْتُبُ",
+          "back": "Yazıyorum"
+        },
+        {
+          "id": "arabic-5000-0088",
+          "front": "أَيْنَ",
+          "back": "Nerede"
+        },
+        {
+          "id": "arabic-5000-0089",
+          "front": "مَاذَا",
+          "back": "Ne"
+        },
+        {
+          "id": "arabic-5000-0090",
+          "front": "مَنْ",
+          "back": "Kim"
+        },
+        {
+          "id": "arabic-5000-0091",
+          "front": "مَتَى",
+          "back": "Ne zaman"
+        },
+        {
+          "id": "arabic-5000-0092",
+          "front": "لِمَاذَا",
+          "back": "Neden"
+        },
+        {
+          "id": "arabic-5000-0093",
+          "front": "كَيْفَ",
+          "back": "Nasıl"
+        },
+        {
+          "id": "arabic-5000-0094",
+          "front": "كَمْ",
+          "back": "Kaç / Ne kadar"
+        },
+        {
+          "id": "arabic-5000-0095",
+          "front": "هُنَا",
+          "back": "Burada"
+        },
+        {
+          "id": "arabic-5000-0096",
+          "front": "هُنَاكَ",
+          "back": "Orada"
+        },
+        {
+          "id": "arabic-5000-0097",
+          "front": "مَعَ",
+          "back": "İle / Birlikte"
+        },
+        {
+          "id": "arabic-5000-0098",
+          "front": "بِدُونِ",
+          "back": "Olmadan"
+        },
+        {
+          "id": "arabic-5000-0099",
+          "front": "قَبْلَ",
+          "back": "Önce"
+        },
+        {
+          "id": "arabic-5000-0100",
+          "front": "بَعْدَ",
+          "back": "Sonra"
+        }
+      ]
+    },
+    {
+      "id": "words-0101-0200",
+      "titleTr": "101–200. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0101",
+          "front": "دَائِمًا",
+          "back": "Her zaman"
+        },
+        {
+          "id": "arabic-5000-0102",
+          "front": "أَحْيَانًا",
+          "back": "Bazen"
+        },
+        {
+          "id": "arabic-5000-0103",
+          "front": "أَبَدًا",
+          "back": "Asla"
+        },
+        {
+          "id": "arabic-5000-0104",
+          "front": "غَالِبًا",
+          "back": "Genellikle"
+        },
+        {
+          "id": "arabic-5000-0105",
+          "front": "أَوَّلٌ",
+          "back": "İlk"
+        },
+        {
+          "id": "arabic-5000-0106",
+          "front": "آخِرٌ",
+          "back": "Son"
+        },
+        {
+          "id": "arabic-5000-0107",
+          "front": "وَاحِدٌ",
+          "back": "Bir"
+        },
+        {
+          "id": "arabic-5000-0108",
+          "front": "اِثْنَانِ",
+          "back": "İki"
+        },
+        {
+          "id": "arabic-5000-0109",
+          "front": "ثَلَاثَةٌ",
+          "back": "Üç"
+        },
+        {
+          "id": "arabic-5000-0110",
+          "front": "أَرْبَعَةٌ",
+          "back": "Dört"
+        },
+        {
+          "id": "arabic-5000-0111",
+          "front": "خَمْسَةٌ",
+          "back": "Beş"
+        },
+        {
+          "id": "arabic-5000-0112",
+          "front": "سِتَّةٌ",
+          "back": "Altı"
+        },
+        {
+          "id": "arabic-5000-0113",
+          "front": "سَبْعَةٌ",
+          "back": "Yedi"
+        },
+        {
+          "id": "arabic-5000-0114",
+          "front": "ثَمَانِيَةٌ",
+          "back": "Sekiz"
+        },
+        {
+          "id": "arabic-5000-0115",
+          "front": "تِسْعَةٌ",
+          "back": "Dokuz"
+        },
+        {
+          "id": "arabic-5000-0116",
+          "front": "عَشَرَةٌ",
+          "back": "On"
+        },
+        {
+          "id": "arabic-5000-0117",
+          "front": "أُسْبُوعٌ",
+          "back": "Hafta"
+        },
+        {
+          "id": "arabic-5000-0118",
+          "front": "شَهْرٌ",
+          "back": "Ay"
+        },
+        {
+          "id": "arabic-5000-0119",
+          "front": "سَنَةٌ",
+          "back": "Yıl"
+        },
+        {
+          "id": "arabic-5000-0120",
+          "front": "عُمْرٌ",
+          "back": "Yaş / Ömür"
+        },
+        {
+          "id": "arabic-5000-0121",
+          "front": "اِسْمٌ",
+          "back": "İsim"
+        },
+        {
+          "id": "arabic-5000-0122",
+          "front": "عُنْوَانٌ",
+          "back": "Adres / Başlık"
+        },
+        {
+          "id": "arabic-5000-0123",
+          "front": "رَقْمٌ",
+          "back": "Numara"
+        },
+        {
+          "id": "arabic-5000-0124",
+          "front": "هَاتِفٌ",
+          "back": "Telefon"
+        },
+        {
+          "id": "arabic-5000-0125",
+          "front": "رِسَالَةٌ",
+          "back": "Mesaj / Mektup"
+        },
+        {
+          "id": "arabic-5000-0126",
+          "front": "صُورَةٌ",
+          "back": "Fotoğraf"
+        },
+        {
+          "id": "arabic-5000-0127",
+          "front": "صَوْتٌ",
+          "back": "Ses"
+        },
+        {
+          "id": "arabic-5000-0128",
+          "front": "كَلِمَةٌ",
+          "back": "Kelime"
+        },
+        {
+          "id": "arabic-5000-0129",
+          "front": "جُمْلَةٌ",
+          "back": "Cümle"
+        },
+        {
+          "id": "arabic-5000-0130",
+          "front": "سُؤَالٌ",
+          "back": "Soru"
+        },
+        {
+          "id": "arabic-5000-0131",
+          "front": "جَوَابٌ",
+          "back": "Cevap"
+        },
+        {
+          "id": "arabic-5000-0132",
+          "front": "لُغَةٌ",
+          "back": "Dil"
+        },
+        {
+          "id": "arabic-5000-0133",
+          "front": "عَرَبِيٌّ",
+          "back": "Arapça / Arap"
+        },
+        {
+          "id": "arabic-5000-0134",
+          "front": "تُرْكِيٌّ",
+          "back": "Türkçe / Türk"
+        },
+        {
+          "id": "arabic-5000-0135",
+          "front": "إِنْجِلِيزِيٌّ",
+          "back": "İngilizce"
+        },
+        {
+          "id": "arabic-5000-0136",
+          "front": "بَلَدٌ",
+          "back": "Ülke"
+        },
+        {
+          "id": "arabic-5000-0137",
+          "front": "مَدِينَةٌ",
+          "back": "Şehir"
+        },
+        {
+          "id": "arabic-5000-0138",
+          "front": "قَرْيَةٌ",
+          "back": "Köy"
+        },
+        {
+          "id": "arabic-5000-0139",
+          "front": "مَكَانٌ",
+          "back": "Yer"
+        },
+        {
+          "id": "arabic-5000-0140",
+          "front": "مَنْزِلٌ",
+          "back": "Ev / Konut"
+        },
+        {
+          "id": "arabic-5000-0141",
+          "front": "مَطْبَخٌ",
+          "back": "Mutfak"
+        },
+        {
+          "id": "arabic-5000-0142",
+          "front": "حَمَّامٌ",
+          "back": "Banyo"
+        },
+        {
+          "id": "arabic-5000-0143",
+          "front": "سَرِيرٌ",
+          "back": "Yatak"
+        },
+        {
+          "id": "arabic-5000-0144",
+          "front": "كُرْسِيٌّ",
+          "back": "Sandalye"
+        },
+        {
+          "id": "arabic-5000-0145",
+          "front": "طَاوِلَةٌ",
+          "back": "Masa"
+        },
+        {
+          "id": "arabic-5000-0146",
+          "front": "مِفْتَاحٌ",
+          "back": "Anahtar"
+        },
+        {
+          "id": "arabic-5000-0147",
+          "front": "حَقِيبَةٌ",
+          "back": "Çanta"
+        },
+        {
+          "id": "arabic-5000-0148",
+          "front": "مَلَابِسُ",
+          "back": "Kıyafetler"
+        },
+        {
+          "id": "arabic-5000-0149",
+          "front": "قَمِيصٌ",
+          "back": "Gömlek"
+        },
+        {
+          "id": "arabic-5000-0150",
+          "front": "سِرْوَالٌ",
+          "back": "Pantolon"
+        },
+        {
+          "id": "arabic-5000-0151",
+          "front": "حِذَاءٌ",
+          "back": "Ayakkabı"
+        },
+        {
+          "id": "arabic-5000-0152",
+          "front": "جَوْرَبٌ",
+          "back": "Çorap"
+        },
+        {
+          "id": "arabic-5000-0153",
+          "front": "مِعْطَفٌ",
+          "back": "Mont / Palto"
+        },
+        {
+          "id": "arabic-5000-0154",
+          "front": "قُبَّعَةٌ",
+          "back": "Şapka"
+        },
+        {
+          "id": "arabic-5000-0155",
+          "front": "سَاعَةُ يَدٍ",
+          "back": "Kol saati"
+        },
+        {
+          "id": "arabic-5000-0156",
+          "front": "نَظَّارَةٌ",
+          "back": "Gözlük"
+        },
+        {
+          "id": "arabic-5000-0157",
+          "front": "مِرْآةٌ",
+          "back": "Ayna"
+        },
+        {
+          "id": "arabic-5000-0158",
+          "front": "صَابُونٌ",
+          "back": "Sabun"
+        },
+        {
+          "id": "arabic-5000-0159",
+          "front": "مَنْشَفَةٌ",
+          "back": "Havlu"
+        },
+        {
+          "id": "arabic-5000-0160",
+          "front": "فُرْشَاةٌ",
+          "back": "Fırça"
+        },
+        {
+          "id": "arabic-5000-0161",
+          "front": "مَعْجُونٌ",
+          "back": "Macun"
+        },
+        {
+          "id": "arabic-5000-0162",
+          "front": "شَامْبُو",
+          "back": "Şampuan"
+        },
+        {
+          "id": "arabic-5000-0163",
+          "front": "مَاءٌ سَاخِنٌ",
+          "back": "Sıcak su"
+        },
+        {
+          "id": "arabic-5000-0164",
+          "front": "مَاءٌ بَارِدٌ",
+          "back": "Soğuk su"
+        },
+        {
+          "id": "arabic-5000-0165",
+          "front": "نَظِيفٌ",
+          "back": "Temiz"
+        },
+        {
+          "id": "arabic-5000-0166",
+          "front": "وَسِخٌ",
+          "back": "Kirli"
+        },
+        {
+          "id": "arabic-5000-0167",
+          "front": "مَفْتُوحٌ",
+          "back": "Açık"
+        },
+        {
+          "id": "arabic-5000-0168",
+          "front": "مُغْلَقٌ",
+          "back": "Kapalı"
+        },
+        {
+          "id": "arabic-5000-0169",
+          "front": "مُمْتَلِئٌ",
+          "back": "Dolu"
+        },
+        {
+          "id": "arabic-5000-0170",
+          "front": "فَارِغٌ",
+          "back": "Boş"
+        },
+        {
+          "id": "arabic-5000-0171",
+          "front": "سَهْلٌ",
+          "back": "Kolay"
+        },
+        {
+          "id": "arabic-5000-0172",
+          "front": "صَعْبٌ",
+          "back": "Zor"
+        },
+        {
+          "id": "arabic-5000-0173",
+          "front": "صَحِيحٌ",
+          "back": "Doğru"
+        },
+        {
+          "id": "arabic-5000-0174",
+          "front": "خَطَأٌ",
+          "back": "Hata / Yanlış"
+        },
+        {
+          "id": "arabic-5000-0175",
+          "front": "مُهِمٌّ",
+          "back": "Önemli"
+        },
+        {
+          "id": "arabic-5000-0176",
+          "front": "مُمْكِنٌ",
+          "back": "Mümkün"
+        },
+        {
+          "id": "arabic-5000-0177",
+          "front": "مُسْتَحِيلٌ",
+          "back": "İmkânsız"
+        },
+        {
+          "id": "arabic-5000-0178",
+          "front": "جَاهِزٌ",
+          "back": "Hazır"
+        },
+        {
+          "id": "arabic-5000-0179",
+          "front": "مَشْغُولٌ",
+          "back": "Meşgul"
+        },
+        {
+          "id": "arabic-5000-0180",
+          "front": "حُرٌّ",
+          "back": "Özgür / Boş"
+        },
+        {
+          "id": "arabic-5000-0181",
+          "front": "قَوِيٌّ",
+          "back": "Güçlü"
+        },
+        {
+          "id": "arabic-5000-0182",
+          "front": "ضَعِيفٌ",
+          "back": "Zayıf"
+        },
+        {
+          "id": "arabic-5000-0183",
+          "front": "طَوِيلٌ",
+          "back": "Uzun"
+        },
+        {
+          "id": "arabic-5000-0184",
+          "front": "قَصِيرٌ",
+          "back": "Kısa"
+        },
+        {
+          "id": "arabic-5000-0185",
+          "front": "ثَقِيلٌ",
+          "back": "Ağır"
+        },
+        {
+          "id": "arabic-5000-0186",
+          "front": "خَفِيفٌ",
+          "back": "Hafif"
+        },
+        {
+          "id": "arabic-5000-0187",
+          "front": "سَاخِنٌ",
+          "back": "Sıcak"
+        },
+        {
+          "id": "arabic-5000-0188",
+          "front": "بَارِدٌ",
+          "back": "Soğuk"
+        },
+        {
+          "id": "arabic-5000-0189",
+          "front": "دَافِئٌ",
+          "back": "Ilık"
+        },
+        {
+          "id": "arabic-5000-0190",
+          "front": "حُلْوٌ",
+          "back": "Tatlı"
+        },
+        {
+          "id": "arabic-5000-0191",
+          "front": "مُرٌّ",
+          "back": "Acı"
+        },
+        {
+          "id": "arabic-5000-0192",
+          "front": "مَالِحٌ",
+          "back": "Tuzlu"
+        },
+        {
+          "id": "arabic-5000-0193",
+          "front": "لَذِيذٌ",
+          "back": "Lezzetli"
+        },
+        {
+          "id": "arabic-5000-0194",
+          "front": "جَائِعٌ",
+          "back": "Aç"
+        },
+        {
+          "id": "arabic-5000-0195",
+          "front": "عَطْشَانُ",
+          "back": "Susamış"
+        },
+        {
+          "id": "arabic-5000-0196",
+          "front": "تَعْبَانُ",
+          "back": "Yorgun"
+        },
+        {
+          "id": "arabic-5000-0197",
+          "front": "سَعِيدٌ",
+          "back": "Mutlu"
+        },
+        {
+          "id": "arabic-5000-0198",
+          "front": "حَزِينٌ",
+          "back": "Üzgün"
+        },
+        {
+          "id": "arabic-5000-0199",
+          "front": "غَاضِبٌ",
+          "back": "Kızgın"
+        },
+        {
+          "id": "arabic-5000-0200",
+          "front": "خَائِفٌ",
+          "back": "Korkmuş"
+        }
+      ]
+    },
+    {
+      "id": "words-0201-0300",
+      "titleTr": "201–300. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0201",
+          "front": "فُطُورٌ",
+          "back": "Kahvaltı"
+        },
+        {
+          "id": "arabic-5000-0202",
+          "front": "غَدَاءٌ",
+          "back": "Öğle yemeği"
+        },
+        {
+          "id": "arabic-5000-0203",
+          "front": "عَشَاءٌ",
+          "back": "Akşam yemeği"
+        },
+        {
+          "id": "arabic-5000-0204",
+          "front": "أَرُزٌّ",
+          "back": "Pirinç"
+        },
+        {
+          "id": "arabic-5000-0205",
+          "front": "بَيْضٌ",
+          "back": "Yumurta"
+        },
+        {
+          "id": "arabic-5000-0206",
+          "front": "جُبْنٌ",
+          "back": "Peynir"
+        },
+        {
+          "id": "arabic-5000-0207",
+          "front": "زَيْتٌ",
+          "back": "Yağ"
+        },
+        {
+          "id": "arabic-5000-0208",
+          "front": "زُبْدَةٌ",
+          "back": "Tereyağı"
+        },
+        {
+          "id": "arabic-5000-0209",
+          "front": "سُكَّرٌ",
+          "back": "Şeker"
+        },
+        {
+          "id": "arabic-5000-0210",
+          "front": "مِلْحٌ",
+          "back": "Tuz"
+        },
+        {
+          "id": "arabic-5000-0211",
+          "front": "فُلْفُلٌ",
+          "back": "Biber"
+        },
+        {
+          "id": "arabic-5000-0212",
+          "front": "طَمَاطِمُ",
+          "back": "Domates"
+        },
+        {
+          "id": "arabic-5000-0213",
+          "front": "خِيَارٌ",
+          "back": "Salatalık"
+        },
+        {
+          "id": "arabic-5000-0214",
+          "front": "بَصَلٌ",
+          "back": "Soğan"
+        },
+        {
+          "id": "arabic-5000-0215",
+          "front": "ثُومٌ",
+          "back": "Sarımsak"
+        },
+        {
+          "id": "arabic-5000-0216",
+          "front": "بَطَاطَا",
+          "back": "Patates"
+        },
+        {
+          "id": "arabic-5000-0217",
+          "front": "جَزَرٌ",
+          "back": "Havuç"
+        },
+        {
+          "id": "arabic-5000-0218",
+          "front": "خَسٌّ",
+          "back": "Marul"
+        },
+        {
+          "id": "arabic-5000-0219",
+          "front": "خُضْرَوَاتٌ",
+          "back": "Sebzeler"
+        },
+        {
+          "id": "arabic-5000-0220",
+          "front": "تُفَّاحٌ",
+          "back": "Elma"
+        },
+        {
+          "id": "arabic-5000-0221",
+          "front": "بُرْتُقَالٌ",
+          "back": "Portakal"
+        },
+        {
+          "id": "arabic-5000-0222",
+          "front": "مَوْزٌ",
+          "back": "Muz"
+        },
+        {
+          "id": "arabic-5000-0223",
+          "front": "عِنَبٌ",
+          "back": "Üzüm"
+        },
+        {
+          "id": "arabic-5000-0224",
+          "front": "فَرَاوِلَةٌ",
+          "back": "Çilek"
+        },
+        {
+          "id": "arabic-5000-0225",
+          "front": "بَطِّيخٌ",
+          "back": "Karpuz"
+        },
+        {
+          "id": "arabic-5000-0226",
+          "front": "لَيْمُونٌ",
+          "back": "Limon"
+        },
+        {
+          "id": "arabic-5000-0227",
+          "front": "تَمْرٌ",
+          "back": "Hurma"
+        },
+        {
+          "id": "arabic-5000-0228",
+          "front": "عَصِيرٌ",
+          "back": "Meyve suyu"
+        },
+        {
+          "id": "arabic-5000-0229",
+          "front": "مَشْرُوبٌ",
+          "back": "İçecek"
+        },
+        {
+          "id": "arabic-5000-0230",
+          "front": "زُجَاجَةٌ",
+          "back": "Şişe"
+        },
+        {
+          "id": "arabic-5000-0231",
+          "front": "كُوبٌ",
+          "back": "Bardak"
+        },
+        {
+          "id": "arabic-5000-0232",
+          "front": "فِنْجَانٌ",
+          "back": "Fincan"
+        },
+        {
+          "id": "arabic-5000-0233",
+          "front": "صَحْنٌ",
+          "back": "Tabak"
+        },
+        {
+          "id": "arabic-5000-0234",
+          "front": "مِلْعَقَةٌ",
+          "back": "Kaşık"
+        },
+        {
+          "id": "arabic-5000-0235",
+          "front": "شَوْكَةٌ",
+          "back": "Çatal"
+        },
+        {
+          "id": "arabic-5000-0236",
+          "front": "سِكِّينٌ",
+          "back": "Bıçak"
+        },
+        {
+          "id": "arabic-5000-0237",
+          "front": "قِدْرٌ",
+          "back": "Tencere"
+        },
+        {
+          "id": "arabic-5000-0238",
+          "front": "ثَلَّاجَةٌ",
+          "back": "Buzdolabı"
+        },
+        {
+          "id": "arabic-5000-0239",
+          "front": "فُرْنٌ",
+          "back": "Fırın"
+        },
+        {
+          "id": "arabic-5000-0240",
+          "front": "وَجْبَةٌ",
+          "back": "Öğün"
+        },
+        {
+          "id": "arabic-5000-0241",
+          "front": "قَائِمَةٌ",
+          "back": "Liste / Menü"
+        },
+        {
+          "id": "arabic-5000-0242",
+          "front": "حِسَابٌ",
+          "back": "Hesap"
+        },
+        {
+          "id": "arabic-5000-0243",
+          "front": "نَقْدٌ",
+          "back": "Nakit"
+        },
+        {
+          "id": "arabic-5000-0244",
+          "front": "بِطَاقَةٌ",
+          "back": "Kart"
+        },
+        {
+          "id": "arabic-5000-0245",
+          "front": "بَنْكٌ",
+          "back": "Banka"
+        },
+        {
+          "id": "arabic-5000-0246",
+          "front": "صَرَّافٌ",
+          "back": "Dövizci / ATM"
+        },
+        {
+          "id": "arabic-5000-0247",
+          "front": "رَخِيصٌ",
+          "back": "Ucuz"
+        },
+        {
+          "id": "arabic-5000-0248",
+          "front": "غَالٍ",
+          "back": "Pahalı"
+        },
+        {
+          "id": "arabic-5000-0249",
+          "front": "خَصْمٌ",
+          "back": "İndirim"
+        },
+        {
+          "id": "arabic-5000-0250",
+          "front": "فَاتُورَةٌ",
+          "back": "Fatura"
+        },
+        {
+          "id": "arabic-5000-0251",
+          "front": "كِيلُو",
+          "back": "Kilo"
+        },
+        {
+          "id": "arabic-5000-0252",
+          "front": "نِصْفٌ",
+          "back": "Yarım"
+        },
+        {
+          "id": "arabic-5000-0253",
+          "front": "رُبْعٌ",
+          "back": "Çeyrek"
+        },
+        {
+          "id": "arabic-5000-0254",
+          "front": "كَمِّيَّةٌ",
+          "back": "Miktar"
+        },
+        {
+          "id": "arabic-5000-0255",
+          "front": "أَكْثَرُ",
+          "back": "Daha fazla"
+        },
+        {
+          "id": "arabic-5000-0256",
+          "front": "أَقَلُّ",
+          "back": "Daha az"
+        },
+        {
+          "id": "arabic-5000-0257",
+          "front": "كَافٍ",
+          "back": "Yeterli"
+        },
+        {
+          "id": "arabic-5000-0258",
+          "front": "أُرِيدُ هَذَا",
+          "back": "Bunu istiyorum"
+        },
+        {
+          "id": "arabic-5000-0259",
+          "front": "هَذَا",
+          "back": "Bu"
+        },
+        {
+          "id": "arabic-5000-0260",
+          "front": "هَذِهِ",
+          "back": "Bu (dişil)"
+        },
+        {
+          "id": "arabic-5000-0261",
+          "front": "ذَلِكَ",
+          "back": "Şu / O"
+        },
+        {
+          "id": "arabic-5000-0262",
+          "front": "تِلْكَ",
+          "back": "Şu / O (dişil)"
+        },
+        {
+          "id": "arabic-5000-0263",
+          "front": "هَؤُلَاءِ",
+          "back": "Bunlar"
+        },
+        {
+          "id": "arabic-5000-0264",
+          "front": "أُولَئِكَ",
+          "back": "Şunlar"
+        },
+        {
+          "id": "arabic-5000-0265",
+          "front": "شَيْءٌ",
+          "back": "Şey"
+        },
+        {
+          "id": "arabic-5000-0266",
+          "front": "كُلُّ",
+          "back": "Hepsi / Her"
+        },
+        {
+          "id": "arabic-5000-0267",
+          "front": "بَعْضٌ",
+          "back": "Bazı"
+        },
+        {
+          "id": "arabic-5000-0268",
+          "front": "نَوْعٌ",
+          "back": "Tür"
+        },
+        {
+          "id": "arabic-5000-0269",
+          "front": "لَوْنٌ",
+          "back": "Renk"
+        },
+        {
+          "id": "arabic-5000-0270",
+          "front": "أَبْيَضُ",
+          "back": "Beyaz"
+        },
+        {
+          "id": "arabic-5000-0271",
+          "front": "أَسْوَدُ",
+          "back": "Siyah"
+        },
+        {
+          "id": "arabic-5000-0272",
+          "front": "أَحْمَرُ",
+          "back": "Kırmızı"
+        },
+        {
+          "id": "arabic-5000-0273",
+          "front": "أَزْرَقُ",
+          "back": "Mavi"
+        },
+        {
+          "id": "arabic-5000-0274",
+          "front": "أَخْضَرُ",
+          "back": "Yeşil"
+        },
+        {
+          "id": "arabic-5000-0275",
+          "front": "أَصْفَرُ",
+          "back": "Sarı"
+        },
+        {
+          "id": "arabic-5000-0276",
+          "front": "بُنِّيٌّ",
+          "back": "Kahverengi"
+        },
+        {
+          "id": "arabic-5000-0277",
+          "front": "رَمَادِيٌّ",
+          "back": "Gri"
+        },
+        {
+          "id": "arabic-5000-0278",
+          "front": "وَرْدِيٌّ",
+          "back": "Pembe"
+        },
+        {
+          "id": "arabic-5000-0279",
+          "front": "بَنَفْسَجِيٌّ",
+          "back": "Mor"
+        },
+        {
+          "id": "arabic-5000-0280",
+          "front": "بُرْتُقَالِيٌّ",
+          "back": "Turuncu"
+        },
+        {
+          "id": "arabic-5000-0281",
+          "front": "مُقَاسٌ",
+          "back": "Beden / Ölçü"
+        },
+        {
+          "id": "arabic-5000-0282",
+          "front": "مُنَاسِبٌ",
+          "back": "Uygun"
+        },
+        {
+          "id": "arabic-5000-0283",
+          "front": "تَجْرِبَةٌ",
+          "back": "Deneme"
+        },
+        {
+          "id": "arabic-5000-0284",
+          "front": "أَشْتَرِي",
+          "back": "Satın alıyorum"
+        },
+        {
+          "id": "arabic-5000-0285",
+          "front": "أَبِيعُ",
+          "back": "Satıyorum"
+        },
+        {
+          "id": "arabic-5000-0286",
+          "front": "أَدْفَعُ",
+          "back": "Ödüyorum"
+        },
+        {
+          "id": "arabic-5000-0287",
+          "front": "آخُذُ",
+          "back": "Alıyorum"
+        },
+        {
+          "id": "arabic-5000-0288",
+          "front": "أُعْطِي",
+          "back": "Veriyorum"
+        },
+        {
+          "id": "arabic-5000-0289",
+          "front": "أَفْتَحُ",
+          "back": "Açıyorum"
+        },
+        {
+          "id": "arabic-5000-0290",
+          "front": "أُغْلِقُ",
+          "back": "Kapatıyorum"
+        },
+        {
+          "id": "arabic-5000-0291",
+          "front": "أَطْبُخُ",
+          "back": "Yemek pişiriyorum"
+        },
+        {
+          "id": "arabic-5000-0292",
+          "front": "أَغْسِلُ",
+          "back": "Yıkıyorum"
+        },
+        {
+          "id": "arabic-5000-0293",
+          "front": "أُنَظِّفُ",
+          "back": "Temizliyorum"
+        },
+        {
+          "id": "arabic-5000-0294",
+          "front": "أَقْطَعُ",
+          "back": "Kesiyorum"
+        },
+        {
+          "id": "arabic-5000-0295",
+          "front": "أَضَعُ",
+          "back": "Koyuyorum"
+        },
+        {
+          "id": "arabic-5000-0296",
+          "front": "أَرْفَعُ",
+          "back": "Kaldırıyorum"
+        },
+        {
+          "id": "arabic-5000-0297",
+          "front": "أَنْزِلُ",
+          "back": "İndiriyorum"
+        },
+        {
+          "id": "arabic-5000-0298",
+          "front": "أَحْمِلُ",
+          "back": "Taşıyorum"
+        },
+        {
+          "id": "arabic-5000-0299",
+          "front": "أَطْلُبُ",
+          "back": "İstiyorum / Sipariş veriyorum"
+        },
+        {
+          "id": "arabic-5000-0300",
+          "front": "أَنْتَظِرُ",
+          "back": "Bekliyorum"
+        }
+      ]
+    },
+    {
+      "id": "words-0301-0400",
+      "titleTr": "301–400. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0301",
+          "front": "أَبَوَانِ",
+          "back": "Anne-baba"
+        },
+        {
+          "id": "arabic-5000-0302",
+          "front": "جَدٌّ",
+          "back": "Dede"
+        },
+        {
+          "id": "arabic-5000-0303",
+          "front": "جَدَّةٌ",
+          "back": "Nine"
+        },
+        {
+          "id": "arabic-5000-0304",
+          "front": "عَمٌّ",
+          "back": "Amca"
+        },
+        {
+          "id": "arabic-5000-0305",
+          "front": "عَمَّةٌ",
+          "back": "Hala"
+        },
+        {
+          "id": "arabic-5000-0306",
+          "front": "خَالٌ",
+          "back": "Dayı"
+        },
+        {
+          "id": "arabic-5000-0307",
+          "front": "خَالَةٌ",
+          "back": "Teyze"
+        },
+        {
+          "id": "arabic-5000-0308",
+          "front": "اِبْنٌ",
+          "back": "Oğul"
+        },
+        {
+          "id": "arabic-5000-0309",
+          "front": "اِبْنَةٌ",
+          "back": "Kız evlat"
+        },
+        {
+          "id": "arabic-5000-0310",
+          "front": "زَوْجٌ",
+          "back": "Koca / Eş"
+        },
+        {
+          "id": "arabic-5000-0311",
+          "front": "زَوْجَةٌ",
+          "back": "Eş / Karı"
+        },
+        {
+          "id": "arabic-5000-0312",
+          "front": "قَرِيبٌ",
+          "back": "Akraba"
+        },
+        {
+          "id": "arabic-5000-0313",
+          "front": "جَارٌ",
+          "back": "Komşu"
+        },
+        {
+          "id": "arabic-5000-0314",
+          "front": "زَمِيلٌ",
+          "back": "Arkadaş / Meslektaş"
+        },
+        {
+          "id": "arabic-5000-0315",
+          "front": "مُدِيرٌ",
+          "back": "Müdür"
+        },
+        {
+          "id": "arabic-5000-0316",
+          "front": "مُوَظَّفٌ",
+          "back": "Çalışan"
+        },
+        {
+          "id": "arabic-5000-0317",
+          "front": "طَبِيبٌ",
+          "back": "Doktor"
+        },
+        {
+          "id": "arabic-5000-0318",
+          "front": "مُهَنْدِسٌ",
+          "back": "Mühendis"
+        },
+        {
+          "id": "arabic-5000-0319",
+          "front": "مُحَامٍ",
+          "back": "Avukat"
+        },
+        {
+          "id": "arabic-5000-0320",
+          "front": "شُرْطِيٌّ",
+          "back": "Polis"
+        },
+        {
+          "id": "arabic-5000-0321",
+          "front": "سَائِقٌ",
+          "back": "Şoför"
+        },
+        {
+          "id": "arabic-5000-0322",
+          "front": "بَائِعٌ",
+          "back": "Satıcı"
+        },
+        {
+          "id": "arabic-5000-0323",
+          "front": "عَامِلٌ",
+          "back": "İşçi"
+        },
+        {
+          "id": "arabic-5000-0324",
+          "front": "مُدَرِّسٌ",
+          "back": "Öğretmen"
+        },
+        {
+          "id": "arabic-5000-0325",
+          "front": "شَيْخٌ",
+          "back": "Şeyh / Yaşlı adam"
+        },
+        {
+          "id": "arabic-5000-0326",
+          "front": "شَابٌّ",
+          "back": "Genç erkek"
+        },
+        {
+          "id": "arabic-5000-0327",
+          "front": "فَتَاةٌ",
+          "back": "Genç kız"
+        },
+        {
+          "id": "arabic-5000-0328",
+          "front": "نَاسٌ",
+          "back": "İnsanlar"
+        },
+        {
+          "id": "arabic-5000-0329",
+          "front": "شَخْصٌ",
+          "back": "Kişi"
+        },
+        {
+          "id": "arabic-5000-0330",
+          "front": "ضَيْفٌ",
+          "back": "Misafir"
+        },
+        {
+          "id": "arabic-5000-0331",
+          "front": "صَاحِبٌ",
+          "back": "Arkadaş / Sahip"
+        },
+        {
+          "id": "arabic-5000-0332",
+          "front": "حُبٌّ",
+          "back": "Sevgi"
+        },
+        {
+          "id": "arabic-5000-0333",
+          "front": "صَدَاقَةٌ",
+          "back": "Arkadaşlık"
+        },
+        {
+          "id": "arabic-5000-0334",
+          "front": "اِحْتِرَامٌ",
+          "back": "Saygı"
+        },
+        {
+          "id": "arabic-5000-0335",
+          "front": "مُسَاعَدَةٌ",
+          "back": "Yardım"
+        },
+        {
+          "id": "arabic-5000-0336",
+          "front": "مُشْكِلَةٌ",
+          "back": "Sorun"
+        },
+        {
+          "id": "arabic-5000-0337",
+          "front": "حَلٌّ",
+          "back": "Çözüm"
+        },
+        {
+          "id": "arabic-5000-0338",
+          "front": "خَبَرٌ",
+          "back": "Haber"
+        },
+        {
+          "id": "arabic-5000-0339",
+          "front": "سِرٌّ",
+          "back": "Sır"
+        },
+        {
+          "id": "arabic-5000-0340",
+          "front": "وَعْدٌ",
+          "back": "Söz / Vaat"
+        },
+        {
+          "id": "arabic-5000-0341",
+          "front": "رَأْيٌ",
+          "back": "Fikir"
+        },
+        {
+          "id": "arabic-5000-0342",
+          "front": "فِكْرَةٌ",
+          "back": "Düşünce"
+        },
+        {
+          "id": "arabic-5000-0343",
+          "front": "حَقٌّ",
+          "back": "Hak / Doğru"
+        },
+        {
+          "id": "arabic-5000-0344",
+          "front": "كَذِبٌ",
+          "back": "Yalan"
+        },
+        {
+          "id": "arabic-5000-0345",
+          "front": "صِدْقٌ",
+          "back": "Doğruluk"
+        },
+        {
+          "id": "arabic-5000-0346",
+          "front": "مَزْحٌ",
+          "back": "Şaka"
+        },
+        {
+          "id": "arabic-5000-0347",
+          "front": "ضَحِكٌ",
+          "back": "Gülme"
+        },
+        {
+          "id": "arabic-5000-0348",
+          "front": "بُكَاءٌ",
+          "back": "Ağlama"
+        },
+        {
+          "id": "arabic-5000-0349",
+          "front": "اِبْتِسَامَةٌ",
+          "back": "Gülümseme"
+        },
+        {
+          "id": "arabic-5000-0350",
+          "front": "سَلَامٌ",
+          "back": "Selam / Barış"
+        },
+        {
+          "id": "arabic-5000-0351",
+          "front": "لِقَاءٌ",
+          "back": "Buluşma"
+        },
+        {
+          "id": "arabic-5000-0352",
+          "front": "زِيَارَةٌ",
+          "back": "Ziyaret"
+        },
+        {
+          "id": "arabic-5000-0353",
+          "front": "حَفْلَةٌ",
+          "back": "Parti / Tören"
+        },
+        {
+          "id": "arabic-5000-0354",
+          "front": "دَعْوَةٌ",
+          "back": "Davet"
+        },
+        {
+          "id": "arabic-5000-0355",
+          "front": "زَوَاجٌ",
+          "back": "Evlilik"
+        },
+        {
+          "id": "arabic-5000-0356",
+          "front": "عُرْسٌ",
+          "back": "Düğün"
+        },
+        {
+          "id": "arabic-5000-0357",
+          "front": "مُنَاسَبَةٌ",
+          "back": "Etkinlik / Özel gün"
+        },
+        {
+          "id": "arabic-5000-0358",
+          "front": "مَوْعِدٌ",
+          "back": "Randevu"
+        },
+        {
+          "id": "arabic-5000-0359",
+          "front": "مُبَكِّرٌ",
+          "back": "Erken"
+        },
+        {
+          "id": "arabic-5000-0360",
+          "front": "مُتَأَخِّرٌ",
+          "back": "Geç"
+        },
+        {
+          "id": "arabic-5000-0361",
+          "front": "أَلْتَقِي",
+          "back": "Buluşuyorum"
+        },
+        {
+          "id": "arabic-5000-0362",
+          "front": "أُسَاعِدُ",
+          "back": "Yardım ediyorum"
+        },
+        {
+          "id": "arabic-5000-0363",
+          "front": "أَسْأَلُ",
+          "back": "Soruyorum"
+        },
+        {
+          "id": "arabic-5000-0364",
+          "front": "أُجِيبُ",
+          "back": "Cevap veriyorum"
+        },
+        {
+          "id": "arabic-5000-0365",
+          "front": "أَقُولُ",
+          "back": "Söylüyorum"
+        },
+        {
+          "id": "arabic-5000-0366",
+          "front": "أَحْكِي",
+          "back": "Anlatıyorum / Konuşuyorum"
+        },
+        {
+          "id": "arabic-5000-0367",
+          "front": "أَضْحَكُ",
+          "back": "Gülüyorum"
+        },
+        {
+          "id": "arabic-5000-0368",
+          "front": "أَبْكِي",
+          "back": "Ağlıyorum"
+        },
+        {
+          "id": "arabic-5000-0369",
+          "front": "أَفْرَحُ",
+          "back": "Seviniyorum"
+        },
+        {
+          "id": "arabic-5000-0370",
+          "front": "أَحْزَنُ",
+          "back": "Üzülüyorum"
+        },
+        {
+          "id": "arabic-5000-0371",
+          "front": "أَغْضَبُ",
+          "back": "Sinirleniyorum"
+        },
+        {
+          "id": "arabic-5000-0372",
+          "front": "أَخَافُ",
+          "back": "Korkuyorum"
+        },
+        {
+          "id": "arabic-5000-0373",
+          "front": "أَثِقُ",
+          "back": "Güveniyorum"
+        },
+        {
+          "id": "arabic-5000-0374",
+          "front": "أَتَذَكَّرُ",
+          "back": "Hatırlıyorum"
+        },
+        {
+          "id": "arabic-5000-0375",
+          "front": "أَنْسَى",
+          "back": "Unutuyorum"
+        },
+        {
+          "id": "arabic-5000-0376",
+          "front": "أُفَكِّرُ",
+          "back": "Düşünüyorum"
+        },
+        {
+          "id": "arabic-5000-0377",
+          "front": "أَشْعُرُ",
+          "back": "Hissediyorum"
+        },
+        {
+          "id": "arabic-5000-0378",
+          "front": "أَحْتَاجُ",
+          "back": "İhtiyacım var"
+        },
+        {
+          "id": "arabic-5000-0379",
+          "front": "أُفَضِّلُ",
+          "back": "Tercih ediyorum"
+        },
+        {
+          "id": "arabic-5000-0380",
+          "front": "أُوَافِقُ",
+          "back": "Katılıyorum / Kabul ediyorum"
+        },
+        {
+          "id": "arabic-5000-0381",
+          "front": "أَرْفُضُ",
+          "back": "Reddediyorum"
+        },
+        {
+          "id": "arabic-5000-0382",
+          "front": "أَتَّفِقُ",
+          "back": "Anlaşıyorum"
+        },
+        {
+          "id": "arabic-5000-0383",
+          "front": "أَخْتَلِفُ",
+          "back": "Farklı düşünüyorum"
+        },
+        {
+          "id": "arabic-5000-0384",
+          "front": "أَتَصِلُ",
+          "back": "Arıyorum / İletişime geçiyorum"
+        },
+        {
+          "id": "arabic-5000-0385",
+          "front": "أُرْسِلُ",
+          "back": "Gönderiyorum"
+        },
+        {
+          "id": "arabic-5000-0386",
+          "front": "أَسْتَقْبِلُ",
+          "back": "Karşılıyorum / Alıyorum"
+        },
+        {
+          "id": "arabic-5000-0387",
+          "front": "أَزُورُ",
+          "back": "Ziyaret ediyorum"
+        },
+        {
+          "id": "arabic-5000-0388",
+          "front": "أَدْعُو",
+          "back": "Davet ediyorum"
+        },
+        {
+          "id": "arabic-5000-0389",
+          "front": "أَعِدُ",
+          "back": "Söz veriyorum"
+        },
+        {
+          "id": "arabic-5000-0390",
+          "front": "أَسْمَحُ",
+          "back": "İzin veriyorum"
+        },
+        {
+          "id": "arabic-5000-0391",
+          "front": "مَعْذِرَةً",
+          "back": "Özür dilerim"
+        },
+        {
+          "id": "arabic-5000-0392",
+          "front": "آسِفٌ",
+          "back": "Üzgünüm"
+        },
+        {
+          "id": "arabic-5000-0393",
+          "front": "لَا بَأْسَ",
+          "back": "Sorun değil"
+        },
+        {
+          "id": "arabic-5000-0394",
+          "front": "طَبْعًا",
+          "back": "Tabii ki"
+        },
+        {
+          "id": "arabic-5000-0395",
+          "front": "رُبَّمَا",
+          "back": "Belki"
+        },
+        {
+          "id": "arabic-5000-0396",
+          "front": "بِالتَّأْكِيدِ",
+          "back": "Kesinlikle"
+        },
+        {
+          "id": "arabic-5000-0397",
+          "front": "حَقًّا",
+          "back": "Gerçekten"
+        },
+        {
+          "id": "arabic-5000-0398",
+          "front": "مَعًا",
+          "back": "Birlikte"
+        },
+        {
+          "id": "arabic-5000-0399",
+          "front": "وَحْدِي",
+          "back": "Tek başıma"
+        },
+        {
+          "id": "arabic-5000-0400",
+          "front": "أَيْضًا",
+          "back": "Ayrıca"
+        }
+      ]
+    },
+    {
+      "id": "words-0401-0500",
+      "titleTr": "401–500. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0401",
+          "front": "تَعْلِيمٌ",
+          "back": "Eğitim"
+        },
+        {
+          "id": "arabic-5000-0402",
+          "front": "مَعْهَدٌ",
+          "back": "Enstitü / Kurs merkezi"
+        },
+        {
+          "id": "arabic-5000-0403",
+          "front": "كُلِّيَّةٌ",
+          "back": "Fakülte"
+        },
+        {
+          "id": "arabic-5000-0404",
+          "front": "قِسْمٌ",
+          "back": "Bölüm"
+        },
+        {
+          "id": "arabic-5000-0405",
+          "front": "مَادَّةٌ",
+          "back": "Ders / Madde"
+        },
+        {
+          "id": "arabic-5000-0406",
+          "front": "اِمْتِحَانٌ",
+          "back": "Sınav"
+        },
+        {
+          "id": "arabic-5000-0407",
+          "front": "وَاجِبٌ",
+          "back": "Ödev"
+        },
+        {
+          "id": "arabic-5000-0408",
+          "front": "مَشْرُوعٌ",
+          "back": "Proje"
+        },
+        {
+          "id": "arabic-5000-0409",
+          "front": "بَحْثٌ",
+          "back": "Araştırma"
+        },
+        {
+          "id": "arabic-5000-0410",
+          "front": "مَكْتَبَةٌ",
+          "back": "Kütüphane"
+        },
+        {
+          "id": "arabic-5000-0411",
+          "front": "دَفْتَرٌ",
+          "back": "Defter"
+        },
+        {
+          "id": "arabic-5000-0412",
+          "front": "وَرَقَةٌ",
+          "back": "Kâğıt"
+        },
+        {
+          "id": "arabic-5000-0413",
+          "front": "صَفْحَةٌ",
+          "back": "Sayfa"
+        },
+        {
+          "id": "arabic-5000-0414",
+          "front": "سَبُّورَةٌ",
+          "back": "Tahta"
+        },
+        {
+          "id": "arabic-5000-0415",
+          "front": "فَصْلٌ",
+          "back": "Sınıf / Bölüm"
+        },
+        {
+          "id": "arabic-5000-0416",
+          "front": "مُحَاضَرَةٌ",
+          "back": "Ders / Konferans"
+        },
+        {
+          "id": "arabic-5000-0417",
+          "front": "شَهَادَةٌ",
+          "back": "Diploma / Sertifika"
+        },
+        {
+          "id": "arabic-5000-0418",
+          "front": "دَرَجَةٌ",
+          "back": "Not / Derece"
+        },
+        {
+          "id": "arabic-5000-0419",
+          "front": "نَتِيجَةٌ",
+          "back": "Sonuç"
+        },
+        {
+          "id": "arabic-5000-0420",
+          "front": "نَجَاحٌ",
+          "back": "Başarı"
+        },
+        {
+          "id": "arabic-5000-0421",
+          "front": "فَشَلٌ",
+          "back": "Başarısızlık"
+        },
+        {
+          "id": "arabic-5000-0422",
+          "front": "مَعْنًى",
+          "back": "Anlam"
+        },
+        {
+          "id": "arabic-5000-0423",
+          "front": "قَاعِدَةٌ",
+          "back": "Kural / Dilbilgisi kuralı"
+        },
+        {
+          "id": "arabic-5000-0424",
+          "front": "نَحْوٌ",
+          "back": "Gramer"
+        },
+        {
+          "id": "arabic-5000-0425",
+          "front": "صَرْفٌ",
+          "back": "Sarf / Morfoloji"
+        },
+        {
+          "id": "arabic-5000-0426",
+          "front": "مُفْرَدَاتٌ",
+          "back": "Kelimeler / Söz varlığı"
+        },
+        {
+          "id": "arabic-5000-0427",
+          "front": "نُطْقٌ",
+          "back": "Telaffuz"
+        },
+        {
+          "id": "arabic-5000-0428",
+          "front": "قِرَاءَةٌ",
+          "back": "Okuma"
+        },
+        {
+          "id": "arabic-5000-0429",
+          "front": "كِتَابَةٌ",
+          "back": "Yazma"
+        },
+        {
+          "id": "arabic-5000-0430",
+          "front": "اِسْتِمَاعٌ",
+          "back": "Dinleme"
+        },
+        {
+          "id": "arabic-5000-0431",
+          "front": "مُحَادَثَةٌ",
+          "back": "Konuşma"
+        },
+        {
+          "id": "arabic-5000-0432",
+          "front": "تَرْجَمَةٌ",
+          "back": "Tercüme"
+        },
+        {
+          "id": "arabic-5000-0433",
+          "front": "تَمْرِينٌ",
+          "back": "Alıştırma"
+        },
+        {
+          "id": "arabic-5000-0434",
+          "front": "مِثَالٌ",
+          "back": "Örnek"
+        },
+        {
+          "id": "arabic-5000-0435",
+          "front": "شَرْحٌ",
+          "back": "Açıklama"
+        },
+        {
+          "id": "arabic-5000-0436",
+          "front": "خَطٌّ",
+          "back": "Yazı / Hat"
+        },
+        {
+          "id": "arabic-5000-0437",
+          "front": "حَرْفٌ",
+          "back": "Harf"
+        },
+        {
+          "id": "arabic-5000-0438",
+          "front": "فِعْلٌ",
+          "back": "Fiil"
+        },
+        {
+          "id": "arabic-5000-0439",
+          "front": "صِفَةٌ",
+          "back": "Sıfat"
+        },
+        {
+          "id": "arabic-5000-0440",
+          "front": "ضَمِيرٌ",
+          "back": "Zamir"
+        },
+        {
+          "id": "arabic-5000-0441",
+          "front": "جَمْعٌ",
+          "back": "Çoğul"
+        },
+        {
+          "id": "arabic-5000-0442",
+          "front": "مُفْرَدٌ",
+          "back": "Tekil"
+        },
+        {
+          "id": "arabic-5000-0443",
+          "front": "مَاضٍ",
+          "back": "Geçmiş"
+        },
+        {
+          "id": "arabic-5000-0444",
+          "front": "مُضَارِعٌ",
+          "back": "Geniş / Şimdiki zaman"
+        },
+        {
+          "id": "arabic-5000-0445",
+          "front": "مُسْتَقْبَلٌ",
+          "back": "Gelecek"
+        },
+        {
+          "id": "arabic-5000-0446",
+          "front": "أَتَعَلَّمُ",
+          "back": "Öğreniyorum"
+        },
+        {
+          "id": "arabic-5000-0447",
+          "front": "أُعَلِّمُ",
+          "back": "Öğretiyorum"
+        },
+        {
+          "id": "arabic-5000-0448",
+          "front": "أَحْفَظُ",
+          "back": "Ezberliyorum"
+        },
+        {
+          "id": "arabic-5000-0449",
+          "front": "أُرَاجِعُ",
+          "back": "Tekrar ediyorum"
+        },
+        {
+          "id": "arabic-5000-0450",
+          "front": "أَتَدَرَّبُ",
+          "back": "Pratik yapıyorum"
+        },
+        {
+          "id": "arabic-5000-0451",
+          "front": "أَشْرَحُ",
+          "back": "Açıklıyorum"
+        },
+        {
+          "id": "arabic-5000-0452",
+          "front": "أَتَرْجِمُ",
+          "back": "Tercüme ediyorum"
+        },
+        {
+          "id": "arabic-5000-0453",
+          "front": "أَحُلُّ",
+          "back": "Çözüyorum"
+        },
+        {
+          "id": "arabic-5000-0454",
+          "front": "أَنْجَحُ",
+          "back": "Başarıyorum / Geçiyorum"
+        },
+        {
+          "id": "arabic-5000-0455",
+          "front": "أَرْسُبُ",
+          "back": "Kalıyorum / Başarısız oluyorum"
+        },
+        {
+          "id": "arabic-5000-0456",
+          "front": "أَحْضُرُ",
+          "back": "Katılıyorum"
+        },
+        {
+          "id": "arabic-5000-0457",
+          "front": "أَغِيبُ",
+          "back": "Devamsızlık yapıyorum"
+        },
+        {
+          "id": "arabic-5000-0458",
+          "front": "أَبْدَأُ",
+          "back": "Başlıyorum"
+        },
+        {
+          "id": "arabic-5000-0459",
+          "front": "أَنْتَهِي",
+          "back": "Bitiriyorum"
+        },
+        {
+          "id": "arabic-5000-0460",
+          "front": "أُكَرِّرُ",
+          "back": "Tekrar ediyorum"
+        },
+        {
+          "id": "arabic-5000-0461",
+          "front": "أُحَاوِلُ",
+          "back": "Deniyorum"
+        },
+        {
+          "id": "arabic-5000-0462",
+          "front": "أَفْهَمُ جَيِّدًا",
+          "back": "İyi anlıyorum"
+        },
+        {
+          "id": "arabic-5000-0463",
+          "front": "لَا أَفْهَمُ",
+          "back": "Anlamıyorum"
+        },
+        {
+          "id": "arabic-5000-0464",
+          "front": "أَعِدْ",
+          "back": "Tekrar et"
+        },
+        {
+          "id": "arabic-5000-0465",
+          "front": "بِبُطْءٍ",
+          "back": "Yavaşça"
+        },
+        {
+          "id": "arabic-5000-0466",
+          "front": "بِسُرْعَةٍ",
+          "back": "Hızlıca"
+        },
+        {
+          "id": "arabic-5000-0467",
+          "front": "وَاضِحٌ",
+          "back": "Açık / Anlaşılır"
+        },
+        {
+          "id": "arabic-5000-0468",
+          "front": "غَيْرُ وَاضِحٍ",
+          "back": "Anlaşılır değil"
+        },
+        {
+          "id": "arabic-5000-0469",
+          "front": "مَعْلُومَةٌ",
+          "back": "Bilgi"
+        },
+        {
+          "id": "arabic-5000-0470",
+          "front": "مَوْضُوعٌ",
+          "back": "Konu"
+        },
+        {
+          "id": "arabic-5000-0471",
+          "front": "عِلْمٌ",
+          "back": "Bilim / Bilgi"
+        },
+        {
+          "id": "arabic-5000-0472",
+          "front": "تَارِيخٌ",
+          "back": "Tarih"
+        },
+        {
+          "id": "arabic-5000-0473",
+          "front": "جُغْرَافِيَا",
+          "back": "Coğrafya"
+        },
+        {
+          "id": "arabic-5000-0474",
+          "front": "رِيَاضِيَّاتٌ",
+          "back": "Matematik"
+        },
+        {
+          "id": "arabic-5000-0475",
+          "front": "فِيزْيَاءُ",
+          "back": "Fizik"
+        },
+        {
+          "id": "arabic-5000-0476",
+          "front": "كِيمِيَاءُ",
+          "back": "Kimya"
+        },
+        {
+          "id": "arabic-5000-0477",
+          "front": "أَحْيَاءٌ",
+          "back": "Biyoloji"
+        },
+        {
+          "id": "arabic-5000-0478",
+          "front": "أَدَبٌ",
+          "back": "Edebiyat"
+        },
+        {
+          "id": "arabic-5000-0479",
+          "front": "قَانُونٌ",
+          "back": "Hukuk / Kanun"
+        },
+        {
+          "id": "arabic-5000-0480",
+          "front": "طِبٌّ",
+          "back": "Tıp"
+        },
+        {
+          "id": "arabic-5000-0481",
+          "front": "هَنْدَسَةٌ",
+          "back": "Mühendislik"
+        },
+        {
+          "id": "arabic-5000-0482",
+          "front": "اِقْتِصَادٌ",
+          "back": "Ekonomi"
+        },
+        {
+          "id": "arabic-5000-0483",
+          "front": "إِدَارَةٌ",
+          "back": "Yönetim"
+        },
+        {
+          "id": "arabic-5000-0484",
+          "front": "دِينٌ",
+          "back": "Din"
+        },
+        {
+          "id": "arabic-5000-0485",
+          "front": "ثَقَافَةٌ",
+          "back": "Kültür"
+        },
+        {
+          "id": "arabic-5000-0486",
+          "front": "مَعْرِفَةٌ",
+          "back": "Bilgi"
+        },
+        {
+          "id": "arabic-5000-0487",
+          "front": "خِبْرَةٌ",
+          "back": "Deneyim"
+        },
+        {
+          "id": "arabic-5000-0488",
+          "front": "مَهَارَةٌ",
+          "back": "Beceri"
+        },
+        {
+          "id": "arabic-5000-0489",
+          "front": "مُسْتَوًى",
+          "back": "Seviye"
+        },
+        {
+          "id": "arabic-5000-0490",
+          "front": "مُبْتَدِئٌ",
+          "back": "Başlangıç seviyesi"
+        },
+        {
+          "id": "arabic-5000-0491",
+          "front": "مُتَوَسِّطٌ",
+          "back": "Orta seviye"
+        },
+        {
+          "id": "arabic-5000-0492",
+          "front": "مُتَقَدِّمٌ",
+          "back": "İleri seviye"
+        },
+        {
+          "id": "arabic-5000-0493",
+          "front": "سَهْلٌ جِدًّا",
+          "back": "Çok kolay"
+        },
+        {
+          "id": "arabic-5000-0494",
+          "front": "صَعْبٌ جِدًّا",
+          "back": "Çok zor"
+        },
+        {
+          "id": "arabic-5000-0495",
+          "front": "دَقِيقٌ",
+          "back": "Kesin / Detaylı"
+        },
+        {
+          "id": "arabic-5000-0496",
+          "front": "مُفِيدٌ",
+          "back": "Faydalı"
+        },
+        {
+          "id": "arabic-5000-0497",
+          "front": "ضَرُورِيٌّ",
+          "back": "Gerekli"
+        },
+        {
+          "id": "arabic-5000-0498",
+          "front": "جَامِعِيٌّ",
+          "back": "Üniversiteyle ilgili"
+        },
+        {
+          "id": "arabic-5000-0499",
+          "front": "مَطَارٌ",
+          "back": "Havalimanı"
+        },
+        {
+          "id": "arabic-5000-0500",
+          "front": "طَائِرَةٌ",
+          "back": "Uçak"
+        }
+      ]
+    },
+    {
+      "id": "words-0501-0600",
+      "titleTr": "501–600. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0501",
+          "front": "رِحْلَةٌ",
+          "back": "Yolculuk / Sefer"
+        },
+        {
+          "id": "arabic-5000-0502",
+          "front": "تَذْكِرَةٌ",
+          "back": "Bilet"
+        },
+        {
+          "id": "arabic-5000-0503",
+          "front": "جَوَازُ سَفَرٍ",
+          "back": "Pasaport"
+        },
+        {
+          "id": "arabic-5000-0504",
+          "front": "حَقِيبَةُ سَفَرٍ",
+          "back": "Valiz"
+        },
+        {
+          "id": "arabic-5000-0505",
+          "front": "مَحَطَّةٌ",
+          "back": "İstasyon / Durak"
+        },
+        {
+          "id": "arabic-5000-0506",
+          "front": "قِطَارٌ",
+          "back": "Tren"
+        },
+        {
+          "id": "arabic-5000-0507",
+          "front": "تَاكْسِي",
+          "back": "Taksi"
+        },
+        {
+          "id": "arabic-5000-0508",
+          "front": "دَرَّاجَةٌ",
+          "back": "Bisiklet"
+        },
+        {
+          "id": "arabic-5000-0509",
+          "front": "دَرَّاجَةٌ نَارِيَّةٌ",
+          "back": "Motosiklet"
+        },
+        {
+          "id": "arabic-5000-0510",
+          "front": "إِشَارَةٌ",
+          "back": "İşaret / Trafik ışığı"
+        },
+        {
+          "id": "arabic-5000-0511",
+          "front": "جِسْرٌ",
+          "back": "Köprü"
+        },
+        {
+          "id": "arabic-5000-0512",
+          "front": "نَفَقٌ",
+          "back": "Tünel"
+        },
+        {
+          "id": "arabic-5000-0513",
+          "front": "مَيْدَانٌ",
+          "back": "Meydan"
+        },
+        {
+          "id": "arabic-5000-0514",
+          "front": "رَصِيفٌ",
+          "back": "Kaldırım"
+        },
+        {
+          "id": "arabic-5000-0515",
+          "front": "زِحَامٌ",
+          "back": "Trafik / Kalabalık"
+        },
+        {
+          "id": "arabic-5000-0516",
+          "front": "حَادِثٌ",
+          "back": "Kaza"
+        },
+        {
+          "id": "arabic-5000-0517",
+          "front": "بَنْزِينٌ",
+          "back": "Benzin"
+        },
+        {
+          "id": "arabic-5000-0518",
+          "front": "مَوْقِفٌ",
+          "back": "Otopark / Durak"
+        },
+        {
+          "id": "arabic-5000-0519",
+          "front": "يَمِينٌ",
+          "back": "Sağ"
+        },
+        {
+          "id": "arabic-5000-0520",
+          "front": "يَسَارٌ",
+          "back": "Sol"
+        },
+        {
+          "id": "arabic-5000-0521",
+          "front": "مُسْتَقِيمٌ",
+          "back": "Düz"
+        },
+        {
+          "id": "arabic-5000-0522",
+          "front": "أَمَامَ",
+          "back": "Önünde"
+        },
+        {
+          "id": "arabic-5000-0523",
+          "front": "خَلْفَ",
+          "back": "Arkasında"
+        },
+        {
+          "id": "arabic-5000-0524",
+          "front": "فَوْقَ",
+          "back": "Üstünde"
+        },
+        {
+          "id": "arabic-5000-0525",
+          "front": "تَحْتَ",
+          "back": "Altında"
+        },
+        {
+          "id": "arabic-5000-0526",
+          "front": "بَيْنَ",
+          "back": "Arasında"
+        },
+        {
+          "id": "arabic-5000-0527",
+          "front": "بِجَانِبِ",
+          "back": "Yanında"
+        },
+        {
+          "id": "arabic-5000-0528",
+          "front": "دَاخِلَ",
+          "back": "İçinde"
+        },
+        {
+          "id": "arabic-5000-0529",
+          "front": "خَارِجَ",
+          "back": "Dışında"
+        },
+        {
+          "id": "arabic-5000-0530",
+          "front": "شَمَالٌ",
+          "back": "Kuzey"
+        },
+        {
+          "id": "arabic-5000-0531",
+          "front": "جَنُوبٌ",
+          "back": "Güney"
+        },
+        {
+          "id": "arabic-5000-0532",
+          "front": "شَرْقٌ",
+          "back": "Doğu"
+        },
+        {
+          "id": "arabic-5000-0533",
+          "front": "غَرْبٌ",
+          "back": "Batı"
+        },
+        {
+          "id": "arabic-5000-0534",
+          "front": "خَرِيطَةٌ",
+          "back": "Harita"
+        },
+        {
+          "id": "arabic-5000-0535",
+          "front": "مَوْقِعٌ",
+          "back": "Konum / Site"
+        },
+        {
+          "id": "arabic-5000-0536",
+          "front": "مَسَافَةٌ",
+          "back": "Mesafe"
+        },
+        {
+          "id": "arabic-5000-0537",
+          "front": "اِتِّجَاهٌ",
+          "back": "Yön"
+        },
+        {
+          "id": "arabic-5000-0538",
+          "front": "مَدْخَلٌ",
+          "back": "Giriş"
+        },
+        {
+          "id": "arabic-5000-0539",
+          "front": "مَخْرَجٌ",
+          "back": "Çıkış"
+        },
+        {
+          "id": "arabic-5000-0540",
+          "front": "مَرْكَزٌ",
+          "back": "Merkez"
+        },
+        {
+          "id": "arabic-5000-0541",
+          "front": "حَيٌّ",
+          "back": "Mahalle"
+        },
+        {
+          "id": "arabic-5000-0542",
+          "front": "عِمَارَةٌ",
+          "back": "Bina"
+        },
+        {
+          "id": "arabic-5000-0543",
+          "front": "شُقَّةٌ",
+          "back": "Daire"
+        },
+        {
+          "id": "arabic-5000-0544",
+          "front": "فُنْدُقٌ",
+          "back": "Otel"
+        },
+        {
+          "id": "arabic-5000-0545",
+          "front": "حَدِيقَةٌ",
+          "back": "Park / Bahçe"
+        },
+        {
+          "id": "arabic-5000-0546",
+          "front": "صَيْدَلِيَّةٌ",
+          "back": "Eczane"
+        },
+        {
+          "id": "arabic-5000-0547",
+          "front": "مَخْبَزٌ",
+          "back": "Fırın"
+        },
+        {
+          "id": "arabic-5000-0548",
+          "front": "مَقْهًى",
+          "back": "Kafe"
+        },
+        {
+          "id": "arabic-5000-0549",
+          "front": "مَكْتَبٌ",
+          "back": "Ofis"
+        },
+        {
+          "id": "arabic-5000-0550",
+          "front": "شُرْطَةٌ",
+          "back": "Polis"
+        },
+        {
+          "id": "arabic-5000-0551",
+          "front": "بَلَدِيَّةٌ",
+          "back": "Belediye"
+        },
+        {
+          "id": "arabic-5000-0552",
+          "front": "سِفَارَةٌ",
+          "back": "Büyükelçilik"
+        },
+        {
+          "id": "arabic-5000-0553",
+          "front": "حُدُودٌ",
+          "back": "Sınır"
+        },
+        {
+          "id": "arabic-5000-0554",
+          "front": "دَوْلَةٌ",
+          "back": "Devlet"
+        },
+        {
+          "id": "arabic-5000-0555",
+          "front": "سَفَرٌ",
+          "back": "Seyahat"
+        },
+        {
+          "id": "arabic-5000-0556",
+          "front": "سَائِحٌ",
+          "back": "Turist"
+        },
+        {
+          "id": "arabic-5000-0557",
+          "front": "وَصَلَ",
+          "back": "Ulaştı"
+        },
+        {
+          "id": "arabic-5000-0558",
+          "front": "غَادَرَ",
+          "back": "Ayrıldı"
+        },
+        {
+          "id": "arabic-5000-0559",
+          "front": "رَكِبَ",
+          "back": "Bindi"
+        },
+        {
+          "id": "arabic-5000-0560",
+          "front": "نَزَلَ",
+          "back": "İndi"
+        },
+        {
+          "id": "arabic-5000-0561",
+          "front": "سَاقَ",
+          "back": "Sürdü"
+        },
+        {
+          "id": "arabic-5000-0562",
+          "front": "مَشَى",
+          "back": "Yürüdü"
+        },
+        {
+          "id": "arabic-5000-0563",
+          "front": "تَوَقَّفَ",
+          "back": "Durdu"
+        },
+        {
+          "id": "arabic-5000-0564",
+          "front": "اِنْتَظَرَ",
+          "back": "Bekledi"
+        },
+        {
+          "id": "arabic-5000-0565",
+          "front": "ضَاعَ",
+          "back": "Kayboldu"
+        },
+        {
+          "id": "arabic-5000-0566",
+          "front": "وَجَدَ",
+          "back": "Buldu"
+        },
+        {
+          "id": "arabic-5000-0567",
+          "front": "بَحَثَ",
+          "back": "Aradı"
+        },
+        {
+          "id": "arabic-5000-0568",
+          "front": "أَصِلُ",
+          "back": "Ulaşıyorum"
+        },
+        {
+          "id": "arabic-5000-0569",
+          "front": "أَرْكَبُ",
+          "back": "Biniyorum"
+        },
+        {
+          "id": "arabic-5000-0570",
+          "front": "أَنْزِلُ",
+          "back": "İniyorum"
+        },
+        {
+          "id": "arabic-5000-0571",
+          "front": "أَمْشِي",
+          "back": "Yürüyorum"
+        },
+        {
+          "id": "arabic-5000-0572",
+          "front": "أَقُودُ",
+          "back": "Sürüyorum"
+        },
+        {
+          "id": "arabic-5000-0573",
+          "front": "أَتَوَقَّفُ",
+          "back": "Duruyorum"
+        },
+        {
+          "id": "arabic-5000-0574",
+          "front": "أَضِيعُ",
+          "back": "Kayboluyorum"
+        },
+        {
+          "id": "arabic-5000-0575",
+          "front": "أَجِدُ",
+          "back": "Buluyorum"
+        },
+        {
+          "id": "arabic-5000-0576",
+          "front": "أَبْحَثُ",
+          "back": "Arıyorum"
+        },
+        {
+          "id": "arabic-5000-0577",
+          "front": "اِسْتَدِرْ",
+          "back": "Dön"
+        },
+        {
+          "id": "arabic-5000-0578",
+          "front": "اِذْهَبْ",
+          "back": "Git"
+        },
+        {
+          "id": "arabic-5000-0579",
+          "front": "تَعَالَ",
+          "back": "Gel"
+        },
+        {
+          "id": "arabic-5000-0580",
+          "front": "اِنْتَظِرْ",
+          "back": "Bekle"
+        },
+        {
+          "id": "arabic-5000-0581",
+          "front": "قِفْ",
+          "back": "Dur"
+        },
+        {
+          "id": "arabic-5000-0582",
+          "front": "اُدْخُلْ",
+          "back": "Gir"
+        },
+        {
+          "id": "arabic-5000-0583",
+          "front": "اُخْرُجْ",
+          "back": "Çık"
+        },
+        {
+          "id": "arabic-5000-0584",
+          "front": "قَرِيبٌ مِنْ",
+          "back": "Yakınında"
+        },
+        {
+          "id": "arabic-5000-0585",
+          "front": "بَعِيدٌ عَنْ",
+          "back": "Uzağında"
+        },
+        {
+          "id": "arabic-5000-0586",
+          "front": "كَمِ الْمَسَافَةُ؟",
+          "back": "Mesafe ne kadar?"
+        },
+        {
+          "id": "arabic-5000-0587",
+          "front": "أَيْنَ الطَّرِيقُ؟",
+          "back": "Yol nerede?"
+        },
+        {
+          "id": "arabic-5000-0588",
+          "front": "أَيْنَ الْمَحَطَّةُ؟",
+          "back": "Durak nerede?"
+        },
+        {
+          "id": "arabic-5000-0589",
+          "front": "أَيْنَ الْمَطَارُ؟",
+          "back": "Havalimanı nerede?"
+        },
+        {
+          "id": "arabic-5000-0590",
+          "front": "أُرِيدُ تَاكْسِي",
+          "back": "Taksi istiyorum"
+        },
+        {
+          "id": "arabic-5000-0591",
+          "front": "تَذْكِرَةٌ وَاحِدَةٌ",
+          "back": "Bir bilet"
+        },
+        {
+          "id": "arabic-5000-0592",
+          "front": "ذَهَابٌ",
+          "back": "Gidiş"
+        },
+        {
+          "id": "arabic-5000-0593",
+          "front": "عَوْدَةٌ",
+          "back": "Dönüş"
+        },
+        {
+          "id": "arabic-5000-0594",
+          "front": "ذَهَابٌ وَإِيَابٌ",
+          "back": "Gidiş-dönüş"
+        },
+        {
+          "id": "arabic-5000-0595",
+          "front": "رِحْلَةٌ مُبَاشِرَةٌ",
+          "back": "Direkt uçuş"
+        },
+        {
+          "id": "arabic-5000-0596",
+          "front": "تَأْخِيرٌ",
+          "back": "Gecikme"
+        },
+        {
+          "id": "arabic-5000-0597",
+          "front": "إِلْغَاءٌ",
+          "back": "İptal"
+        },
+        {
+          "id": "arabic-5000-0598",
+          "front": "جِسْمٌ",
+          "back": "Vücut"
+        },
+        {
+          "id": "arabic-5000-0599",
+          "front": "رَأْسٌ",
+          "back": "Baş"
+        },
+        {
+          "id": "arabic-5000-0600",
+          "front": "شَعْرٌ",
+          "back": "Saç"
+        }
+      ]
+    },
+    {
+      "id": "words-0601-0700",
+      "titleTr": "601–700. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0601",
+          "front": "وَجْهٌ",
+          "back": "Yüz"
+        },
+        {
+          "id": "arabic-5000-0602",
+          "front": "عَيْنٌ",
+          "back": "Göz"
+        },
+        {
+          "id": "arabic-5000-0603",
+          "front": "أُذُنٌ",
+          "back": "Kulak"
+        },
+        {
+          "id": "arabic-5000-0604",
+          "front": "أَنْفٌ",
+          "back": "Burun"
+        },
+        {
+          "id": "arabic-5000-0605",
+          "front": "فَمٌ",
+          "back": "Ağız"
+        },
+        {
+          "id": "arabic-5000-0606",
+          "front": "سِنٌّ",
+          "back": "Diş"
+        },
+        {
+          "id": "arabic-5000-0607",
+          "front": "لِسَانٌ",
+          "back": "Dil"
+        },
+        {
+          "id": "arabic-5000-0608",
+          "front": "رَقَبَةٌ",
+          "back": "Boyun"
+        },
+        {
+          "id": "arabic-5000-0609",
+          "front": "كَتِفٌ",
+          "back": "Omuz"
+        },
+        {
+          "id": "arabic-5000-0610",
+          "front": "ذِرَاعٌ",
+          "back": "Kol"
+        },
+        {
+          "id": "arabic-5000-0611",
+          "front": "يَدٌ",
+          "back": "El"
+        },
+        {
+          "id": "arabic-5000-0612",
+          "front": "إِصْبَعٌ",
+          "back": "Parmak"
+        },
+        {
+          "id": "arabic-5000-0613",
+          "front": "صَدْرٌ",
+          "back": "Göğüs"
+        },
+        {
+          "id": "arabic-5000-0614",
+          "front": "ظَهْرٌ",
+          "back": "Sırt"
+        },
+        {
+          "id": "arabic-5000-0615",
+          "front": "بَطْنٌ",
+          "back": "Karın"
+        },
+        {
+          "id": "arabic-5000-0616",
+          "front": "سَاقٌ",
+          "back": "Bacak"
+        },
+        {
+          "id": "arabic-5000-0617",
+          "front": "رِجْلٌ",
+          "back": "Ayak / Bacak"
+        },
+        {
+          "id": "arabic-5000-0618",
+          "front": "قَدَمٌ",
+          "back": "Ayak"
+        },
+        {
+          "id": "arabic-5000-0619",
+          "front": "قَلْبٌ",
+          "back": "Kalp"
+        },
+        {
+          "id": "arabic-5000-0620",
+          "front": "دَمٌ",
+          "back": "Kan"
+        },
+        {
+          "id": "arabic-5000-0621",
+          "front": "أَلَمٌ",
+          "back": "Ağrı"
+        },
+        {
+          "id": "arabic-5000-0622",
+          "front": "مَرَضٌ",
+          "back": "Hastalık"
+        },
+        {
+          "id": "arabic-5000-0623",
+          "front": "صِحَّةٌ",
+          "back": "Sağlık"
+        },
+        {
+          "id": "arabic-5000-0624",
+          "front": "دَوَاءٌ",
+          "back": "İlaç"
+        },
+        {
+          "id": "arabic-5000-0625",
+          "front": "حَبَّةٌ",
+          "back": "Hap"
+        },
+        {
+          "id": "arabic-5000-0626",
+          "front": "حُمَّى",
+          "back": "Ateş"
+        },
+        {
+          "id": "arabic-5000-0627",
+          "front": "زُكَامٌ",
+          "back": "Nezle"
+        },
+        {
+          "id": "arabic-5000-0628",
+          "front": "سُعَالٌ",
+          "back": "Öksürük"
+        },
+        {
+          "id": "arabic-5000-0629",
+          "front": "صُدَاعٌ",
+          "back": "Baş ağrısı"
+        },
+        {
+          "id": "arabic-5000-0630",
+          "front": "جُرْحٌ",
+          "back": "Yara"
+        },
+        {
+          "id": "arabic-5000-0631",
+          "front": "حَسَاسِيَّةٌ",
+          "back": "Alerji"
+        },
+        {
+          "id": "arabic-5000-0632",
+          "front": "عِيَادَةٌ",
+          "back": "Klinik"
+        },
+        {
+          "id": "arabic-5000-0633",
+          "front": "طَوَارِئُ",
+          "back": "Acil"
+        },
+        {
+          "id": "arabic-5000-0634",
+          "front": "مُسْعِفٌ",
+          "back": "Sağlık görevlisi"
+        },
+        {
+          "id": "arabic-5000-0635",
+          "front": "مُمَرِّضٌ",
+          "back": "Hemşire"
+        },
+        {
+          "id": "arabic-5000-0636",
+          "front": "عِلَاجٌ",
+          "back": "Tedavi"
+        },
+        {
+          "id": "arabic-5000-0637",
+          "front": "فَحْصٌ",
+          "back": "Muayene / Test"
+        },
+        {
+          "id": "arabic-5000-0638",
+          "front": "تَحْلِيلٌ",
+          "back": "Tahlil"
+        },
+        {
+          "id": "arabic-5000-0639",
+          "front": "وَصْفَةٌ",
+          "back": "Reçete"
+        },
+        {
+          "id": "arabic-5000-0640",
+          "front": "حَالَةٌ",
+          "back": "Durum"
+        },
+        {
+          "id": "arabic-5000-0641",
+          "front": "مُرِيضٌ",
+          "back": "Hasta"
+        },
+        {
+          "id": "arabic-5000-0642",
+          "front": "سَلِيمٌ",
+          "back": "Sağlıklı"
+        },
+        {
+          "id": "arabic-5000-0643",
+          "front": "مُتْعَبٌ",
+          "back": "Yorgun"
+        },
+        {
+          "id": "arabic-5000-0644",
+          "front": "مَرِيضٌ جِدًّا",
+          "back": "Çok hasta"
+        },
+        {
+          "id": "arabic-5000-0645",
+          "front": "أَشْعُرُ بِأَلَمٍ",
+          "back": "Ağrım var"
+        },
+        {
+          "id": "arabic-5000-0646",
+          "front": "رَأْسِي يُؤْلِمُنِي",
+          "back": "Başım ağrıyor"
+        },
+        {
+          "id": "arabic-5000-0647",
+          "front": "بَطْنِي يُؤْلِمُنِي",
+          "back": "Karnım ağrıyor"
+        },
+        {
+          "id": "arabic-5000-0648",
+          "front": "عِنْدِي حُمَّى",
+          "back": "Ateşim var"
+        },
+        {
+          "id": "arabic-5000-0649",
+          "front": "عِنْدِي سُعَالٌ",
+          "back": "Öksürüğüm var"
+        },
+        {
+          "id": "arabic-5000-0650",
+          "front": "أَحْتَاجُ طَبِيبًا",
+          "back": "Doktora ihtiyacım var"
+        },
+        {
+          "id": "arabic-5000-0651",
+          "front": "أَحْتَاجُ دَوَاءً",
+          "back": "İlaca ihtiyacım var"
+        },
+        {
+          "id": "arabic-5000-0652",
+          "front": "اِسْتَرِحْ",
+          "back": "Dinlen"
+        },
+        {
+          "id": "arabic-5000-0653",
+          "front": "نَمْ",
+          "back": "Uyu"
+        },
+        {
+          "id": "arabic-5000-0654",
+          "front": "كُلْ",
+          "back": "Ye"
+        },
+        {
+          "id": "arabic-5000-0655",
+          "front": "اِشْرَبْ",
+          "back": "İç"
+        },
+        {
+          "id": "arabic-5000-0656",
+          "front": "تَنَفَّسْ",
+          "back": "Nefes al"
+        },
+        {
+          "id": "arabic-5000-0657",
+          "front": "تَنَفُّسٌ",
+          "back": "Nefes alma"
+        },
+        {
+          "id": "arabic-5000-0658",
+          "front": "نَوْمٌ",
+          "back": "Uyku"
+        },
+        {
+          "id": "arabic-5000-0659",
+          "front": "رَاحَةٌ",
+          "back": "Dinlenme"
+        },
+        {
+          "id": "arabic-5000-0660",
+          "front": "رِيَاضَةٌ",
+          "back": "Spor"
+        },
+        {
+          "id": "arabic-5000-0661",
+          "front": "مَشْيٌ",
+          "back": "Yürüyüş"
+        },
+        {
+          "id": "arabic-5000-0662",
+          "front": "جَرْيٌ",
+          "back": "Koşu"
+        },
+        {
+          "id": "arabic-5000-0663",
+          "front": "قُوَّةٌ",
+          "back": "Güç"
+        },
+        {
+          "id": "arabic-5000-0664",
+          "front": "ضَعْفٌ",
+          "back": "Zayıflık"
+        },
+        {
+          "id": "arabic-5000-0665",
+          "front": "وَزْنٌ",
+          "back": "Kilo / Ağırlık"
+        },
+        {
+          "id": "arabic-5000-0666",
+          "front": "طُولٌ",
+          "back": "Boy / Uzunluk"
+        },
+        {
+          "id": "arabic-5000-0667",
+          "front": "سَمِينٌ",
+          "back": "Kilolu"
+        },
+        {
+          "id": "arabic-5000-0668",
+          "front": "نَحِيفٌ",
+          "back": "Zayıf"
+        },
+        {
+          "id": "arabic-5000-0669",
+          "front": "طَوِيلُ القَامَةِ",
+          "back": "Uzun boylu"
+        },
+        {
+          "id": "arabic-5000-0670",
+          "front": "قَصِيرُ القَامَةِ",
+          "back": "Kısa boylu"
+        },
+        {
+          "id": "arabic-5000-0671",
+          "front": "جِلْدٌ",
+          "back": "Cilt"
+        },
+        {
+          "id": "arabic-5000-0672",
+          "front": "عَظْمٌ",
+          "back": "Kemik"
+        },
+        {
+          "id": "arabic-5000-0673",
+          "front": "عَضَلَةٌ",
+          "back": "Kas"
+        },
+        {
+          "id": "arabic-5000-0674",
+          "front": "مَعِدَةٌ",
+          "back": "Mide"
+        },
+        {
+          "id": "arabic-5000-0675",
+          "front": "رِئَةٌ",
+          "back": "Akciğer"
+        },
+        {
+          "id": "arabic-5000-0676",
+          "front": "كَبِدٌ",
+          "back": "Karaciğer"
+        },
+        {
+          "id": "arabic-5000-0677",
+          "front": "كُلْيَةٌ",
+          "back": "Böbrek"
+        },
+        {
+          "id": "arabic-5000-0678",
+          "front": "عَقْلٌ",
+          "back": "Akıl"
+        },
+        {
+          "id": "arabic-5000-0679",
+          "front": "ذِهْنٌ",
+          "back": "Zihin"
+        },
+        {
+          "id": "arabic-5000-0680",
+          "front": "ذَاكِرَةٌ",
+          "back": "Hafıza"
+        },
+        {
+          "id": "arabic-5000-0681",
+          "front": "تَعَبٌ",
+          "back": "Yorgunluk"
+        },
+        {
+          "id": "arabic-5000-0682",
+          "front": "دُوَارٌ",
+          "back": "Baş dönmesi"
+        },
+        {
+          "id": "arabic-5000-0683",
+          "front": "غَثَيَانٌ",
+          "back": "Bulantı"
+        },
+        {
+          "id": "arabic-5000-0684",
+          "front": "حَرَارَةٌ",
+          "back": "Sıcaklık / Ateş"
+        },
+        {
+          "id": "arabic-5000-0685",
+          "front": "ضَغْطٌ",
+          "back": "Basınç / Tansiyon"
+        },
+        {
+          "id": "arabic-5000-0686",
+          "front": "حَادٌّ",
+          "back": "Şiddetli / Keskin"
+        },
+        {
+          "id": "arabic-5000-0687",
+          "front": "خَطِيرٌ",
+          "back": "Tehlikeli / Ciddi"
+        },
+        {
+          "id": "arabic-5000-0688",
+          "front": "عَادِيٌّ",
+          "back": "Normal"
+        },
+        {
+          "id": "arabic-5000-0689",
+          "front": "مُزْمِنٌ",
+          "back": "Kronik"
+        },
+        {
+          "id": "arabic-5000-0690",
+          "front": "طَبِيعِيٌّ",
+          "back": "Doğal / Normal"
+        },
+        {
+          "id": "arabic-5000-0691",
+          "front": "تَحَسَّنَ",
+          "back": "İyileşti"
+        },
+        {
+          "id": "arabic-5000-0692",
+          "front": "شُفِيَ",
+          "back": "İyileşti"
+        },
+        {
+          "id": "arabic-5000-0693",
+          "front": "مَرِضَ",
+          "back": "Hastalandı"
+        },
+        {
+          "id": "arabic-5000-0694",
+          "front": "أُصِيبَ",
+          "back": "Yaralandı / Yakalandı"
+        },
+        {
+          "id": "arabic-5000-0695",
+          "front": "صِحِّيٌّ",
+          "back": "Sağlıklı / Sağlıkla ilgili"
+        },
+        {
+          "id": "arabic-5000-0696",
+          "front": "شَمْسٌ",
+          "back": "Güneş"
+        },
+        {
+          "id": "arabic-5000-0697",
+          "front": "قَمَرٌ",
+          "back": "Ay"
+        },
+        {
+          "id": "arabic-5000-0698",
+          "front": "نَجْمٌ",
+          "back": "Yıldız"
+        },
+        {
+          "id": "arabic-5000-0699",
+          "front": "سَمَاءٌ",
+          "back": "Gökyüzü"
+        },
+        {
+          "id": "arabic-5000-0700",
+          "front": "سَحَابٌ",
+          "back": "Bulut"
+        }
+      ]
+    },
+    {
+      "id": "words-0701-0800",
+      "titleTr": "701–800. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0701",
+          "front": "مَطَرٌ",
+          "back": "Yağmur"
+        },
+        {
+          "id": "arabic-5000-0702",
+          "front": "ثَلْجٌ",
+          "back": "Kar"
+        },
+        {
+          "id": "arabic-5000-0703",
+          "front": "رِيحٌ",
+          "back": "Rüzgâr"
+        },
+        {
+          "id": "arabic-5000-0704",
+          "front": "جَوٌّ",
+          "back": "Hava"
+        },
+        {
+          "id": "arabic-5000-0705",
+          "front": "حَرٌّ",
+          "back": "Sıcak"
+        },
+        {
+          "id": "arabic-5000-0706",
+          "front": "بَرْدٌ",
+          "back": "Soğuk"
+        },
+        {
+          "id": "arabic-5000-0707",
+          "front": "عَاصِفَةٌ",
+          "back": "Fırtına"
+        },
+        {
+          "id": "arabic-5000-0708",
+          "front": "ضَبَابٌ",
+          "back": "Sis"
+        },
+        {
+          "id": "arabic-5000-0709",
+          "front": "بَحْرٌ",
+          "back": "Deniz"
+        },
+        {
+          "id": "arabic-5000-0710",
+          "front": "نَهْرٌ",
+          "back": "Nehir"
+        },
+        {
+          "id": "arabic-5000-0711",
+          "front": "بُحَيْرَةٌ",
+          "back": "Göl"
+        },
+        {
+          "id": "arabic-5000-0712",
+          "front": "جَبَلٌ",
+          "back": "Dağ"
+        },
+        {
+          "id": "arabic-5000-0713",
+          "front": "وَادٍ",
+          "back": "Vadi"
+        },
+        {
+          "id": "arabic-5000-0714",
+          "front": "صَحْرَاءُ",
+          "back": "Çöl"
+        },
+        {
+          "id": "arabic-5000-0715",
+          "front": "شَجَرَةٌ",
+          "back": "Ağaç"
+        },
+        {
+          "id": "arabic-5000-0716",
+          "front": "زَهْرَةٌ",
+          "back": "Çiçek"
+        },
+        {
+          "id": "arabic-5000-0717",
+          "front": "أَرْضٌ",
+          "back": "Toprak / Yer"
+        },
+        {
+          "id": "arabic-5000-0718",
+          "front": "حَجَرٌ",
+          "back": "Taş"
+        },
+        {
+          "id": "arabic-5000-0719",
+          "front": "رَمْلٌ",
+          "back": "Kum"
+        },
+        {
+          "id": "arabic-5000-0720",
+          "front": "حَيَوَانٌ",
+          "back": "Hayvan"
+        },
+        {
+          "id": "arabic-5000-0721",
+          "front": "قِطٌّ",
+          "back": "Kedi"
+        },
+        {
+          "id": "arabic-5000-0722",
+          "front": "كَلْبٌ",
+          "back": "Köpek"
+        },
+        {
+          "id": "arabic-5000-0723",
+          "front": "حِصَانٌ",
+          "back": "At"
+        },
+        {
+          "id": "arabic-5000-0724",
+          "front": "طَائِرٌ",
+          "back": "Kuş"
+        },
+        {
+          "id": "arabic-5000-0725",
+          "front": "سَمَكٌ",
+          "back": "Balık"
+        },
+        {
+          "id": "arabic-5000-0726",
+          "front": "صَيْفٌ",
+          "back": "Yaz"
+        },
+        {
+          "id": "arabic-5000-0727",
+          "front": "شِتَاءٌ",
+          "back": "Kış"
+        },
+        {
+          "id": "arabic-5000-0728",
+          "front": "رَبِيعٌ",
+          "back": "İlkbahar"
+        },
+        {
+          "id": "arabic-5000-0729",
+          "front": "خَرِيفٌ",
+          "back": "Sonbahar"
+        },
+        {
+          "id": "arabic-5000-0730",
+          "front": "فَجْرٌ",
+          "back": "Şafak"
+        },
+        {
+          "id": "arabic-5000-0731",
+          "front": "ظُهْرٌ",
+          "back": "Öğle"
+        },
+        {
+          "id": "arabic-5000-0732",
+          "front": "عَصْرٌ",
+          "back": "İkindi"
+        },
+        {
+          "id": "arabic-5000-0733",
+          "front": "مَغْرِبٌ",
+          "back": "Akşam / Gün batımı"
+        },
+        {
+          "id": "arabic-5000-0734",
+          "front": "عِشَاءٌ",
+          "back": "Gece vakti"
+        },
+        {
+          "id": "arabic-5000-0735",
+          "front": "لَيْلٌ",
+          "back": "Gece"
+        },
+        {
+          "id": "arabic-5000-0736",
+          "front": "نَهَارٌ",
+          "back": "Gündüz"
+        },
+        {
+          "id": "arabic-5000-0737",
+          "front": "نِهَايَةُ الأُسْبُوعِ",
+          "back": "Hafta sonu"
+        },
+        {
+          "id": "arabic-5000-0738",
+          "front": "عُطْلَةٌ",
+          "back": "Tatil"
+        },
+        {
+          "id": "arabic-5000-0739",
+          "front": "مَوْسِمٌ",
+          "back": "Mevsim"
+        },
+        {
+          "id": "arabic-5000-0740",
+          "front": "تَقْوِيمٌ",
+          "back": "Takvim"
+        },
+        {
+          "id": "arabic-5000-0741",
+          "front": "مَوْعِدٌ",
+          "back": "Tarih / Randevu"
+        },
+        {
+          "id": "arabic-5000-0742",
+          "front": "مُدَّةٌ",
+          "back": "Süre"
+        },
+        {
+          "id": "arabic-5000-0743",
+          "front": "لَحْظَةٌ",
+          "back": "An"
+        },
+        {
+          "id": "arabic-5000-0744",
+          "front": "صَبَاحًا",
+          "back": "Sabahleyin"
+        },
+        {
+          "id": "arabic-5000-0745",
+          "front": "مَسَاءً",
+          "back": "Akşamleyin"
+        },
+        {
+          "id": "arabic-5000-0746",
+          "front": "لَيْلًا",
+          "back": "Geceleyin"
+        },
+        {
+          "id": "arabic-5000-0747",
+          "front": "مُبَكِّرًا",
+          "back": "Erken"
+        },
+        {
+          "id": "arabic-5000-0748",
+          "front": "مُتَأَخِّرًا",
+          "back": "Geç"
+        },
+        {
+          "id": "arabic-5000-0749",
+          "front": "قَرِيبًا",
+          "back": "Yakında"
+        },
+        {
+          "id": "arabic-5000-0750",
+          "front": "بَعْدَ قَلِيلٍ",
+          "back": "Biraz sonra"
+        },
+        {
+          "id": "arabic-5000-0751",
+          "front": "قَبْلَ قَلِيلٍ",
+          "back": "Biraz önce"
+        },
+        {
+          "id": "arabic-5000-0752",
+          "front": "فَوْرًا",
+          "back": "Hemen"
+        },
+        {
+          "id": "arabic-5000-0753",
+          "front": "حَالًا",
+          "back": "Derhal"
+        },
+        {
+          "id": "arabic-5000-0754",
+          "front": "أَوَّلَ أَمْسِ",
+          "back": "Evvelsi gün"
+        },
+        {
+          "id": "arabic-5000-0755",
+          "front": "بَعْدَ غَدٍ",
+          "back": "Öbür gün"
+        },
+        {
+          "id": "arabic-5000-0756",
+          "front": "كُلَّ يَوْمٍ",
+          "back": "Her gün"
+        },
+        {
+          "id": "arabic-5000-0757",
+          "front": "كُلَّ أُسْبُوعٍ",
+          "back": "Her hafta"
+        },
+        {
+          "id": "arabic-5000-0758",
+          "front": "كُلَّ شَهْرٍ",
+          "back": "Her ay"
+        },
+        {
+          "id": "arabic-5000-0759",
+          "front": "كُلَّ سَنَةٍ",
+          "back": "Her yıl"
+        },
+        {
+          "id": "arabic-5000-0760",
+          "front": "مَرَّةٌ",
+          "back": "Bir kez"
+        },
+        {
+          "id": "arabic-5000-0761",
+          "front": "مَرَّتَانِ",
+          "back": "İki kez"
+        },
+        {
+          "id": "arabic-5000-0762",
+          "front": "كَثِيرًا",
+          "back": "Çokça"
+        },
+        {
+          "id": "arabic-5000-0763",
+          "front": "قَلِيلًا",
+          "back": "Azıcık"
+        },
+        {
+          "id": "arabic-5000-0764",
+          "front": "دَائِمًا",
+          "back": "Daima"
+        },
+        {
+          "id": "arabic-5000-0765",
+          "front": "نَادِرًا",
+          "back": "Nadiren"
+        },
+        {
+          "id": "arabic-5000-0766",
+          "front": "فَجْأَةً",
+          "back": "Aniden"
+        },
+        {
+          "id": "arabic-5000-0767",
+          "front": "تَقْرِيبًا",
+          "back": "Yaklaşık"
+        },
+        {
+          "id": "arabic-5000-0768",
+          "front": "تَمَامًا",
+          "back": "Tamamen / Tam olarak"
+        },
+        {
+          "id": "arabic-5000-0769",
+          "front": "خِلَالَ",
+          "back": "Sırasında"
+        },
+        {
+          "id": "arabic-5000-0770",
+          "front": "مُنْذُ",
+          "back": "-den beri"
+        },
+        {
+          "id": "arabic-5000-0771",
+          "front": "حَتَّى",
+          "back": "Kadar"
+        },
+        {
+          "id": "arabic-5000-0772",
+          "front": "عِنْدَ",
+          "back": "Zamanında / Yanında"
+        },
+        {
+          "id": "arabic-5000-0773",
+          "front": "أَثْنَاءَ",
+          "back": "Esnasında"
+        },
+        {
+          "id": "arabic-5000-0774",
+          "front": "بَدَايَةٌ",
+          "back": "Başlangıç"
+        },
+        {
+          "id": "arabic-5000-0775",
+          "front": "نِهَايَةٌ",
+          "back": "Son"
+        },
+        {
+          "id": "arabic-5000-0776",
+          "front": "حَاضِرٌ",
+          "back": "Şimdi / Mevcut"
+        },
+        {
+          "id": "arabic-5000-0777",
+          "front": "طَقْسٌ",
+          "back": "Hava durumu"
+        },
+        {
+          "id": "arabic-5000-0778",
+          "front": "دَرَجَةُ الحَرَارَةِ",
+          "back": "Sıcaklık derecesi"
+        },
+        {
+          "id": "arabic-5000-0779",
+          "front": "مُشْمِسٌ",
+          "back": "Güneşli"
+        },
+        {
+          "id": "arabic-5000-0780",
+          "front": "غَائِمٌ",
+          "back": "Bulutlu"
+        },
+        {
+          "id": "arabic-5000-0781",
+          "front": "مُمْطِرٌ",
+          "back": "Yağmurlu"
+        },
+        {
+          "id": "arabic-5000-0782",
+          "front": "عَاصِفٌ",
+          "back": "Fırtınalı"
+        },
+        {
+          "id": "arabic-5000-0783",
+          "front": "جَافٌّ",
+          "back": "Kuru"
+        },
+        {
+          "id": "arabic-5000-0784",
+          "front": "رَطْبٌ",
+          "back": "Nemli"
+        },
+        {
+          "id": "arabic-5000-0785",
+          "front": "نَسِيمٌ",
+          "back": "Esinti"
+        },
+        {
+          "id": "arabic-5000-0786",
+          "front": "ظِلٌّ",
+          "back": "Gölge"
+        },
+        {
+          "id": "arabic-5000-0787",
+          "front": "ضَوْءٌ",
+          "back": "Işık"
+        },
+        {
+          "id": "arabic-5000-0788",
+          "front": "ظَلَامٌ",
+          "back": "Karanlık"
+        },
+        {
+          "id": "arabic-5000-0789",
+          "front": "طَبِيعَةٌ",
+          "back": "Doğa"
+        },
+        {
+          "id": "arabic-5000-0790",
+          "front": "فَعَلَ",
+          "back": "Yaptı"
+        },
+        {
+          "id": "arabic-5000-0791",
+          "front": "عَمِلَ",
+          "back": "Çalıştı / Yaptı"
+        },
+        {
+          "id": "arabic-5000-0792",
+          "front": "ذَهَبَ",
+          "back": "Gitti"
+        },
+        {
+          "id": "arabic-5000-0793",
+          "front": "جَاءَ",
+          "back": "Geldi"
+        },
+        {
+          "id": "arabic-5000-0794",
+          "front": "رَجَعَ",
+          "back": "Döndü"
+        },
+        {
+          "id": "arabic-5000-0795",
+          "front": "دَخَلَ",
+          "back": "Girdi"
+        },
+        {
+          "id": "arabic-5000-0796",
+          "front": "خَرَجَ",
+          "back": "Çıktı"
+        },
+        {
+          "id": "arabic-5000-0797",
+          "front": "جَلَسَ",
+          "back": "Oturdu"
+        },
+        {
+          "id": "arabic-5000-0798",
+          "front": "وَقَفَ",
+          "back": "Ayağa kalktı / Durdu"
+        },
+        {
+          "id": "arabic-5000-0799",
+          "front": "نَامَ",
+          "back": "Uyudu"
+        },
+        {
+          "id": "arabic-5000-0800",
+          "front": "اِسْتَيْقَظَ",
+          "back": "Uyandı"
+        }
+      ]
+    },
+    {
+      "id": "words-0801-0900",
+      "titleTr": "801–900. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0801",
+          "front": "أَكَلَ",
+          "back": "Yedi"
+        },
+        {
+          "id": "arabic-5000-0802",
+          "front": "شَرِبَ",
+          "back": "İçti"
+        },
+        {
+          "id": "arabic-5000-0803",
+          "front": "قَرَأَ",
+          "back": "Okudu"
+        },
+        {
+          "id": "arabic-5000-0804",
+          "front": "كَتَبَ",
+          "back": "Yazdı"
+        },
+        {
+          "id": "arabic-5000-0805",
+          "front": "تَكَلَّمَ",
+          "back": "Konuştu"
+        },
+        {
+          "id": "arabic-5000-0806",
+          "front": "سَمِعَ",
+          "back": "Duydu"
+        },
+        {
+          "id": "arabic-5000-0807",
+          "front": "رَأَى",
+          "back": "Gördü"
+        },
+        {
+          "id": "arabic-5000-0808",
+          "front": "نَظَرَ",
+          "back": "Baktı"
+        },
+        {
+          "id": "arabic-5000-0809",
+          "front": "فَهِمَ",
+          "back": "Anladı"
+        },
+        {
+          "id": "arabic-5000-0810",
+          "front": "عَرَفَ",
+          "back": "Bildi"
+        },
+        {
+          "id": "arabic-5000-0811",
+          "front": "تَعَلَّمَ",
+          "back": "Öğrendi"
+        },
+        {
+          "id": "arabic-5000-0812",
+          "front": "عَلَّمَ",
+          "back": "Öğretti"
+        },
+        {
+          "id": "arabic-5000-0813",
+          "front": "سَأَلَ",
+          "back": "Sordu"
+        },
+        {
+          "id": "arabic-5000-0814",
+          "front": "أَجَابَ",
+          "back": "Cevap verdi"
+        },
+        {
+          "id": "arabic-5000-0815",
+          "front": "فَتَحَ",
+          "back": "Açtı"
+        },
+        {
+          "id": "arabic-5000-0816",
+          "front": "أَغْلَقَ",
+          "back": "Kapattı"
+        },
+        {
+          "id": "arabic-5000-0817",
+          "front": "أَخَذَ",
+          "back": "Aldı"
+        },
+        {
+          "id": "arabic-5000-0818",
+          "front": "أَعْطَى",
+          "back": "Verdi"
+        },
+        {
+          "id": "arabic-5000-0819",
+          "front": "وَضَعَ",
+          "back": "Koydu"
+        },
+        {
+          "id": "arabic-5000-0820",
+          "front": "رَفَعَ",
+          "back": "Kaldırdı"
+        },
+        {
+          "id": "arabic-5000-0821",
+          "front": "حَمَلَ",
+          "back": "Taşıdı"
+        },
+        {
+          "id": "arabic-5000-0822",
+          "front": "تَرَكَ",
+          "back": "Bıraktı"
+        },
+        {
+          "id": "arabic-5000-0823",
+          "front": "فَقَدَ",
+          "back": "Kaybetti"
+        },
+        {
+          "id": "arabic-5000-0824",
+          "front": "اِشْتَرَى",
+          "back": "Satın aldı"
+        },
+        {
+          "id": "arabic-5000-0825",
+          "front": "بَاعَ",
+          "back": "Sattı"
+        },
+        {
+          "id": "arabic-5000-0826",
+          "front": "دَفَعَ",
+          "back": "Ödedi"
+        },
+        {
+          "id": "arabic-5000-0827",
+          "front": "طَلَبَ",
+          "back": "İstedi / Sipariş verdi"
+        },
+        {
+          "id": "arabic-5000-0828",
+          "front": "اِسْتَخْدَمَ",
+          "back": "Kullandı"
+        },
+        {
+          "id": "arabic-5000-0829",
+          "front": "حَاوَلَ",
+          "back": "Denedi"
+        },
+        {
+          "id": "arabic-5000-0830",
+          "front": "بَدَأَ",
+          "back": "Başladı"
+        },
+        {
+          "id": "arabic-5000-0831",
+          "front": "اِنْتَهَى",
+          "back": "Bitti"
+        },
+        {
+          "id": "arabic-5000-0832",
+          "front": "سَاعَدَ",
+          "back": "Yardım etti"
+        },
+        {
+          "id": "arabic-5000-0833",
+          "front": "اِتَّصَلَ",
+          "back": "Aradı / İletişime geçti"
+        },
+        {
+          "id": "arabic-5000-0834",
+          "front": "أَرْسَلَ",
+          "back": "Gönderdi"
+        },
+        {
+          "id": "arabic-5000-0835",
+          "front": "اِسْتَقْبَلَ",
+          "back": "Karşıladı / Aldı"
+        },
+        {
+          "id": "arabic-5000-0836",
+          "front": "زَارَ",
+          "back": "Ziyaret etti"
+        },
+        {
+          "id": "arabic-5000-0837",
+          "front": "لَعِبَ",
+          "back": "Oynadı"
+        },
+        {
+          "id": "arabic-5000-0838",
+          "front": "فَازَ",
+          "back": "Kazandı"
+        },
+        {
+          "id": "arabic-5000-0839",
+          "front": "خَسِرَ",
+          "back": "Kaybetti"
+        },
+        {
+          "id": "arabic-5000-0840",
+          "front": "ضَحِكَ",
+          "back": "Güldü"
+        },
+        {
+          "id": "arabic-5000-0841",
+          "front": "بَكَى",
+          "back": "Ağladı"
+        },
+        {
+          "id": "arabic-5000-0842",
+          "front": "أَحَبَّ",
+          "back": "Sevdi"
+        },
+        {
+          "id": "arabic-5000-0843",
+          "front": "كَرِهَ",
+          "back": "Nefret etti"
+        },
+        {
+          "id": "arabic-5000-0844",
+          "front": "خَافَ",
+          "back": "Korktu"
+        },
+        {
+          "id": "arabic-5000-0845",
+          "front": "فَرِحَ",
+          "back": "Sevindi"
+        },
+        {
+          "id": "arabic-5000-0846",
+          "front": "حَزِنَ",
+          "back": "Üzüldü"
+        },
+        {
+          "id": "arabic-5000-0847",
+          "front": "غَضِبَ",
+          "back": "Öfkelendi"
+        },
+        {
+          "id": "arabic-5000-0848",
+          "front": "تَذَكَّرَ",
+          "back": "Hatırladı"
+        },
+        {
+          "id": "arabic-5000-0849",
+          "front": "نَسِيَ",
+          "back": "Unuttu"
+        },
+        {
+          "id": "arabic-5000-0850",
+          "front": "فَكَّرَ",
+          "back": "Düşündü"
+        },
+        {
+          "id": "arabic-5000-0851",
+          "front": "شَعَرَ",
+          "back": "Hissetti"
+        },
+        {
+          "id": "arabic-5000-0852",
+          "front": "اِحْتَاجَ",
+          "back": "İhtiyaç duydu"
+        },
+        {
+          "id": "arabic-5000-0853",
+          "front": "أَرَادَ",
+          "back": "İstedi"
+        },
+        {
+          "id": "arabic-5000-0854",
+          "front": "اِسْتَطَاعَ",
+          "back": "Yapabildi"
+        },
+        {
+          "id": "arabic-5000-0855",
+          "front": "وَجَبَ",
+          "back": "Gerekli oldu"
+        },
+        {
+          "id": "arabic-5000-0856",
+          "front": "سَمَحَ",
+          "back": "İzin verdi"
+        },
+        {
+          "id": "arabic-5000-0857",
+          "front": "مَنَعَ",
+          "back": "Engelledi / Yasakladı"
+        },
+        {
+          "id": "arabic-5000-0858",
+          "front": "بَقِيَ",
+          "back": "Kaldı"
+        },
+        {
+          "id": "arabic-5000-0859",
+          "front": "عَاشَ",
+          "back": "Yaşadı"
+        },
+        {
+          "id": "arabic-5000-0860",
+          "front": "مَاتَ",
+          "back": "Öldü"
+        },
+        {
+          "id": "arabic-5000-0861",
+          "front": "وُلِدَ",
+          "back": "Doğdu"
+        },
+        {
+          "id": "arabic-5000-0862",
+          "front": "تَغَيَّرَ",
+          "back": "Değişti"
+        },
+        {
+          "id": "arabic-5000-0863",
+          "front": "أَصْبَحَ",
+          "back": "Oldu / Sabah oldu"
+        },
+        {
+          "id": "arabic-5000-0864",
+          "front": "كَانَ",
+          "back": "İdi / Oldu"
+        },
+        {
+          "id": "arabic-5000-0865",
+          "front": "صَارَ",
+          "back": "Oldu / Dönüştü"
+        },
+        {
+          "id": "arabic-5000-0866",
+          "front": "سَافَرَ",
+          "back": "Seyahat etti"
+        },
+        {
+          "id": "arabic-5000-0867",
+          "front": "عَادَ",
+          "back": "Geri döndü"
+        },
+        {
+          "id": "arabic-5000-0868",
+          "front": "سَكَنَ",
+          "back": "İkamet etti"
+        },
+        {
+          "id": "arabic-5000-0869",
+          "front": "بَنَى",
+          "back": "İnşa etti"
+        },
+        {
+          "id": "arabic-5000-0870",
+          "front": "كَسَرَ",
+          "back": "Kırdı"
+        },
+        {
+          "id": "arabic-5000-0871",
+          "front": "أَصْلَحَ",
+          "back": "Tamir etti"
+        },
+        {
+          "id": "arabic-5000-0872",
+          "front": "غَسَلَ",
+          "back": "Yıkadı"
+        },
+        {
+          "id": "arabic-5000-0873",
+          "front": "نَظَّفَ",
+          "back": "Temizledi"
+        },
+        {
+          "id": "arabic-5000-0874",
+          "front": "طَبَخَ",
+          "back": "Pişirdi"
+        },
+        {
+          "id": "arabic-5000-0875",
+          "front": "قَطَعَ",
+          "back": "Kesti"
+        },
+        {
+          "id": "arabic-5000-0876",
+          "front": "لَبِسَ",
+          "back": "Giydi"
+        },
+        {
+          "id": "arabic-5000-0877",
+          "front": "خَلَعَ",
+          "back": "Çıkardı"
+        },
+        {
+          "id": "arabic-5000-0878",
+          "front": "اِسْتَحَمَّ",
+          "back": "Duş aldı"
+        },
+        {
+          "id": "arabic-5000-0879",
+          "front": "حَلَقَ",
+          "back": "Tıraş oldu"
+        },
+        {
+          "id": "arabic-5000-0880",
+          "front": "رَكَضَ",
+          "back": "Koştu"
+        },
+        {
+          "id": "arabic-5000-0881",
+          "front": "سَبَحَ",
+          "back": "Yüzdü"
+        },
+        {
+          "id": "arabic-5000-0882",
+          "front": "قَادَ",
+          "back": "Sürdü"
+        },
+        {
+          "id": "arabic-5000-0883",
+          "front": "تَحَرَّكَ",
+          "back": "Hareket etti"
+        },
+        {
+          "id": "arabic-5000-0884",
+          "front": "حَيَاةٌ",
+          "back": "Hayat"
+        },
+        {
+          "id": "arabic-5000-0885",
+          "front": "مَوْتٌ",
+          "back": "Ölüm"
+        },
+        {
+          "id": "arabic-5000-0886",
+          "front": "دُنْيَا",
+          "back": "Dünya"
+        },
+        {
+          "id": "arabic-5000-0887",
+          "front": "عَالَمٌ",
+          "back": "Dünya / Âlem"
+        },
+        {
+          "id": "arabic-5000-0888",
+          "front": "مُجْتَمَعٌ",
+          "back": "Toplum"
+        },
+        {
+          "id": "arabic-5000-0889",
+          "front": "شَعْبٌ",
+          "back": "Halk"
+        },
+        {
+          "id": "arabic-5000-0890",
+          "front": "حُكُومَةٌ",
+          "back": "Hükûmet"
+        },
+        {
+          "id": "arabic-5000-0891",
+          "front": "نِظَامٌ",
+          "back": "Sistem"
+        },
+        {
+          "id": "arabic-5000-0892",
+          "front": "قَانُونٌ",
+          "back": "Kanun"
+        },
+        {
+          "id": "arabic-5000-0893",
+          "front": "أَمْنٌ",
+          "back": "Güvenlik"
+        },
+        {
+          "id": "arabic-5000-0894",
+          "front": "سَلَامٌ",
+          "back": "Barış"
+        },
+        {
+          "id": "arabic-5000-0895",
+          "front": "حَرْبٌ",
+          "back": "Savaş"
+        },
+        {
+          "id": "arabic-5000-0896",
+          "front": "تِجَارَةٌ",
+          "back": "Ticaret"
+        },
+        {
+          "id": "arabic-5000-0897",
+          "front": "شَرِكَةٌ",
+          "back": "Şirket"
+        },
+        {
+          "id": "arabic-5000-0898",
+          "front": "عَمَلٌ",
+          "back": "İş"
+        },
+        {
+          "id": "arabic-5000-0899",
+          "front": "وَظِيفَةٌ",
+          "back": "Meslek / İş"
+        },
+        {
+          "id": "arabic-5000-0900",
+          "front": "رَاتِبٌ",
+          "back": "Maaş"
+        }
+      ]
+    },
+    {
+      "id": "words-0901-1000",
+      "titleTr": "901–1000. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-0901",
+          "front": "دَخْلٌ",
+          "back": "Gelir"
+        },
+        {
+          "id": "arabic-5000-0902",
+          "front": "مَصْرُوفٌ",
+          "back": "Harcama"
+        },
+        {
+          "id": "arabic-5000-0903",
+          "front": "حَاجَةٌ",
+          "back": "İhtiyaç / Şey"
+        },
+        {
+          "id": "arabic-5000-0904",
+          "front": "فُرْصَةٌ",
+          "back": "Fırsat"
+        },
+        {
+          "id": "arabic-5000-0905",
+          "front": "خُطَّةٌ",
+          "back": "Plan"
+        },
+        {
+          "id": "arabic-5000-0906",
+          "front": "هَدَفٌ",
+          "back": "Hedef"
+        },
+        {
+          "id": "arabic-5000-0907",
+          "front": "قَرَارٌ",
+          "back": "Karar"
+        },
+        {
+          "id": "arabic-5000-0908",
+          "front": "سَبَبٌ",
+          "back": "Sebep"
+        },
+        {
+          "id": "arabic-5000-0909",
+          "front": "طَرِيقَةٌ",
+          "back": "Yöntem"
+        },
+        {
+          "id": "arabic-5000-0910",
+          "front": "شَكْلٌ",
+          "back": "Şekil"
+        },
+        {
+          "id": "arabic-5000-0911",
+          "front": "جُزْءٌ",
+          "back": "Parça"
+        },
+        {
+          "id": "arabic-5000-0912",
+          "front": "مِقْدَارٌ",
+          "back": "Miktar"
+        },
+        {
+          "id": "arabic-5000-0913",
+          "front": "عَدَدٌ",
+          "back": "Sayı"
+        },
+        {
+          "id": "arabic-5000-0914",
+          "front": "فَرْقٌ",
+          "back": "Fark"
+        },
+        {
+          "id": "arabic-5000-0915",
+          "front": "مِثْلٌ",
+          "back": "Gibi / Benzer"
+        },
+        {
+          "id": "arabic-5000-0916",
+          "front": "نَفْسٌ",
+          "back": "Aynı / Nefis"
+        },
+        {
+          "id": "arabic-5000-0917",
+          "front": "سَبَبٌ",
+          "back": "Neden"
+        },
+        {
+          "id": "arabic-5000-0918",
+          "front": "خِيَارٌ",
+          "back": "Seçenek"
+        },
+        {
+          "id": "arabic-5000-0919",
+          "front": "تَجْرِبَةٌ",
+          "back": "Deneyim"
+        },
+        {
+          "id": "arabic-5000-0920",
+          "front": "ذِكْرَى",
+          "back": "Hatıra"
+        },
+        {
+          "id": "arabic-5000-0921",
+          "front": "أَمَلٌ",
+          "back": "Umut"
+        },
+        {
+          "id": "arabic-5000-0922",
+          "front": "حُلْمٌ",
+          "back": "Rüya / Hayal"
+        },
+        {
+          "id": "arabic-5000-0923",
+          "front": "خَوْفٌ",
+          "back": "Korku"
+        },
+        {
+          "id": "arabic-5000-0924",
+          "front": "فَرَحٌ",
+          "back": "Sevinç"
+        },
+        {
+          "id": "arabic-5000-0925",
+          "front": "حُزْنٌ",
+          "back": "Üzüntü"
+        },
+        {
+          "id": "arabic-5000-0926",
+          "front": "غَضَبٌ",
+          "back": "Öfke"
+        },
+        {
+          "id": "arabic-5000-0927",
+          "front": "وَاقِعٌ",
+          "back": "Gerçeklik"
+        },
+        {
+          "id": "arabic-5000-0928",
+          "front": "حَقِيقَةٌ",
+          "back": "Gerçek"
+        },
+        {
+          "id": "arabic-5000-0929",
+          "front": "قِيمَةٌ",
+          "back": "Değer"
+        },
+        {
+          "id": "arabic-5000-0930",
+          "front": "أَهَمِّيَّةٌ",
+          "back": "Önem"
+        },
+        {
+          "id": "arabic-5000-0931",
+          "front": "اِهْتِمَامٌ",
+          "back": "İlgi"
+        },
+        {
+          "id": "arabic-5000-0932",
+          "front": "مَسْؤُولِيَّةٌ",
+          "back": "Sorumluluk"
+        },
+        {
+          "id": "arabic-5000-0933",
+          "front": "حُرِّيَّةٌ",
+          "back": "Özgürlük"
+        },
+        {
+          "id": "arabic-5000-0934",
+          "front": "عَدَالَةٌ",
+          "back": "Adalet"
+        },
+        {
+          "id": "arabic-5000-0935",
+          "front": "ثِقَةٌ",
+          "back": "Güven"
+        },
+        {
+          "id": "arabic-5000-0936",
+          "front": "صَبْرٌ",
+          "back": "Sabır"
+        },
+        {
+          "id": "arabic-5000-0937",
+          "front": "شَجَاعَةٌ",
+          "back": "Cesaret"
+        },
+        {
+          "id": "arabic-5000-0938",
+          "front": "خَسَارَةٌ",
+          "back": "Kayıp"
+        },
+        {
+          "id": "arabic-5000-0939",
+          "front": "مُحَاوَلَةٌ",
+          "back": "Deneme / Girişim"
+        },
+        {
+          "id": "arabic-5000-0940",
+          "front": "تَغْيِيرٌ",
+          "back": "Değişim"
+        },
+        {
+          "id": "arabic-5000-0941",
+          "front": "تَطَوُّرٌ",
+          "back": "Gelişim"
+        },
+        {
+          "id": "arabic-5000-0942",
+          "front": "تَقَدُّمٌ",
+          "back": "İlerleme"
+        },
+        {
+          "id": "arabic-5000-0943",
+          "front": "مُسْتَقِلٌّ",
+          "back": "Bağımsız"
+        },
+        {
+          "id": "arabic-5000-0944",
+          "front": "مُخْتَلِفٌ",
+          "back": "Farklı"
+        },
+        {
+          "id": "arabic-5000-0945",
+          "front": "مُشَابِهٌ",
+          "back": "Benzer"
+        },
+        {
+          "id": "arabic-5000-0946",
+          "front": "خَاصٌّ",
+          "back": "Özel"
+        },
+        {
+          "id": "arabic-5000-0947",
+          "front": "عَامٌّ",
+          "back": "Genel"
+        },
+        {
+          "id": "arabic-5000-0948",
+          "front": "مَعْرُوفٌ",
+          "back": "Bilinen / Ünlü"
+        },
+        {
+          "id": "arabic-5000-0949",
+          "front": "مَجْهُولٌ",
+          "back": "Bilinmeyen"
+        },
+        {
+          "id": "arabic-5000-0950",
+          "front": "حَقِيقِيٌّ",
+          "back": "Gerçek"
+        },
+        {
+          "id": "arabic-5000-0951",
+          "front": "غَرِيبٌ",
+          "back": "Garip / Yabancı"
+        },
+        {
+          "id": "arabic-5000-0952",
+          "front": "بَسِيطٌ",
+          "back": "Basit"
+        },
+        {
+          "id": "arabic-5000-0953",
+          "front": "مُعَقَّدٌ",
+          "back": "Karmaşık"
+        },
+        {
+          "id": "arabic-5000-0954",
+          "front": "مُرِيحٌ",
+          "back": "Rahat"
+        },
+        {
+          "id": "arabic-5000-0955",
+          "front": "مُزْعِجٌ",
+          "back": "Rahatsız edici"
+        },
+        {
+          "id": "arabic-5000-0956",
+          "front": "هَادِئٌ",
+          "back": "Sakin"
+        },
+        {
+          "id": "arabic-5000-0957",
+          "front": "صَاخِبٌ",
+          "back": "Gürültülü"
+        },
+        {
+          "id": "arabic-5000-0958",
+          "front": "آمِنٌ",
+          "back": "Güvenli"
+        },
+        {
+          "id": "arabic-5000-0959",
+          "front": "خَطِيرٌ",
+          "back": "Tehlikeli"
+        },
+        {
+          "id": "arabic-5000-0960",
+          "front": "مَشْهُورٌ",
+          "back": "Meşhur"
+        },
+        {
+          "id": "arabic-5000-0961",
+          "front": "مُمْتَازٌ",
+          "back": "Mükemmel"
+        },
+        {
+          "id": "arabic-5000-0962",
+          "front": "مُمْتِعٌ",
+          "back": "Eğlenceli"
+        },
+        {
+          "id": "arabic-5000-0963",
+          "front": "مُمِلٌّ",
+          "back": "Sıkıcı"
+        },
+        {
+          "id": "arabic-5000-0964",
+          "front": "مُهْتَمٌّ",
+          "back": "İlgili"
+        },
+        {
+          "id": "arabic-5000-0965",
+          "front": "مُسْتَعِدٌّ",
+          "back": "Hazır"
+        },
+        {
+          "id": "arabic-5000-0966",
+          "front": "مُتَأَكِّدٌ",
+          "back": "Emin"
+        },
+        {
+          "id": "arabic-5000-0967",
+          "front": "مُحْتَاجٌ",
+          "back": "Muhtaç / İhtiyacı olan"
+        },
+        {
+          "id": "arabic-5000-0968",
+          "front": "سَرِيعًا",
+          "back": "Hızlıca"
+        },
+        {
+          "id": "arabic-5000-0969",
+          "front": "بِهُدُوءٍ",
+          "back": "Sakin şekilde"
+        },
+        {
+          "id": "arabic-5000-0970",
+          "front": "بِسُهُولَةٍ",
+          "back": "Kolayca"
+        },
+        {
+          "id": "arabic-5000-0971",
+          "front": "بِصُعُوبَةٍ",
+          "back": "Zorlukla"
+        },
+        {
+          "id": "arabic-5000-0972",
+          "front": "بِالضَّبْطِ",
+          "back": "Tam olarak"
+        },
+        {
+          "id": "arabic-5000-0973",
+          "front": "إِنْ شَاءَ اللهُ",
+          "back": "Allah dilerse / İnşallah"
+        },
+        {
+          "id": "arabic-5000-0974",
+          "front": "مُبَاشِر",
+          "back": "doğrudan doğruya"
+        },
+        {
+          "id": "arabic-5000-0975",
+          "front": "عَرَبِيَّة",
+          "back": "Arap"
+        },
+        {
+          "id": "arabic-5000-0976",
+          "front": "إِجْرَاء",
+          "back": "işlem; önlem"
+        },
+        {
+          "id": "arabic-5000-0977",
+          "front": "مُسَلْسَل",
+          "back": "dizi"
+        },
+        {
+          "id": "arabic-5000-0978",
+          "front": "بَيْع",
+          "back": "satış"
+        },
+        {
+          "id": "arabic-5000-0979",
+          "front": "أَصْل",
+          "back": "kaynak; kök"
+        },
+        {
+          "id": "arabic-5000-0980",
+          "front": "نِطَاق",
+          "back": "kapsam; alan"
+        },
+        {
+          "id": "arabic-5000-0981",
+          "front": "مُؤْتَمَر",
+          "back": "konferans"
+        },
+        {
+          "id": "arabic-5000-0982",
+          "front": "طَبْعًا",
+          "back": "tabii; tabii ki"
+        },
+        {
+          "id": "arabic-5000-0983",
+          "front": "خَلَقَ",
+          "back": "meydana getirmek; oluşturmak"
+        },
+        {
+          "id": "arabic-5000-0984",
+          "front": "طَرَقَ",
+          "back": "vurmak; çalmak"
+        },
+        {
+          "id": "arabic-5000-0985",
+          "front": "سِيَاسَة",
+          "back": "siyaset; politika"
+        },
+        {
+          "id": "arabic-5000-0986",
+          "front": "قَرَّبَ",
+          "back": "yaklaştırmak"
+        },
+        {
+          "id": "arabic-5000-0987",
+          "front": "سَبَقَ",
+          "back": "önce gitmek; önce gelmek"
+        },
+        {
+          "id": "arabic-5000-0988",
+          "front": "مَجَلَّة",
+          "back": "dergi"
+        },
+        {
+          "id": "arabic-5000-0989",
+          "front": "رَائِع",
+          "back": "harika"
+        },
+        {
+          "id": "arabic-5000-0990",
+          "front": "كَافَّة",
+          "back": "tümü; tamamı"
+        },
+        {
+          "id": "arabic-5000-0991",
+          "front": "أَخِيرًا",
+          "back": "sonunda"
+        },
+        {
+          "id": "arabic-5000-0992",
+          "front": "قَائِد",
+          "back": "lider; önder"
+        },
+        {
+          "id": "arabic-5000-0993",
+          "front": "جَمَاعَة",
+          "back": "topluluk; grup"
+        },
+        {
+          "id": "arabic-5000-0994",
+          "front": "عَرَبِيّ",
+          "back": "Arap"
+        },
+        {
+          "id": "arabic-5000-0995",
+          "front": "نَاحِيَة",
+          "back": "alan; bölge"
+        },
+        {
+          "id": "arabic-5000-0996",
+          "front": "وَصَفَ",
+          "back": "betimlemek; tarif etmek"
+        },
+        {
+          "id": "arabic-5000-0997",
+          "front": "نُور",
+          "back": "ışık"
+        },
+        {
+          "id": "arabic-5000-0998",
+          "front": "حَاوَلَ",
+          "back": "denemek; girişmek"
+        },
+        {
+          "id": "arabic-5000-0999",
+          "front": "أَسَاس",
+          "back": "temel"
+        },
+        {
+          "id": "arabic-5000-1000",
+          "front": "حَجْم",
+          "back": "hacim"
+        }
+      ]
+    }
+  ]
+}

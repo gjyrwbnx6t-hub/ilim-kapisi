@@ -9,27 +9,36 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Ana kimlik: koyu kömür/lacivert navbar + altın vurgu
+        // İznik Çini Mavisi & Sıcak Fildişi Krem — birleşik site paleti
         ink: {
-          DEFAULT: "#111827",
-          light: "#1f2937",
+          DEFAULT: "#0F2A4A",
+          light: "#1B3F6B",
         },
         gold: {
-          DEFAULT: "#D4A017",
-          light: "#F4C542",
+          DEFAULT: "#E5A93C",
+          light: "#F4CC76",
+          dark: "#9A6B1A",
         },
-        // Yeşil ikincil vurgu olarak korunur
         primary: {
-          DEFAULT: "#065f46",
-          dark: "#064e3b",
-          light: "#f0fdf4",
+          DEFAULT: "#1D4E89",
+          dark: "#163B68",
+          light: "#EAF2FA",
+        },
+        skyline: {
+          DEFAULT: "#3B82C4",
+          light: "#DCEBF8",
         },
         accent: {
-          DEFAULT: "#fcd34d",
+          DEFAULT: "#E5A93C",
+        },
+        cream: {
+          DEFAULT: "#F1E9DA",
+          light: "#FFFDF9",
+          border: "#E2D9C8",
         },
         surface: {
-          DEFAULT: "#f8fafc",
-          muted: "#64748b",
+          DEFAULT: "#FAF6EE",
+          muted: "#5B6B7C",
         },
       },
       fontFamily: {

@@ -4,9 +4,14 @@ import { isSupabaseConfigured } from "@/lib/supabase/config";
 import type { ActivityEvent } from "@/lib/supabase/types";
 import {
   buildRearapcaAnalytics,
+  getAnalyticsRangeStartIso,
   isAnalyticsRange,
   type AnalyticsRange,
 } from "@/lib/rearapca-analytics";
+import {
+  fetchRearapcaEvents,
+  fetchRearapcaProgressSnapshots,
+} from "@/lib/rearapca-progress-store";
 
 function emptyAnalytics(range: AnalyticsRange) {
   return buildRearapcaAnalytics({ events: [], range });
@@ -52,20 +57,34 @@ export async function GET(request: NextRequest) {
     targetUserId = studentId;
   }
 
-  const { data, error } = await supabase
-    .from("activity_events")
-    .select("*")
-    .eq("user_id", targetUserId)
-    .eq("type", "vocab")
-    .order("created_at", { ascending: true })
-    .limit(10000);
+  const {
+    snapshots,
+    events: fallbackEvents,
+    source,
+    error: progressError,
+  } = await fetchRearapcaProgressSnapshots(supabase, targetUserId);
 
-  if (error) {
-    return NextResponse.json({ error: error.message }, { status: 500 });
+  if (progressError) {
+    return NextResponse.json({ error: progressError.message }, { status: 500 });
+  }
+
+  let events: ActivityEvent[] = fallbackEvents ?? [];
+  if (source === "table") {
+    const eventsResult = await fetchRearapcaEvents(supabase, targetUserId, {
+      since: getAnalyticsRangeStartIso(range),
+    });
+    if (eventsResult.error) {
+      return NextResponse.json(
+        { error: eventsResult.error.message },
+        { status: 500 },
+      );
+    }
+    events = eventsResult.data;
   }
 
   const analytics = buildRearapcaAnalytics({
-    events: (data ?? []) as ActivityEvent[],
+    events,
+    snapshots,
     range,
   });
 

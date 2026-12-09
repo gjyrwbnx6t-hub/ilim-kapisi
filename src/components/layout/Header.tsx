@@ -1,5 +1,7 @@
 import Link from "next/link";
 import NavLinks from "@/components/layout/NavLinks";
+import { fetchGamificationCompactSummary } from "@/lib/gamification-store";
+import type { GamificationCompactSummary } from "@/lib/gamification-types";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { createClient } from "@/lib/supabase/server";
 import { isBootstrapTeacherEmail } from "@/lib/teacher-accounts";
@@ -12,6 +14,7 @@ import { isBootstrapTeacherEmail } from "@/lib/teacher-accounts";
 export default async function Header() {
   let isAuthed = false;
   let isTeacher = false;
+  let initialGamification: GamificationCompactSummary | null = null;
 
   if (isSupabaseConfigured()) {
     const supabase = await createClient();
@@ -21,12 +24,16 @@ export default async function Header() {
 
     if (user) {
       isAuthed = true;
-      const { data: profile } = await supabase
-        .from("profiles")
-        .select("role")
-        .eq("id", user.id)
-        .single();
+      const [{ data: profile }, compactGamification] = await Promise.all([
+        supabase
+          .from("profiles")
+          .select("role")
+          .eq("id", user.id)
+          .single(),
+        fetchGamificationCompactSummary(supabase, user.id, { canWrite: true }),
+      ]);
       isTeacher = (profile as { role?: string } | null)?.role === "teacher";
+      initialGamification = compactGamification;
 
       if (!isTeacher && isBootstrapTeacherEmail(user.email)) {
         const { data: syncedProfile } = await supabase.rpc(
@@ -50,7 +57,11 @@ export default async function Header() {
         İlim Kapısı
       </Link>
 
-      <NavLinks isAuthed={isAuthed} isTeacher={isTeacher} />
+      <NavLinks
+        isAuthed={isAuthed}
+        isTeacher={isTeacher}
+        initialGamification={initialGamification}
+      />
     </header>
   );
 }

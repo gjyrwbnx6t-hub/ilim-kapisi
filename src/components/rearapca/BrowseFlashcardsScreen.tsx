@@ -496,7 +496,7 @@ export default function BrowseFlashcardsScreen({
         </div>
       </div>
 
-      <div className="rearapca-footer fixed bottom-0 left-0 right-0 border-t border-slate-200 bg-[#e8e8ed]/95 px-4 py-4 backdrop-blur sm:px-6">
+      <div className="rearapca-footer fixed bottom-[68px] left-0 right-0 z-30 border-t border-cream-border bg-surface/95 px-4 py-4 backdrop-blur sm:px-6">
         <div className="mx-auto w-full max-w-lg">
           <button
             type="button"

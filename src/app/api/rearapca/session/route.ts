@@ -4,10 +4,11 @@ import { isSupabaseConfigured } from "@/lib/supabase/config";
 import type { ActivityEvent } from "@/lib/supabase/types";
 import { getRearapcaWordPool } from "@/lib/rearapca-data";
 import { formatTurkishMeanings } from "@/lib/rearapca-learn";
+import { summarizeRearapcaStats } from "@/lib/rearapca-progress-events";
 import {
-  buildProgressSnapshots,
-  summarizeRearapcaEvents,
-} from "@/lib/rearapca-progress-events";
+  fetchRearapcaEvents,
+  fetchRearapcaProgressSnapshots,
+} from "@/lib/rearapca-progress-store";
 import { buildSessionQueue } from "@/lib/rearapca-srs.mjs";
 import { clampDailyGoal } from "@/lib/rearapca-daily-goal";
 
@@ -23,6 +24,12 @@ interface SessionRequestBody {
 
 function modeOrDefault(value: unknown): SessionMode {
   return value === "review" || value === "mixed" ? value : "new";
+}
+
+function parseValidDate(value?: string): Date | null {
+  if (!value) return null;
+  const parsed = new Date(value);
+  return Number.isFinite(parsed.getTime()) ? parsed : null;
 }
 
 export async function POST(request: NextRequest) {
@@ -73,21 +80,20 @@ export async function POST(request: NextRequest) {
     });
   }
 
-  const { data, error } = await supabase
-    .from("activity_events")
-    .select("*")
-    .eq("user_id", user.id)
-    .eq("type", "vocab")
-    .order("created_at", { ascending: true })
-    .limit(5000);
+  const {
+    snapshots: allSnapshots,
+    events: fallbackEvents,
+    source,
+    error,
+  } = await fetchRearapcaProgressSnapshots(supabase, user.id);
 
   if (error) {
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
 
-  const events = (data ?? []) as ActivityEvent[];
-  const progresses = buildProgressSnapshots(events).filter((progress) =>
-    wordIds.includes(progress.word_id),
+  const wordIdSet = new Set(wordIds);
+  const progresses = allSnapshots.filter((progress) =>
+    wordIdSet.has(progress.word_id),
   );
   const mode = modeOrDefault(body.mode);
   const queue = buildSessionQueue({
@@ -98,9 +104,31 @@ export async function POST(request: NextRequest) {
     dailyGoal,
   });
 
-  const dayStart = body.dayStartUtc ? new Date(body.dayStartUtc) : null;
-  const dayEnd = body.dayEndUtc ? new Date(body.dayEndUtc) : null;
-  const stats = summarizeRearapcaEvents({ events, now, dayStart, dayEnd });
+  const dayStart = parseValidDate(body.dayStartUtc);
+  const dayEnd = parseValidDate(body.dayEndUtc);
+
+  let reviewEvents: ActivityEvent[] = fallbackEvents ?? [];
+  if (source === "table" && dayStart && dayEnd) {
+    const todayEvents = await fetchRearapcaEvents(supabase, user.id, {
+      since: dayStart.toISOString(),
+      until: dayEnd.toISOString(),
+    });
+    if (todayEvents.error) {
+      return NextResponse.json(
+        { error: todayEvents.error.message },
+        { status: 500 },
+      );
+    }
+    reviewEvents = todayEvents.data;
+  }
+
+  const stats = summarizeRearapcaStats({
+    snapshots: allSnapshots,
+    reviewEvents,
+    now,
+    dayStart,
+    dayEnd,
+  });
 
   return NextResponse.json({
     now: now.toISOString(),

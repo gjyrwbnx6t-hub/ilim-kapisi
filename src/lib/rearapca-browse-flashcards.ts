@@ -14,11 +14,11 @@ export const BROWSE_STATUS_META: Record<
   BrowseWordStatus,
   { label: string; color: string }
 > = {
-  new: { label: "Yeni", color: "#d1d5db" },
-  learning: { label: "Öğreniliyor", color: "#f9a8d4" },
-  due: { label: "Tekrar bekleyen", color: "#fdba74" },
-  mastered: { label: "Ezberlenen", color: "#4ade80" },
-  already_known: { label: "Önceden bilinen", color: "#9ca3af" },
+  new: { label: "Yeni", color: "#CFC4B0" },
+  learning: { label: "Öğreniliyor", color: "#3B82C4" },
+  due: { label: "Tekrar bekleyen", color: "#E5A93C" },
+  mastered: { label: "Ezberlenen", color: "#1D4E89" },
+  already_known: { label: "Önceden bilinen", color: "#8A9BAE" },
 };
 
 export interface BrowseFlashcardWord {

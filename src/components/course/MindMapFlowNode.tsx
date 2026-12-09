@@ -5,17 +5,17 @@ import type { MindMapFlowNode as MindMapFlowNodeType } from "@/lib/mindmapFlow";
 
 /** Ana başlık (depth 1) renk grupları — muted / akademik tonlar. */
 const GROUP_COLORS = [
-  "#0f6e7d", // petrol
-  "#2f7d5b", // yeşil
-  "#6b3f8c", // mor
-  "#8a2f4a", // bordo
-  "#1e3a5f", // lacivert
-  "#b45f2b", // turuncu
-  "#334155", // slate
-  "#0e7490", // camgöbeği
+  "#1D4E89", // İznik çini mavisi
+  "#3B82C4", // gökyüzü çini
+  "#0F2A4A", // derin lacivert
+  "#C88E26", // sıcak bal altını
+  "#2B6CB0", // kobalt mavi
+  "#8C6239", // sıcak bronz-krem
+  "#476B8E", // arduvaz mavi
+  "#165A8A", // deniz mavisi
 ] as const;
 
-const ROOT_COLOR = "#12304d"; // koyu petrol/lacivert
+const ROOT_COLOR = "#0F2A4A"; // derin İznik laciverti
 
 function groupColor(group: number): string {
   if (group < 0) return ROOT_COLOR;

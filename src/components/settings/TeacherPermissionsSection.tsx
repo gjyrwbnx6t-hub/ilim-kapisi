@@ -71,7 +71,7 @@ function PermissionMessage({ state }: { state: TeacherPermissionActionState }) {
 
   if (state.message) {
     return (
-      <p className="rounded-lg bg-emerald-50 px-3 py-2 text-sm font-medium text-emerald-700">
+      <p className="rounded-lg bg-primary-light px-3 py-2 text-sm font-medium text-primary">
         {state.message}
       </p>
     );

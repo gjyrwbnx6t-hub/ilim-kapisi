@@ -3,17 +3,24 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
+  Award,
   CheckCircle2,
   Eye,
   Grid2x2,
   Keyboard,
   MoreHorizontal,
   RotateCcw,
+  Sparkles,
 } from "lucide-react";
 import {
   SpeakButton,
   speakFrontText,
 } from "@/components/course/VocabularySpeak";
+import {
+  dispatchGamificationReward,
+  getLocalDateKey,
+  type GamificationRewardDelta,
+} from "@/lib/gamification-types";
 import { requeueWord } from "@/lib/rearapca-srs.mjs";
 import {
   buildMultipleChoiceOptions,
@@ -24,6 +31,7 @@ import {
   stripArabicDiacritics,
   type RearapcaSettings,
 } from "@/lib/rearapca-settings";
+import { resolveRearapcaSwipeOutcome } from "@/lib/rearapca-swipe.mjs";
 
 export type LearnMode = "new" | "review" | "mixed";
 
@@ -69,6 +77,7 @@ interface ReviewResponse {
   answerText: string;
   requeue?: boolean;
   error?: string;
+  gamification?: GamificationRewardDelta | null;
 }
 
 interface LearnNewWordsScreenProps {
@@ -207,6 +216,10 @@ export default function LearnNewWordsScreen({
     initialStats ?? EMPTY_STATS,
   );
   const [reviewedThisSession, setReviewedThisSession] = useState(0);
+  const [sessionXp, setSessionXp] = useState(0);
+  const [sessionBadges, setSessionBadges] = useState<
+    Array<{ id: string; titleTr: string; titleAr: string }>
+  >([]);
   const [history, setHistory] = useState<SessionWord[]>([]);
   const [pendingLearningIds, setPendingLearningIds] = useState<Set<string>>(
     () => new Set(),
@@ -302,6 +315,8 @@ export default function LearnNewWordsScreen({
       setAnswer("");
       setHistory([]);
       setReviewedThisSession(0);
+      setSessionXp(0);
+      setSessionBadges([]);
       setPendingLearningIds(new Set());
       setDistractorAnswers([]);
       setHintLettersRevealed(0);
@@ -588,6 +603,7 @@ export default function LearnNewWordsScreen({
       let payload: ReviewResponse | null = null;
 
       try {
+        const bounds = localDayBounds();
         const response = await fetch("/api/rearapca/review", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -595,6 +611,10 @@ export default function LearnNewWordsScreen({
             wordId: word.id,
             action,
             answer: value,
+            localDate: getLocalDateKey(),
+            dayStartUtc: bounds.dayStartUtc,
+            dayEndUtc: bounds.dayEndUtc,
+            dailyGoal,
           }),
         });
 
@@ -623,6 +643,26 @@ export default function LearnNewWordsScreen({
         return;
       }
 
+      if (payload.gamification) {
+        dispatchGamificationReward(payload.gamification);
+        if (payload.gamification.xpAwarded > 0) {
+          setSessionXp((total) => total + payload.gamification!.xpAwarded);
+        }
+        if (payload.gamification.newlyUnlockedBadges.length > 0) {
+          setSessionBadges((existing) => {
+            const seen = new Set(existing.map((b) => b.id));
+            const next = [...existing];
+            for (const badge of payload.gamification!.newlyUnlockedBadges) {
+              if (!seen.has(badge.id)) {
+                seen.add(badge.id);
+                next.push(badge);
+              }
+            }
+            return next;
+          });
+        }
+      }
+
       if (payload.correct && !optimistic.correct) {
         removeCurrent(word);
         if (payload.skipped) {
@@ -645,6 +685,7 @@ export default function LearnNewWordsScreen({
     },
     [
       bumpDayStats,
+      dailyGoal,
       optimisticResultFor,
       pendingLearningIds,
       removeCurrent,
@@ -657,43 +698,15 @@ export default function LearnNewWordsScreen({
   const getSwipeOutcome = useCallback(
     (direction: "left" | "right") => {
       if (!current || isExiting || answerFeedback !== null) return null;
-      const outcomeDirection = settings.invertSwipe
-        ? direction === "left"
-          ? "right"
-          : "left"
-        : direction;
-
-      if (current.sessionKind === "review") {
-        return {
-          kind: "submit" as const,
-          action:
-            outcomeDirection === "left"
-              ? ("know" as const)
-              : ("unknown" as const),
-        };
-      }
-
-      if (isInLearningPhase) {
-        return {
-          kind: "submit" as const,
-          action:
-            outcomeDirection === "left"
-              ? ("know" as const)
-              : ("unknown" as const),
-        };
-      }
-
-      if (current.sessionKind === "new" && cardStep === "intake") {
-        return outcomeDirection === "left"
-          ? { kind: "submit" as const, action: "already_known" as const }
-          : { kind: "defer" as const };
-      }
-
-      return null;
+      return resolveRearapcaSwipeOutcome({
+        direction,
+        invertSwipe: settings.invertSwipe,
+        sessionKind: current.sessionKind,
+        isInLearningPhase,
+      });
     },
     [
       answerFeedback,
-      cardStep,
       current,
       isInLearningPhase,
       isExiting,
@@ -878,7 +891,7 @@ export default function LearnNewWordsScreen({
         </button>
 
         <div className="flex flex-1 justify-center">
-          <div className="rearapca-segmented flex gap-1 rounded-full bg-[#d8d8de] p-1">
+          <div className="rearapca-segmented flex gap-1 rounded-full bg-cream p-1">
             {(["new", "review", "mixed"] as const).map((item) => (
               <button
                 key={item}
@@ -944,7 +957,7 @@ export default function LearnNewWordsScreen({
 
       {!loading && !error && !current && (
         <div className="rounded-2xl bg-white px-5 py-12 text-center shadow-sm">
-          <CheckCircle2 className="mx-auto h-10 w-10 text-emerald-500" />
+          <CheckCircle2 className="mx-auto h-10 w-10 text-primary" />
           <p className="mt-4 text-lg font-bold text-slate-900">
             {mode === "review"
               ? "Şu an tekrar bekleyen kelime yok"
@@ -953,6 +966,30 @@ export default function LearnNewWordsScreen({
           <p className="mt-2 text-sm text-slate-500">
             Yeni kelime arşivleri veya zamanı gelen tekrarlar burada görünecek.
           </p>
+
+          {(sessionXp > 0 || sessionBadges.length > 0) && (
+            <div className="mx-auto mt-5 max-w-sm space-y-2 rounded-xl border border-primary/25 bg-primary-light p-4">
+              {sessionXp > 0 && (
+                <p className="inline-flex items-center justify-center gap-1.5 text-sm font-bold text-primary">
+                  <Sparkles className="h-4 w-4 text-amber-500" aria-hidden="true" />
+                  Bu oturumda +{sessionXp} XP kazandın
+                </p>
+              )}
+              {sessionBadges.length > 0 && (
+                <div className="flex flex-wrap justify-center gap-1.5 pt-1">
+                  {sessionBadges.map((badge) => (
+                    <span
+                      key={badge.id}
+                      className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-xs font-bold text-primary shadow-sm"
+                    >
+                      <Award className="h-3.5 w-3.5 text-amber-500" aria-hidden="true" />
+                      {badge.titleTr}
+                    </span>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
         </div>
       )}
 

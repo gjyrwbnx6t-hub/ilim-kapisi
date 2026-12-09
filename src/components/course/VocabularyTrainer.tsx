@@ -226,10 +226,14 @@ function ModeRenderer({
         courseSlug,
         unitId: unit.id,
         score,
-        metadata: { mode, unitTitle: unit.titleTr },
+        metadata: {
+          mode,
+          unitTitle: unit.titleTr,
+          wordCount: unit.words.length,
+        },
       });
     },
-    [courseSlug, unit.id, unit.titleTr, mode],
+    [courseSlug, unit.id, unit.titleTr, unit.words.length, mode],
   );
 
   if (!words || words.length === 0) {

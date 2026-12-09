@@ -20,7 +20,7 @@ const nodeTypes: NodeTypes = { mindmap: MindMapFlowNode };
 
 function miniMapColor(node: Node): string {
   const depth = (node.data as Partial<FlowNodeData>)?.depth;
-  return depth === 0 ? "#12304d" : "#94a3b8";
+  return depth === 0 ? "#0F2A4A" : "#8FA5BD";
 }
 
 export default function WeekFlowCanvas({ week }: { week: MindMapNode }) {
@@ -52,9 +52,9 @@ export default function WeekFlowCanvas({ week }: { week: MindMapNode }) {
           panOnScroll={false}
           zoomOnScroll
           proOptions={{ hideAttribution: false }}
-          className="bg-slate-50"
+          className="bg-surface"
         >
-          <Background variant={BackgroundVariant.Dots} gap={20} size={1} color="#e2e8f0" />
+          <Background variant={BackgroundVariant.Dots} gap={20} size={1} color="#DDD3BF" />
           <Controls showInteractive={false} />
           <MiniMap
             pannable

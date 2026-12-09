@@ -1,14 +1,17 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
-import type { ActivityEvent } from "@/lib/supabase/types";
 import { getRearapcaWordById } from "@/lib/rearapca-data";
 import { formatTurkishMeanings, isTurkishAnswerCorrect } from "@/lib/rearapca-learn";
 import {
-  findProgressSnapshot,
   toProgressEventMetadata,
   type RearapcaProgressSnapshot,
 } from "@/lib/rearapca-progress-events";
+import {
+  fetchRearapcaWordProgress,
+  upsertRearapcaWordProgress,
+} from "@/lib/rearapca-progress-store";
+import { awardGamificationForRearapcaReview } from "@/lib/gamification-store";
 import {
   advanceSuccessfulReview,
   createAlreadyKnownProgress,
@@ -25,6 +28,10 @@ interface ReviewRequestBody {
   wordId?: string;
   action?: ReviewAction;
   answer?: string;
+  localDate?: string;
+  dayStartUtc?: string;
+  dayEndUtc?: string;
+  dailyGoal?: number;
 }
 
 function isReviewAction(value: unknown): value is ReviewAction {
@@ -77,24 +84,15 @@ export async function POST(request: NextRequest) {
   }
 
   const now = new Date();
-  const { data: existingEvents, error: fetchError } = await supabase
-    .from("activity_events")
-    .select("*")
-    .eq("user_id", user.id)
-    .eq("type", "vocab")
-    .eq("metadata->>source", "rearapca")
-    .eq("metadata->>wordId", body.wordId)
-    .order("created_at", { ascending: true })
-    .limit(5000);
+  const { progress, error: fetchError } = await fetchRearapcaWordProgress(
+    supabase,
+    user.id,
+    body.wordId,
+  );
 
   if (fetchError) {
     return NextResponse.json({ error: fetchError.message }, { status: 500 });
   }
-
-  const progress = findProgressSnapshot(
-    (existingEvents ?? []) as ActivityEvent[],
-    body.wordId,
-  );
 
   const insertProgressEvent = async ({
     action,
@@ -110,6 +108,10 @@ export async function POST(request: NextRequest) {
     >;
     baseProgress?: RearapcaProgressSnapshot | null;
   }) => {
+    const nextFirstLearnedAt =
+      transition.first_learned_at ?? baseProgress?.first_learned_at ?? null;
+    const nextLastReviewedAt = transition.last_reviewed_at ?? now.toISOString();
+
     const { data, error } = await supabase
       .from("activity_events")
       .insert({
@@ -124,11 +126,8 @@ export async function POST(request: NextRequest) {
           status: transition.status,
           reviewStage: transition.review_stage,
           nextReviewAt: transition.next_review_at,
-          firstLearnedAt:
-            transition.first_learned_at ??
-            baseProgress?.first_learned_at ??
-            null,
-          lastReviewedAt: transition.last_reviewed_at,
+          firstLearnedAt: nextFirstLearnedAt,
+          lastReviewedAt: nextLastReviewedAt,
           correctDelta: transition.correct_count_delta,
           incorrectDelta: transition.incorrect_count_delta,
         }),
@@ -136,7 +135,34 @@ export async function POST(request: NextRequest) {
       .select("*")
       .single();
 
-    return { data, error };
+    if (error) {
+      return { data, error };
+    }
+
+    const shouldPersistSnapshot = !(action === "incorrect" && !baseProgress);
+    if (shouldPersistSnapshot) {
+      const { error: upsertError } = await upsertRearapcaWordProgress(supabase, {
+        userId: user.id,
+        wordId: body.wordId!,
+        courseSlug: word.courseSlug,
+        status: transition.status,
+        reviewStage: transition.review_stage,
+        nextReviewAt: transition.next_review_at,
+        firstLearnedAt: nextFirstLearnedAt,
+        lastReviewedAt: nextLastReviewedAt,
+        correctCount:
+          (baseProgress?.correct_count ?? 0) + transition.correct_count_delta,
+        incorrectCount:
+          (baseProgress?.incorrect_count ?? 0) +
+          transition.incorrect_count_delta,
+      });
+
+      if (upsertError) {
+        return { data: null, error: upsertError };
+      }
+    }
+
+    return { data, error: null };
   };
 
   if (body.action === "start_learning") {
@@ -233,11 +259,24 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: insertError.message }, { status: 500 });
     }
 
+    const gamification = await awardGamificationForRearapcaReview(supabase, {
+      userId: user.id,
+      action: "first_learned",
+      wordId: body.wordId,
+      courseSlug: word.courseSlug,
+      reviewStage: transition.review_stage,
+      localDate: body.localDate,
+      dayStartUtc: body.dayStartUtc,
+      dayEndUtc: body.dayEndUtc,
+      dailyGoal: body.dailyGoal,
+    });
+
     return NextResponse.json({
       correct: true,
       firstLearned: true,
       progress: inserted,
       answerText: formatTurkishMeanings(word.back),
+      gamification,
     });
   }
 
@@ -252,8 +291,9 @@ export async function POST(request: NextRequest) {
   }
 
   const transition = advanceSuccessfulReview(progress, now);
+  const reviewAction = transition.mastered ? "mastered" : "review_success";
   const { data: updated, error: updateError } = await insertProgressEvent({
-    action: transition.mastered ? "mastered" : "review_success",
+    action: reviewAction,
     transition,
     baseProgress: progress,
   });
@@ -262,11 +302,24 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: updateError.message }, { status: 500 });
   }
 
+  const gamification = await awardGamificationForRearapcaReview(supabase, {
+    userId: user.id,
+    action: reviewAction,
+    wordId: body.wordId,
+    courseSlug: word.courseSlug,
+    reviewStage: transition.review_stage,
+    localDate: body.localDate,
+    dayStartUtc: body.dayStartUtc,
+    dayEndUtc: body.dayEndUtc,
+    dailyGoal: body.dailyGoal,
+  });
+
   return NextResponse.json({
     correct: true,
     firstLearned: false,
     mastered: transition.mastered,
     progress: updated,
     answerText: formatTurkishMeanings(word.back),
+    gamification,
   });
 }

@@ -82,7 +82,7 @@ function TabBar({ active, onChange }: { active: Tab; onChange: (tab: Tab) => voi
   ];
 
   return (
-    <nav className="rearapca-segmented mx-auto flex w-fit gap-1 rounded-full bg-[#d8d8de] p-1">
+    <nav className="rearapca-segmented mx-auto flex w-fit gap-1 rounded-full bg-cream p-1">
       {tabs.map((tab) => {
         const isActive = active === tab.id;
         return (
@@ -273,7 +273,7 @@ function LearnHome({
       <ListCard>
         <ListRow
           icon={
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600">
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary-light text-primary">
               <RefreshCw className="h-5 w-5" strokeWidth={2.2} />
             </span>
           }
@@ -877,7 +877,7 @@ export default function RearapcaApp({
   ]);
 
   return (
-    <div className="rearapca-shell min-h-[calc(100vh-4rem)] bg-[#e8e8ed] px-4 py-6 sm:px-6">
+    <div className="rearapca-shell min-h-[calc(100vh-4rem)] bg-surface px-4 py-6 sm:px-6">
       <div className="mx-auto w-full max-w-lg">
         {!inFocusedView && (
           <>

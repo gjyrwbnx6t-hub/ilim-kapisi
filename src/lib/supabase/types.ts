@@ -25,6 +25,50 @@ export interface ActivityEvent {
   created_at: string;
 }
 
+export interface RearapcaWordProgressRow {
+  user_id: string;
+  word_id: string;
+  course_slug: string;
+  status: "learning" | "mastered";
+  review_stage: number;
+  next_review_at: string | null;
+  first_learned_at: string | null;
+  last_reviewed_at: string | null;
+  correct_count: number;
+  incorrect_count: number;
+  updated_at: string;
+}
+
+export interface UserGamificationRow {
+  user_id: string;
+  total_xp: number;
+  level: number;
+  current_streak: number;
+  longest_streak: number;
+  last_active_date: string | null;
+  freeze_used_week: string | null;
+  last_freeze_date: string | null;
+  backfilled_at: string | null;
+  updated_at: string;
+}
+
+export interface XpLedgerRow {
+  id: string;
+  user_id: string;
+  source: string;
+  action: string;
+  amount: number;
+  dedupe_key: string;
+  metadata: Record<string, unknown> | null;
+  created_at: string;
+}
+
+export interface UserBadgeRow {
+  user_id: string;
+  badge_id: string;
+  unlocked_at: string;
+}
+
 export interface StudyProgress {
   user_id: string;
   course_slug: string;
@@ -113,6 +157,7 @@ export interface ActivityInput {
   unitId?: string;
   score?: number;
   metadata?: Record<string, unknown>;
+  localDate?: string;
   progress?: {
     module: string;
     lastWeek?: number;

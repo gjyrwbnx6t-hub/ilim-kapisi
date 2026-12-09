@@ -60,6 +60,14 @@ const siteCopy = {
       dark: "Koyu",
       switchToLight: "Açık Temaya Geç",
       switchToDark: "Koyu Temaya Geç",
+      gamificationTitle: "XP ve Rozet Bildirimleri",
+      gamificationDescription:
+        "Çalışırken kazanılan XP, seviye atlama, seri koruması ve yeni rozet bildirimlerini ekranda göster.",
+      gamificationCurrent: "Bildirim durumu",
+      gamificationEnabled: "Açık",
+      gamificationDisabled: "Kapalı",
+      gamificationTurnOn: "Bildirimleri Aç",
+      gamificationTurnOff: "Bildirimleri Kapat",
       accountTitle: "Hesap",
       accountDescription:
         "Şifreni değiştirebilir veya hesabından güvenli şekilde çıkış yapabilirsin.",
@@ -119,6 +127,14 @@ const siteCopy = {
       dark: "داكن",
       switchToLight: "التبديل إلى الفاتح",
       switchToDark: "التبديل إلى الداكن",
+      gamificationTitle: "إشعارات النقاط والأوسمة",
+      gamificationDescription:
+        "اعرض إشعارات فورية عند كسب نقاط الخبرة أو الترقية لمستوى جديد أو فتح وسام.",
+      gamificationCurrent: "حالة الإشعارات",
+      gamificationEnabled: "مفعّلة",
+      gamificationDisabled: "موقوفة",
+      gamificationTurnOn: "تفعيل الإشعارات",
+      gamificationTurnOff: "إيقاف الإشعارات",
       accountTitle: "الحساب",
       accountDescription:
         "يمكنك تغيير كلمة المرور أو تسجيل الخروج بأمان.",

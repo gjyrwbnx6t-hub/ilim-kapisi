@@ -38,6 +38,8 @@ export interface MindMap {
  * dersler için `ltr` gösterilir.
  */
 export interface VocabularyWord {
+  /** Aynı yazıma sahip farklı anlamların ilerlemesini ayıran kalıcı kimlik. */
+  id?: string;
   /** Ön yüz: öğrenilecek terim (Arapça veya İngilizce). */
   front: string;
   /** Arka yüz: Türkçe karşılık. */

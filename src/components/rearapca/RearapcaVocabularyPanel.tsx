@@ -229,7 +229,7 @@ function CourseSearchBox({
                     />
                     <span
                       className={`w-10 shrink-0 text-right text-xs font-bold tabular-nums ${
-                        percent > 0 ? "text-emerald-600" : "text-slate-400"
+                        percent > 0 ? "text-primary" : "text-slate-400"
                       }`}
                     >
                       {selectable ? `${percent}%` : "—"}
@@ -399,7 +399,7 @@ function CourseRow({
       />
       <span
         className={`w-10 shrink-0 text-right text-xs font-bold tabular-nums ${
-          percent > 0 ? "text-emerald-600" : "text-slate-400"
+          percent > 0 ? "text-primary" : "text-slate-400"
         }`}
       >
         {selectable ? `${percent}%` : "—"}

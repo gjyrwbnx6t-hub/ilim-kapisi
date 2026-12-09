@@ -467,7 +467,7 @@ function StatusPill({ children, tone }: { children: ReactNode; tone: "good" | "w
     <span
       className={cx(
         "inline-flex items-center rounded-full px-3 py-1 text-xs font-bold",
-        tone === "good" && "bg-emerald-50 text-emerald-700",
+        tone === "good" && "bg-primary-light text-primary",
         tone === "warn" && "bg-amber-50 text-amber-800",
         tone === "muted" && "bg-slate-100 text-slate-600",
       )}
@@ -706,11 +706,11 @@ function GpaGauge({ value }: { value: number | null }) {
           y1="126"
           x2={needleX}
           y2={needleY}
-          stroke="#D4A017"
+          stroke="#E5A93C"
           strokeWidth="5"
           strokeLinecap="round"
         />
-        <circle cx="120" cy="126" r="7" fill="#111827" />
+        <circle cx="120" cy="126" r="7" fill="#0F2A4A" />
         <text
           x="120"
           y="104"
@@ -1337,7 +1337,7 @@ function UniversityScreen({
             </div>
             <div className="rounded-lg bg-white/10 px-4 py-3">
               <p className="text-xs font-bold text-slate-300">{labels.degree}</p>
-              <p className="mt-1 text-lg font-bold text-emerald-300">
+              <p className="mt-1 text-lg font-bold text-gold-light">
                 {rating.text}
               </p>
             </div>

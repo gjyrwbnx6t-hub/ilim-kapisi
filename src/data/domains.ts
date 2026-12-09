@@ -1,5 +1,6 @@
 export type DomainId =
   | "basic-arabic"
+  | "arabic-5000"
   | "fiqh"
   | "usul"
   | "hadith"
@@ -30,19 +31,18 @@ export interface DomainMeta {
 }
 
 /**
- * Tek merkezi domain tablosu. Renkler component içine hard-code edilmez;
- * kartlar ve filtreler bu tablodan okur. Tailwind sınıfları literal string
- * olduğu için JIT tarafından üretilir.
+ * Tek merkezi domain tablosu — İznik Çini Mavisi, Derin Lacivert,
+ * Gökyüzü Mavisi ve Sıcak Bal/Krem ailesiyle uyumlu alt tonlar.
  */
 export const DOMAIN_META: Record<DomainId, DomainMeta> = {
   "basic-arabic": {
     labelTr: "Temel Arapça",
     labelAr: "العربية الأساسية",
-    borderClass: "border-orange-200 border-l-orange-700",
-    badgeClass: "bg-orange-100 text-orange-800",
-    iconBgClass: "bg-orange-100",
-    iconClass: "text-orange-700",
-    cardTintClass: "bg-orange-50/70",
+    borderClass: "border-amber-200 border-l-gold-dark",
+    badgeClass: "bg-amber-100 text-amber-900",
+    iconBgClass: "bg-amber-100",
+    iconClass: "text-amber-800",
+    cardTintClass: "bg-cream-light",
     searchTerms: [
       "temel arapça",
       "arapça",
@@ -53,24 +53,41 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
       "الأساسية",
     ],
   },
+  "arabic-5000": {
+    labelTr: "5.000 Arapça Kelime",
+    labelAr: "خمسة آلاف كلمة عربية",
+    borderClass: "border-amber-200 border-l-gold",
+    badgeClass: "bg-amber-100 text-amber-900",
+    iconBgClass: "bg-amber-100",
+    iconClass: "text-amber-800",
+    cardTintClass: "bg-cream-light",
+    searchTerms: [
+      "5000 arapça kelime",
+      "beş bin arapça kelime",
+      "arapça sözlük",
+      "kelime listesi",
+      "خمسة آلاف كلمة",
+      "كلمات عربية",
+    ],
+  },
   fiqh: {
     labelTr: "Fıkıh",
     labelAr: "الفقه",
-    borderClass: "border-green-200 border-l-green-700",
-    badgeClass: "bg-green-100 text-green-800",
-    iconBgClass: "bg-green-100",
-    iconClass: "text-green-700",
-    cardTintClass: "bg-green-50/70",
+    borderClass: "border-cream-border border-l-primary",
+    badgeClass: "bg-primary-light text-primary",
+    iconBgClass: "bg-primary-light",
+    iconClass: "text-primary",
+    cardTintClass: "bg-cream-light",
     searchTerms: ["fiqh", "fikih", "fıkıh", "fıkh", "فقه", "الفقه"],
   },
   usul: {
     labelTr: "Usûl / Makâsıd",
     labelAr: "الأصول والمقاصد",
-    borderClass: "border-lime-200 border-l-lime-700",
-    badgeClass: "bg-lime-100 text-lime-800",
-    iconBgClass: "bg-lime-100",
-    iconClass: "text-lime-700",
-    cardTintClass: "bg-lime-50/70",
+    borderClass: "border-cream-border border-l-ink",
+    badgeClass: "bg-primary-light text-ink",
+    iconBgClass: "bg-primary-light",
+    iconClass: "text-ink",
+    cardTintClass: "bg-cream-light",
     searchTerms: [
       "usul",
       "usûl",
@@ -86,21 +103,21 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
   hadith: {
     labelTr: "Hadis",
     labelAr: "الحديث",
-    borderClass: "border-teal-200 border-l-teal-700",
-    badgeClass: "bg-teal-100 text-teal-800",
-    iconBgClass: "bg-teal-100",
-    iconClass: "text-teal-700",
-    cardTintClass: "bg-teal-50/70",
+    borderClass: "border-cream-border border-l-skyline",
+    badgeClass: "bg-skyline-light text-primary",
+    iconBgClass: "bg-skyline-light",
+    iconClass: "text-primary",
+    cardTintClass: "bg-cream-light",
     searchTerms: ["hadith", "hadis", "حديث", "الحديث", "isnad", "sened"],
   },
   "quran-tafsir": {
     labelTr: "Kur'ân / Tefsir",
     labelAr: "القرآن والتفسير",
-    borderClass: "border-emerald-200 border-l-emerald-700",
-    badgeClass: "bg-emerald-100 text-emerald-800",
-    iconBgClass: "bg-emerald-100",
-    iconClass: "text-emerald-700",
-    cardTintClass: "bg-emerald-50/70",
+    borderClass: "border-amber-200 border-l-gold",
+    badgeClass: "bg-amber-100 text-amber-900",
+    iconBgClass: "bg-amber-100",
+    iconClass: "text-amber-800",
+    cardTintClass: "bg-cream-light",
     searchTerms: [
       "quran",
       "qur'an",
@@ -121,21 +138,21 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
   aqida: {
     labelTr: "Akide",
     labelAr: "العقيدة",
-    borderClass: "border-violet-200 border-l-violet-700",
-    badgeClass: "bg-violet-100 text-violet-800",
-    iconBgClass: "bg-violet-100",
-    iconClass: "text-violet-700",
-    cardTintClass: "bg-violet-50/70",
+    borderClass: "border-cream-border border-l-ink-light",
+    badgeClass: "bg-primary-light text-ink",
+    iconBgClass: "bg-primary-light",
+    iconClass: "text-ink-light",
+    cardTintClass: "bg-cream-light",
     searchTerms: ["aqida", "akaid", "akide", "aqeedah", "عقيدة", "العقيدة", "kelam"],
   },
   "dawah-sira": {
     labelTr: "Siyer / Davet",
     labelAr: "السيرة والدعوة",
-    borderClass: "border-rose-200 border-l-rose-700",
-    badgeClass: "bg-rose-100 text-rose-800",
-    iconBgClass: "bg-rose-100",
-    iconClass: "text-rose-700",
-    cardTintClass: "bg-rose-50/70",
+    borderClass: "border-amber-200 border-l-gold-dark",
+    badgeClass: "bg-amber-50 text-amber-900",
+    iconBgClass: "bg-amber-100",
+    iconClass: "text-amber-800",
+    cardTintClass: "bg-cream-light",
     searchTerms: [
       "dawah",
       "davet",
@@ -150,11 +167,11 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
   "law-politics": {
     labelTr: "Hukuk / Siyaset",
     labelAr: "القانون والسياسة",
-    borderClass: "border-red-200 border-l-red-900",
-    badgeClass: "bg-red-100 text-red-900",
-    iconBgClass: "bg-red-100",
-    iconClass: "text-red-800",
-    cardTintClass: "bg-red-50/70",
+    borderClass: "border-cream-border border-l-primary-dark",
+    badgeClass: "bg-primary-light text-primary-dark",
+    iconBgClass: "bg-primary-light",
+    iconClass: "text-primary-dark",
+    cardTintClass: "bg-cream-light",
     searchTerms: [
       "hukuk",
       "law",
@@ -169,11 +186,11 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
   "language-skills": {
     labelTr: "Dil / Beceriler",
     labelAr: "اللغة والمهارات",
-    borderClass: "border-amber-200 border-l-amber-700",
-    badgeClass: "bg-amber-100 text-amber-800",
+    borderClass: "border-amber-200 border-l-gold",
+    badgeClass: "bg-amber-100 text-amber-900",
     iconBgClass: "bg-amber-100",
-    iconClass: "text-amber-700",
-    cardTintClass: "bg-amber-50/70",
+    iconClass: "text-amber-800",
+    cardTintClass: "bg-cream-light",
     searchTerms: [
       "dil",
       "language",
@@ -194,11 +211,11 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
   "university-culture": {
     labelTr: "Kültür",
     labelAr: "الثقافة",
-    borderClass: "border-slate-300 border-l-slate-700",
-    badgeClass: "bg-slate-200 text-slate-800",
-    iconBgClass: "bg-slate-200",
-    iconClass: "text-slate-700",
-    cardTintClass: "bg-slate-100/70",
+    borderClass: "border-cream-border border-l-slate-600",
+    badgeClass: "bg-cream text-ink",
+    iconBgClass: "bg-cream",
+    iconClass: "text-ink",
+    cardTintClass: "bg-cream-light",
     searchTerms: [
       "kültür",
       "culture",
@@ -212,11 +229,11 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
   digital: {
     labelTr: "Dijital",
     labelAr: "الرقمي",
-    borderClass: "border-blue-200 border-l-blue-700",
-    badgeClass: "bg-blue-100 text-blue-800",
-    iconBgClass: "bg-blue-100",
-    iconClass: "text-blue-700",
-    cardTintClass: "bg-blue-50/70",
+    borderClass: "border-cream-border border-l-skyline",
+    badgeClass: "bg-skyline-light text-primary",
+    iconBgClass: "bg-skyline-light",
+    iconClass: "text-primary",
+    cardTintClass: "bg-cream-light",
     searchTerms: [
       "dijital",
       "digital",
@@ -231,11 +248,11 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
   training: {
     labelTr: "Uygulama / Staj",
     labelAr: "التدريب",
-    borderClass: "border-gray-300 border-l-gray-600",
-    badgeClass: "bg-gray-200 text-gray-700",
-    iconBgClass: "bg-gray-200",
-    iconClass: "text-gray-600",
-    cardTintClass: "bg-gray-100/70",
+    borderClass: "border-cream-border border-l-slate-500",
+    badgeClass: "bg-cream text-slate-700",
+    iconBgClass: "bg-cream",
+    iconClass: "text-slate-700",
+    cardTintClass: "bg-cream-light",
     searchTerms: ["staj", "training", "uygulama", "tatbik", "تدريب", "التدريب", "تأهيل"],
   },
 };
@@ -243,6 +260,7 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
 /** Filtre menülerinde sabit sıralama için. */
 export const DOMAIN_ORDER: DomainId[] = [
   "basic-arabic",
+  "arabic-5000",
   "fiqh",
   "usul",
   "hadith",

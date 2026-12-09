@@ -170,6 +170,7 @@ const HABIT_FIELD_ICON_OPTIONS = [
 type HabitFieldIconKey = (typeof HABIT_FIELD_ICON_OPTIONS)[number]["id"];
 
 const HABIT_FIELD_COLOR_OPTIONS = [
+  { id: "iznik", label: "İznik Mavisi", value: "#1D4E89", soft: "#EAF2FA" },
   { id: "emerald", label: "Zümrüt", value: "#047857", soft: "#ecfdf5" },
   { id: "forest", label: "Orman", value: "#065f46", soft: "#d1fae5" },
   { id: "teal", label: "Turkuaz", value: "#0f766e", soft: "#ccfbf1" },
@@ -356,10 +357,10 @@ const HABIT_STYLES: Record<HabitStyleKey, HabitStyle> = {
   quran: {
     label: "Kur'an",
     Icon: Sparkles,
-    color: "#047857",
-    chipClass: "bg-emerald-100 text-emerald-800 border-emerald-200",
-    activeClass: "border-emerald-300 bg-emerald-50",
-    barClass: "bg-emerald-600",
+    color: "#1D4E89",
+    chipClass: "bg-primary-light text-primary border-primary/25",
+    activeClass: "border-primary/40 bg-primary-light",
+    barClass: "bg-primary",
   },
   study: {
     label: "Ders",
@@ -1204,7 +1205,7 @@ function HabitLineChart({
               x2={width - padding.right}
               y1={snapChartCoord(targetY)}
               y2={snapChartCoord(targetY)}
-              stroke="#065f46"
+              stroke="#1D4E89"
               strokeWidth="1"
               strokeDasharray="4 4"
               opacity="0.45"
@@ -2821,7 +2822,7 @@ export default function HabitTrackerClient() {
               <span className="relative flex h-8 w-8 items-center justify-center">
                 <span className="absolute h-5 w-5 rounded-full bg-primary/25" />
                 <span className="absolute h-5 w-5 translate-x-1 rounded-full bg-gold/35" />
-                <span className="absolute h-5 w-5 -translate-x-1 rounded-full bg-emerald-200/70" />
+                <span className="absolute h-5 w-5 -translate-x-1 rounded-full bg-skyline/35" />
               </span>
               <span className="text-2xl font-bold text-primary">{copy.nav.routine}</span>
             </div>

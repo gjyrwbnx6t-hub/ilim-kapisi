@@ -1,9 +1,16 @@
 "use client";
 
 import { useState } from "react";
-import { MessageSquareText, Send } from "lucide-react";
+import {
+  Award,
+  Flame,
+  MessageSquareText,
+  Send,
+  Sparkles,
+} from "lucide-react";
 import { sendTeacherFeedback } from "@/app/panel/actions";
 import RearapcaAnalyticsPanel from "@/components/rearapca/RearapcaAnalyticsPanel";
+import type { GamificationCompactSummary } from "@/lib/gamification-types";
 import type {
   CareerSnapshotSummary,
   TeacherFeedback,
@@ -35,6 +42,7 @@ export interface StudentPanelCardProps {
       totalSeconds: number;
     }[];
     career: CareerSnapshotSummary | null;
+    gamification?: GamificationCompactSummary | null;
     feedback: TeacherFeedback[];
   };
 }
@@ -92,7 +100,7 @@ export default function StudentPanelCard({ student }: StudentPanelCardProps) {
         </p>
       </div>
 
-      <div className="mt-5 flex flex-wrap gap-1 rounded-full bg-[#d8d8de] p-1">
+      <div className="mt-5 flex flex-wrap gap-1 rounded-full bg-cream p-1">
         {TABS.map((option) => (
           <button
             key={option.id}
@@ -118,6 +126,50 @@ export default function StudentPanelCard({ student }: StudentPanelCardProps) {
               </p>
             ) : (
               <>
+                {student.gamification && (
+                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                    <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+                      <p className="flex items-center gap-1 text-xs font-semibold text-surface-muted">
+                        <Sparkles className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
+                        Seviye
+                      </p>
+                      <p className="mt-1 text-lg font-bold text-slate-900">
+                        Seviye {student.gamification.level}
+                      </p>
+                    </div>
+                    <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+                      <p className="text-xs font-semibold text-surface-muted">
+                        Toplam XP
+                      </p>
+                      <p className="mt-1 text-lg font-bold text-primary">
+                        {student.gamification.totalXp.toLocaleString("tr-TR")} XP
+                      </p>
+                    </div>
+                    <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+                      <p className="flex items-center gap-1 text-xs font-semibold text-surface-muted">
+                        <Flame className="h-3.5 w-3.5 text-amber-500" aria-hidden="true" />
+                        Çalışma Serisi
+                      </p>
+                      <p className="mt-1 text-lg font-bold text-slate-900">
+                        {student.gamification.effectiveStreak} gün{" "}
+                        <span className="text-xs font-medium text-surface-muted">
+                          (en uzun {student.gamification.longestStreak})
+                        </span>
+                      </p>
+                    </div>
+                    <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+                      <p className="flex items-center gap-1 text-xs font-semibold text-surface-muted">
+                        <Award className="h-3.5 w-3.5 text-amber-500" aria-hidden="true" />
+                        Rozetler
+                      </p>
+                      <p className="mt-1 text-lg font-bold text-slate-900">
+                        {student.gamification.unlockedBadgeCount} /{" "}
+                        {student.gamification.totalBadgeCount}
+                      </p>
+                    </div>
+                  </div>
+                )}
+
                 <RearapcaAnalyticsPanel studentId={student.id} />
 
                 <div className="grid gap-5 lg:grid-cols-2">
@@ -137,7 +189,7 @@ export default function StudentPanelCard({ student }: StudentPanelCardProps) {
                             <span className="truncate text-slate-700">
                               {entry.title}
                             </span>
-                            <span className="shrink-0 font-bold text-emerald-600">
+                            <span className="shrink-0 font-bold text-primary">
                               {entry.score}
                             </span>
                           </li>

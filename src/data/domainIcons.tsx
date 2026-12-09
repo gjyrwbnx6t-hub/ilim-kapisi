@@ -20,6 +20,7 @@ import type { DomainId } from "./domains";
  */
 export const DOMAIN_ICONS: Record<DomainId, LucideIcon> = {
   "basic-arabic": Languages,
+  "arabic-5000": BookOpen,
   fiqh: Scale,
   usul: Compass,
   hadith: ScrollText,

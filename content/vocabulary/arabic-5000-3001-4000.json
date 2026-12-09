@@ -1,0 +1,5068 @@
+{
+  "contentSlug": "arabic-5000-3001-4000",
+  "titleTr": "3001–4000. kelimeler",
+  "titleAr": "الكلمات من ٣٠٠١ إلى ٤٠٠٠",
+  "frontDir": "rtl",
+  "units": [
+    {
+      "id": "words-3001-3100",
+      "titleTr": "3001–3100. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3001",
+          "front": "مِنْبَر",
+          "back": "platform"
+        },
+        {
+          "id": "arabic-5000-3002",
+          "front": "قُمَامَة",
+          "back": "çöp"
+        },
+        {
+          "id": "arabic-5000-3003",
+          "front": "نَيِّر",
+          "back": "parlak; aydınlık"
+        },
+        {
+          "id": "arabic-5000-3004",
+          "front": "قَذْف",
+          "back": "fırlatma; atma"
+        },
+        {
+          "id": "arabic-5000-3005",
+          "front": "اِسْتِثْنَائِيّ",
+          "back": "olağanüstü; fevkalade"
+        },
+        {
+          "id": "arabic-5000-3006",
+          "front": "حَلِيف",
+          "back": "müttefik"
+        },
+        {
+          "id": "arabic-5000-3007",
+          "front": "كَفَالَة",
+          "back": "kefalet"
+        },
+        {
+          "id": "arabic-5000-3008",
+          "front": "حَصَدَ",
+          "back": "hasat yapmak"
+        },
+        {
+          "id": "arabic-5000-3009",
+          "front": "عِبْرَة",
+          "back": "ibret"
+        },
+        {
+          "id": "arabic-5000-3010",
+          "front": "حَضَانَة",
+          "back": "anaokulu"
+        },
+        {
+          "id": "arabic-5000-3011",
+          "front": "عَنَى",
+          "back": "demek; anlamına gelmek"
+        },
+        {
+          "id": "arabic-5000-3012",
+          "front": "قَامُوس",
+          "back": "sözlük"
+        },
+        {
+          "id": "arabic-5000-3013",
+          "front": "حِبْر",
+          "back": "mürekkep"
+        },
+        {
+          "id": "arabic-5000-3014",
+          "front": "ثَلَاثُونَ",
+          "back": "otuz"
+        },
+        {
+          "id": "arabic-5000-3015",
+          "front": "حَارَبَ",
+          "back": "savaşmak"
+        },
+        {
+          "id": "arabic-5000-3016",
+          "front": "إِشَاعَة",
+          "back": "rivayet; söylenti"
+        },
+        {
+          "id": "arabic-5000-3017",
+          "front": "سِكْرِتِير",
+          "back": "sekreter; katip"
+        },
+        {
+          "id": "arabic-5000-3018",
+          "front": "فُطْر",
+          "back": "mantar"
+        },
+        {
+          "id": "arabic-5000-3019",
+          "front": "رَشْوَة",
+          "back": "rüşvet"
+        },
+        {
+          "id": "arabic-5000-3020",
+          "front": "مُتَغَيِّر",
+          "back": "değişken"
+        },
+        {
+          "id": "arabic-5000-3021",
+          "front": "تَخْرِيب",
+          "back": "sabotaj; tahribat"
+        },
+        {
+          "id": "arabic-5000-3022",
+          "front": "هَضْبَة",
+          "back": "plato; yayla"
+        },
+        {
+          "id": "arabic-5000-3023",
+          "front": "تَتْوِيج",
+          "back": "taç giyme"
+        },
+        {
+          "id": "arabic-5000-3024",
+          "front": "هَمَسَ",
+          "back": "fısıldamak"
+        },
+        {
+          "id": "arabic-5000-3025",
+          "front": "إِجْبَار",
+          "back": "zorlama"
+        },
+        {
+          "id": "arabic-5000-3026",
+          "front": "حَلَاوَة",
+          "back": "tatlılık"
+        },
+        {
+          "id": "arabic-5000-3027",
+          "front": "اِحْتِرَاق",
+          "back": "yanma"
+        },
+        {
+          "id": "arabic-5000-3028",
+          "front": "رِطْل",
+          "back": "ratl"
+        },
+        {
+          "id": "arabic-5000-3029",
+          "front": "ضَلَّ",
+          "back": "yoldan çıkmak; kaybolmak"
+        },
+        {
+          "id": "arabic-5000-3030",
+          "front": "إِزْعَاج",
+          "back": "rahatsızlık verme"
+        },
+        {
+          "id": "arabic-5000-3031",
+          "front": "شُعَاع",
+          "back": "demet; ışın"
+        },
+        {
+          "id": "arabic-5000-3032",
+          "front": "سَطْر",
+          "back": "satır"
+        },
+        {
+          "id": "arabic-5000-3033",
+          "front": "بَاكِسْتَانِيّ",
+          "back": "Pakistanlı"
+        },
+        {
+          "id": "arabic-5000-3034",
+          "front": "مُنْصِف",
+          "back": "doğru; âdil"
+        },
+        {
+          "id": "arabic-5000-3035",
+          "front": "رِدَاء",
+          "back": "elbise; giysi"
+        },
+        {
+          "id": "arabic-5000-3036",
+          "front": "صَيَّاد",
+          "back": "avcı; balıkçı"
+        },
+        {
+          "id": "arabic-5000-3037",
+          "front": "عَزَّزَ",
+          "back": "güçlendirmek; kuvvetlendirmek"
+        },
+        {
+          "id": "arabic-5000-3038",
+          "front": "نَبِيذ",
+          "back": "şarap"
+        },
+        {
+          "id": "arabic-5000-3039",
+          "front": "خَامِس",
+          "back": "beşinci"
+        },
+        {
+          "id": "arabic-5000-3040",
+          "front": "مُسَدَّس",
+          "back": "tabanca; altıgen"
+        },
+        {
+          "id": "arabic-5000-3041",
+          "front": "مُذَنَّب",
+          "back": "kuyruklu yıldız"
+        },
+        {
+          "id": "arabic-5000-3042",
+          "front": "قِرْش",
+          "back": "köpek balığı"
+        },
+        {
+          "id": "arabic-5000-3043",
+          "front": "مَعْلُوم",
+          "back": "bilinen"
+        },
+        {
+          "id": "arabic-5000-3044",
+          "front": "نِسَائِيّ",
+          "back": "kadınlara ait"
+        },
+        {
+          "id": "arabic-5000-3045",
+          "front": "هَبَطَ",
+          "back": "inmek"
+        },
+        {
+          "id": "arabic-5000-3046",
+          "front": "مَرْجِع",
+          "back": "kaynak"
+        },
+        {
+          "id": "arabic-5000-3047",
+          "front": "لَامَ",
+          "back": "suç atmak; suçlamak"
+        },
+        {
+          "id": "arabic-5000-3048",
+          "front": "عَدَّاء",
+          "back": "koşucu"
+        },
+        {
+          "id": "arabic-5000-3049",
+          "front": "دُسْتُورِيّ",
+          "back": "anayasal"
+        },
+        {
+          "id": "arabic-5000-3050",
+          "front": "نَكْهَة",
+          "back": "çeşni"
+        },
+        {
+          "id": "arabic-5000-3051",
+          "front": "طَلَّقَ",
+          "back": "boşamak"
+        },
+        {
+          "id": "arabic-5000-3052",
+          "front": "سِلْمِيّ",
+          "back": "barışçıl"
+        },
+        {
+          "id": "arabic-5000-3053",
+          "front": "مُضِرّ",
+          "back": "zararlı"
+        },
+        {
+          "id": "arabic-5000-3054",
+          "front": "سِوَار",
+          "back": "bilezik"
+        },
+        {
+          "id": "arabic-5000-3055",
+          "front": "اِقْتِبَاس",
+          "back": "söz; alıntı"
+        },
+        {
+          "id": "arabic-5000-3056",
+          "front": "فَرَضِيَّة",
+          "back": "hipotez; varsayım"
+        },
+        {
+          "id": "arabic-5000-3057",
+          "front": "كَافِر",
+          "back": "kâfir"
+        },
+        {
+          "id": "arabic-5000-3058",
+          "front": "عُصْبَة",
+          "back": "fraksiyon"
+        },
+        {
+          "id": "arabic-5000-3059",
+          "front": "كَاهِن",
+          "back": "falcı; kâhin"
+        },
+        {
+          "id": "arabic-5000-3060",
+          "front": "إِلْحَاق",
+          "back": "ilhak"
+        },
+        {
+          "id": "arabic-5000-3061",
+          "front": "شُرْفَة",
+          "back": "balkon"
+        },
+        {
+          "id": "arabic-5000-3062",
+          "front": "قَنَاعَة",
+          "back": "kanı; kanaat"
+        },
+        {
+          "id": "arabic-5000-3063",
+          "front": "ضَاحِيَة",
+          "back": "kenar mahalle; banliyö"
+        },
+        {
+          "id": "arabic-5000-3064",
+          "front": "مُحَقِّق",
+          "back": "araştırmacı; soruşturmacı"
+        },
+        {
+          "id": "arabic-5000-3065",
+          "front": "تُرْبَة",
+          "back": "toprak"
+        },
+        {
+          "id": "arabic-5000-3066",
+          "front": "ضَجِيج",
+          "back": "gürültü"
+        },
+        {
+          "id": "arabic-5000-3067",
+          "front": "نَبْتَة",
+          "back": "sürgün; filiz"
+        },
+        {
+          "id": "arabic-5000-3068",
+          "front": "عُنْصُرِيّ",
+          "back": "ırkçı"
+        },
+        {
+          "id": "arabic-5000-3069",
+          "front": "هَيْمَنَة",
+          "back": "üstünlük; hegemonya"
+        },
+        {
+          "id": "arabic-5000-3070",
+          "front": "مُلَّا",
+          "back": "molla"
+        },
+        {
+          "id": "arabic-5000-3071",
+          "front": "مِلْزَمَة",
+          "back": "mengene"
+        },
+        {
+          "id": "arabic-5000-3072",
+          "front": "طَوْق",
+          "back": "tasma"
+        },
+        {
+          "id": "arabic-5000-3073",
+          "front": "اِلْتِمَاس",
+          "back": "dilekçe; talep"
+        },
+        {
+          "id": "arabic-5000-3074",
+          "front": "فُلّ",
+          "back": "ful; arap yasemini"
+        },
+        {
+          "id": "arabic-5000-3075",
+          "front": "مَنْزِلَة",
+          "back": "statü"
+        },
+        {
+          "id": "arabic-5000-3076",
+          "front": "تَحَلَّلَ",
+          "back": "çözünmek; ayrışmak"
+        },
+        {
+          "id": "arabic-5000-3077",
+          "front": "إِحْصَائِيَّة",
+          "back": "istatistik"
+        },
+        {
+          "id": "arabic-5000-3078",
+          "front": "تَفْصِيل",
+          "back": "detay; ayrıntı"
+        },
+        {
+          "id": "arabic-5000-3079",
+          "front": "آمِر",
+          "back": "komutan; kumandan"
+        },
+        {
+          "id": "arabic-5000-3080",
+          "front": "مَفْعُول",
+          "back": "nesne"
+        },
+        {
+          "id": "arabic-5000-3081",
+          "front": "نِينْجَا",
+          "back": "ninja"
+        },
+        {
+          "id": "arabic-5000-3082",
+          "front": "تَقَلَّبَ",
+          "back": "dönüp durmak; değişmek"
+        },
+        {
+          "id": "arabic-5000-3083",
+          "front": "فَرِيضَة",
+          "back": "görev; vazife"
+        },
+        {
+          "id": "arabic-5000-3084",
+          "front": "لَقَاح",
+          "back": "aşı"
+        },
+        {
+          "id": "arabic-5000-3085",
+          "front": "قَنَّاص",
+          "back": "keskin nişancı"
+        },
+        {
+          "id": "arabic-5000-3086",
+          "front": "إِشْعَار",
+          "back": "haber verme; bilgilendirme"
+        },
+        {
+          "id": "arabic-5000-3087",
+          "front": "جَوْف",
+          "back": "karın"
+        },
+        {
+          "id": "arabic-5000-3088",
+          "front": "اِنْتَصَرَ",
+          "back": "galip gelmek; kazanmak"
+        },
+        {
+          "id": "arabic-5000-3089",
+          "front": "اِمْتِيَاز",
+          "back": "ayrıcalık; kıyak"
+        },
+        {
+          "id": "arabic-5000-3090",
+          "front": "أَنْقَاض",
+          "back": "enkaz"
+        },
+        {
+          "id": "arabic-5000-3091",
+          "front": "تَضَيُّق",
+          "back": "stenoz; darlık"
+        },
+        {
+          "id": "arabic-5000-3092",
+          "front": "مُعْضِلَة",
+          "back": "zor sorun; çıkmaz"
+        },
+        {
+          "id": "arabic-5000-3093",
+          "front": "طَلَاق",
+          "back": "boşanma"
+        },
+        {
+          "id": "arabic-5000-3094",
+          "front": "مَعْقِل",
+          "back": "tahkimat"
+        },
+        {
+          "id": "arabic-5000-3095",
+          "front": "حَلْفَاء",
+          "back": "halfa"
+        },
+        {
+          "id": "arabic-5000-3096",
+          "front": "تَصْرِيف",
+          "back": "çekim; tahliye"
+        },
+        {
+          "id": "arabic-5000-3097",
+          "front": "بَسْمَة",
+          "back": "gülümseme; gülme"
+        },
+        {
+          "id": "arabic-5000-3098",
+          "front": "فَاتِن",
+          "back": "şirin"
+        },
+        {
+          "id": "arabic-5000-3099",
+          "front": "مَأْلُوف",
+          "back": "sıradan; olağan"
+        },
+        {
+          "id": "arabic-5000-3100",
+          "front": "هَرَم",
+          "back": "piramit; ehram"
+        }
+      ]
+    },
+    {
+      "id": "words-3101-3200",
+      "titleTr": "3101–3200. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3101",
+          "front": "اِخْتَرَعَ",
+          "back": "icat etmek"
+        },
+        {
+          "id": "arabic-5000-3102",
+          "front": "اِفْتِرَاضِيّ",
+          "back": "kuramsal; varsayımsal"
+        },
+        {
+          "id": "arabic-5000-3103",
+          "front": "حَصَّاد",
+          "back": "orakçı"
+        },
+        {
+          "id": "arabic-5000-3104",
+          "front": "نَفَقَة",
+          "back": "nafaka"
+        },
+        {
+          "id": "arabic-5000-3105",
+          "front": "تَغْرِيد",
+          "back": "ötüş; cıvıldama"
+        },
+        {
+          "id": "arabic-5000-3106",
+          "front": "صَلِيب",
+          "back": "haç; çarpı"
+        },
+        {
+          "id": "arabic-5000-3107",
+          "front": "تُوت",
+          "back": "dut"
+        },
+        {
+          "id": "arabic-5000-3108",
+          "front": "أُخُوَّة",
+          "back": "kardeşlik"
+        },
+        {
+          "id": "arabic-5000-3109",
+          "front": "جَابٍ",
+          "back": "tahsildar"
+        },
+        {
+          "id": "arabic-5000-3110",
+          "front": "أَنْعَمَ",
+          "back": "ihsan etmek; sunmak"
+        },
+        {
+          "id": "arabic-5000-3111",
+          "front": "غُول",
+          "back": "şeytan; gul"
+        },
+        {
+          "id": "arabic-5000-3112",
+          "front": "بَاطِل",
+          "back": "yanlış; yalan"
+        },
+        {
+          "id": "arabic-5000-3113",
+          "front": "قِنْدِيل",
+          "back": "kandil; lamba"
+        },
+        {
+          "id": "arabic-5000-3114",
+          "front": "مَكْسُور",
+          "back": "kırık"
+        },
+        {
+          "id": "arabic-5000-3115",
+          "front": "وَتَر",
+          "back": "tel; ip"
+        },
+        {
+          "id": "arabic-5000-3116",
+          "front": "مِطْرَقَة",
+          "back": "çekiç"
+        },
+        {
+          "id": "arabic-5000-3117",
+          "front": "عُدْوَان",
+          "back": "saldırganlık"
+        },
+        {
+          "id": "arabic-5000-3118",
+          "front": "صَارِم",
+          "back": "sert; katı"
+        },
+        {
+          "id": "arabic-5000-3119",
+          "front": "أُوبِرَا",
+          "back": "opera"
+        },
+        {
+          "id": "arabic-5000-3120",
+          "front": "فِنَاء",
+          "back": "avlu"
+        },
+        {
+          "id": "arabic-5000-3121",
+          "front": "تَصْعِيد",
+          "back": "tırmanma; tırmanış"
+        },
+        {
+          "id": "arabic-5000-3122",
+          "front": "مُوَاطَنَة",
+          "back": "vatandaşlık; yurttaşlık"
+        },
+        {
+          "id": "arabic-5000-3123",
+          "front": "إِعْمَار",
+          "back": "yeniden inşa; imar"
+        },
+        {
+          "id": "arabic-5000-3124",
+          "front": "فَاصِل",
+          "back": "ara"
+        },
+        {
+          "id": "arabic-5000-3125",
+          "front": "أَوْصَى",
+          "back": "teklif etmek; önermek"
+        },
+        {
+          "id": "arabic-5000-3126",
+          "front": "تَرْوِيج",
+          "back": "promosyon"
+        },
+        {
+          "id": "arabic-5000-3127",
+          "front": "اِلْتَزَمَ",
+          "back": "uymak"
+        },
+        {
+          "id": "arabic-5000-3128",
+          "front": "زَيْتُون",
+          "back": "zeytin"
+        },
+        {
+          "id": "arabic-5000-3129",
+          "front": "خَمْر",
+          "back": "şarap; çakır"
+        },
+        {
+          "id": "arabic-5000-3130",
+          "front": "غَفَرَ",
+          "back": "affetmek; bağışlamak"
+        },
+        {
+          "id": "arabic-5000-3131",
+          "front": "حَرِيم",
+          "back": "harem"
+        },
+        {
+          "id": "arabic-5000-3132",
+          "front": "سَمَّاعَة",
+          "back": "kulaklık"
+        },
+        {
+          "id": "arabic-5000-3133",
+          "front": "حَضَنَ",
+          "back": "sarılmak"
+        },
+        {
+          "id": "arabic-5000-3134",
+          "front": "اِخْتِيَارِيّ",
+          "back": "isteğe bağlı; opsiyonel"
+        },
+        {
+          "id": "arabic-5000-3135",
+          "front": "أَخْرَس",
+          "back": "dilsiz"
+        },
+        {
+          "id": "arabic-5000-3136",
+          "front": "بِنَايَة",
+          "back": "yapı; bina"
+        },
+        {
+          "id": "arabic-5000-3137",
+          "front": "مَهْر",
+          "back": "mehir"
+        },
+        {
+          "id": "arabic-5000-3138",
+          "front": "حَشَرَة",
+          "back": "böcek; haşere"
+        },
+        {
+          "id": "arabic-5000-3139",
+          "front": "صَلْصَة",
+          "back": "sos; salça"
+        },
+        {
+          "id": "arabic-5000-3140",
+          "front": "حَرُكَ",
+          "back": "hareket etmek; devinmek"
+        },
+        {
+          "id": "arabic-5000-3141",
+          "front": "عُبُوَّة",
+          "back": "paket"
+        },
+        {
+          "id": "arabic-5000-3142",
+          "front": "اِسْتِشَارَة",
+          "back": "meşveret; müşavere"
+        },
+        {
+          "id": "arabic-5000-3143",
+          "front": "أَسْقَطَ",
+          "back": "düşürmek"
+        },
+        {
+          "id": "arabic-5000-3144",
+          "front": "مُتَعَمَّد",
+          "back": "kasıtlı; kasti"
+        },
+        {
+          "id": "arabic-5000-3145",
+          "front": "تَدْقِيق",
+          "back": "dikkatli inceleme"
+        },
+        {
+          "id": "arabic-5000-3146",
+          "front": "مَبْعُوث",
+          "back": "elçi"
+        },
+        {
+          "id": "arabic-5000-3147",
+          "front": "هَوَى",
+          "back": "düşmek"
+        },
+        {
+          "id": "arabic-5000-3148",
+          "front": "لَفَّ",
+          "back": "sarmak; dolamak"
+        },
+        {
+          "id": "arabic-5000-3149",
+          "front": "أَغْضَبَ",
+          "back": "kızdırmak; öfkelendirmek"
+        },
+        {
+          "id": "arabic-5000-3150",
+          "front": "غُرَّة",
+          "back": "su tavuğu; sakarmeke"
+        },
+        {
+          "id": "arabic-5000-3151",
+          "front": "طَرَأَ",
+          "back": "ortaya çıkmak"
+        },
+        {
+          "id": "arabic-5000-3152",
+          "front": "رَهِينَة",
+          "back": "rehine; tutak"
+        },
+        {
+          "id": "arabic-5000-3153",
+          "front": "جَوْهَرَة",
+          "back": "değerli taş; mücevher"
+        },
+        {
+          "id": "arabic-5000-3154",
+          "front": "عَفِيف",
+          "back": "namuslu; iffetli"
+        },
+        {
+          "id": "arabic-5000-3155",
+          "front": "مَوْرِد",
+          "back": "kaynak"
+        },
+        {
+          "id": "arabic-5000-3156",
+          "front": "غُصْن",
+          "back": "dal; budak"
+        },
+        {
+          "id": "arabic-5000-3157",
+          "front": "لَاقَى",
+          "back": "karşılaşmak; rastlamak"
+        },
+        {
+          "id": "arabic-5000-3158",
+          "front": "مِدْفَع",
+          "back": "top"
+        },
+        {
+          "id": "arabic-5000-3159",
+          "front": "أَنْقَذَ",
+          "back": "kurtarmak"
+        },
+        {
+          "id": "arabic-5000-3160",
+          "front": "جَرَّ",
+          "back": "çekmek"
+        },
+        {
+          "id": "arabic-5000-3161",
+          "front": "تَكْيِيف",
+          "back": "iklimlendirme"
+        },
+        {
+          "id": "arabic-5000-3162",
+          "front": "مُونْدِيَال",
+          "back": "dünya kupası"
+        },
+        {
+          "id": "arabic-5000-3163",
+          "front": "خَلّ",
+          "back": "sirke"
+        },
+        {
+          "id": "arabic-5000-3164",
+          "front": "قِسْط",
+          "back": "taksit"
+        },
+        {
+          "id": "arabic-5000-3165",
+          "front": "كَابُوس",
+          "back": "karabasan"
+        },
+        {
+          "id": "arabic-5000-3166",
+          "front": "جَوْر",
+          "back": "adaletsizlik"
+        },
+        {
+          "id": "arabic-5000-3167",
+          "front": "كُلْفَة",
+          "back": "masraf"
+        },
+        {
+          "id": "arabic-5000-3168",
+          "front": "مُجَلَّد",
+          "back": "cilt"
+        },
+        {
+          "id": "arabic-5000-3169",
+          "front": "اِنْقَلَبَ",
+          "back": "devrilmek; tersine dönmek"
+        },
+        {
+          "id": "arabic-5000-3170",
+          "front": "لَيْث",
+          "back": "aslan; arslan"
+        },
+        {
+          "id": "arabic-5000-3171",
+          "front": "قَبِيح",
+          "back": "çirkin"
+        },
+        {
+          "id": "arabic-5000-3172",
+          "front": "غَيْبُوبَة",
+          "back": "koma"
+        },
+        {
+          "id": "arabic-5000-3173",
+          "front": "مَهْد",
+          "back": "beşik"
+        },
+        {
+          "id": "arabic-5000-3174",
+          "front": "غَرَابَة",
+          "back": "gariplik; tuhaflık"
+        },
+        {
+          "id": "arabic-5000-3175",
+          "front": "مُقَرَّر",
+          "back": "ders"
+        },
+        {
+          "id": "arabic-5000-3176",
+          "front": "أَنْجَحَ",
+          "back": "başarıya ulaştırmak"
+        },
+        {
+          "id": "arabic-5000-3177",
+          "front": "مَرْضِيّ",
+          "back": "hastalıkla ilgili; patolojik"
+        },
+        {
+          "id": "arabic-5000-3178",
+          "front": "تِلَاوَة",
+          "back": "okuma"
+        },
+        {
+          "id": "arabic-5000-3179",
+          "front": "سِوَاك",
+          "back": "misvak"
+        },
+        {
+          "id": "arabic-5000-3180",
+          "front": "وَجَع",
+          "back": "acı; ağrı"
+        },
+        {
+          "id": "arabic-5000-3181",
+          "front": "لِيف",
+          "back": "lif"
+        },
+        {
+          "id": "arabic-5000-3182",
+          "front": "حَشِيش",
+          "back": "ot; esrar"
+        },
+        {
+          "id": "arabic-5000-3183",
+          "front": "قَذِر",
+          "back": "kirli"
+        },
+        {
+          "id": "arabic-5000-3184",
+          "front": "شُعْلَة",
+          "back": "alev; yalın"
+        },
+        {
+          "id": "arabic-5000-3185",
+          "front": "لَعَنَ",
+          "back": "beddua etmek; ilenmek"
+        },
+        {
+          "id": "arabic-5000-3186",
+          "front": "زَبُون",
+          "back": "müşteri; tüketici"
+        },
+        {
+          "id": "arabic-5000-3187",
+          "front": "طَابَق",
+          "back": "kat (bina)"
+        },
+        {
+          "id": "arabic-5000-3188",
+          "front": "تَجَوَّلَ",
+          "back": "gezinmek"
+        },
+        {
+          "id": "arabic-5000-3189",
+          "front": "فَوْج",
+          "back": "alay"
+        },
+        {
+          "id": "arabic-5000-3190",
+          "front": "نَغْمَة",
+          "back": "zil sesi"
+        },
+        {
+          "id": "arabic-5000-3191",
+          "front": "مُنْتَشِر",
+          "back": "yaygın"
+        },
+        {
+          "id": "arabic-5000-3192",
+          "front": "كَأَنَّمَا",
+          "back": "gibi; sanki"
+        },
+        {
+          "id": "arabic-5000-3193",
+          "front": "دُودَة",
+          "back": "kurt; solucan"
+        },
+        {
+          "id": "arabic-5000-3194",
+          "front": "هِوَايَة",
+          "back": "merak; hobi"
+        },
+        {
+          "id": "arabic-5000-3195",
+          "front": "خَاتِمَة",
+          "back": "sonuç; bitiş"
+        },
+        {
+          "id": "arabic-5000-3196",
+          "front": "اِحْتِكَار",
+          "back": "tekel; monopol"
+        },
+        {
+          "id": "arabic-5000-3197",
+          "front": "مَرْفَأ",
+          "back": "liman"
+        },
+        {
+          "id": "arabic-5000-3198",
+          "front": "بَرْقِيَّة",
+          "back": "telgraf"
+        },
+        {
+          "id": "arabic-5000-3199",
+          "front": "جُرْأَة",
+          "back": "cesaret; cüret"
+        },
+        {
+          "id": "arabic-5000-3200",
+          "front": "مَنَارَة",
+          "back": "fener; deniz feneri"
+        }
+      ]
+    },
+    {
+      "id": "words-3201-3300",
+      "titleTr": "3201–3300. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3201",
+          "front": "دَخِيل",
+          "back": "davetsiz misafir"
+        },
+        {
+          "id": "arabic-5000-3202",
+          "front": "تَقَاعُد",
+          "back": "emeklilik"
+        },
+        {
+          "id": "arabic-5000-3203",
+          "front": "مُزْدَحِم",
+          "back": "kalabalık"
+        },
+        {
+          "id": "arabic-5000-3204",
+          "front": "تَأَلُّق",
+          "back": "ışıldama"
+        },
+        {
+          "id": "arabic-5000-3205",
+          "front": "مُدَاخَلَة",
+          "back": "söz alma; müdahale"
+        },
+        {
+          "id": "arabic-5000-3206",
+          "front": "عَبَثًا",
+          "back": "boşuna"
+        },
+        {
+          "id": "arabic-5000-3207",
+          "front": "رُهَاب",
+          "back": "fobi"
+        },
+        {
+          "id": "arabic-5000-3208",
+          "front": "وَدَّعَ",
+          "back": "hoşçakal demek"
+        },
+        {
+          "id": "arabic-5000-3209",
+          "front": "صَوْم",
+          "back": "oruç"
+        },
+        {
+          "id": "arabic-5000-3210",
+          "front": "شِجَار",
+          "back": "kavga; dalaş"
+        },
+        {
+          "id": "arabic-5000-3211",
+          "front": "بَلَاط",
+          "back": "karo"
+        },
+        {
+          "id": "arabic-5000-3212",
+          "front": "سِرْب",
+          "back": "sürü"
+        },
+        {
+          "id": "arabic-5000-3213",
+          "front": "قِلَادَة",
+          "back": "kolye; gerdanlık"
+        },
+        {
+          "id": "arabic-5000-3214",
+          "front": "نَرْد",
+          "back": "tavla; nert"
+        },
+        {
+          "id": "arabic-5000-3215",
+          "front": "شَدَّدَ",
+          "back": "vurgulamak"
+        },
+        {
+          "id": "arabic-5000-3216",
+          "front": "طَارَ",
+          "back": "uçmak; kanatlanmak"
+        },
+        {
+          "id": "arabic-5000-3217",
+          "front": "رَافِعَة",
+          "back": "vinç; kaldırıcı"
+        },
+        {
+          "id": "arabic-5000-3218",
+          "front": "هَوَس",
+          "back": "takıntı; saplantı"
+        },
+        {
+          "id": "arabic-5000-3219",
+          "front": "مَكْسَب",
+          "back": "fayda; kazanç"
+        },
+        {
+          "id": "arabic-5000-3220",
+          "front": "أَثْنَى",
+          "back": "övmek; methetmek"
+        },
+        {
+          "id": "arabic-5000-3221",
+          "front": "شَغْف",
+          "back": "tutku; ihtiras"
+        },
+        {
+          "id": "arabic-5000-3222",
+          "front": "بْرُوتِين",
+          "back": "protein"
+        },
+        {
+          "id": "arabic-5000-3223",
+          "front": "مُبْدِع",
+          "back": "yaratıcı"
+        },
+        {
+          "id": "arabic-5000-3224",
+          "front": "خَشَبِيّ",
+          "back": "tahta"
+        },
+        {
+          "id": "arabic-5000-3225",
+          "front": "إِضَاءَة",
+          "back": "aydınlatma"
+        },
+        {
+          "id": "arabic-5000-3226",
+          "front": "صَفْعَة",
+          "back": "tokat; şamar"
+        },
+        {
+          "id": "arabic-5000-3227",
+          "front": "مُخْتَرِع",
+          "back": "mucit"
+        },
+        {
+          "id": "arabic-5000-3228",
+          "front": "سُوس",
+          "back": "meyan"
+        },
+        {
+          "id": "arabic-5000-3229",
+          "front": "سِرَاج",
+          "back": "lamba; yağ lambası"
+        },
+        {
+          "id": "arabic-5000-3230",
+          "front": "تَدْخِين",
+          "back": "sigara içme; tütsüleme"
+        },
+        {
+          "id": "arabic-5000-3231",
+          "front": "قُنْصُلِيَّة",
+          "back": "konsolosluk"
+        },
+        {
+          "id": "arabic-5000-3232",
+          "front": "صُبْح",
+          "back": "sabah"
+        },
+        {
+          "id": "arabic-5000-3233",
+          "front": "أَكَادِيمِيّ",
+          "back": "akademisyen"
+        },
+        {
+          "id": "arabic-5000-3234",
+          "front": "حَقِير",
+          "back": "aşağılık; değersiz"
+        },
+        {
+          "id": "arabic-5000-3235",
+          "front": "إِقْلِيمِيّ",
+          "back": "bölgesel"
+        },
+        {
+          "id": "arabic-5000-3236",
+          "front": "كَذَّاب",
+          "back": "çok yalan söyleyen; yalancı"
+        },
+        {
+          "id": "arabic-5000-3237",
+          "front": "جِوَار",
+          "back": "komşuluk"
+        },
+        {
+          "id": "arabic-5000-3238",
+          "front": "اِنْطِبَاع",
+          "back": "izlenim; tesir"
+        },
+        {
+          "id": "arabic-5000-3239",
+          "front": "إِزَاحَة",
+          "back": "yer değiştirme"
+        },
+        {
+          "id": "arabic-5000-3240",
+          "front": "حَرَّرَ",
+          "back": "serbest bırakmak; özgürleştirmek"
+        },
+        {
+          "id": "arabic-5000-3241",
+          "front": "شَمّ",
+          "back": "koklama"
+        },
+        {
+          "id": "arabic-5000-3242",
+          "front": "اِفْتَرَضَ",
+          "back": "farz etmek; varsaymak"
+        },
+        {
+          "id": "arabic-5000-3243",
+          "front": "مُفْتَرَق",
+          "back": "kesişme"
+        },
+        {
+          "id": "arabic-5000-3244",
+          "front": "شِرْيَان",
+          "back": "arter; atardamar"
+        },
+        {
+          "id": "arabic-5000-3245",
+          "front": "غَزَال",
+          "back": "ceylan"
+        },
+        {
+          "id": "arabic-5000-3246",
+          "front": "ثُرَيَّا",
+          "back": "avize; şandölye"
+        },
+        {
+          "id": "arabic-5000-3247",
+          "front": "تَذَوَّقَ",
+          "back": "tadına bakmak; tatmak"
+        },
+        {
+          "id": "arabic-5000-3248",
+          "front": "تَابَ",
+          "back": "pişman olmak"
+        },
+        {
+          "id": "arabic-5000-3249",
+          "front": "اِسْتَوْلَى",
+          "back": "gasbetmek"
+        },
+        {
+          "id": "arabic-5000-3250",
+          "front": "خُلُود",
+          "back": "ölümsüzlük"
+        },
+        {
+          "id": "arabic-5000-3251",
+          "front": "مَائِيّ",
+          "back": "sucul"
+        },
+        {
+          "id": "arabic-5000-3252",
+          "front": "فَسَّرَ",
+          "back": "açıklamak; izah etmek"
+        },
+        {
+          "id": "arabic-5000-3253",
+          "front": "شَبّ",
+          "back": "şap"
+        },
+        {
+          "id": "arabic-5000-3254",
+          "front": "عُضْوِيّ",
+          "back": "organik; organla ilgili"
+        },
+        {
+          "id": "arabic-5000-3255",
+          "front": "مُفَكِّر",
+          "back": "düşünür; düşünücü"
+        },
+        {
+          "id": "arabic-5000-3256",
+          "front": "شَجَّعَ",
+          "back": "teşvik etmek"
+        },
+        {
+          "id": "arabic-5000-3257",
+          "front": "عَلْمَانِيَّة",
+          "back": "laiklik; sekülerizm"
+        },
+        {
+          "id": "arabic-5000-3258",
+          "front": "إِفْرَاز",
+          "back": "salgı; ifraz"
+        },
+        {
+          "id": "arabic-5000-3259",
+          "front": "غَائِب",
+          "back": "bulunmayan; kayıp"
+        },
+        {
+          "id": "arabic-5000-3260",
+          "front": "تَكَامُل",
+          "back": "bütünleşme; integral"
+        },
+        {
+          "id": "arabic-5000-3261",
+          "front": "خَبِيث",
+          "back": "kötü niyetli; habis"
+        },
+        {
+          "id": "arabic-5000-3262",
+          "front": "بُرُودَة",
+          "back": "soğuma; soğukluk"
+        },
+        {
+          "id": "arabic-5000-3263",
+          "front": "تِين",
+          "back": "incir"
+        },
+        {
+          "id": "arabic-5000-3264",
+          "front": "صَوَاب",
+          "back": "doğru"
+        },
+        {
+          "id": "arabic-5000-3265",
+          "front": "صَاحَ",
+          "back": "bağırmak"
+        },
+        {
+          "id": "arabic-5000-3266",
+          "front": "رُؤْيَا",
+          "back": "rüya; düş"
+        },
+        {
+          "id": "arabic-5000-3267",
+          "front": "أَدَارَ",
+          "back": "yönetmek; döndürmek"
+        },
+        {
+          "id": "arabic-5000-3268",
+          "front": "مَزَاد",
+          "back": "açık arttırma; müzayede"
+        },
+        {
+          "id": "arabic-5000-3269",
+          "front": "خِنْزِير",
+          "back": "domuz; hınzır"
+        },
+        {
+          "id": "arabic-5000-3270",
+          "front": "لَهَب",
+          "back": "alev; yalın"
+        },
+        {
+          "id": "arabic-5000-3271",
+          "front": "مِرْفَق",
+          "back": "dirsek"
+        },
+        {
+          "id": "arabic-5000-3272",
+          "front": "لُغَوِيّ",
+          "back": "dille ilgili; dilbilimci"
+        },
+        {
+          "id": "arabic-5000-3273",
+          "front": "رَمَى",
+          "back": "atmak; fırlatmak"
+        },
+        {
+          "id": "arabic-5000-3274",
+          "front": "نَسْل",
+          "back": "yavru"
+        },
+        {
+          "id": "arabic-5000-3275",
+          "front": "وَقَاحَة",
+          "back": "küstahlık; yüzsüzlük"
+        },
+        {
+          "id": "arabic-5000-3276",
+          "front": "نَدِمَ",
+          "back": "pişman olmak"
+        },
+        {
+          "id": "arabic-5000-3277",
+          "front": "عَاطِفَة",
+          "back": "duygu"
+        },
+        {
+          "id": "arabic-5000-3278",
+          "front": "حِمْيَة",
+          "back": "diyet"
+        },
+        {
+          "id": "arabic-5000-3279",
+          "front": "شُورَى",
+          "back": "danışma; istişare"
+        },
+        {
+          "id": "arabic-5000-3280",
+          "front": "خَلَا",
+          "back": "...-den başka; hariç"
+        },
+        {
+          "id": "arabic-5000-3281",
+          "front": "جِرَاحِيّ",
+          "back": "cerrahi"
+        },
+        {
+          "id": "arabic-5000-3282",
+          "front": "مُخْطِئ",
+          "back": "suçlu; kusurlu"
+        },
+        {
+          "id": "arabic-5000-3283",
+          "front": "كُحْل",
+          "back": "is; sürme"
+        },
+        {
+          "id": "arabic-5000-3284",
+          "front": "مُلْصَق",
+          "back": "afiş"
+        },
+        {
+          "id": "arabic-5000-3285",
+          "front": "اِسْتِئْصَال",
+          "back": "cerrahi olarak çıkarma"
+        },
+        {
+          "id": "arabic-5000-3286",
+          "front": "جِلْدِيّ",
+          "back": "deriyle ilgili"
+        },
+        {
+          "id": "arabic-5000-3287",
+          "front": "حَكَى",
+          "back": "anlatmak"
+        },
+        {
+          "id": "arabic-5000-3288",
+          "front": "شَرِيعَة",
+          "back": "şeriat"
+        },
+        {
+          "id": "arabic-5000-3289",
+          "front": "بَقَرَة",
+          "back": "inek; sığır"
+        },
+        {
+          "id": "arabic-5000-3290",
+          "front": "ذَكَرِيّ",
+          "back": "eril"
+        },
+        {
+          "id": "arabic-5000-3291",
+          "front": "كَنَدِيّ",
+          "back": "Kanadalı"
+        },
+        {
+          "id": "arabic-5000-3292",
+          "front": "ضَائِع",
+          "back": "kayıp; yitik"
+        },
+        {
+          "id": "arabic-5000-3293",
+          "front": "رَعْد",
+          "back": "gök gürültüsü"
+        },
+        {
+          "id": "arabic-5000-3294",
+          "front": "غَزَلَ",
+          "back": "eğirmek"
+        },
+        {
+          "id": "arabic-5000-3295",
+          "front": "اِرْتَدَى",
+          "back": "giymek"
+        },
+        {
+          "id": "arabic-5000-3296",
+          "front": "اِسْتِمَارَة",
+          "back": "form"
+        },
+        {
+          "id": "arabic-5000-3297",
+          "front": "مُنَاوَرَة",
+          "back": "manevra"
+        },
+        {
+          "id": "arabic-5000-3298",
+          "front": "زِرَاعِيّ",
+          "back": "tarımsal"
+        },
+        {
+          "id": "arabic-5000-3299",
+          "front": "غَشَّ",
+          "back": "hile yapmak; kopya çekmek"
+        },
+        {
+          "id": "arabic-5000-3300",
+          "front": "نِسْبِيّ",
+          "back": "görece; bağıl"
+        }
+      ]
+    },
+    {
+      "id": "words-3301-3400",
+      "titleTr": "3301–3400. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3301",
+          "front": "نَاقِد",
+          "back": "eleştirmen"
+        },
+        {
+          "id": "arabic-5000-3302",
+          "front": "أَوْج",
+          "back": "yeröte; evç"
+        },
+        {
+          "id": "arabic-5000-3303",
+          "front": "تَقْوَى",
+          "back": "takva; dindarlık"
+        },
+        {
+          "id": "arabic-5000-3304",
+          "front": "حَامِيَة",
+          "back": "garnizon"
+        },
+        {
+          "id": "arabic-5000-3305",
+          "front": "أَيْسَر",
+          "back": "daha kolay; sol taraftaki"
+        },
+        {
+          "id": "arabic-5000-3306",
+          "front": "حَتْمِيَّة",
+          "back": "determinizm"
+        },
+        {
+          "id": "arabic-5000-3307",
+          "front": "مَشْرُوط",
+          "back": "şarta bağlı"
+        },
+        {
+          "id": "arabic-5000-3308",
+          "front": "بَانْدَا",
+          "back": "panda"
+        },
+        {
+          "id": "arabic-5000-3309",
+          "front": "إِنْجْلِيزِيّ",
+          "back": "İngiliz"
+        },
+        {
+          "id": "arabic-5000-3310",
+          "front": "مُعْطَيَات",
+          "back": "veri"
+        },
+        {
+          "id": "arabic-5000-3311",
+          "front": "كُوخ",
+          "back": "kulübe"
+        },
+        {
+          "id": "arabic-5000-3312",
+          "front": "قُرْعَة",
+          "back": "kura; ad çekme"
+        },
+        {
+          "id": "arabic-5000-3313",
+          "front": "عَتِيق",
+          "back": "antik; kadim"
+        },
+        {
+          "id": "arabic-5000-3314",
+          "front": "شَرَك",
+          "back": "tuzak"
+        },
+        {
+          "id": "arabic-5000-3315",
+          "front": "شَوْق",
+          "back": "özlem; hasret"
+        },
+        {
+          "id": "arabic-5000-3316",
+          "front": "جُورْجِيّ",
+          "back": "Gürcü; Gürcistanlı"
+        },
+        {
+          "id": "arabic-5000-3317",
+          "front": "سَجَّادَة",
+          "back": "seccade; namazlık"
+        },
+        {
+          "id": "arabic-5000-3318",
+          "front": "دُوَّامَة",
+          "back": "girdap; dönme"
+        },
+        {
+          "id": "arabic-5000-3319",
+          "front": "عَقِيد",
+          "back": "albay"
+        },
+        {
+          "id": "arabic-5000-3320",
+          "front": "فَاصِلَة",
+          "back": "virgül"
+        },
+        {
+          "id": "arabic-5000-3321",
+          "front": "إِيطَالِيّ",
+          "back": "İtalyan"
+        },
+        {
+          "id": "arabic-5000-3322",
+          "front": "أَيْقُونَة",
+          "back": "sembol; simge"
+        },
+        {
+          "id": "arabic-5000-3323",
+          "front": "لِسَانِيّ",
+          "back": "dille ilgili"
+        },
+        {
+          "id": "arabic-5000-3324",
+          "front": "كِيمِيَائِيّ",
+          "back": "kimyasal; kimyevî"
+        },
+        {
+          "id": "arabic-5000-3325",
+          "front": "أَنْفَقَ",
+          "back": "harcamak"
+        },
+        {
+          "id": "arabic-5000-3326",
+          "front": "مُتَنَوِّع",
+          "back": "çeşitli"
+        },
+        {
+          "id": "arabic-5000-3327",
+          "front": "تَهْنِئَة",
+          "back": "tebrik"
+        },
+        {
+          "id": "arabic-5000-3328",
+          "front": "نَمُوذَجِيّ",
+          "back": "örnek"
+        },
+        {
+          "id": "arabic-5000-3329",
+          "front": "إِطْعَام",
+          "back": "yemek yedirme; besleme"
+        },
+        {
+          "id": "arabic-5000-3330",
+          "front": "عَبَسَ",
+          "back": "kaşlarını çatmak"
+        },
+        {
+          "id": "arabic-5000-3331",
+          "front": "مَلَاذ",
+          "back": "sığınak; barınak"
+        },
+        {
+          "id": "arabic-5000-3332",
+          "front": "رَمَاد",
+          "back": "kül"
+        },
+        {
+          "id": "arabic-5000-3333",
+          "front": "أَثَاث",
+          "back": "mobilya; möble"
+        },
+        {
+          "id": "arabic-5000-3334",
+          "front": "مُحَاسِب",
+          "back": "muhasebeci; sayman"
+        },
+        {
+          "id": "arabic-5000-3335",
+          "front": "تَنُّورَة",
+          "back": "etek"
+        },
+        {
+          "id": "arabic-5000-3336",
+          "front": "تَضَامُن",
+          "back": "dayanışma"
+        },
+        {
+          "id": "arabic-5000-3337",
+          "front": "طُفُولَة",
+          "back": "çocukluk"
+        },
+        {
+          "id": "arabic-5000-3338",
+          "front": "اِخْتَطَفَ",
+          "back": "kaçırmak"
+        },
+        {
+          "id": "arabic-5000-3339",
+          "front": "تَنَبَّأَ",
+          "back": "tahmin etmek; öngörmek"
+        },
+        {
+          "id": "arabic-5000-3340",
+          "front": "مُهْلَة",
+          "back": "süre; mühlet"
+        },
+        {
+          "id": "arabic-5000-3341",
+          "front": "اِنْفِرَاد",
+          "back": "yalnızlık"
+        },
+        {
+          "id": "arabic-5000-3342",
+          "front": "قَلَّلَ",
+          "back": "azaltmak; indirmek"
+        },
+        {
+          "id": "arabic-5000-3343",
+          "front": "رَنَّ",
+          "back": "çalmak"
+        },
+        {
+          "id": "arabic-5000-3344",
+          "front": "دُرَّة",
+          "back": "muhabbetkuşu"
+        },
+        {
+          "id": "arabic-5000-3345",
+          "front": "اِسْتِجْوَاب",
+          "back": "sorgu"
+        },
+        {
+          "id": "arabic-5000-3346",
+          "front": "كَوْمَة",
+          "back": "yığın; istif"
+        },
+        {
+          "id": "arabic-5000-3347",
+          "front": "كُشْك",
+          "back": "kiosk"
+        },
+        {
+          "id": "arabic-5000-3348",
+          "front": "مُسَاوَاة",
+          "back": "eşitlik"
+        },
+        {
+          "id": "arabic-5000-3349",
+          "front": "عَمًى",
+          "back": "körlük"
+        },
+        {
+          "id": "arabic-5000-3350",
+          "front": "سَمَّى",
+          "back": "ad koymak; adlandırmak"
+        },
+        {
+          "id": "arabic-5000-3351",
+          "front": "رُوبُوت",
+          "back": "robot"
+        },
+        {
+          "id": "arabic-5000-3352",
+          "front": "عُشْب",
+          "back": "ot; çim"
+        },
+        {
+          "id": "arabic-5000-3353",
+          "front": "كُونْت",
+          "back": "kont"
+        },
+        {
+          "id": "arabic-5000-3354",
+          "front": "رَشَا",
+          "back": "rüşvet vermek"
+        },
+        {
+          "id": "arabic-5000-3355",
+          "front": "مُشَجِّع",
+          "back": "hayran; taraftar"
+        },
+        {
+          "id": "arabic-5000-3356",
+          "front": "إِيجَار",
+          "back": "kira"
+        },
+        {
+          "id": "arabic-5000-3357",
+          "front": "عَصَب",
+          "back": "sinir; asap"
+        },
+        {
+          "id": "arabic-5000-3358",
+          "front": "ظُلْمَة",
+          "back": "karanlık"
+        },
+        {
+          "id": "arabic-5000-3359",
+          "front": "تَعْقِيد",
+          "back": "karmaşıklık"
+        },
+        {
+          "id": "arabic-5000-3360",
+          "front": "نَوَى",
+          "back": "niyet etmek"
+        },
+        {
+          "id": "arabic-5000-3361",
+          "front": "أَدَبِيّ",
+          "back": "edebî"
+        },
+        {
+          "id": "arabic-5000-3362",
+          "front": "سَاخِر",
+          "back": "alaycı; müstehzi"
+        },
+        {
+          "id": "arabic-5000-3363",
+          "front": "اِسْتَعَادَ",
+          "back": "geri almak; yeniden kazanmak"
+        },
+        {
+          "id": "arabic-5000-3364",
+          "front": "تَفَرُّغ",
+          "back": "zamanını bir işe ayırma"
+        },
+        {
+          "id": "arabic-5000-3365",
+          "front": "خَارِق",
+          "back": "olağanüstü"
+        },
+        {
+          "id": "arabic-5000-3366",
+          "front": "تَكَيَّفَ",
+          "back": "uyum sağlamak"
+        },
+        {
+          "id": "arabic-5000-3367",
+          "front": "مُصَنَّف",
+          "back": "sınıflandırılmış; yazılmış eser"
+        },
+        {
+          "id": "arabic-5000-3368",
+          "front": "هَاوُن",
+          "back": "havan"
+        },
+        {
+          "id": "arabic-5000-3369",
+          "front": "مُسَطَّح",
+          "back": "düz"
+        },
+        {
+          "id": "arabic-5000-3370",
+          "front": "اِنْفَجَرَ",
+          "back": "patlamak"
+        },
+        {
+          "id": "arabic-5000-3371",
+          "front": "لُوف",
+          "back": "lif"
+        },
+        {
+          "id": "arabic-5000-3372",
+          "front": "شِرِّير",
+          "back": "kötü adam; hain"
+        },
+        {
+          "id": "arabic-5000-3373",
+          "front": "مَدَد",
+          "back": "yardım; imdat"
+        },
+        {
+          "id": "arabic-5000-3374",
+          "front": "رَاجِل",
+          "back": "yaya"
+        },
+        {
+          "id": "arabic-5000-3375",
+          "front": "اِحْتِيَاج",
+          "back": "ihtiyaç; eksik"
+        },
+        {
+          "id": "arabic-5000-3376",
+          "front": "ثُعْبَان",
+          "back": "yılan"
+        },
+        {
+          "id": "arabic-5000-3377",
+          "front": "نَقِيض",
+          "back": "karşıt"
+        },
+        {
+          "id": "arabic-5000-3378",
+          "front": "نَحْل",
+          "back": "arı"
+        },
+        {
+          "id": "arabic-5000-3379",
+          "front": "عُمَانِيّ",
+          "back": "Ummanlı"
+        },
+        {
+          "id": "arabic-5000-3380",
+          "front": "خَدَعَ",
+          "back": "kandırmak; aldatmak"
+        },
+        {
+          "id": "arabic-5000-3381",
+          "front": "مَرِن",
+          "back": "esnek; fleksibl"
+        },
+        {
+          "id": "arabic-5000-3382",
+          "front": "غَلَى",
+          "back": "kaynamak"
+        },
+        {
+          "id": "arabic-5000-3383",
+          "front": "سِيَاج",
+          "back": "çit"
+        },
+        {
+          "id": "arabic-5000-3384",
+          "front": "سَمَاح",
+          "back": "izin; müsaade"
+        },
+        {
+          "id": "arabic-5000-3385",
+          "front": "مِسْبَار",
+          "back": "sonda"
+        },
+        {
+          "id": "arabic-5000-3386",
+          "front": "غَطَّى",
+          "back": "örtmek"
+        },
+        {
+          "id": "arabic-5000-3387",
+          "front": "عِنَاق",
+          "back": "kucak; sarılma"
+        },
+        {
+          "id": "arabic-5000-3388",
+          "front": "نُزُوح",
+          "back": "göçme"
+        },
+        {
+          "id": "arabic-5000-3389",
+          "front": "مَحْلُول",
+          "back": "çözelti; solüsyon"
+        },
+        {
+          "id": "arabic-5000-3390",
+          "front": "قَاصِر",
+          "back": "reşit olmayan"
+        },
+        {
+          "id": "arabic-5000-3391",
+          "front": "نَزْف",
+          "back": "kanama; nezif"
+        },
+        {
+          "id": "arabic-5000-3392",
+          "front": "فَتِيل",
+          "back": "fitil"
+        },
+        {
+          "id": "arabic-5000-3393",
+          "front": "طِين",
+          "back": "çamur; balçık"
+        },
+        {
+          "id": "arabic-5000-3394",
+          "front": "مُبَالَغَة",
+          "back": "abartı; mübalağa"
+        },
+        {
+          "id": "arabic-5000-3395",
+          "front": "جَهَّزَ",
+          "back": "hazırlamak; anıklamak"
+        },
+        {
+          "id": "arabic-5000-3396",
+          "front": "مَحْصُول",
+          "back": "hasıla; rekolte"
+        },
+        {
+          "id": "arabic-5000-3397",
+          "front": "تَلَا",
+          "back": "okumak; ardından gelmek"
+        },
+        {
+          "id": "arabic-5000-3398",
+          "front": "تَرْفِيه",
+          "back": "eğlence"
+        },
+        {
+          "id": "arabic-5000-3399",
+          "front": "مُسْتَنْقَع",
+          "back": "bataklık"
+        },
+        {
+          "id": "arabic-5000-3400",
+          "front": "دُوق",
+          "back": "dük; duka"
+        }
+      ]
+    },
+    {
+      "id": "words-3401-3500",
+      "titleTr": "3401–3500. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3401",
+          "front": "كُرْدِيّ",
+          "back": "Kürt"
+        },
+        {
+          "id": "arabic-5000-3402",
+          "front": "هَشّ",
+          "back": "kırılgan; gevrek"
+        },
+        {
+          "id": "arabic-5000-3403",
+          "front": "كَاتِدْرَائِيَّة",
+          "back": "katedral; başkilise"
+        },
+        {
+          "id": "arabic-5000-3404",
+          "front": "طَوْعًا",
+          "back": "can atarak; isteyerek"
+        },
+        {
+          "id": "arabic-5000-3405",
+          "front": "بِيئِيّ",
+          "back": "çevresel"
+        },
+        {
+          "id": "arabic-5000-3406",
+          "front": "تَصَلُّب",
+          "back": "skleroz"
+        },
+        {
+          "id": "arabic-5000-3407",
+          "front": "مَيْمُون",
+          "back": "uğurlu; babun"
+        },
+        {
+          "id": "arabic-5000-3408",
+          "front": "جِذْع",
+          "back": "gövde; ağaç gövdesi"
+        },
+        {
+          "id": "arabic-5000-3409",
+          "front": "سَوَاد",
+          "back": "siyahlık; karaltı"
+        },
+        {
+          "id": "arabic-5000-3410",
+          "front": "خَرُوف",
+          "back": "kuzu"
+        },
+        {
+          "id": "arabic-5000-3411",
+          "front": "غَرَسَ",
+          "back": "ekmek; dikmek"
+        },
+        {
+          "id": "arabic-5000-3412",
+          "front": "طُرْفَة",
+          "back": "fıkra"
+        },
+        {
+          "id": "arabic-5000-3413",
+          "front": "مُنَبِّه",
+          "back": "çalar saat"
+        },
+        {
+          "id": "arabic-5000-3414",
+          "front": "مَنْبَع",
+          "back": "kaynak"
+        },
+        {
+          "id": "arabic-5000-3415",
+          "front": "اِبْتِزَاز",
+          "back": "şantaj"
+        },
+        {
+          "id": "arabic-5000-3416",
+          "front": "حِرَفِيّ",
+          "back": "usta; sanatkâr"
+        },
+        {
+          "id": "arabic-5000-3417",
+          "front": "جَاهِل",
+          "back": "cahil"
+        },
+        {
+          "id": "arabic-5000-3418",
+          "front": "فَسِيح",
+          "back": "açık; geniş"
+        },
+        {
+          "id": "arabic-5000-3419",
+          "front": "رَهَط",
+          "back": "küçük topluluk"
+        },
+        {
+          "id": "arabic-5000-3420",
+          "front": "فَأْر",
+          "back": "fare"
+        },
+        {
+          "id": "arabic-5000-3421",
+          "front": "فَرَاشَة",
+          "back": "kelebek"
+        },
+        {
+          "id": "arabic-5000-3422",
+          "front": "سَادِس",
+          "back": "altıncı"
+        },
+        {
+          "id": "arabic-5000-3423",
+          "front": "ثَوَاب",
+          "back": "ödül; mükâfat"
+        },
+        {
+          "id": "arabic-5000-3424",
+          "front": "تَوَحُّد",
+          "back": "birleşme; otizm"
+        },
+        {
+          "id": "arabic-5000-3425",
+          "front": "مَتْرُوك",
+          "back": "terk edilmiş; metruk"
+        },
+        {
+          "id": "arabic-5000-3426",
+          "front": "جَبَان",
+          "back": "korkak"
+        },
+        {
+          "id": "arabic-5000-3427",
+          "front": "بِيَانُو",
+          "back": "piyano"
+        },
+        {
+          "id": "arabic-5000-3428",
+          "front": "حُلَّة",
+          "back": "takım elbise; kostüm"
+        },
+        {
+          "id": "arabic-5000-3429",
+          "front": "رَغِبَ",
+          "back": "istemek"
+        },
+        {
+          "id": "arabic-5000-3430",
+          "front": "مَلْعُون",
+          "back": "lanetli; lain"
+        },
+        {
+          "id": "arabic-5000-3431",
+          "front": "مُنَاظَرَة",
+          "back": "müzakere; münazara"
+        },
+        {
+          "id": "arabic-5000-3432",
+          "front": "رَفَاهِيَّة",
+          "back": "lüks; bolluk"
+        },
+        {
+          "id": "arabic-5000-3433",
+          "front": "مُسْتَنَد",
+          "back": "belge; evrak"
+        },
+        {
+          "id": "arabic-5000-3434",
+          "front": "اِزْدِهَار",
+          "back": "refah; gönenç"
+        },
+        {
+          "id": "arabic-5000-3435",
+          "front": "بَدِين",
+          "back": "toplu; şişman"
+        },
+        {
+          "id": "arabic-5000-3436",
+          "front": "قَدَّسَ",
+          "back": "kutsal kılmak; kutsamak"
+        },
+        {
+          "id": "arabic-5000-3437",
+          "front": "سَالِب",
+          "back": "negatif; eksi"
+        },
+        {
+          "id": "arabic-5000-3438",
+          "front": "نَقَشَ",
+          "back": "nakşetmek; süslemek"
+        },
+        {
+          "id": "arabic-5000-3439",
+          "front": "اِنْتَحَرَ",
+          "back": "intihar etmek"
+        },
+        {
+          "id": "arabic-5000-3440",
+          "front": "مُجْتَهِد",
+          "back": "çalışkan"
+        },
+        {
+          "id": "arabic-5000-3441",
+          "front": "بَرْق",
+          "back": "şimşek"
+        },
+        {
+          "id": "arabic-5000-3442",
+          "front": "مَعْصِيَة",
+          "back": "günah; vebal"
+        },
+        {
+          "id": "arabic-5000-3443",
+          "front": "تَوَاضُع",
+          "back": "tevazu"
+        },
+        {
+          "id": "arabic-5000-3444",
+          "front": "مِيرَاث",
+          "back": "miras; bırakıt"
+        },
+        {
+          "id": "arabic-5000-3445",
+          "front": "خَيْل",
+          "back": "atlar (topluluk adı)"
+        },
+        {
+          "id": "arabic-5000-3446",
+          "front": "هَدَرَ",
+          "back": "kükremek; boşa harcamak"
+        },
+        {
+          "id": "arabic-5000-3447",
+          "front": "حُوت",
+          "back": "balina"
+        },
+        {
+          "id": "arabic-5000-3448",
+          "front": "غَنَم",
+          "back": "koyun"
+        },
+        {
+          "id": "arabic-5000-3449",
+          "front": "لَذَّة",
+          "back": "zevk; keyif"
+        },
+        {
+          "id": "arabic-5000-3450",
+          "front": "رَفّ",
+          "back": "raf; sergen"
+        },
+        {
+          "id": "arabic-5000-3451",
+          "front": "ثَمِين",
+          "back": "değerli"
+        },
+        {
+          "id": "arabic-5000-3452",
+          "front": "بَشِع",
+          "back": "çirkin"
+        },
+        {
+          "id": "arabic-5000-3453",
+          "front": "عَبْقَرِيَّة",
+          "back": "deha"
+        },
+        {
+          "id": "arabic-5000-3454",
+          "front": "نَجَّار",
+          "back": "marangoz; dülger"
+        },
+        {
+          "id": "arabic-5000-3455",
+          "front": "جِينْز",
+          "back": "kot; kot pantolon"
+        },
+        {
+          "id": "arabic-5000-3456",
+          "front": "زَحَفَ",
+          "back": "emeklemek"
+        },
+        {
+          "id": "arabic-5000-3457",
+          "front": "مَجْرُوح",
+          "back": "yaralı; yaralanan"
+        },
+        {
+          "id": "arabic-5000-3458",
+          "front": "تَصَادُف",
+          "back": "tesadüf; rastlantı"
+        },
+        {
+          "id": "arabic-5000-3459",
+          "front": "مُقَاوِم",
+          "back": "direnen; direnç (elektrik)"
+        },
+        {
+          "id": "arabic-5000-3460",
+          "front": "عَرِيف",
+          "back": "onbaşı"
+        },
+        {
+          "id": "arabic-5000-3461",
+          "front": "دَمْعَة",
+          "back": "gözyaşı"
+        },
+        {
+          "id": "arabic-5000-3462",
+          "front": "خَزِينَة",
+          "back": "hazine"
+        },
+        {
+          "id": "arabic-5000-3463",
+          "front": "إِنْجِيل",
+          "back": "İncil"
+        },
+        {
+          "id": "arabic-5000-3464",
+          "front": "بِضَاعَة",
+          "back": "mal; eşya"
+        },
+        {
+          "id": "arabic-5000-3465",
+          "front": "مَتَاع",
+          "back": "mal; eşya"
+        },
+        {
+          "id": "arabic-5000-3466",
+          "front": "قَرْع",
+          "back": "sukabağı"
+        },
+        {
+          "id": "arabic-5000-3467",
+          "front": "أَحْرَقَ",
+          "back": "yakmak"
+        },
+        {
+          "id": "arabic-5000-3468",
+          "front": "عَنِيد",
+          "back": "inatçı; muannit"
+        },
+        {
+          "id": "arabic-5000-3469",
+          "front": "فَائِض",
+          "back": "artık"
+        },
+        {
+          "id": "arabic-5000-3470",
+          "front": "بِطَانَة",
+          "back": "astar"
+        },
+        {
+          "id": "arabic-5000-3471",
+          "front": "تَعَصُّب",
+          "back": "bağnazlık"
+        },
+        {
+          "id": "arabic-5000-3472",
+          "front": "إِبْرَة",
+          "back": "iğne"
+        },
+        {
+          "id": "arabic-5000-3473",
+          "front": "ذِئْب",
+          "back": "kurt; börü"
+        },
+        {
+          "id": "arabic-5000-3474",
+          "front": "بُخَار",
+          "back": "buhar"
+        },
+        {
+          "id": "arabic-5000-3475",
+          "front": "قَطَنَ",
+          "back": "kalmak; ikamet etmek"
+        },
+        {
+          "id": "arabic-5000-3476",
+          "front": "لَامِع",
+          "back": "parlak"
+        },
+        {
+          "id": "arabic-5000-3477",
+          "front": "اِسْتِيلَاء",
+          "back": "işgal; istila"
+        },
+        {
+          "id": "arabic-5000-3478",
+          "front": "سِيجَارَة",
+          "back": "sigara; çilim"
+        },
+        {
+          "id": "arabic-5000-3479",
+          "front": "اِسْتَحَقَّ",
+          "back": "hak etmek"
+        },
+        {
+          "id": "arabic-5000-3480",
+          "front": "وَلِيمَة",
+          "back": "ziyafet"
+        },
+        {
+          "id": "arabic-5000-3481",
+          "front": "شَهْوَة",
+          "back": "arzu; tutku"
+        },
+        {
+          "id": "arabic-5000-3482",
+          "front": "حَوْش",
+          "back": "avlu"
+        },
+        {
+          "id": "arabic-5000-3483",
+          "front": "رَذَاذ",
+          "back": "ahmakıslatan; çiseleme"
+        },
+        {
+          "id": "arabic-5000-3484",
+          "front": "سَخَط",
+          "back": "gazap; hiddet"
+        },
+        {
+          "id": "arabic-5000-3485",
+          "front": "اِفْتِتَاحِيَّة",
+          "back": "uvertür"
+        },
+        {
+          "id": "arabic-5000-3486",
+          "front": "مُخّ",
+          "back": "beyin"
+        },
+        {
+          "id": "arabic-5000-3487",
+          "front": "غَار",
+          "back": "defne"
+        },
+        {
+          "id": "arabic-5000-3488",
+          "front": "خَفَّفَ",
+          "back": "hafifletmek; azaltmak"
+        },
+        {
+          "id": "arabic-5000-3489",
+          "front": "سُكُون",
+          "back": "sükûn; cezm"
+        },
+        {
+          "id": "arabic-5000-3490",
+          "front": "أَفْسَدَ",
+          "back": "bozmak; mahvetmek"
+        },
+        {
+          "id": "arabic-5000-3491",
+          "front": "حَرْبِيّ",
+          "back": "harbî"
+        },
+        {
+          "id": "arabic-5000-3492",
+          "front": "بَارِع",
+          "back": "yetenekli; becerikli"
+        },
+        {
+          "id": "arabic-5000-3493",
+          "front": "كِفَاح",
+          "back": "mücadele; vuruşma"
+        },
+        {
+          "id": "arabic-5000-3494",
+          "front": "أَخِير",
+          "back": "sonuncu"
+        },
+        {
+          "id": "arabic-5000-3495",
+          "front": "رِيفِيّ",
+          "back": "kırsal"
+        },
+        {
+          "id": "arabic-5000-3496",
+          "front": "تَلَفُّظ",
+          "back": "telaffuz"
+        },
+        {
+          "id": "arabic-5000-3497",
+          "front": "فِضِّيّ",
+          "back": "gümüş"
+        },
+        {
+          "id": "arabic-5000-3498",
+          "front": "مَحْظُور",
+          "back": "yasaklanmış"
+        },
+        {
+          "id": "arabic-5000-3499",
+          "front": "فُقَّاعَة",
+          "back": "kabarcık"
+        },
+        {
+          "id": "arabic-5000-3500",
+          "front": "وَرَقِيّ",
+          "back": "kağıt"
+        }
+      ]
+    },
+    {
+      "id": "words-3501-3600",
+      "titleTr": "3501–3600. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3501",
+          "front": "رِيش",
+          "back": "tüy"
+        },
+        {
+          "id": "arabic-5000-3502",
+          "front": "جُمْهُورِيّ",
+          "back": "cumhuriyetçi; cumhuriyetperver"
+        },
+        {
+          "id": "arabic-5000-3503",
+          "front": "عُبُودِيَّة",
+          "back": "kölelik"
+        },
+        {
+          "id": "arabic-5000-3504",
+          "front": "أَفْضَلِيَّة",
+          "back": "tercih"
+        },
+        {
+          "id": "arabic-5000-3505",
+          "front": "خِتَان",
+          "back": "sünnet"
+        },
+        {
+          "id": "arabic-5000-3506",
+          "front": "مَزَجَ",
+          "back": "karıştırmak"
+        },
+        {
+          "id": "arabic-5000-3507",
+          "front": "قَزَم",
+          "back": "cüce"
+        },
+        {
+          "id": "arabic-5000-3508",
+          "front": "نَحَتَ",
+          "back": "oymak"
+        },
+        {
+          "id": "arabic-5000-3509",
+          "front": "مُدْمِن",
+          "back": "bağımlı; müptela"
+        },
+        {
+          "id": "arabic-5000-3510",
+          "front": "تَعَاطُف",
+          "back": "sempati"
+        },
+        {
+          "id": "arabic-5000-3511",
+          "front": "إِرْشَاد",
+          "back": "rehberlik; kılavuzluk"
+        },
+        {
+          "id": "arabic-5000-3512",
+          "front": "مِدْفَعِيّة",
+          "back": "topçu birliği; topçuluk"
+        },
+        {
+          "id": "arabic-5000-3513",
+          "front": "مُصْلِح",
+          "back": "tamirci"
+        },
+        {
+          "id": "arabic-5000-3514",
+          "front": "شَفَّافِيَّة",
+          "back": "şeffaflık"
+        },
+        {
+          "id": "arabic-5000-3515",
+          "front": "نَقْدِيّ",
+          "back": "parasal"
+        },
+        {
+          "id": "arabic-5000-3516",
+          "front": "فِدْيَة",
+          "back": "diyet; fidye"
+        },
+        {
+          "id": "arabic-5000-3517",
+          "front": "مِعْمَارِيّ",
+          "back": "mimari"
+        },
+        {
+          "id": "arabic-5000-3518",
+          "front": "شَوْط",
+          "back": "devre; tur"
+        },
+        {
+          "id": "arabic-5000-3519",
+          "front": "مُفَارَقَة",
+          "back": "çelişki; paradoks"
+        },
+        {
+          "id": "arabic-5000-3520",
+          "front": "صَخْر",
+          "back": "kaya"
+        },
+        {
+          "id": "arabic-5000-3521",
+          "front": "خِفَّة",
+          "back": "hafiflik"
+        },
+        {
+          "id": "arabic-5000-3522",
+          "front": "شَاحِن",
+          "back": "şarj aleti"
+        },
+        {
+          "id": "arabic-5000-3523",
+          "front": "شَفَّاف",
+          "back": "şeffaf; saydam"
+        },
+        {
+          "id": "arabic-5000-3524",
+          "front": "خَلَوِيّ",
+          "back": "hücresel; hücreli"
+        },
+        {
+          "id": "arabic-5000-3525",
+          "front": "نَحْس",
+          "back": "kötü şans; kör talih"
+        },
+        {
+          "id": "arabic-5000-3526",
+          "front": "قَسّ",
+          "back": "din adamı; rahip"
+        },
+        {
+          "id": "arabic-5000-3527",
+          "front": "دَهَنَ",
+          "back": "yağlamak; boyamak"
+        },
+        {
+          "id": "arabic-5000-3528",
+          "front": "يَأْس",
+          "back": "umutsuzluk"
+        },
+        {
+          "id": "arabic-5000-3529",
+          "front": "إِفَادَة",
+          "back": "ifade"
+        },
+        {
+          "id": "arabic-5000-3530",
+          "front": "نَفَخَ",
+          "back": "üflemek; esmek"
+        },
+        {
+          "id": "arabic-5000-3531",
+          "front": "فَرْش",
+          "back": "halı; kilim"
+        },
+        {
+          "id": "arabic-5000-3532",
+          "front": "أَثِير",
+          "back": "eter; esîr"
+        },
+        {
+          "id": "arabic-5000-3533",
+          "front": "تَدْلِيك",
+          "back": "masaj"
+        },
+        {
+          "id": "arabic-5000-3534",
+          "front": "إِمْدَاد",
+          "back": "tedarik; yardım ulaştırma"
+        },
+        {
+          "id": "arabic-5000-3535",
+          "front": "مِسْمَار",
+          "back": "çivi; mıh"
+        },
+        {
+          "id": "arabic-5000-3536",
+          "front": "فَيَضَان",
+          "back": "sel; taşkın"
+        },
+        {
+          "id": "arabic-5000-3537",
+          "front": "مَاس",
+          "back": "elmas"
+        },
+        {
+          "id": "arabic-5000-3538",
+          "front": "صَرَخَ",
+          "back": "bağırmak; haykırmak"
+        },
+        {
+          "id": "arabic-5000-3539",
+          "front": "عَائِق",
+          "back": "engel; set"
+        },
+        {
+          "id": "arabic-5000-3540",
+          "front": "مُؤَرِّخ",
+          "back": "tarihçi; müverrih"
+        },
+        {
+          "id": "arabic-5000-3541",
+          "front": "مُحَوِّل",
+          "back": "trafo; transformatör"
+        },
+        {
+          "id": "arabic-5000-3542",
+          "front": "دَلَّال",
+          "back": "komisyoncu; simsar"
+        },
+        {
+          "id": "arabic-5000-3543",
+          "front": "حَرِيص",
+          "back": "tedbirli; ihtiyatlı"
+        },
+        {
+          "id": "arabic-5000-3544",
+          "front": "سَمَّاك",
+          "back": "balıkçı"
+        },
+        {
+          "id": "arabic-5000-3545",
+          "front": "تَخْمِين",
+          "back": "tahmin"
+        },
+        {
+          "id": "arabic-5000-3546",
+          "front": "مُضْطَرِب",
+          "back": "huzursuz; düzensiz"
+        },
+        {
+          "id": "arabic-5000-3547",
+          "front": "هَلَكَ",
+          "back": "ölmek, mahvolmak, tahrip edilmek"
+        },
+        {
+          "id": "arabic-5000-3548",
+          "front": "رَكْعَة",
+          "back": "rekât"
+        },
+        {
+          "id": "arabic-5000-3549",
+          "front": "تَأَهَّبَ",
+          "back": "hazırlanmak"
+        },
+        {
+          "id": "arabic-5000-3550",
+          "front": "مُنَافِق",
+          "back": "ikiyüzlü; münafık"
+        },
+        {
+          "id": "arabic-5000-3551",
+          "front": "ثَعْلَب",
+          "back": "tilki"
+        },
+        {
+          "id": "arabic-5000-3552",
+          "front": "اِنْصَرَفَ",
+          "back": "ayrılmak; uzaklaşmak"
+        },
+        {
+          "id": "arabic-5000-3553",
+          "front": "مُثَنًّى",
+          "back": "ikil (gramer)"
+        },
+        {
+          "id": "arabic-5000-3554",
+          "front": "وِسَادَة",
+          "back": "yastık"
+        },
+        {
+          "id": "arabic-5000-3555",
+          "front": "عِرْقِيّ",
+          "back": "etnik"
+        },
+        {
+          "id": "arabic-5000-3556",
+          "front": "نَصَحَ",
+          "back": "tavsiye etmek"
+        },
+        {
+          "id": "arabic-5000-3557",
+          "front": "أَقْنَعَ",
+          "back": "ikna etmek; razı etmek"
+        },
+        {
+          "id": "arabic-5000-3558",
+          "front": "خَدّ",
+          "back": "yanak"
+        },
+        {
+          "id": "arabic-5000-3559",
+          "front": "نَسْر",
+          "back": "akbaba"
+        },
+        {
+          "id": "arabic-5000-3560",
+          "front": "أُسْقُف",
+          "back": "piskopos"
+        },
+        {
+          "id": "arabic-5000-3561",
+          "front": "إِجْهَاض",
+          "back": "kürtaj"
+        },
+        {
+          "id": "arabic-5000-3562",
+          "front": "لَاسِلْكِيّ",
+          "back": "kablosuz"
+        },
+        {
+          "id": "arabic-5000-3563",
+          "front": "قَهَرَ",
+          "back": "yenmek; boyun eğdirmek"
+        },
+        {
+          "id": "arabic-5000-3564",
+          "front": "حَدِيدِيّ",
+          "back": "demir"
+        },
+        {
+          "id": "arabic-5000-3565",
+          "front": "حَافِظَة",
+          "back": "kılıf; hafıza"
+        },
+        {
+          "id": "arabic-5000-3566",
+          "front": "قَطِيع",
+          "back": "sürü"
+        },
+        {
+          "id": "arabic-5000-3567",
+          "front": "فِرَار",
+          "back": "kaçış; firar"
+        },
+        {
+          "id": "arabic-5000-3568",
+          "front": "مُسْتَطِيل",
+          "back": "dikdörtgen"
+        },
+        {
+          "id": "arabic-5000-3569",
+          "front": "فُضُول",
+          "back": "merak; meraklılık"
+        },
+        {
+          "id": "arabic-5000-3570",
+          "front": "وَرِيث",
+          "back": "mirasçı; vâris"
+        },
+        {
+          "id": "arabic-5000-3571",
+          "front": "تَشَكُّر",
+          "back": "teşekkür; şükür"
+        },
+        {
+          "id": "arabic-5000-3572",
+          "front": "طَاغِيَة",
+          "back": "diktatör; zorba"
+        },
+        {
+          "id": "arabic-5000-3573",
+          "front": "نِسْوِيَّة",
+          "back": "feminizm"
+        },
+        {
+          "id": "arabic-5000-3574",
+          "front": "جُغْرَافِيّ",
+          "back": "coğrafi"
+        },
+        {
+          "id": "arabic-5000-3575",
+          "front": "تَفَاوَضَ",
+          "back": "müzakere etmek"
+        },
+        {
+          "id": "arabic-5000-3576",
+          "front": "نَهَم",
+          "back": "oburluk"
+        },
+        {
+          "id": "arabic-5000-3577",
+          "front": "هَزَّة",
+          "back": "sarsıntı"
+        },
+        {
+          "id": "arabic-5000-3578",
+          "front": "زَهَرَ",
+          "back": "çiçek açmak; çiçeklenmek"
+        },
+        {
+          "id": "arabic-5000-3579",
+          "front": "فَظِيع",
+          "back": "korkunç; dehşet"
+        },
+        {
+          "id": "arabic-5000-3580",
+          "front": "صَفَد",
+          "back": "kelepçe; bilekçe"
+        },
+        {
+          "id": "arabic-5000-3581",
+          "front": "عَبَاءَة",
+          "back": "abaya; uzun dış giysi"
+        },
+        {
+          "id": "arabic-5000-3582",
+          "front": "حَيَاء",
+          "back": "utanma"
+        },
+        {
+          "id": "arabic-5000-3583",
+          "front": "عُمْرَة",
+          "back": "umre"
+        },
+        {
+          "id": "arabic-5000-3584",
+          "front": "نِسْرِين",
+          "back": "kuşburnu"
+        },
+        {
+          "id": "arabic-5000-3585",
+          "front": "زَائِف",
+          "back": "sahte; yapmacık"
+        },
+        {
+          "id": "arabic-5000-3586",
+          "front": "حَامِض",
+          "back": "ekşi; asitli"
+        },
+        {
+          "id": "arabic-5000-3587",
+          "front": "مِرْحَاض",
+          "back": "tuvalet"
+        },
+        {
+          "id": "arabic-5000-3588",
+          "front": "سَكْرَان",
+          "back": "sarhoş; esrik"
+        },
+        {
+          "id": "arabic-5000-3589",
+          "front": "نِصَاب",
+          "back": "yeter sayı"
+        },
+        {
+          "id": "arabic-5000-3590",
+          "front": "تَوْبَة",
+          "back": "tövbe"
+        },
+        {
+          "id": "arabic-5000-3591",
+          "front": "سَارِق",
+          "back": "hırsız; uğru"
+        },
+        {
+          "id": "arabic-5000-3592",
+          "front": "مُحَايِد",
+          "back": "nötr; yansız"
+        },
+        {
+          "id": "arabic-5000-3593",
+          "front": "رُومَانِيّ",
+          "back": "Romalı"
+        },
+        {
+          "id": "arabic-5000-3594",
+          "front": "حَانَة",
+          "back": "meyhane; harabat"
+        },
+        {
+          "id": "arabic-5000-3595",
+          "front": "فَضَائِيّ",
+          "back": "uzaylı"
+        },
+        {
+          "id": "arabic-5000-3596",
+          "front": "هَارِب",
+          "back": "kaçak; firari"
+        },
+        {
+          "id": "arabic-5000-3597",
+          "front": "مَصْل",
+          "back": "serum"
+        },
+        {
+          "id": "arabic-5000-3598",
+          "front": "اِنْشِقَاق",
+          "back": "bölünme; ayrışma"
+        },
+        {
+          "id": "arabic-5000-3599",
+          "front": "مَذَاق",
+          "back": "tat; lezzet"
+        },
+        {
+          "id": "arabic-5000-3600",
+          "front": "خَجَل",
+          "back": "utanç; ayıp"
+        }
+      ]
+    },
+    {
+      "id": "words-3601-3700",
+      "titleTr": "3601–3700. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3601",
+          "front": "وِشَاح",
+          "back": "atkı; fular"
+        },
+        {
+          "id": "arabic-5000-3602",
+          "front": "عَدَاوَة",
+          "back": "düşmanlık; husumet"
+        },
+        {
+          "id": "arabic-5000-3603",
+          "front": "فَسَخَ",
+          "back": "feshetmek; iptal etmek"
+        },
+        {
+          "id": "arabic-5000-3604",
+          "front": "اِسْتِفْزَاز",
+          "back": "provokasyon; kışkırtma"
+        },
+        {
+          "id": "arabic-5000-3605",
+          "front": "سِلْفِي",
+          "back": "selfie; özçekim"
+        },
+        {
+          "id": "arabic-5000-3606",
+          "front": "عُمُومِيّ",
+          "back": "genel; halka açık"
+        },
+        {
+          "id": "arabic-5000-3607",
+          "front": "أَبَد",
+          "back": "sonsuzluk"
+        },
+        {
+          "id": "arabic-5000-3608",
+          "front": "أُسْطُوَانَة",
+          "back": "silindir; plak"
+        },
+        {
+          "id": "arabic-5000-3609",
+          "front": "تِمْسَاح",
+          "back": "timsah"
+        },
+        {
+          "id": "arabic-5000-3610",
+          "front": "اِحْتَرَقَ",
+          "back": "yanmak"
+        },
+        {
+          "id": "arabic-5000-3611",
+          "front": "مُتَّجِه",
+          "back": "vektör; yöney"
+        },
+        {
+          "id": "arabic-5000-3612",
+          "front": "مِرْوَحَة",
+          "back": "vantilatör; yelpaze"
+        },
+        {
+          "id": "arabic-5000-3613",
+          "front": "فُسْحَة",
+          "back": "ara; tatil"
+        },
+        {
+          "id": "arabic-5000-3614",
+          "front": "صَادَفَ",
+          "back": "denk gelmek; karşılaşmak"
+        },
+        {
+          "id": "arabic-5000-3615",
+          "front": "مَسْبَح",
+          "back": "havuz; yüzme havuzu"
+        },
+        {
+          "id": "arabic-5000-3616",
+          "front": "ذَخِيرَة",
+          "back": "cephane; mühimmat"
+        },
+        {
+          "id": "arabic-5000-3617",
+          "front": "أَرْمَنِيّ",
+          "back": "Ermeni; Ermenistanlı"
+        },
+        {
+          "id": "arabic-5000-3618",
+          "front": "غُرَاب",
+          "back": "karga"
+        },
+        {
+          "id": "arabic-5000-3619",
+          "front": "رَكَضَ",
+          "back": "koşmak"
+        },
+        {
+          "id": "arabic-5000-3620",
+          "front": "دَاكِن",
+          "back": "koyu renkli"
+        },
+        {
+          "id": "arabic-5000-3621",
+          "front": "خَنْدَق",
+          "back": "hendek"
+        },
+        {
+          "id": "arabic-5000-3622",
+          "front": "عَقِيم",
+          "back": "kısır; steril"
+        },
+        {
+          "id": "arabic-5000-3623",
+          "front": "إِفْرِيقِيّ",
+          "back": "Afrikalı"
+        },
+        {
+          "id": "arabic-5000-3624",
+          "front": "رَاهِب",
+          "back": "rahip; keşiş"
+        },
+        {
+          "id": "arabic-5000-3625",
+          "front": "فَخِذ",
+          "back": "but; uyluk"
+        },
+        {
+          "id": "arabic-5000-3626",
+          "front": "مِضَخَّة",
+          "back": "pompa"
+        },
+        {
+          "id": "arabic-5000-3627",
+          "front": "تَشْوِيش",
+          "back": "parazit; karıştırma"
+        },
+        {
+          "id": "arabic-5000-3628",
+          "front": "أَغْرَقَ",
+          "back": "boğmak"
+        },
+        {
+          "id": "arabic-5000-3629",
+          "front": "مَلَل",
+          "back": "can sıkıntısı; bunaltı"
+        },
+        {
+          "id": "arabic-5000-3630",
+          "front": "تَفَاؤُل",
+          "back": "iyimserlik; optimizm"
+        },
+        {
+          "id": "arabic-5000-3631",
+          "front": "مُتَخَلِّف",
+          "back": "geri kalmış; az gelişmiş"
+        },
+        {
+          "id": "arabic-5000-3632",
+          "front": "تَدَاخُل",
+          "back": "iç içe geçme; girişim"
+        },
+        {
+          "id": "arabic-5000-3633",
+          "front": "سِيرْك",
+          "back": "sirk"
+        },
+        {
+          "id": "arabic-5000-3634",
+          "front": "غَمَرَ",
+          "back": "kaplamak; suya batırmak"
+        },
+        {
+          "id": "arabic-5000-3635",
+          "front": "وَحْشِيّ",
+          "back": "acımasız"
+        },
+        {
+          "id": "arabic-5000-3636",
+          "front": "صَيْحَة",
+          "back": "çığlık"
+        },
+        {
+          "id": "arabic-5000-3637",
+          "front": "مُنْكِر",
+          "back": "inkârcı; münkir"
+        },
+        {
+          "id": "arabic-5000-3638",
+          "front": "صَامَ",
+          "back": "oruç tutmak"
+        },
+        {
+          "id": "arabic-5000-3639",
+          "front": "قَاوَمَ",
+          "back": "direnmek"
+        },
+        {
+          "id": "arabic-5000-3640",
+          "front": "مَجَرِيّ",
+          "back": "Macar; Macaristanlı"
+        },
+        {
+          "id": "arabic-5000-3641",
+          "front": "مَسْمُوع",
+          "back": "duyulur; işitilir"
+        },
+        {
+          "id": "arabic-5000-3642",
+          "front": "غَنِيمَة",
+          "back": "ganimet"
+        },
+        {
+          "id": "arabic-5000-3643",
+          "front": "أَرْبَعُونَ",
+          "back": "kırk"
+        },
+        {
+          "id": "arabic-5000-3644",
+          "front": "مُفْلِس",
+          "back": "müflis; batkın"
+        },
+        {
+          "id": "arabic-5000-3645",
+          "front": "غَدِير",
+          "back": "dere"
+        },
+        {
+          "id": "arabic-5000-3646",
+          "front": "سَبْعُونَ",
+          "back": "yetmiş"
+        },
+        {
+          "id": "arabic-5000-3647",
+          "front": "نَمْل",
+          "back": "karınca; karışka"
+        },
+        {
+          "id": "arabic-5000-3648",
+          "front": "غَيْم",
+          "back": "bulut"
+        },
+        {
+          "id": "arabic-5000-3649",
+          "front": "عَنْزَة",
+          "back": "keçi"
+        },
+        {
+          "id": "arabic-5000-3650",
+          "front": "أَبْحَرَ",
+          "back": "açılmak; denize açılmak"
+        },
+        {
+          "id": "arabic-5000-3651",
+          "front": "مُسْتَثْمِر",
+          "back": "yatırımcı; sermayedar"
+        },
+        {
+          "id": "arabic-5000-3652",
+          "front": "سْوِيسْرِيّ",
+          "back": "İsviçreli"
+        },
+        {
+          "id": "arabic-5000-3653",
+          "front": "سُلّ",
+          "back": "verem; tüberküloz"
+        },
+        {
+          "id": "arabic-5000-3654",
+          "front": "تُنّ",
+          "back": "ton; ton balığı"
+        },
+        {
+          "id": "arabic-5000-3655",
+          "front": "هِدَايَة",
+          "back": "rehberlik; kılavuzluk"
+        },
+        {
+          "id": "arabic-5000-3656",
+          "front": "مُفَتِّش",
+          "back": "müfettiş"
+        },
+        {
+          "id": "arabic-5000-3657",
+          "front": "مَأْمُور",
+          "back": "memur"
+        },
+        {
+          "id": "arabic-5000-3658",
+          "front": "كُومِيدِيَا",
+          "back": "komedi"
+        },
+        {
+          "id": "arabic-5000-3659",
+          "front": "أُورْكِسْتْرَا",
+          "back": "orkestra"
+        },
+        {
+          "id": "arabic-5000-3660",
+          "front": "بَائِس",
+          "back": "kederli"
+        },
+        {
+          "id": "arabic-5000-3661",
+          "front": "تَشْدِيد",
+          "back": "teşdid; şedde"
+        },
+        {
+          "id": "arabic-5000-3662",
+          "front": "سَطْحِيّ",
+          "back": "yüzeysel"
+        },
+        {
+          "id": "arabic-5000-3663",
+          "front": "إِعْفَاء",
+          "back": "muafiyet; görevden alma"
+        },
+        {
+          "id": "arabic-5000-3664",
+          "front": "مَفْرُوض",
+          "back": "zorunlu"
+        },
+        {
+          "id": "arabic-5000-3665",
+          "front": "فِهْرِس",
+          "back": "içindekiler; fihrist"
+        },
+        {
+          "id": "arabic-5000-3666",
+          "front": "عُمُولَة",
+          "back": "komisyon"
+        },
+        {
+          "id": "arabic-5000-3667",
+          "front": "ضِيَافَة",
+          "back": "konukseverlik; mihmandarlık"
+        },
+        {
+          "id": "arabic-5000-3668",
+          "front": "ذُبَابَة",
+          "back": "sinek"
+        },
+        {
+          "id": "arabic-5000-3669",
+          "front": "تَجَمَّدَ",
+          "back": "donmak"
+        },
+        {
+          "id": "arabic-5000-3670",
+          "front": "أَرْضَى",
+          "back": "memnun etmek"
+        },
+        {
+          "id": "arabic-5000-3671",
+          "front": "أَبَوِيّ",
+          "back": "babacan; pederane"
+        },
+        {
+          "id": "arabic-5000-3672",
+          "front": "مُخَاطَرَة",
+          "back": "risk; tehlike"
+        },
+        {
+          "id": "arabic-5000-3673",
+          "front": "تَفْرِيق",
+          "back": "ayırma"
+        },
+        {
+          "id": "arabic-5000-3674",
+          "front": "نَاظِر",
+          "back": "bakan; gözetmen"
+        },
+        {
+          "id": "arabic-5000-3675",
+          "front": "سَابِع",
+          "back": "yedinci"
+        },
+        {
+          "id": "arabic-5000-3676",
+          "front": "شَلَّال",
+          "back": "şelale; çavlan"
+        },
+        {
+          "id": "arabic-5000-3677",
+          "front": "سِيدَا",
+          "back": "AIDS"
+        },
+        {
+          "id": "arabic-5000-3678",
+          "front": "نِيلِيّ",
+          "back": "indigo; indigo renkli"
+        },
+        {
+          "id": "arabic-5000-3679",
+          "front": "إِنَاء",
+          "back": "kap"
+        },
+        {
+          "id": "arabic-5000-3680",
+          "front": "دَائِرِيّ",
+          "back": "dairesel"
+        },
+        {
+          "id": "arabic-5000-3681",
+          "front": "نَقَّاد",
+          "back": "eleştirmen"
+        },
+        {
+          "id": "arabic-5000-3682",
+          "front": "هَجْمَة",
+          "back": "saldırı"
+        },
+        {
+          "id": "arabic-5000-3683",
+          "front": "ضِلْع",
+          "back": "kaburga"
+        },
+        {
+          "id": "arabic-5000-3684",
+          "front": "بَتَرَ",
+          "back": "ampüte etmek"
+        },
+        {
+          "id": "arabic-5000-3685",
+          "front": "رَجْعِيّ",
+          "back": "gerici"
+        },
+        {
+          "id": "arabic-5000-3686",
+          "front": "مُصَاحَبَة",
+          "back": "eşlik"
+        },
+        {
+          "id": "arabic-5000-3687",
+          "front": "ثَرْثَرَة",
+          "back": "gevezelik"
+        },
+        {
+          "id": "arabic-5000-3688",
+          "front": "تَرْمِيز",
+          "back": "kodlama"
+        },
+        {
+          "id": "arabic-5000-3689",
+          "front": "فَخْم",
+          "back": "lüks"
+        },
+        {
+          "id": "arabic-5000-3690",
+          "front": "مُرْهَق",
+          "back": "bitkin; yorulmuş"
+        },
+        {
+          "id": "arabic-5000-3691",
+          "front": "شَنَقَ",
+          "back": "asmak"
+        },
+        {
+          "id": "arabic-5000-3692",
+          "front": "بَدْلَة",
+          "back": "takım elbise; kostüm"
+        },
+        {
+          "id": "arabic-5000-3693",
+          "front": "رَاعٍ",
+          "back": "çoban"
+        },
+        {
+          "id": "arabic-5000-3694",
+          "front": "مَسْرُور",
+          "back": "memnun; çok hoşnut"
+        },
+        {
+          "id": "arabic-5000-3695",
+          "front": "سَرَاب",
+          "back": "serap; ılgım"
+        },
+        {
+          "id": "arabic-5000-3696",
+          "front": "مُتَنَقِّلَ",
+          "back": "taşınabilir; gezici"
+        },
+        {
+          "id": "arabic-5000-3697",
+          "front": "مَجَرَّة",
+          "back": "gök ada; galaksi"
+        },
+        {
+          "id": "arabic-5000-3698",
+          "front": "خَنْجَر",
+          "back": "hançer; kama"
+        },
+        {
+          "id": "arabic-5000-3699",
+          "front": "ثَدْي",
+          "back": "meme"
+        },
+        {
+          "id": "arabic-5000-3700",
+          "front": "يَمّ",
+          "back": "deniz"
+        }
+      ]
+    },
+    {
+      "id": "words-3701-3800",
+      "titleTr": "3701–3800. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3701",
+          "front": "تْسُونَامِي",
+          "back": "dev dalga; liman dalgası"
+        },
+        {
+          "id": "arabic-5000-3702",
+          "front": "مُنْحَدَر",
+          "back": "yamaç"
+        },
+        {
+          "id": "arabic-5000-3703",
+          "front": "مُخْتَلِط",
+          "back": "karma"
+        },
+        {
+          "id": "arabic-5000-3704",
+          "front": "أَبَانَ",
+          "back": "açıklamak; izah etmek"
+        },
+        {
+          "id": "arabic-5000-3705",
+          "front": "غَيُور",
+          "back": "kıskanç"
+        },
+        {
+          "id": "arabic-5000-3706",
+          "front": "نِفَاق",
+          "back": "ikiyüzlülük"
+        },
+        {
+          "id": "arabic-5000-3707",
+          "front": "مُوَازَنَة",
+          "back": "bütçe"
+        },
+        {
+          "id": "arabic-5000-3708",
+          "front": "حَاضِنَة",
+          "back": "kuvöz"
+        },
+        {
+          "id": "arabic-5000-3709",
+          "front": "قَمَرَة",
+          "back": "kabin"
+        },
+        {
+          "id": "arabic-5000-3710",
+          "front": "اِنْفَصَلَ",
+          "back": "ayrılmak"
+        },
+        {
+          "id": "arabic-5000-3711",
+          "front": "مُحِقّ",
+          "back": "doğru; âdil"
+        },
+        {
+          "id": "arabic-5000-3712",
+          "front": "صَارِخ",
+          "back": "gürültülü"
+        },
+        {
+          "id": "arabic-5000-3713",
+          "front": "عِصْيَان",
+          "back": "isyan"
+        },
+        {
+          "id": "arabic-5000-3714",
+          "front": "مُرْسِل",
+          "back": "gönderen; gönderici"
+        },
+        {
+          "id": "arabic-5000-3715",
+          "front": "تَقْرِيب",
+          "back": "yuvarlama"
+        },
+        {
+          "id": "arabic-5000-3716",
+          "front": "سَافَانَا",
+          "back": "savan (tropikal otlak)"
+        },
+        {
+          "id": "arabic-5000-3717",
+          "front": "زَكَاة",
+          "back": "zekât"
+        },
+        {
+          "id": "arabic-5000-3718",
+          "front": "رَبْطَة",
+          "back": "paket"
+        },
+        {
+          "id": "arabic-5000-3719",
+          "front": "تَبْرِئَة",
+          "back": "beraat; aklanma"
+        },
+        {
+          "id": "arabic-5000-3720",
+          "front": "جُمْجُمَة",
+          "back": "kafatası; baş çanağı"
+        },
+        {
+          "id": "arabic-5000-3721",
+          "front": "اِسْتَحْوَذَ",
+          "back": "ele geçirmek"
+        },
+        {
+          "id": "arabic-5000-3722",
+          "front": "جَرْد",
+          "back": "envanter"
+        },
+        {
+          "id": "arabic-5000-3723",
+          "front": "بِتْرُول",
+          "back": "petrol"
+        },
+        {
+          "id": "arabic-5000-3724",
+          "front": "إِفْطَار",
+          "back": "iftar; oruç açma"
+        },
+        {
+          "id": "arabic-5000-3725",
+          "front": "كَفَّارَة",
+          "back": "kefaret"
+        },
+        {
+          "id": "arabic-5000-3726",
+          "front": "ثَائِر",
+          "back": "isyancı"
+        },
+        {
+          "id": "arabic-5000-3727",
+          "front": "مُتَعَصِّب",
+          "back": "fanatik; mutaassıp"
+        },
+        {
+          "id": "arabic-5000-3728",
+          "front": "مِصْفَاة",
+          "back": "rafineri; arıtımevi"
+        },
+        {
+          "id": "arabic-5000-3729",
+          "front": "مُقْرِف",
+          "back": "iğrenç; tiksindirici"
+        },
+        {
+          "id": "arabic-5000-3730",
+          "front": "غَزَا",
+          "back": "istila etmek"
+        },
+        {
+          "id": "arabic-5000-3731",
+          "front": "أَرَق",
+          "back": "uykusuzluk"
+        },
+        {
+          "id": "arabic-5000-3732",
+          "front": "مَطْبَعَة",
+          "back": "matbaa; basımevi"
+        },
+        {
+          "id": "arabic-5000-3733",
+          "front": "مُصَارِع",
+          "back": "güreşçi"
+        },
+        {
+          "id": "arabic-5000-3734",
+          "front": "إِتْقَان",
+          "back": "ustalık; iyi yapma"
+        },
+        {
+          "id": "arabic-5000-3735",
+          "front": "مُدْرِك",
+          "back": "bilen; haberdar"
+        },
+        {
+          "id": "arabic-5000-3736",
+          "front": "كَبْش",
+          "back": "koç; koyun"
+        },
+        {
+          "id": "arabic-5000-3737",
+          "front": "تَثْقِيف",
+          "back": "eğitme; kültür kazandırma"
+        },
+        {
+          "id": "arabic-5000-3738",
+          "front": "اِسْتَعَدَّ",
+          "back": "hazırlanmak"
+        },
+        {
+          "id": "arabic-5000-3739",
+          "front": "بِدْعَة",
+          "back": "sonradan ortaya çıkan yenilik; bidat"
+        },
+        {
+          "id": "arabic-5000-3740",
+          "front": "شُذُوذ",
+          "back": "anomali; denksizlik"
+        },
+        {
+          "id": "arabic-5000-3741",
+          "front": "آفَة",
+          "back": "felaket; afet"
+        },
+        {
+          "id": "arabic-5000-3742",
+          "front": "نُحَاس",
+          "back": "bakır"
+        },
+        {
+          "id": "arabic-5000-3743",
+          "front": "آسِيَوِيّ",
+          "back": "Asyalı"
+        },
+        {
+          "id": "arabic-5000-3744",
+          "front": "شَمْع",
+          "back": "mum; bal mumu"
+        },
+        {
+          "id": "arabic-5000-3745",
+          "front": "مُضِيف",
+          "back": "ev sahibi"
+        },
+        {
+          "id": "arabic-5000-3746",
+          "front": "رَاهِبَة",
+          "back": "rahibe"
+        },
+        {
+          "id": "arabic-5000-3747",
+          "front": "تَفَارَقَ",
+          "back": "ayrılmak"
+        },
+        {
+          "id": "arabic-5000-3748",
+          "front": "تَسْخِير",
+          "back": "hizmete koşma; emre verme"
+        },
+        {
+          "id": "arabic-5000-3749",
+          "front": "نَذْر",
+          "back": "adak"
+        },
+        {
+          "id": "arabic-5000-3750",
+          "front": "خَاضِع",
+          "back": "boyun eğen; itaatkâr"
+        },
+        {
+          "id": "arabic-5000-3751",
+          "front": "خَرَبَ",
+          "back": "harap olmak"
+        },
+        {
+          "id": "arabic-5000-3752",
+          "front": "خِيَاطَة",
+          "back": "dikiş"
+        },
+        {
+          "id": "arabic-5000-3753",
+          "front": "مُطِيع",
+          "back": "itaatkâr"
+        },
+        {
+          "id": "arabic-5000-3754",
+          "front": "تَخْدِير",
+          "back": "anestezi"
+        },
+        {
+          "id": "arabic-5000-3755",
+          "front": "نَمَا",
+          "back": "büyümek; gelişmek"
+        },
+        {
+          "id": "arabic-5000-3756",
+          "front": "بُؤْس",
+          "back": "sefalet; mutsuzluk"
+        },
+        {
+          "id": "arabic-5000-3757",
+          "front": "أَفَنْدِي",
+          "back": "efendi"
+        },
+        {
+          "id": "arabic-5000-3758",
+          "front": "أَطْلَس",
+          "back": "atlas"
+        },
+        {
+          "id": "arabic-5000-3759",
+          "front": "عَنْبَر",
+          "back": "amber"
+        },
+        {
+          "id": "arabic-5000-3760",
+          "front": "مُتَفَرِّج",
+          "back": "seyirci; izleyici"
+        },
+        {
+          "id": "arabic-5000-3761",
+          "front": "إِثْم",
+          "back": "suç; suçluluk"
+        },
+        {
+          "id": "arabic-5000-3762",
+          "front": "فَسَدَ",
+          "back": "bozulmak; çürümek"
+        },
+        {
+          "id": "arabic-5000-3763",
+          "front": "جَذْر",
+          "back": "kök"
+        },
+        {
+          "id": "arabic-5000-3764",
+          "front": "وَزَّعَ",
+          "back": "dağıtmak; paylaştırmak"
+        },
+        {
+          "id": "arabic-5000-3765",
+          "front": "ضِفْدِع",
+          "back": "kurbağa"
+        },
+        {
+          "id": "arabic-5000-3766",
+          "front": "شَمْسِيّ",
+          "back": "güneşle ilgili"
+        },
+        {
+          "id": "arabic-5000-3767",
+          "front": "شِطْرَنْج",
+          "back": "satranç"
+        },
+        {
+          "id": "arabic-5000-3768",
+          "front": "هَلَاك",
+          "back": "ölüm; vefat"
+        },
+        {
+          "id": "arabic-5000-3769",
+          "front": "رُبَّاح",
+          "back": "şebek; babun"
+        },
+        {
+          "id": "arabic-5000-3770",
+          "front": "مُلْحِد",
+          "back": "ateist; inançsız"
+        },
+        {
+          "id": "arabic-5000-3771",
+          "front": "غَوَّاصَة",
+          "back": "denizaltı"
+        },
+        {
+          "id": "arabic-5000-3772",
+          "front": "تَهْذِيب",
+          "back": "terbiye; düzeltme"
+        },
+        {
+          "id": "arabic-5000-3773",
+          "front": "نَاضِج",
+          "back": "yetişkin; olgun"
+        },
+        {
+          "id": "arabic-5000-3774",
+          "front": "جِير",
+          "back": "kireç"
+        },
+        {
+          "id": "arabic-5000-3775",
+          "front": "سَمِيك",
+          "back": "kalın"
+        },
+        {
+          "id": "arabic-5000-3776",
+          "front": "سَمْعِيّ",
+          "back": "işitsel"
+        },
+        {
+          "id": "arabic-5000-3777",
+          "front": "وِجْدَان",
+          "back": "vicdan; insaf"
+        },
+        {
+          "id": "arabic-5000-3778",
+          "front": "مُمِيت",
+          "back": "ölümcül"
+        },
+        {
+          "id": "arabic-5000-3779",
+          "front": "خُرَافَة",
+          "back": "batıl inanç; hurafe"
+        },
+        {
+          "id": "arabic-5000-3780",
+          "front": "غَلَبَ",
+          "back": "yenmek"
+        },
+        {
+          "id": "arabic-5000-3781",
+          "front": "مُعَاصِر",
+          "back": "çağdaş; çağcıl"
+        },
+        {
+          "id": "arabic-5000-3782",
+          "front": "مَخْبَأ",
+          "back": "sığınak"
+        },
+        {
+          "id": "arabic-5000-3783",
+          "front": "فَحْم",
+          "back": "kömür"
+        },
+        {
+          "id": "arabic-5000-3784",
+          "front": "شَاذّ",
+          "back": "düzensiz"
+        },
+        {
+          "id": "arabic-5000-3785",
+          "front": "مَرْجَان",
+          "back": "mercan"
+        },
+        {
+          "id": "arabic-5000-3786",
+          "front": "مَحْرَمَة",
+          "back": "mendil"
+        },
+        {
+          "id": "arabic-5000-3787",
+          "front": "كُسُوف",
+          "back": "tutulma"
+        },
+        {
+          "id": "arabic-5000-3788",
+          "front": "أَبَدِيّ",
+          "back": "sonsuz; ebedî"
+        },
+        {
+          "id": "arabic-5000-3789",
+          "front": "جُرْف",
+          "back": "yar; uçurum"
+        },
+        {
+          "id": "arabic-5000-3790",
+          "front": "لَحَّام",
+          "back": "kaynakçı"
+        },
+        {
+          "id": "arabic-5000-3791",
+          "front": "أُوقِيَّة",
+          "back": "ons"
+        },
+        {
+          "id": "arabic-5000-3792",
+          "front": "أَنَانِيَّة",
+          "back": "egoizm"
+        },
+        {
+          "id": "arabic-5000-3793",
+          "front": "لِيبْرَالِيَّة",
+          "back": "liberalizm"
+        },
+        {
+          "id": "arabic-5000-3794",
+          "front": "مُزَوَّر",
+          "back": "sahte; yapmacık"
+        },
+        {
+          "id": "arabic-5000-3795",
+          "front": "أَحَقَّ",
+          "back": "hakkını vermek; doğrulamak"
+        },
+        {
+          "id": "arabic-5000-3796",
+          "front": "تَصْلِيح",
+          "back": "tamir; onarım"
+        },
+        {
+          "id": "arabic-5000-3797",
+          "front": "لَهِيب",
+          "back": "alev"
+        },
+        {
+          "id": "arabic-5000-3798",
+          "front": "بَدَنِيّ",
+          "back": "fiziksel"
+        },
+        {
+          "id": "arabic-5000-3799",
+          "front": "تَأَسَّفَ",
+          "back": "pişman olmak"
+        },
+        {
+          "id": "arabic-5000-3800",
+          "front": "بَازْل",
+          "back": "puzzle; yapboz"
+        }
+      ]
+    },
+    {
+      "id": "words-3801-3900",
+      "titleTr": "3801–3900. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3801",
+          "front": "أَنْصَتَ",
+          "back": "dinlemek"
+        },
+        {
+          "id": "arabic-5000-3802",
+          "front": "فِلِّين",
+          "back": "mantar"
+        },
+        {
+          "id": "arabic-5000-3803",
+          "front": "تَابُوت",
+          "back": "tabut"
+        },
+        {
+          "id": "arabic-5000-3804",
+          "front": "جَامِد",
+          "back": "katı"
+        },
+        {
+          "id": "arabic-5000-3805",
+          "front": "أَعْدَمَ",
+          "back": "idam etmek"
+        },
+        {
+          "id": "arabic-5000-3806",
+          "front": "قِسْمَة",
+          "back": "bölme"
+        },
+        {
+          "id": "arabic-5000-3807",
+          "front": "تَصْفِيق",
+          "back": "alkış"
+        },
+        {
+          "id": "arabic-5000-3808",
+          "front": "دَهْشَة",
+          "back": "sürpriz; şaşkınlık"
+        },
+        {
+          "id": "arabic-5000-3809",
+          "front": "جَلِيد",
+          "back": "buz"
+        },
+        {
+          "id": "arabic-5000-3810",
+          "front": "حَرِير",
+          "back": "ipek"
+        },
+        {
+          "id": "arabic-5000-3811",
+          "front": "مَنْفَعَة",
+          "back": "yarar; fayda"
+        },
+        {
+          "id": "arabic-5000-3812",
+          "front": "حَسَاء",
+          "back": "çorba"
+        },
+        {
+          "id": "arabic-5000-3813",
+          "front": "فَرَغَ",
+          "back": "boşalmak; işi bitirmek"
+        },
+        {
+          "id": "arabic-5000-3814",
+          "front": "طَحَنَ",
+          "back": "öğütmek"
+        },
+        {
+          "id": "arabic-5000-3815",
+          "front": "دَالَّة",
+          "back": "fonksiyon"
+        },
+        {
+          "id": "arabic-5000-3816",
+          "front": "بُوكَر",
+          "back": "poker"
+        },
+        {
+          "id": "arabic-5000-3817",
+          "front": "مُحْدَث",
+          "back": "yeni; sonradan ortaya çıkan"
+        },
+        {
+          "id": "arabic-5000-3818",
+          "front": "تَزَلُّج",
+          "back": "kayak; kayakçılık"
+        },
+        {
+          "id": "arabic-5000-3819",
+          "front": "مُتَسَاوٍ",
+          "back": "eşit"
+        },
+        {
+          "id": "arabic-5000-3820",
+          "front": "كَوْكَبَة",
+          "back": "burç; takımyıldız"
+        },
+        {
+          "id": "arabic-5000-3821",
+          "front": "وَشْم",
+          "back": "dövme"
+        },
+        {
+          "id": "arabic-5000-3822",
+          "front": "بَرِئَ",
+          "back": "iyileşmek"
+        },
+        {
+          "id": "arabic-5000-3823",
+          "front": "عَطَش",
+          "back": "susuzluk"
+        },
+        {
+          "id": "arabic-5000-3824",
+          "front": "اِكْتِئَاب",
+          "back": "depresyon; bunalım"
+        },
+        {
+          "id": "arabic-5000-3825",
+          "front": "نَاخِب",
+          "back": "seçmen; saylavcı"
+        },
+        {
+          "id": "arabic-5000-3826",
+          "front": "مُتَوَازِن",
+          "back": "dengeli"
+        },
+        {
+          "id": "arabic-5000-3827",
+          "front": "حُلَيْمَة",
+          "back": "papil; memecik"
+        },
+        {
+          "id": "arabic-5000-3828",
+          "front": "أَنْجَبَ",
+          "back": "dünyaya getirmek; doğurmak"
+        },
+        {
+          "id": "arabic-5000-3829",
+          "front": "جِنَايَة",
+          "back": "suç"
+        },
+        {
+          "id": "arabic-5000-3830",
+          "front": "صِيَاح",
+          "back": "ünlem; haykırış"
+        },
+        {
+          "id": "arabic-5000-3831",
+          "front": "مُسَبِّب",
+          "back": "sebep olan"
+        },
+        {
+          "id": "arabic-5000-3832",
+          "front": "رَاقَ",
+          "back": "hoşa gitmek"
+        },
+        {
+          "id": "arabic-5000-3833",
+          "front": "بَطَّة",
+          "back": "ördek"
+        },
+        {
+          "id": "arabic-5000-3834",
+          "front": "مُبَرْمِج",
+          "back": "programcı"
+        },
+        {
+          "id": "arabic-5000-3835",
+          "front": "حَطَّ",
+          "back": "koymak"
+        },
+        {
+          "id": "arabic-5000-3836",
+          "front": "مِلَّة",
+          "back": "cemaat; ümmet"
+        },
+        {
+          "id": "arabic-5000-3837",
+          "front": "مَتَاهَة",
+          "back": "labirent"
+        },
+        {
+          "id": "arabic-5000-3838",
+          "front": "اِخْتَرَقَ",
+          "back": "delip geçmek; sızmak"
+        },
+        {
+          "id": "arabic-5000-3839",
+          "front": "هَزْلِيّ",
+          "back": "komik; gülünç"
+        },
+        {
+          "id": "arabic-5000-3840",
+          "front": "إِخْلَاص",
+          "back": "samimiyet"
+        },
+        {
+          "id": "arabic-5000-3841",
+          "front": "هَنَّأَ",
+          "back": "tebrik etmek; kutlamak"
+        },
+        {
+          "id": "arabic-5000-3842",
+          "front": "فَيْلَسُوف",
+          "back": "filozof; felsefeci"
+        },
+        {
+          "id": "arabic-5000-3843",
+          "front": "اِسْتَثْمَرَ",
+          "back": "yatırım yapmak"
+        },
+        {
+          "id": "arabic-5000-3844",
+          "front": "اِحْتَرَمَ",
+          "back": "saygı duymak; saymak"
+        },
+        {
+          "id": "arabic-5000-3845",
+          "front": "مَأْدُبَة",
+          "back": "ziyafet"
+        },
+        {
+          "id": "arabic-5000-3846",
+          "front": "نَزِيه",
+          "back": "doğru; âdil"
+        },
+        {
+          "id": "arabic-5000-3847",
+          "front": "مَلْمُوس",
+          "back": "somut; dokunulabilir"
+        },
+        {
+          "id": "arabic-5000-3848",
+          "front": "أَغَارَ",
+          "back": "baskın yapmak"
+        },
+        {
+          "id": "arabic-5000-3849",
+          "front": "بُولِيس",
+          "back": "polis; sakçı"
+        },
+        {
+          "id": "arabic-5000-3850",
+          "front": "أَحْزَنَ",
+          "back": "üzmek"
+        },
+        {
+          "id": "arabic-5000-3851",
+          "front": "خَنَقَ",
+          "back": "boğmak"
+        },
+        {
+          "id": "arabic-5000-3852",
+          "front": "ظَهِيرَة",
+          "back": "öğle; günorta"
+        },
+        {
+          "id": "arabic-5000-3853",
+          "front": "اِحْتِضَان",
+          "back": "kucak; sarılma"
+        },
+        {
+          "id": "arabic-5000-3854",
+          "front": "مَقْلَب",
+          "back": "şaka; eşek şakası"
+        },
+        {
+          "id": "arabic-5000-3855",
+          "front": "مَعْمُول",
+          "back": "mamul"
+        },
+        {
+          "id": "arabic-5000-3856",
+          "front": "تَسْلِيَة",
+          "back": "eğlence"
+        },
+        {
+          "id": "arabic-5000-3857",
+          "front": "لَمَّعَ",
+          "back": "parlatmak; mührelemek"
+        },
+        {
+          "id": "arabic-5000-3858",
+          "front": "بَقّ",
+          "back": "tahtakurusu"
+        },
+        {
+          "id": "arabic-5000-3859",
+          "front": "كِبْرِيَاء",
+          "back": "kibir"
+        },
+        {
+          "id": "arabic-5000-3860",
+          "front": "مَحْلَب",
+          "back": "mahlep"
+        },
+        {
+          "id": "arabic-5000-3861",
+          "front": "صُوف",
+          "back": "yün"
+        },
+        {
+          "id": "arabic-5000-3862",
+          "front": "لِحْيَة",
+          "back": "sakal"
+        },
+        {
+          "id": "arabic-5000-3863",
+          "front": "رُمْح",
+          "back": "mızrak"
+        },
+        {
+          "id": "arabic-5000-3864",
+          "front": "صَفِيحَة",
+          "back": "kutu; teneke kutu"
+        },
+        {
+          "id": "arabic-5000-3865",
+          "front": "سَطْوَة",
+          "back": "güç; otorite"
+        },
+        {
+          "id": "arabic-5000-3866",
+          "front": "خُورِيّ",
+          "back": "din adamı; rahip"
+        },
+        {
+          "id": "arabic-5000-3867",
+          "front": "مَكَثَ",
+          "back": "kalmak; durmak"
+        },
+        {
+          "id": "arabic-5000-3868",
+          "front": "نَشْوَة",
+          "back": "kendinden geçme; esrime"
+        },
+        {
+          "id": "arabic-5000-3869",
+          "front": "جَادَلَ",
+          "back": "tartışmak; münakaşa etmek"
+        },
+        {
+          "id": "arabic-5000-3870",
+          "front": "نَشِيط",
+          "back": "aktif"
+        },
+        {
+          "id": "arabic-5000-3871",
+          "front": "عَرِيق",
+          "back": "antik; kadim"
+        },
+        {
+          "id": "arabic-5000-3872",
+          "front": "أُولِمْبِيّ",
+          "back": "olimpik"
+        },
+        {
+          "id": "arabic-5000-3873",
+          "front": "صُورِيّ",
+          "back": "biçimsel; görünüşte"
+        },
+        {
+          "id": "arabic-5000-3874",
+          "front": "عَبْقَرِيّ",
+          "back": "dâhi; dâhice"
+        },
+        {
+          "id": "arabic-5000-3875",
+          "front": "مُطَهِّر",
+          "back": "dezenfektan"
+        },
+        {
+          "id": "arabic-5000-3876",
+          "front": "قُدْسِيَّة",
+          "back": "kutsallık"
+        },
+        {
+          "id": "arabic-5000-3877",
+          "front": "فَحْل",
+          "back": "damızlık erkek hayvan"
+        },
+        {
+          "id": "arabic-5000-3878",
+          "front": "بِيعَة",
+          "back": "sinagog; havra"
+        },
+        {
+          "id": "arabic-5000-3879",
+          "front": "حَاشِيَة",
+          "back": "kenar notu; maiyet"
+        },
+        {
+          "id": "arabic-5000-3880",
+          "front": "كَاثُولِيكِيّ",
+          "back": "Katolik"
+        },
+        {
+          "id": "arabic-5000-3881",
+          "front": "تَبَعِيَّة",
+          "back": "bağımlılık"
+        },
+        {
+          "id": "arabic-5000-3882",
+          "front": "صَوْتِيَّات",
+          "back": "ses bilgisi"
+        },
+        {
+          "id": "arabic-5000-3883",
+          "front": "حِقْد",
+          "back": "kin"
+        },
+        {
+          "id": "arabic-5000-3884",
+          "front": "جِرَّة",
+          "back": "geviş"
+        },
+        {
+          "id": "arabic-5000-3885",
+          "front": "نَسَفَ",
+          "back": "havaya uçurmak"
+        },
+        {
+          "id": "arabic-5000-3886",
+          "front": "قُرْحَة",
+          "back": "ülser"
+        },
+        {
+          "id": "arabic-5000-3887",
+          "front": "خَيَّاط",
+          "back": "terzi; dikici"
+        },
+        {
+          "id": "arabic-5000-3888",
+          "front": "بُوق",
+          "back": "trompet"
+        },
+        {
+          "id": "arabic-5000-3889",
+          "front": "مَصْفُوفَة",
+          "back": "matris; dizi"
+        },
+        {
+          "id": "arabic-5000-3890",
+          "front": "كُنْيَة",
+          "back": "künye; lakap"
+        },
+        {
+          "id": "arabic-5000-3891",
+          "front": "حَمَاسَة",
+          "back": "coşku; heves"
+        },
+        {
+          "id": "arabic-5000-3892",
+          "front": "شَاسِع",
+          "back": "dev; engin"
+        },
+        {
+          "id": "arabic-5000-3893",
+          "front": "اِخْتِلال",
+          "back": "bozukluk; dengesizlik"
+        },
+        {
+          "id": "arabic-5000-3894",
+          "front": "جَاسُوس",
+          "back": "ajan; casus"
+        },
+        {
+          "id": "arabic-5000-3895",
+          "front": "عَاقِبَة",
+          "back": "sonuç; netice"
+        },
+        {
+          "id": "arabic-5000-3896",
+          "front": "جَشَع",
+          "back": "açgözlülük; tamah"
+        },
+        {
+          "id": "arabic-5000-3897",
+          "front": "كَنِيس",
+          "back": "sinagog; havra"
+        },
+        {
+          "id": "arabic-5000-3898",
+          "front": "أَفْعًى",
+          "back": "engerek"
+        },
+        {
+          "id": "arabic-5000-3899",
+          "front": "فَخْرِيّ",
+          "back": "fahri"
+        },
+        {
+          "id": "arabic-5000-3900",
+          "front": "مُوَصِّل",
+          "back": "iletken"
+        }
+      ]
+    },
+    {
+      "id": "words-3901-4000",
+      "titleTr": "3901–4000. kelimeler",
+      "words": [
+        {
+          "id": "arabic-5000-3901",
+          "front": "جَرِيء",
+          "back": "cesur"
+        },
+        {
+          "id": "arabic-5000-3902",
+          "front": "عَلْمَانِيّ",
+          "back": "dünyevi; seküler"
+        },
+        {
+          "id": "arabic-5000-3903",
+          "front": "مَخْطُوطَة",
+          "back": "el yazması"
+        },
+        {
+          "id": "arabic-5000-3904",
+          "front": "صَاعِقَة",
+          "back": "yıldırım"
+        },
+        {
+          "id": "arabic-5000-3905",
+          "front": "بِطَالَة",
+          "back": "işsizlik"
+        },
+        {
+          "id": "arabic-5000-3906",
+          "front": "نَسَجَ",
+          "back": "dokumak"
+        },
+        {
+          "id": "arabic-5000-3907",
+          "front": "فَوْضَوِيَّة",
+          "back": "anarşizm; düzensizlik"
+        },
+        {
+          "id": "arabic-5000-3908",
+          "front": "أَتْقَنَ",
+          "back": "kusursuzlaştırmak"
+        },
+        {
+          "id": "arabic-5000-3909",
+          "front": "مُفَاعِل",
+          "back": "reaktör"
+        },
+        {
+          "id": "arabic-5000-3910",
+          "front": "هَضْم",
+          "back": "sindirim"
+        },
+        {
+          "id": "arabic-5000-3911",
+          "front": "ظُفْر",
+          "back": "tırnak"
+        },
+        {
+          "id": "arabic-5000-3912",
+          "front": "شَفَقَة",
+          "back": "merhamet; şefkat"
+        },
+        {
+          "id": "arabic-5000-3913",
+          "front": "تَسْرِيحَة",
+          "back": "saç modeli; saç kesimi"
+        },
+        {
+          "id": "arabic-5000-3914",
+          "front": "آثَرَ",
+          "back": "tercih etmek; yeğlemek"
+        },
+        {
+          "id": "arabic-5000-3915",
+          "front": "شَيْطَانِيّ",
+          "back": "şeytani"
+        },
+        {
+          "id": "arabic-5000-3916",
+          "front": "نَعْت",
+          "back": "sıfat; önad"
+        },
+        {
+          "id": "arabic-5000-3917",
+          "front": "هَوَائِيّ",
+          "back": "anten"
+        },
+        {
+          "id": "arabic-5000-3918",
+          "front": "مُشْتَاق",
+          "back": "özlem duyan"
+        },
+        {
+          "id": "arabic-5000-3919",
+          "front": "تَعْظِيم",
+          "back": "hürmet"
+        },
+        {
+          "id": "arabic-5000-3920",
+          "front": "نَافُورَة",
+          "back": "çeşme; şadırvan"
+        },
+        {
+          "id": "arabic-5000-3921",
+          "front": "نَهَضَ",
+          "back": "kalkmak"
+        },
+        {
+          "id": "arabic-5000-3922",
+          "front": "قَعْر",
+          "back": "alt; dip"
+        },
+        {
+          "id": "arabic-5000-3923",
+          "front": "رَيْحَان",
+          "back": "reyhan; fesleğen"
+        },
+        {
+          "id": "arabic-5000-3924",
+          "front": "طَرَب",
+          "back": "coşku"
+        },
+        {
+          "id": "arabic-5000-3925",
+          "front": "عَمُودِيّ",
+          "back": "dikey"
+        },
+        {
+          "id": "arabic-5000-3926",
+          "front": "أَذَان",
+          "back": "ezan"
+        },
+        {
+          "id": "arabic-5000-3927",
+          "front": "اِشْتِرَاكِيَّة",
+          "back": "sosyalizm"
+        },
+        {
+          "id": "arabic-5000-3928",
+          "front": "كُورَال",
+          "back": "koro"
+        },
+        {
+          "id": "arabic-5000-3929",
+          "front": "بَقَر",
+          "back": "sığır; öküz"
+        },
+        {
+          "id": "arabic-5000-3930",
+          "front": "شُوكُولَاتَة",
+          "back": "çikolata"
+        },
+        {
+          "id": "arabic-5000-3931",
+          "front": "سِرْوَال",
+          "back": "don; pantolon"
+        },
+        {
+          "id": "arabic-5000-3932",
+          "front": "شَتَمَ",
+          "back": "bela okumak; küfretmek"
+        },
+        {
+          "id": "arabic-5000-3933",
+          "front": "غُرَيْر",
+          "back": "porsuk"
+        },
+        {
+          "id": "arabic-5000-3934",
+          "front": "اِقْتَبَسَ",
+          "back": "alıntı yapmak; tırnak içine almak"
+        },
+        {
+          "id": "arabic-5000-3935",
+          "front": "أَوْدَعَ",
+          "back": "yatırmak"
+        },
+        {
+          "id": "arabic-5000-3936",
+          "front": "جُسَيْم",
+          "back": "parçacık"
+        },
+        {
+          "id": "arabic-5000-3937",
+          "front": "لَعِين",
+          "back": "lanetli; lain"
+        },
+        {
+          "id": "arabic-5000-3938",
+          "front": "حَظِيرَة",
+          "back": "ahır; ambar"
+        },
+        {
+          "id": "arabic-5000-3939",
+          "front": "سَمِيع",
+          "back": "işiten"
+        },
+        {
+          "id": "arabic-5000-3940",
+          "front": "رِثَاء",
+          "back": "ağıt; sagu"
+        },
+        {
+          "id": "arabic-5000-3941",
+          "front": "سُكَّرِيّ",
+          "back": "şeker hastalığı; diyabet"
+        },
+        {
+          "id": "arabic-5000-3942",
+          "front": "نَضْج",
+          "back": "olgunluk"
+        },
+        {
+          "id": "arabic-5000-3943",
+          "front": "أَخْجَلَ",
+          "back": "utandırmak"
+        },
+        {
+          "id": "arabic-5000-3944",
+          "front": "تَعَدُّدِيَّة",
+          "back": "çoğulculuk"
+        },
+        {
+          "id": "arabic-5000-3945",
+          "front": "مَغْفِرَة",
+          "back": "af; bağışlama"
+        },
+        {
+          "id": "arabic-5000-3946",
+          "front": "اِخْتِلَاط",
+          "back": "karışma"
+        },
+        {
+          "id": "arabic-5000-3947",
+          "front": "اِسْتِنْتَاج",
+          "back": "çıkarım; sonuç çıkarma"
+        },
+        {
+          "id": "arabic-5000-3948",
+          "front": "بَادِيَة",
+          "back": "çöl"
+        },
+        {
+          "id": "arabic-5000-3949",
+          "front": "شَرِه",
+          "back": "kutup porsuğu; ayı sansarı"
+        },
+        {
+          "id": "arabic-5000-3950",
+          "front": "تْرَام",
+          "back": "tramvay"
+        },
+        {
+          "id": "arabic-5000-3951",
+          "front": "تَنَصَّتَ",
+          "back": "kulak misafiri olmak (overhear); kulak kabartmak"
+        },
+        {
+          "id": "arabic-5000-3952",
+          "front": "حَوَارِيّ",
+          "back": "havari"
+        },
+        {
+          "id": "arabic-5000-3953",
+          "front": "خَلَّدَ",
+          "back": "ölümsüzleştirmek"
+        },
+        {
+          "id": "arabic-5000-3954",
+          "front": "لَغَم",
+          "back": "mayın"
+        },
+        {
+          "id": "arabic-5000-3955",
+          "front": "أَشْقَر",
+          "back": "sarışın"
+        },
+        {
+          "id": "arabic-5000-3956",
+          "front": "مُنْحَنًى",
+          "back": "kıvrım"
+        },
+        {
+          "id": "arabic-5000-3957",
+          "front": "مِنْظَار",
+          "back": "teleskop; ırakgörür"
+        },
+        {
+          "id": "arabic-5000-3958",
+          "front": "بَازَار",
+          "back": "pazar"
+        },
+        {
+          "id": "arabic-5000-3959",
+          "front": "مَرْج",
+          "back": "çayır"
+        },
+        {
+          "id": "arabic-5000-3960",
+          "front": "صِرَاط",
+          "back": "yol; çığır"
+        },
+        {
+          "id": "arabic-5000-3961",
+          "front": "هَمْزَة",
+          "back": "hemze"
+        },
+        {
+          "id": "arabic-5000-3962",
+          "front": "هَجِين",
+          "back": "kırma; melez"
+        },
+        {
+          "id": "arabic-5000-3963",
+          "front": "مَسْرُوق",
+          "back": "çalıntı; çalınmış"
+        },
+        {
+          "id": "arabic-5000-3964",
+          "front": "اِتِّحَادِيَّة",
+          "back": "birlik; ittifak"
+        },
+        {
+          "id": "arabic-5000-3965",
+          "front": "مَغْرُور",
+          "back": "kibirli; tekebbürlü"
+        },
+        {
+          "id": "arabic-5000-3966",
+          "front": "ضَوْضَاء",
+          "back": "gürültü"
+        },
+        {
+          "id": "arabic-5000-3967",
+          "front": "مِدَاد",
+          "back": "mürekkep"
+        },
+        {
+          "id": "arabic-5000-3968",
+          "front": "تَحَيُّز",
+          "back": "ön yargı; yanlılık"
+        },
+        {
+          "id": "arabic-5000-3969",
+          "front": "فَاجَأَ",
+          "back": "şaşırtmak"
+        },
+        {
+          "id": "arabic-5000-3970",
+          "front": "غُرُور",
+          "back": "kibir; aldanma"
+        },
+        {
+          "id": "arabic-5000-3971",
+          "front": "خَجُول",
+          "back": "utangaç"
+        },
+        {
+          "id": "arabic-5000-3972",
+          "front": "بِكْسِل",
+          "back": "piksel; gözek"
+        },
+        {
+          "id": "arabic-5000-3973",
+          "front": "مَصَحَّة",
+          "back": "sanatoryum"
+        },
+        {
+          "id": "arabic-5000-3974",
+          "front": "كَشَّاف",
+          "back": "gözcü"
+        },
+        {
+          "id": "arabic-5000-3975",
+          "front": "خُصّ",
+          "back": "kulübe"
+        },
+        {
+          "id": "arabic-5000-3976",
+          "front": "دُولَاب",
+          "back": "dolap; çark"
+        },
+        {
+          "id": "arabic-5000-3977",
+          "front": "مَزَار",
+          "back": "ziyaret yeri; türbe"
+        },
+        {
+          "id": "arabic-5000-3978",
+          "front": "مُرَّان",
+          "back": "dişbudak"
+        },
+        {
+          "id": "arabic-5000-3979",
+          "front": "طَارَدَ",
+          "back": "peşinden koşmak; kovalamak"
+        },
+        {
+          "id": "arabic-5000-3980",
+          "front": "زَوْرَق",
+          "back": "gemi; tekne"
+        },
+        {
+          "id": "arabic-5000-3981",
+          "front": "تَشْبِيه",
+          "back": "teşbih"
+        },
+        {
+          "id": "arabic-5000-3982",
+          "front": "عَقْرَب",
+          "back": "akrep"
+        },
+        {
+          "id": "arabic-5000-3983",
+          "front": "دُكَّان",
+          "back": "dükkan; mağaza"
+        },
+        {
+          "id": "arabic-5000-3984",
+          "front": "مَشْعَر",
+          "back": "ibadet yeri; duygu"
+        },
+        {
+          "id": "arabic-5000-3985",
+          "front": "سَوْسَن",
+          "back": "süsen"
+        },
+        {
+          "id": "arabic-5000-3986",
+          "front": "فَاجِعَة",
+          "back": "felaket; afet"
+        },
+        {
+          "id": "arabic-5000-3987",
+          "front": "قَبْو",
+          "back": "bodrum; tonoz"
+        },
+        {
+          "id": "arabic-5000-3988",
+          "front": "ثَأْر",
+          "back": "intikam; öç"
+        },
+        {
+          "id": "arabic-5000-3989",
+          "front": "مُسَالِم",
+          "back": "yumuşak başlı; uysal"
+        },
+        {
+          "id": "arabic-5000-3990",
+          "front": "إِخْطَار",
+          "back": "haber verme; bilgilendirme"
+        },
+        {
+          "id": "arabic-5000-3991",
+          "front": "مَرْدُود",
+          "back": "geri döndürülmüş, kabul edilmemiş, reddolunmuş; kovulmuş"
+        },
+        {
+          "id": "arabic-5000-3992",
+          "front": "خَشِن",
+          "back": "kaba; pürtüklü"
+        },
+        {
+          "id": "arabic-5000-3993",
+          "front": "تَيْس",
+          "back": "teke"
+        },
+        {
+          "id": "arabic-5000-3994",
+          "front": "أَسْمَر",
+          "back": "esmer"
+        },
+        {
+          "id": "arabic-5000-3995",
+          "front": "رُطُوبَة",
+          "back": "nem"
+        },
+        {
+          "id": "arabic-5000-3996",
+          "front": "سَاكِت",
+          "back": "sessiz"
+        },
+        {
+          "id": "arabic-5000-3997",
+          "front": "جَلِيدِيّ",
+          "back": "buzlu"
+        },
+        {
+          "id": "arabic-5000-3998",
+          "front": "أَفْقَرَ",
+          "back": "yoksullaştırmak; fakirleştirmek"
+        },
+        {
+          "id": "arabic-5000-3999",
+          "front": "نَعْنَاع",
+          "back": "nane"
+        },
+        {
+          "id": "arabic-5000-4000",
+          "front": "إِسْبَانِيّ",
+          "back": "İspanyol"
+        }
+      ]
+    }
+  ]
+}

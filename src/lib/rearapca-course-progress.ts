@@ -1,7 +1,10 @@
 import { courses } from "@/data/courses";
 import type { ActivityEvent } from "@/lib/supabase/types";
 import { getVocabulary } from "@/lib/content";
-import { getProgressedWordIds } from "@/lib/rearapca-progress-events";
+import {
+  getProgressedWordIds,
+  type RearapcaProgressSnapshot,
+} from "@/lib/rearapca-progress-events";
 import { getRearapcaWordPool } from "@/lib/rearapca-data";
 
 export interface CourseProgressStat {
@@ -12,11 +15,9 @@ export interface CourseProgressStat {
   percent: number;
 }
 
-export function buildCourseProgressStats(
-  events: ActivityEvent[],
+export function buildCourseProgressStatsFromWordIds(
+  progressedIds: Set<string>,
 ): CourseProgressStat[] {
-  const progressedIds = getProgressedWordIds(events);
-
   const stats: CourseProgressStat[] = [];
 
   for (const course of courses) {
@@ -39,4 +40,18 @@ export function buildCourseProgressStats(
   }
 
   return stats;
+}
+
+export function buildCourseProgressStatsFromSnapshots(
+  snapshots: RearapcaProgressSnapshot[],
+): CourseProgressStat[] {
+  return buildCourseProgressStatsFromWordIds(
+    new Set(snapshots.map((snapshot) => snapshot.word_id)),
+  );
+}
+
+export function buildCourseProgressStats(
+  events: ActivityEvent[],
+): CourseProgressStat[] {
+  return buildCourseProgressStatsFromWordIds(getProgressedWordIds(events));
 }

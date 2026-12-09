@@ -4,162 +4,262 @@
 
 @layer base {
   body {
-    @apply bg-surface text-slate-700 antialiased;
+    @apply bg-surface text-ink antialiased;
   }
 
   html.theme-dark body {
-    @apply bg-slate-950 text-slate-200;
+    background-color: #0a192f;
+    color: #f5efe4;
   }
 }
 
 @layer utilities {
-  html.theme-dark .bg-white {
-    background-color: rgb(15 23 42);
+  /* ============================================================
+     Açık Tema — Sıcak Fildişi Krem & İznik Çini Mavisi uyumu
+     (Tüm iç sayfalardaki nötr slate yüzeyleri sıcak krem/laciverte bağlar)
+     ============================================================ */
+  html:not(.theme-dark) .bg-white {
+    background-color: #fffdf9;
+  }
+
+  html:not(.theme-dark) .bg-slate-50 {
+    background-color: #faf6ee;
+  }
+
+  html:not(.theme-dark) .bg-slate-100 {
+    background-color: #f1e9da;
+  }
+
+  html:not(.theme-dark) .bg-slate-200 {
+    background-color: #e4dac7;
+  }
+
+  html:not(.theme-dark) .border-slate-100 {
+    border-color: #f1e9da;
+  }
+
+  html:not(.theme-dark) .border-slate-200 {
+    border-color: #e2d9c8;
+  }
+
+  html:not(.theme-dark) .border-slate-300 {
+    border-color: #d2c5ae;
+  }
+
+  html:not(.theme-dark) .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+    border-color: #efe7d6;
+  }
+
+  html:not(.theme-dark) .text-slate-900,
+  html:not(.theme-dark) .text-slate-800 {
+    color: #0f2a4a;
+  }
+
+  html:not(.theme-dark) .text-slate-700 {
+    color: #1e3a5f;
+  }
+
+  html:not(.theme-dark) .text-slate-600 {
+    color: #4b6078;
+  }
+
+  html:not(.theme-dark) .hover\:bg-slate-50:hover {
+    background-color: #f5efe2;
+  }
+
+  html:not(.theme-dark) .rearapca-shell {
+    background-color: #faf6ee;
+  }
+
+  html:not(.theme-dark) .rearapca-footer {
+    background-color: rgb(250 246 238 / 0.96);
+    border-color: #e2d9c8;
+  }
+
+  html:not(.theme-dark) .rearapca-segmented {
+    background-color: #eae1cf;
+  }
+
+  /* ============================================================
+     Koyu Tema — Derin Gece Çini Laciverti & Sıcak Fildişi Metin
+     ============================================================ */
+  html.theme-dark .bg-white,
+  html.theme-dark .bg-cream-light {
+    background-color: #112540;
   }
 
   html.theme-dark .bg-surface {
-    background-color: rgb(2 6 23);
+    background-color: #0a192f;
   }
 
   html.theme-dark .bg-slate-50 {
-    background-color: rgb(15 23 42);
+    background-color: #0f223b;
   }
 
-  html.theme-dark .bg-slate-100 {
-    background-color: rgb(30 41 59);
+  html.theme-dark .bg-slate-100,
+  html.theme-dark .bg-cream {
+    background-color: #183254;
   }
 
   html.theme-dark .bg-slate-200 {
-    background-color: rgb(51 65 85);
+    background-color: #214068;
   }
 
   html.theme-dark .bg-amber-50,
   html.theme-dark .bg-amber-50\/40 {
-    background-color: rgb(120 53 15 / 0.18);
+    background-color: rgb(229 169 60 / 0.16);
   }
 
   html.theme-dark .bg-amber-100 {
-    background-color: rgb(120 53 15 / 0.28);
+    background-color: rgb(229 169 60 / 0.26);
   }
 
-  html.theme-dark .bg-sky-50 {
-    background-color: rgb(8 47 73 / 0.36);
+  html.theme-dark .bg-sky-50,
+  html.theme-dark .bg-blue-50 {
+    background-color: rgb(59 130 196 / 0.22);
   }
 
-  html.theme-dark .bg-sky-100 {
-    background-color: rgb(8 47 73 / 0.48);
+  html.theme-dark .bg-sky-100,
+  html.theme-dark .bg-blue-100 {
+    background-color: rgb(59 130 196 / 0.34);
   }
 
   html.theme-dark .bg-indigo-50 {
-    background-color: rgb(49 46 129 / 0.32);
+    background-color: rgb(29 78 137 / 0.28);
   }
 
   html.theme-dark .bg-indigo-100 {
-    background-color: rgb(49 46 129 / 0.44);
+    background-color: rgb(29 78 137 / 0.42);
   }
 
   html.theme-dark .bg-primary-light {
-    background-color: rgb(6 78 59 / 0.35);
+    background-color: rgb(29 78 137 / 0.36);
   }
 
   html.theme-dark .bg-red-50 {
-    background-color: rgb(127 29 29 / 0.24);
+    background-color: rgb(153 27 27 / 0.26);
   }
 
   html.theme-dark .bg-emerald-50 {
-    background-color: rgb(6 78 59 / 0.24);
+    background-color: rgb(29 78 137 / 0.24);
   }
 
   html.theme-dark .bg-emerald-100 {
-    background-color: rgb(6 78 59 / 0.38);
+    background-color: rgb(29 78 137 / 0.38);
   }
 
   html.theme-dark .text-slate-900,
-  html.theme-dark .text-slate-800 {
-    color: rgb(226 232 240);
+  html.theme-dark .text-slate-800,
+  html.theme-dark .text-ink {
+    color: #f5efe4;
   }
 
   html.theme-dark .text-slate-700,
   html.theme-dark .text-slate-600,
   html.theme-dark .text-surface-muted {
-    color: rgb(148 163 184);
+    color: #a8b8ca;
   }
 
   html.theme-dark .text-primary,
   html.theme-dark .text-primary-dark {
-    color: rgb(52 211 153);
+    color: #7ab4ef;
   }
 
-  html.theme-dark .text-amber-800 {
-    color: rgb(252 211 77);
+  html.theme-dark .text-amber-800,
+  html.theme-dark .text-amber-900,
+  html.theme-dark .text-amber-950 {
+    color: #f4cc76;
   }
 
   html.theme-dark .text-amber-700 {
-    color: rgb(253 230 138);
+    color: #f7d996;
   }
 
-  html.theme-dark .text-sky-700 {
-    color: rgb(125 211 252);
+  html.theme-dark .text-sky-700,
+  html.theme-dark .text-blue-700,
+  html.theme-dark .text-blue-800 {
+    color: #93c5fd;
   }
 
   html.theme-dark .text-indigo-800 {
-    color: rgb(199 210 254);
+    color: #bfdbfe;
   }
 
-  html.theme-dark .text-emerald-800 {
-    color: rgb(110 231 183);
+  html.theme-dark .text-emerald-800,
+  html.theme-dark .text-emerald-700,
+  html.theme-dark .text-emerald-600 {
+    color: #7ab4ef;
   }
 
   html.theme-dark .border-slate-100,
   html.theme-dark .border-slate-200,
-  html.theme-dark .border-slate-300 {
-    border-color: rgb(51 65 85);
+  html.theme-dark .border-slate-300,
+  html.theme-dark .border-cream-border {
+    border-color: #244166;
   }
 
   html.theme-dark .border-amber-200 {
-    border-color: rgb(146 64 14 / 0.75);
+    border-color: rgb(229 169 60 / 0.5);
   }
 
   html.theme-dark .border-sky-200,
-  html.theme-dark .border-sky-300 {
-    border-color: rgb(3 105 161 / 0.7);
+  html.theme-dark .border-sky-300,
+  html.theme-dark .border-blue-200,
+  html.theme-dark .border-blue-300 {
+    border-color: rgb(59 130 196 / 0.55);
   }
 
   html.theme-dark .border-indigo-200,
   html.theme-dark .border-indigo-300 {
-    border-color: rgb(79 70 229 / 0.65);
+    border-color: rgb(59 130 196 / 0.55);
   }
 
   html.theme-dark .border-emerald-200,
   html.theme-dark .border-emerald-300 {
-    border-color: rgb(5 150 105 / 0.65);
+    border-color: rgb(59 130 196 / 0.55);
   }
 
   html.theme-dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
-    border-color: rgb(51 65 85);
+    border-color: #244166;
   }
 
   html.theme-dark .shadow-sm {
-    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.35);
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.4);
   }
 
   html.theme-dark .rearapca-shell,
   html.theme-dark .rearapca-footer {
-    background-color: rgb(2 6 23 / 0.96);
+    background-color: rgb(10 25 47 / 0.96);
   }
 
   html.theme-dark .rearapca-segmented {
-    background-color: rgb(51 65 85);
+    background-color: #183254;
   }
 
   html.theme-dark .hover\:bg-slate-50:hover {
-    background-color: rgb(30 41 59);
+    background-color: #183254;
   }
 
   html.theme-dark input,
   html.theme-dark textarea,
   html.theme-dark select {
     color-scheme: dark;
+  }
+
+  /* Lobi Koyu Tema Destekleri */
+  html.theme-dark .lobby-stage {
+    background-color: #0a192f;
+    background-image: radial-gradient(ellipse at top, #153156 0%, #0a192f 65%);
+  }
+
+  html.theme-dark .lobby-card {
+    background-color: #112540;
+    border-color: #284972;
+  }
+
+  html.theme-dark .lobby-tray {
+    background-color: #0f2038;
+    border-color: #244166;
   }
 
   /* Zihin şeması gezgini geçiş animasyonları (bağımlılıksız, hafif). */
@@ -203,7 +303,7 @@
   }
 
   .mindmap-scroll::-webkit-scrollbar-thumb {
-    background-color: rgb(203 213 225);
+    background-color: #c8bca6;
     border-radius: 9999px;
   }
 

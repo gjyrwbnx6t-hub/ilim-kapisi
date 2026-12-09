@@ -3,9 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, useTransition } from "react";
-import { Menu, X } from "lucide-react";
+import { Flame, Menu, Sparkles, X } from "lucide-react";
 import { signOut } from "@/app/auth/actions";
+import { useGamification } from "@/components/gamification/GamificationProvider";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
+import type { GamificationCompactSummary } from "@/lib/gamification-types";
 
 const baseLinks = [
   { href: "/", labelKey: "home" },
@@ -23,14 +25,30 @@ type NavLabelKey = (typeof baseLinks)[number]["labelKey"] | "panel" | "profile";
 interface NavLinksProps {
   isAuthed: boolean;
   isTeacher: boolean;
+  initialGamification?: GamificationCompactSummary | null;
 }
 
-export default function NavLinks({ isAuthed, isTeacher }: NavLinksProps) {
+export default function NavLinks({
+  isAuthed,
+  isTeacher,
+  initialGamification = null,
+}: NavLinksProps) {
   const pathname = usePathname();
   const { copy, direction, language } = useSitePreferences();
+  const { liveState } = useGamification();
   const [menuOpen, setMenuOpen] = useState(false);
   const [signOutConfirmOpen, setSignOutConfirmOpen] = useState(false);
   const [isSigningOut, startSignOut] = useTransition();
+
+  const gamificationPill =
+    isAuthed && (liveState || initialGamification)
+      ? {
+          level: liveState?.level ?? initialGamification?.level ?? 1,
+          totalXp: liveState?.totalXp ?? initialGamification?.totalXp ?? 0,
+          streak:
+            liveState?.streak ?? initialGamification?.effectiveStreak ?? 0,
+        }
+      : null;
 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
@@ -104,6 +122,35 @@ export default function NavLinks({ isAuthed, isTeacher }: NavLinksProps) {
       );
     });
 
+  const renderGamificationPill = (onNavigate?: () => void, fullWidth = false) => {
+    if (!gamificationPill) return null;
+    const isAr = language === "ar";
+    return (
+      <Link
+        href="/profil#oyunlastirma"
+        onClick={onNavigate}
+        title={isAr ? "المستوى ونقاط الخبرة والأوسمة" : "Seviye, XP ve Rozetler"}
+        className={`inline-flex items-center gap-2 rounded-full border border-gold/40 bg-white/10 px-3 py-1 text-xs font-semibold text-white transition-colors hover:border-gold hover:bg-white/15 ${
+          fullWidth ? "w-full justify-center py-2 text-sm" : ""
+        }`}
+      >
+        <span className="inline-flex items-center gap-1 text-gold">
+          <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+          {isAr ? `م ${gamificationPill.level}` : `Sv. ${gamificationPill.level}`}
+        </span>
+        <span className="text-slate-200">
+          {gamificationPill.totalXp.toLocaleString(isAr ? "ar" : "tr-TR")} XP
+        </span>
+        {gamificationPill.streak > 0 && (
+          <span className="inline-flex items-center gap-0.5 text-amber-300">
+            <Flame className="h-3.5 w-3.5" aria-hidden="true" />
+            {gamificationPill.streak}
+          </span>
+        )}
+      </Link>
+    );
+  };
+
   const renderAuthAction = (fullWidth = false) =>
     isAuthed ? (
       <button
@@ -140,6 +187,7 @@ export default function NavLinks({ isAuthed, isTeacher }: NavLinksProps) {
       >
         <ul className="flex items-center gap-4 xl:gap-6">
           {renderLinks()}
+          {gamificationPill && <li>{renderGamificationPill()}</li>}
           <li>{renderAuthAction()}</li>
         </ul>
       </nav>
@@ -200,7 +248,8 @@ export default function NavLinks({ isAuthed, isTeacher }: NavLinksProps) {
             </ul>
           </nav>
 
-          <div className="mt-6 border-t border-white/10 pt-4">
+          <div className="mt-6 space-y-3 border-t border-white/10 pt-4">
+            {renderGamificationPill(() => setMenuOpen(false), true)}
             {renderAuthAction(true)}
           </div>
         </aside>
