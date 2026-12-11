@@ -33,14 +33,43 @@ export function countArabicWordsInText(text: string): number {
   return cleaned.split(/\s+/).filter(Boolean).length;
 }
 
+export const MIN_CHAPTER_WORDS_FOR_XP = 20;
+
+export function countChapterArabicWords(chapter: BookChapter): number {
+  let total = 0;
+  for (const para of chapter.paragraphs) {
+    total += countArabicWordsInText(para.arabic);
+  }
+  return total;
+}
+
 export function countBookArabicWords(chapters: BookChapter[]): number {
   let total = 0;
   for (const ch of chapters) {
-    for (const para of ch.paragraphs) {
-      total += countArabicWordsInText(para.arabic);
-    }
+    total += countChapterArabicWords(ch);
   }
   return total;
+}
+
+/**
+ * Bir bölümün gerçekten okunmuş sayılıp XP kazandırabilmesi için gereken
+ * asgari aktif okuma süresi (saniye).
+ * - < 20 Arapça kelime içeren kapak/künye/başlık sayfaları XP dışı bırakılır (0 döner).
+ * - Diğer bölümlerde kelime sayısına orantılı en az 12 sn, en fazla 45 sn istenir.
+ */
+export function getMinChapterReadSeconds(wordCount: number): number {
+  if (wordCount < MIN_CHAPTER_WORDS_FOR_XP) return 0;
+  return Math.max(12, Math.min(45, Math.round(wordCount / 4)));
+}
+
+export function isChapterEligibleForCompletionXp(opts: {
+  wordCount: number;
+  chapterReadSeconds: number;
+  reachedBottom?: boolean;
+}): boolean {
+  if (opts.wordCount < MIN_CHAPTER_WORDS_FOR_XP) return false;
+  if (opts.reachedBottom === false) return false;
+  return opts.chapterReadSeconds >= getMinChapterReadSeconds(opts.wordCount);
 }
 
 export function resolveMadrasaLevelNumber(madrasaSlug: string): number {

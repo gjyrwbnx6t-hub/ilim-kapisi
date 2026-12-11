@@ -1,6 +1,11 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
+import {
+  countChapterArabicWords,
+  isChapterEligibleForCompletionXp,
+} from "@/lib/book-estimation";
+import { getBookBySlugs } from "@/lib/books-store";
 import { awardGamificationForReading } from "@/lib/gamification-store";
 
 export async function POST(request: NextRequest) {
@@ -25,6 +30,8 @@ export async function POST(request: NextRequest) {
     completedChapterIds?: string[];
     progressPercent?: number;
     deltaSeconds?: number;
+    chapterReadSeconds?: number;
+    chapterWordCount?: number;
     completedBook?: boolean;
     justCompletedChapterId?: string;
     quizScore?: number;
@@ -61,14 +68,49 @@ export async function POST(request: NextRequest) {
     progress_percent?: number | null;
   } | null;
 
+  const chapterReadSeconds =
+    typeof body.chapterReadSeconds === "number" &&
+    Number.isFinite(body.chapterReadSeconds)
+      ? Math.max(0, Math.min(7200, Math.round(body.chapterReadSeconds)))
+      : 0;
+
+  // Haksız XP (hızlı sayfa atlama) koruması: bölümün gerçek kelime sayısını ve
+  // o bölümde geçirilen aktif okuma süresini sunucu tarafında da doğrula.
+  let verifiedCompletedChapterId: string | undefined;
+  if (body.justCompletedChapterId) {
+    const targetChapterId = String(body.justCompletedChapterId).trim();
+    const bookDoc = await getBookBySlugs(madrasaSlug, bookSlug);
+    const targetChapter = bookDoc?.chapters.find((c) => c.id === targetChapterId);
+    const wordCount = targetChapter
+      ? countChapterArabicWords(targetChapter)
+      : Math.max(0, Math.round(body.chapterWordCount ?? 0));
+
+    if (
+      isChapterEligibleForCompletionXp({
+        wordCount,
+        chapterReadSeconds,
+        reachedBottom: true,
+      })
+    ) {
+      verifiedCompletedChapterId = targetChapterId;
+    }
+  }
+
+  const prevCompleted = Array.isArray(prev?.completed_chapter_ids)
+    ? prev.completed_chapter_ids
+    : [];
+  const requestedCompleted = Array.isArray(body.completedChapterIds)
+    ? body.completedChapterIds.map((id) => String(id))
+    : [];
+  const filteredCompleted = body.justCompletedChapterId && !verifiedCompletedChapterId
+    ? requestedCompleted.filter((id) => id !== String(body.justCompletedChapterId).trim())
+    : requestedCompleted;
+
   const mergedCompleted = [
     ...new Set([
-      ...(Array.isArray(prev?.completed_chapter_ids)
-        ? prev.completed_chapter_ids
-        : []),
-      ...(Array.isArray(body.completedChapterIds)
-        ? body.completedChapterIds.map((id) => String(id))
-        : []),
+      ...prevCompleted,
+      ...filteredCompleted,
+      ...(verifiedCompletedChapterId ? [verifiedCompletedChapterId] : []),
     ]),
   ];
 
@@ -79,13 +121,16 @@ export async function POST(request: NextRequest) {
   const totalReadingSeconds =
     (prev?.total_reading_seconds ?? 0) + deltaSeconds;
 
+  const verifiedCompletedBook =
+    Boolean(body.completedBook) && totalReadingSeconds >= 30;
+
   const progressPercent = Math.max(
     prev?.progress_percent ?? 0,
     Math.min(100, Math.max(0, Math.round(body.progressPercent ?? 0))),
   );
   const completedAt =
     prev?.completed_at ??
-    (body.completedBook || progressPercent >= 100
+    (verifiedCompletedBook || progressPercent >= 100
       ? new Date().toISOString()
       : null);
 
@@ -136,16 +181,16 @@ export async function POST(request: NextRequest) {
 
   let gamification = null;
   if (
-    body.justCompletedChapterId ||
-    body.completedBook ||
+    verifiedCompletedChapterId ||
+    verifiedCompletedBook ||
     typeof body.quizScore === "number"
   ) {
     gamification = await awardGamificationForReading(supabase, {
       userId: user.id,
       madrasaSlug,
       bookSlug,
-      justCompletedChapterId: body.justCompletedChapterId,
-      completedBook: Boolean(body.completedBook),
+      justCompletedChapterId: verifiedCompletedChapterId,
+      completedBook: verifiedCompletedBook,
       quizCompleted: typeof body.quizScore === "number",
       localDate: body.localDate,
     });

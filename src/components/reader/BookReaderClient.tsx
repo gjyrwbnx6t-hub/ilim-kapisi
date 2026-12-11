@@ -42,6 +42,10 @@ import type {
   HighlightColor,
 } from "@/lib/book-types";
 import {
+  countChapterArabicWords,
+  isChapterEligibleForCompletionXp,
+} from "@/lib/book-estimation";
+import {
   buildPersonalWordKey,
   splitArabicForTts,
   stripArabicTashkeel,
@@ -277,6 +281,8 @@ export default function BookReaderClient({
     initialProgress?.totalReadingSeconds ?? 0,
   );
   const unsyncedSecondsRef = useRef<number>(0);
+  const chapterSecondsRef = useRef<number>(0);
+  const chapterReachedBottomRef = useRef<boolean>(false);
 
   // Paragraf / başlık çevirileri & not editörü
   const [openTranslations, setOpenTranslations] = useState<
@@ -403,15 +409,18 @@ export default function BookReaderClient({
     });
   }, []);
 
-  // İlerlemeyi kaydet (hem localStorage hem oturum varsa Supabase + XP)
+  // İlerlemeyi kaydet (okuma sırasında XP sessizce işlenir; bildirim yalnızca kitap/test sonunda çıkar)
   const persistProgress = useCallback(
     async (opts: {
       nextChapterIndex: number;
       nextCompletedIds: string[];
       justCompletedChapterId?: string;
+      chapterReadSeconds?: number;
+      chapterWordCount?: number;
       markBookCompleted?: boolean;
       quizScore?: number | null;
       deltaSeconds?: number;
+      showRewardToast?: boolean;
     }) => {
       const uniqueCompleted = [...new Set(opts.nextCompletedIds)];
       const ratio =
@@ -473,6 +482,8 @@ export default function BookReaderClient({
             completedChapterIds: uniqueCompleted,
             progressPercent,
             deltaSeconds: deltaSec,
+            chapterReadSeconds: opts.chapterReadSeconds ?? 0,
+            chapterWordCount: opts.chapterWordCount ?? 0,
             completedBook: isFinished,
             justCompletedChapterId: opts.justCompletedChapterId,
             quizScore: opts.quizScore ?? undefined,
@@ -483,7 +494,7 @@ export default function BookReaderClient({
           const payload = (await res.json()) as {
             gamification?: GamificationRewardDelta;
           };
-          if (payload.gamification) {
+          if (payload.gamification && opts.showRewardToast) {
             dispatchGamificationReward(payload.gamification);
           }
         }
@@ -501,11 +512,38 @@ export default function BookReaderClient({
     ],
   );
 
+  // Bölüm değiştiğinde bölüm okuma sayacını sıfırla ve sayfa sonuna ulaşma durumunu izle
+  useEffect(() => {
+    chapterSecondsRef.current = 0;
+    const checkBottom = () => {
+      if (typeof window === "undefined") return;
+      const docHeight = document.documentElement.scrollHeight;
+      if (
+        docHeight <= window.innerHeight + 120 ||
+        window.scrollY + window.innerHeight >= docHeight - 240
+      ) {
+        chapterReachedBottomRef.current = true;
+      }
+    };
+    chapterReachedBottomRef.current = false;
+    const initTimer = window.setTimeout(checkBottom, 150);
+    window.addEventListener("scroll", checkBottom, { passive: true });
+    window.addEventListener("resize", checkBottom, { passive: true });
+    return () => {
+      window.clearTimeout(initTimer);
+      window.removeEventListener("scroll", checkBottom);
+      window.removeEventListener("resize", checkBottom);
+    };
+  }, [chapterIndex, prefs.mode]);
+
   // Aktif okuma süresini 1 saniyelik aralıkla takip et ve her 30 saniyede senkronla
   useEffect(() => {
     const tick = window.setInterval(() => {
       if (document.visibilityState !== "visible") return;
       unsyncedSecondsRef.current += 1;
+      if (!showCompletion) {
+        chapterSecondsRef.current += 1;
+      }
       if (unsyncedSecondsRef.current >= 30) {
         const delta = unsyncedSecondsRef.current;
         unsyncedSecondsRef.current = 0;
@@ -529,7 +567,7 @@ export default function BookReaderClient({
         });
       }
     };
-  }, [chapterIndex, completedChapterIds, persistProgress]);
+  }, [chapterIndex, completedChapterIds, persistProgress, showCompletion]);
 
   // TTS Durdurma
   const stopSpeaking = useCallback(() => {
@@ -616,17 +654,31 @@ export default function BookReaderClient({
     stopSpeaking,
   ]);
 
-  // Bölüm geçişi + tamamlama
+  // Bölüm geçişi + gerçek okuma şartlı (asgari süre + kelime eşiği) sessiz tamamlama
   const goToChapter = useCallback(
     (nextIdx: number, markCurrentComplete = false) => {
       stopSpeaking();
       setShowCompletion(false);
       const currentChapter = book.chapters[chapterIndex];
+      const spentOnChapter = chapterSecondsRef.current;
+      const reachedBottom = chapterReachedBottomRef.current;
+      const wordCount = currentChapter
+        ? countChapterArabicWords(currentChapter)
+        : 0;
+      const eligibleForCompletion =
+        markCurrentComplete &&
+        Boolean(currentChapter) &&
+        isChapterEligibleForCompletionXp({
+          wordCount,
+          chapterReadSeconds: spentOnChapter,
+          reachedBottom,
+        });
+
       let nextCompleted = completedChapterIds;
       let justCompletedId: string | undefined;
 
       if (
-        markCurrentComplete &&
+        eligibleForCompletion &&
         currentChapter &&
         !completedChapterIds.includes(currentChapter.id)
       ) {
@@ -644,7 +696,10 @@ export default function BookReaderClient({
         nextChapterIndex: clamped,
         nextCompletedIds: nextCompleted,
         justCompletedChapterId: justCompletedId,
+        chapterReadSeconds: spentOnChapter,
+        chapterWordCount: wordCount,
         deltaSeconds: delta,
+        showRewardToast: false,
       });
 
       if (typeof window !== "undefined") {
@@ -660,26 +715,61 @@ export default function BookReaderClient({
     ],
   );
 
+  const openCompletionHub = useCallback(() => {
+    stopSpeaking();
+    setShowCompletion(true);
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }, [stopSpeaking]);
+
   const handleFinishBook = useCallback(() => {
     stopSpeaking();
-    const allIds = book.chapters.map((c) => c.id);
     const currentChapter = book.chapters[chapterIndex];
+    const spentOnChapter = chapterSecondsRef.current;
+    const reachedBottom = chapterReachedBottomRef.current;
+    const wordCount = currentChapter
+      ? countChapterArabicWords(currentChapter)
+      : 0;
+    const eligibleCurrent =
+      Boolean(currentChapter) &&
+      isChapterEligibleForCompletionXp({
+        wordCount,
+        chapterReadSeconds: spentOnChapter,
+        reachedBottom,
+      });
+
+    const nextCompleted =
+      eligibleCurrent &&
+      currentChapter &&
+      !completedChapterIds.includes(currentChapter.id)
+        ? [...completedChapterIds, currentChapter.id]
+        : completedChapterIds;
+
     const justCompletedId =
-      currentChapter && !completedChapterIds.includes(currentChapter.id)
+      eligibleCurrent &&
+      currentChapter &&
+      !completedChapterIds.includes(currentChapter.id)
         ? currentChapter.id
         : undefined;
 
-    setCompletedChapterIds(allIds);
-    setShowCompletion(true);
-
     const delta = unsyncedSecondsRef.current;
     unsyncedSecondsRef.current = 0;
+    const totalWithDelta = totalSecondsRef.current + delta;
+    const canMarkBookDone = totalWithDelta >= 30;
+
+    setCompletedChapterIds(nextCompleted);
+    setShowCompletion(true);
+
     void persistProgress({
       nextChapterIndex: book.chapters.length - 1,
-      nextCompletedIds: allIds,
+      nextCompletedIds: nextCompleted,
       justCompletedChapterId: justCompletedId,
-      markBookCompleted: true,
+      chapterReadSeconds: spentOnChapter,
+      chapterWordCount: wordCount,
+      markBookCompleted: canMarkBookDone,
       deltaSeconds: delta,
+      showRewardToast: canMarkBookDone,
     });
 
     if (typeof window !== "undefined") {
@@ -1807,9 +1897,9 @@ export default function BookReaderClient({
               );
               void persistProgress({
                 nextChapterIndex: book.chapters.length - 1,
-                nextCompletedIds: book.chapters.map((c) => c.id),
-                markBookCompleted: true,
+                nextCompletedIds: completedChapterIds,
                 quizScore: percent,
+                showRewardToast: true,
               });
             }}
             onSpeakArabic={speakSingleWord}
@@ -2363,7 +2453,7 @@ export default function BookReaderClient({
             ) : (
               <button
                 type="button"
-                onClick={handleFinishBook}
+                onClick={openCompletionHub}
                 className="inline-flex items-center gap-1.5 rounded-xl border border-[#C88E26] bg-[#E5A93C]/20 px-3 py-1.5 text-xs font-extrabold text-[#C88E26]"
               >
                 <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
