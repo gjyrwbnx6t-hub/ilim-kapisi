@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import LibraryBookshelfView from "@/components/library/LibraryBookshelfView";
 import { MADRASA_LEVELS, getMadrasaBySlug } from "@/data/madrasas";
-import { getBooksByMadrasa, toBookShelfSummary } from "@/lib/books-store";
+import { getBookShelfSummariesByMadrasa } from "@/lib/books-store";
 import {
   fetchStudentReadingPaceProfile,
   fetchUserMadrasaProgressMap,
@@ -43,7 +43,7 @@ export default async function MadrasaLibraryPage({
   }
 
   const [books, { supabase, user }] = await Promise.all([
-    getBooksByMadrasa(madrasa.slug),
+    getBookShelfSummariesByMadrasa(madrasa.slug),
     getRequestAuth(),
   ]);
 
@@ -66,7 +66,7 @@ export default async function MadrasaLibraryPage({
       />
       <LibraryBookshelfView
         madrasa={madrasa}
-        books={books.map(toBookShelfSummary)}
+        books={books}
         serverProgressBySlug={serverProgressBySlug}
         studentPaceProfile={studentPaceProfile}
       />

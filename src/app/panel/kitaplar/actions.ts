@@ -1,7 +1,8 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { revalidatePath, revalidateTag } from "next/cache";
 import { MADRASA_LEVELS } from "@/data/madrasas";
+import { LIBRARY_BOOKS_CACHE_TAG } from "@/lib/books-store";
 import { parseAndValidateBookPayload } from "@/lib/book-types";
 import { createClient } from "@/lib/supabase/server";
 import { isBootstrapTeacherEmail } from "@/lib/teacher-accounts";
@@ -107,6 +108,7 @@ export async function saveStudioBookAction(rawJson: string): Promise<{
     };
   }
 
+  revalidateTag(LIBRARY_BOOKS_CACHE_TAG);
   revalidatePath("/panel/kitaplar");
   revalidatePath(`/kutuphane/${book.madrasaSlug}`);
   revalidatePath(`/kutuphane/${book.madrasaSlug}/${book.slug}`);
@@ -130,6 +132,7 @@ export async function deleteStudioBookAction(
     return { ok: false, error: `Kitap silinemedi: ${error.message}` };
   }
 
+  revalidateTag(LIBRARY_BOOKS_CACHE_TAG);
   revalidatePath("/panel/kitaplar");
   revalidatePath(`/kutuphane/${madrasaSlug}`);
   return { ok: true };

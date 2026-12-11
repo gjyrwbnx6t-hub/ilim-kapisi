@@ -1,5 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
+import { unstable_cache } from "next/cache";
+import { createClient as createSupabaseJsClient } from "@supabase/supabase-js";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { countBookArabicWords } from "@/lib/book-estimation";
@@ -9,7 +11,18 @@ import {
   type BookShelfSummary,
 } from "@/lib/book-types";
 
+export const LIBRARY_BOOKS_CACHE_TAG = "library-books";
+
 const BOOKS_DIR = path.join(process.cwd(), "src", "content", "books");
+
+function createPublicReadClient() {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const anon = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  if (!url || !anon) return null;
+  return createSupabaseJsClient(url, anon, {
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+}
 
 interface CachedCodeBooks {
   mtimeSignature: string;
@@ -164,6 +177,102 @@ export function toBookShelfSummary(book: BookDocument): BookShelfSummary {
 }
 
 /**
+ * Yalnızca yayınlanmış kitapların hafif raf özetlerini (paragraf/sözlük/test
+ * gövdesi olmadan) sunucu önbelleğinde tutar; öğretmen kitap eklediğinde veya
+ * sildiğinde `LIBRARY_BOOKS_CACHE_TAG` ile anında yenilenir.
+ */
+const readCachedPublishedShelfSummaries = unstable_cache(
+  async (madrasaSlug: string): Promise<BookShelfSummary[]> => {
+    const merged = new Map<string, BookShelfSummary>();
+    for (const book of readCodeBooks()) {
+      if (book.madrasaSlug === madrasaSlug) {
+        merged.set(book.slug, toBookShelfSummary(book));
+      }
+    }
+
+    if (isSupabaseConfigured()) {
+      const publicClient = createPublicReadClient();
+      if (publicClient) {
+        try {
+          const { data, error } = await publicClient
+            .from("library_books")
+            .select(
+              "id,madrasa_slug,slug,title_ar,title_tr,author,summary_tr,summary_ar,cover_color,estimated_minutes,published,content",
+            )
+            .eq("madrasa_slug", madrasaSlug)
+            .eq("published", true)
+            .order("created_at", { ascending: true });
+
+          if (!error && Array.isArray(data)) {
+            for (const row of data as SupabaseBookRow[]) {
+              const book = rowToBookDocument(row);
+              if (book) {
+                merged.set(book.slug, toBookShelfSummary(book));
+              }
+            }
+          }
+        } catch {
+          // Yerleşik kitaplar gösterilmeye devam eder
+        }
+      }
+    }
+
+    return [...merged.values()];
+  },
+  ["library-shelf-summaries-v1"],
+  { tags: [LIBRARY_BOOKS_CACHE_TAG], revalidate: 3600 },
+);
+
+/**
+ * Tek bir yayınlanmış kitabı `(madrasa_slug, slug)` unique indeksi üzerinden
+ * doğrudan tek satır olarak çeker ve sunucu önbelleğinde tutar.
+ */
+const readCachedPublishedBookBySlugs = unstable_cache(
+  async (
+    madrasaSlug: string,
+    bookSlug: string,
+  ): Promise<BookDocument | null> => {
+    if (isSupabaseConfigured()) {
+      const publicClient = createPublicReadClient();
+      if (publicClient) {
+        try {
+          const { data, error } = await publicClient
+            .from("library_books")
+            .select(
+              "id,madrasa_slug,slug,title_ar,title_tr,author,summary_tr,summary_ar,cover_color,estimated_minutes,published,content",
+            )
+            .eq("madrasa_slug", madrasaSlug)
+            .eq("slug", bookSlug)
+            .eq("published", true)
+            .maybeSingle();
+
+          if (!error && data) {
+            const parsed = rowToBookDocument(data as SupabaseBookRow);
+            if (parsed) return parsed;
+          }
+        } catch {
+          // Yerleşik koda düş
+        }
+      }
+    }
+
+    return (
+      readCodeBooks().find(
+        (book) => book.madrasaSlug === madrasaSlug && book.slug === bookSlug,
+      ) ?? null
+    );
+  },
+  ["library-single-book-v1"],
+  { tags: [LIBRARY_BOOKS_CACHE_TAG], revalidate: 3600 },
+);
+
+export async function getBookShelfSummariesByMadrasa(
+  madrasaSlug: string,
+): Promise<BookShelfSummary[]> {
+  return readCachedPublishedShelfSummaries(madrasaSlug);
+}
+
+/**
  * Belirli bir medrese için hibrit kitap listesini döner.
  * Aynı slug hem kodda hem Supabase'te varsa Supabase kaydı öne geçer.
  */
@@ -190,8 +299,27 @@ export async function getBookBySlugs(
   madrasaSlug: string,
   bookSlug: string,
 ): Promise<BookDocument | null> {
-  const books = await getBooksByMadrasa(madrasaSlug);
-  return books.find((book) => book.slug === bookSlug) ?? null;
+  const published = await readCachedPublishedBookBySlugs(madrasaSlug, bookSlug);
+  if (published) return published;
+
+  // Öğretmen taslak (published = false) bir kitabı önizliyorsa oturumlu sorguyla kontrol et
+  if (!isSupabaseConfigured()) return null;
+  try {
+    const supabase = await createClient();
+    const { data, error } = await supabase
+      .from("library_books")
+      .select(
+        "id,madrasa_slug,slug,title_ar,title_tr,author,summary_tr,summary_ar,cover_color,estimated_minutes,published,content",
+      )
+      .eq("madrasa_slug", madrasaSlug)
+      .eq("slug", bookSlug)
+      .maybeSingle();
+
+    if (error || !data) return null;
+    return rowToBookDocument(data as SupabaseBookRow);
+  } catch {
+    return null;
+  }
 }
 
 export async function getAllStudioBooks(): Promise<{
