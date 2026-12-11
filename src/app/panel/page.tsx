@@ -3,7 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { BookOpen, KeyRound } from "lucide-react";
 import Breadcrumb from "@/components/layout/Breadcrumb";
-import StudentPanelCard from "@/components/panel/StudentPanelCard";
+import StudentPanelList from "@/components/panel/StudentPanelList";
 import SupabaseNotice from "@/components/auth/SupabaseNotice";
 import {
   fetchReadingStatsMapForStudents,
@@ -344,11 +344,7 @@ export default async function PanelPage() {
             Henüz size izin veren öğrenci yok.
           </div>
         ) : (
-          <div className="grid gap-5">
-            {students.map((student) => (
-              <StudentPanelCard key={student.id} student={student} />
-            ))}
-          </div>
+          <StudentPanelList students={students} />
         )}
       </div>
     </>
