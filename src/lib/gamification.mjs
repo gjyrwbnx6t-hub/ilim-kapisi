@@ -8,6 +8,9 @@ export const XP_REWARDS = {
   COURSE_VOCAB_COMPLETE: 15,
   COURSE_VOCAB_HIGH_SCORE_BONUS: 5,
   MINDMAP_WEEK: 10,
+  BOOK_CHAPTER_COMPLETE: 15,
+  BOOK_COMPLETE: 40,
+  BOOK_QUIZ_COMPLETE: 15,
   STREAK_DAILY: 10,
   STREAK_DAILY_BONUS: 20,
 };
@@ -441,6 +444,45 @@ export function getDailyGoalXpAward(dateKey) {
 }
 
 /**
+ * Kitap bölümü tamamlama XP ödülü.
+ */
+export function getReadingChapterXpAward({ madrasaSlug, bookSlug, chapterId }) {
+  if (!madrasaSlug || !bookSlug || !chapterId) return null;
+  return {
+    source: "reading",
+    action: "chapter_complete",
+    amount: XP_REWARDS.BOOK_CHAPTER_COMPLETE,
+    dedupeKey: `reading:chapter:${madrasaSlug}:${bookSlug}:${chapterId}`,
+  };
+}
+
+/**
+ * Kitap tamamlama XP ödülü.
+ */
+export function getReadingBookXpAward({ madrasaSlug, bookSlug }) {
+  if (!madrasaSlug || !bookSlug) return null;
+  return {
+    source: "reading",
+    action: "book_complete",
+    amount: XP_REWARDS.BOOK_COMPLETE,
+    dedupeKey: `reading:book:${madrasaSlug}:${bookSlug}`,
+  };
+}
+
+/**
+ * Kitap kavrama testi tamamlama XP ödülü.
+ */
+export function getReadingQuizXpAward({ madrasaSlug, bookSlug }) {
+  if (!madrasaSlug || !bookSlug) return null;
+  return {
+    source: "reading",
+    action: "quiz_complete",
+    amount: XP_REWARDS.BOOK_QUIZ_COMPLETE,
+    dedupeKey: `reading:quiz:${madrasaSlug}:${bookSlug}`,
+  };
+}
+
+/**
  * @typedef {{
  *   learnedWords: number;
  *   masteredWords: number;
@@ -451,6 +493,9 @@ export function getDailyGoalXpAward(dateKey) {
  *   mindmapWeeks: number;
  *   courseVocabTests: number;
  *   activeModulesCount: number;
+ *   completedChapters?: number;
+ *   completedBooks?: number;
+ *   personalWords?: number;
  * }} GamificationMetrics
  */
 
@@ -494,6 +539,12 @@ export const BADGE_RULES = [
   { id: "daily_goal_30", metric: "dailyGoalsCompleted", target: 30 },
   { id: "pack_completed", metric: "completedPacks", target: 1 },
   { id: "versatile_scholar", metric: "activeModulesCount", target: 3 },
+
+  // Kitap Okuma (4)
+  { id: "first_chapter", metric: "completedChapters", target: 1 },
+  { id: "first_book", metric: "completedBooks", target: 1 },
+  { id: "books_5", metric: "completedBooks", target: 5 },
+  { id: "personal_words_10", metric: "personalWords", target: 10 },
 ];
 
 /**

@@ -4,6 +4,8 @@ import { useActionState } from "react";
 import Link from "next/link";
 import {
   KeyRound,
+  Lock,
+  LockOpen,
   MessageSquareText,
   Save,
   ShieldCheck,
@@ -127,6 +129,38 @@ function PermissionCard({
         </form>
       </div>
 
+      {/* Öğretmenin bu öğrenci için açtığı bölüm izinleri */}
+      <div className="mt-3 flex flex-wrap items-center gap-2">
+        <span
+          className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold ${
+            permission.allow_usul_fiqh
+              ? "bg-primary-light text-primary"
+              : "bg-slate-200/80 text-slate-600"
+          }`}
+        >
+          {permission.allow_usul_fiqh ? (
+            <LockOpen className="h-3.5 w-3.5" aria-hidden="true" />
+          ) : (
+            <Lock className="h-3.5 w-3.5" aria-hidden="true" />
+          )}
+          Usûl-i Fıkıh: {permission.allow_usul_fiqh ? "Açık" : "Kilitli"}
+        </span>
+        <span
+          className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold ${
+            permission.allow_usul_din
+              ? "bg-primary-light text-primary"
+              : "bg-slate-200/80 text-slate-600"
+          }`}
+        >
+          {permission.allow_usul_din ? (
+            <LockOpen className="h-3.5 w-3.5" aria-hidden="true" />
+          ) : (
+            <Lock className="h-3.5 w-3.5" aria-hidden="true" />
+          )}
+          Usûl-i Dîn: {permission.allow_usul_din ? "Açık" : "Kilitli"}
+        </span>
+      </div>
+
       <form action={saveFormAction} className="mt-4 space-y-3">
         <input type="hidden" name="teacher_id" value={permission.teacher_id} />
         <div className="flex flex-wrap gap-2">
@@ -213,7 +247,9 @@ export default function TeacherPermissionsSection({
             Öğretmen İzinleri
           </h2>
           <p className="mt-1 text-sm text-surface-muted">
-            Öğretmen kodunu girip paylaşmak istediğiniz veri alanlarını seçin.
+            Öğretmen kodunu girerek öğretmeninize bağlanın; öğretmeniniz
+            panelinden Usûl-i Fıkıh ve Usûl-i Dîn erişiminizi açabilir. İsterseniz
+            aşağıdan paylaşmak istediğiniz veri alanlarını da seçebilirsiniz.
           </p>
         </div>
       </div>

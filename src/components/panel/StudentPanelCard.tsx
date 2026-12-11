@@ -1,15 +1,24 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useTransition } from "react";
 import {
   Award,
+  BookOpen,
   Flame,
+  Lock,
+  LockOpen,
   MessageSquareText,
+  Scale,
   Send,
   Sparkles,
 } from "lucide-react";
-import { sendTeacherFeedback } from "@/app/panel/actions";
+import {
+  sendTeacherFeedback,
+  toggleStudentDepartmentAccess,
+} from "@/app/panel/actions";
+import type { DepartmentId } from "@/data/departments";
 import RearapcaAnalyticsPanel from "@/components/rearapca/RearapcaAnalyticsPanel";
+import type { UserReadingStatsSummary } from "@/lib/book-reading-store";
 import type { GamificationCompactSummary } from "@/lib/gamification-types";
 import type {
   CareerSnapshotSummary,
@@ -31,6 +40,10 @@ export interface StudentPanelCardProps {
     id: string;
     name: string;
     permission: TeacherPermission;
+    departmentAccess: {
+      allowUsulFiqh: boolean;
+      allowUsulDin: boolean;
+    };
     lastActivityLabel: string;
     scopes: string[];
     bestVocab: { title: string; score: number }[];
@@ -43,6 +56,7 @@ export interface StudentPanelCardProps {
     }[];
     career: CareerSnapshotSummary | null;
     gamification?: GamificationCompactSummary | null;
+    readingStats?: UserReadingStatsSummary | null;
     feedback: TeacherFeedback[];
   };
 }
@@ -71,6 +85,43 @@ export default function StudentPanelCard({ student }: StudentPanelCardProps) {
       ? "career"
       : "time";
   const [tab, setTab] = useState<PanelTab>(defaultTab);
+  const [allowUsulFiqh, setAllowUsulFiqh] = useState(
+    student.departmentAccess.allowUsulFiqh,
+  );
+  const [allowUsulDin, setAllowUsulDin] = useState(
+    student.departmentAccess.allowUsulDin,
+  );
+  const [accessError, setAccessError] = useState<string | null>(null);
+  const [pendingDept, setPendingDept] = useState<DepartmentId | null>(null);
+  const [isTogglingAccess, startToggleAccess] = useTransition();
+
+  const handleToggleDepartment = (department: DepartmentId) => {
+    const nextValue =
+      department === "usul-al-fiqh" ? !allowUsulFiqh : !allowUsulDin;
+    setAccessError(null);
+    setPendingDept(department);
+
+    startToggleAccess(async () => {
+      const result = await toggleStudentDepartmentAccess({
+        studentId: student.id,
+        department,
+        enabled: nextValue,
+      });
+
+      setPendingDept(null);
+      if (!result.ok) {
+        setAccessError(result.error ?? "İzin güncellenemedi.");
+        return;
+      }
+
+      if (typeof result.allowUsulFiqh === "boolean") {
+        setAllowUsulFiqh(result.allowUsulFiqh);
+      }
+      if (typeof result.allowUsulDin === "boolean") {
+        setAllowUsulDin(result.allowUsulDin);
+      }
+    });
+  };
 
   const career = student.career;
   const atRiskCourses = career?.atRiskCourses ?? [];
@@ -98,6 +149,95 @@ export default function StudentPanelCard({ student }: StudentPanelCardProps) {
         <p className="text-sm text-surface-muted">
           Son aktivite: {student.lastActivityLabel}
         </p>
+      </div>
+
+      {/* Bölüm Erişim İzinleri: Usûl-i Fıkıh & Usûl-i Dîn */}
+      <div className="mt-4 rounded-xl border border-cream-border bg-surface p-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <p className="text-xs font-extrabold uppercase tracking-wider text-ink">
+              Bölüm Erişim İzinleri
+            </p>
+            <p className="text-xs text-surface-muted">
+              Açtığınız bölümler bu öğrencinin ana sayfasında anında kilitten çıkar.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              disabled={isTogglingAccess && pendingDept === "usul-al-fiqh"}
+              onClick={() => handleToggleDepartment("usul-al-fiqh")}
+              aria-pressed={allowUsulFiqh}
+              className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-bold transition-all disabled:opacity-60 ${
+                allowUsulFiqh
+                  ? "border-primary bg-primary text-white shadow-sm hover:bg-primary-dark"
+                  : "border-cream-border bg-white text-ink hover:border-primary/60"
+              }`}
+            >
+              <Scale className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Usûl-i Fıkıh</span>
+              <span
+                className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-extrabold ${
+                  allowUsulFiqh
+                    ? "bg-white/20 text-white"
+                    : "bg-cream text-surface-muted"
+                }`}
+              >
+                {allowUsulFiqh ? (
+                  <>
+                    <LockOpen className="h-3 w-3" aria-hidden="true" />
+                    Açık
+                  </>
+                ) : (
+                  <>
+                    <Lock className="h-3 w-3" aria-hidden="true" />
+                    Kilitli
+                  </>
+                )}
+              </span>
+            </button>
+
+            <button
+              type="button"
+              disabled={isTogglingAccess && pendingDept === "usul-al-din"}
+              onClick={() => handleToggleDepartment("usul-al-din")}
+              aria-pressed={allowUsulDin}
+              className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-bold transition-all disabled:opacity-60 ${
+                allowUsulDin
+                  ? "border-primary bg-primary text-white shadow-sm hover:bg-primary-dark"
+                  : "border-cream-border bg-white text-ink hover:border-primary/60"
+              }`}
+            >
+              <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Usûl-i Dîn</span>
+              <span
+                className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-extrabold ${
+                  allowUsulDin
+                    ? "bg-white/20 text-white"
+                    : "bg-cream text-surface-muted"
+                }`}
+              >
+                {allowUsulDin ? (
+                  <>
+                    <LockOpen className="h-3 w-3" aria-hidden="true" />
+                    Açık
+                  </>
+                ) : (
+                  <>
+                    <Lock className="h-3 w-3" aria-hidden="true" />
+                    Kilitli
+                  </>
+                )}
+              </span>
+            </button>
+          </div>
+        </div>
+
+        {accessError && (
+          <p className="mt-2.5 rounded-lg bg-red-50 px-3 py-2 text-xs font-semibold text-red-600">
+            {accessError}
+          </p>
+        )}
       </div>
 
       <div className="mt-5 flex flex-wrap gap-1 rounded-full bg-cream p-1">
@@ -165,6 +305,50 @@ export default function StudentPanelCard({ student }: StudentPanelCardProps) {
                       <p className="mt-1 text-lg font-bold text-slate-900">
                         {student.gamification.unlockedBadgeCount} /{" "}
                         {student.gamification.totalBadgeCount}
+                      </p>
+                    </div>
+                  </div>
+                )}
+
+                {student.readingStats && (
+                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                    <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+                      <p className="text-xs font-semibold text-surface-muted">
+                        Okunan Kitap
+                      </p>
+                      <p className="mt-1 text-lg font-bold text-primary">
+                        {student.readingStats.completedBooksCount}{" "}
+                        <span className="text-xs font-medium text-surface-muted">
+                          ({student.readingStats.startedBooksCount} başlanan)
+                        </span>
+                      </p>
+                    </div>
+                    <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+                      <p className="text-xs font-semibold text-surface-muted">
+                        Okunan Bölüm
+                      </p>
+                      <p className="mt-1 text-lg font-bold text-slate-900">
+                        {student.readingStats.completedChaptersCount}
+                      </p>
+                    </div>
+                    <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+                      <p className="text-xs font-semibold text-surface-muted">
+                        Okuma Süresi
+                      </p>
+                      <p className="mt-1 text-lg font-bold text-slate-900">
+                        {student.readingStats.totalReadingSeconds > 0
+                          ? formatStudyDuration(
+                              student.readingStats.totalReadingSeconds,
+                            )
+                          : "0 dk"}
+                      </p>
+                    </div>
+                    <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+                      <p className="text-xs font-semibold text-surface-muted">
+                        Bana Özel Kelime
+                      </p>
+                      <p className="mt-1 text-lg font-bold text-slate-900">
+                        {student.readingStats.personalWordsCount}
                       </p>
                     </div>
                   </div>

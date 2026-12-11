@@ -1,5 +1,10 @@
 import { cache } from "react";
-import type { BadgeIconName, BadgeTier } from "@/data/badges";
+import { BADGES, type BadgeIconName, type BadgeTier } from "@/data/badges";
+import {
+  LOCKED_GUEST_DEPARTMENT_ACCESS,
+  resolveDepartmentAccess,
+  type DepartmentAccessState,
+} from "@/lib/department-access";
 import { fetchGamificationLobbySnapshot } from "@/lib/gamification-store";
 import {
   REARAPCA_DAILY_GOAL_COURSE,
@@ -41,6 +46,7 @@ export interface HomeLobbyData {
   dailyGoal: number;
   dueCount: number;
   totalLearnedWords: number;
+  departmentAccess: DepartmentAccessState;
 }
 
 const DEFAULT_LOBBY_DATA: HomeLobbyData = {
@@ -57,12 +63,13 @@ const DEFAULT_LOBBY_DATA: HomeLobbyData = {
   freezeAvailableThisWeek: true,
   atRiskWithFreeze: false,
   unlockedBadgeCount: 0,
-  totalBadgeCount: 23,
+  totalBadgeCount: BADGES.length,
   featuredBadges: [],
   learnedToday: 0,
   dailyGoal: DEFAULT_REARAPCA_DAILY_GOAL,
   dueCount: 0,
   totalLearnedWords: 0,
+  departmentAccess: LOCKED_GUEST_DEPARTMENT_ACCESS,
 };
 
 /**
@@ -162,6 +169,12 @@ export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
     isTeacher = true;
   }
 
+  const departmentAccess = await resolveDepartmentAccess(
+    supabase,
+    user,
+    isTeacher,
+  );
+
   const dailyGoal =
     typeof dailyGoalRes.data?.percent === "number"
       ? clampDailyGoal(dailyGoalRes.data.percent)
@@ -218,5 +231,6 @@ export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
     dailyGoal,
     dueCount,
     totalLearnedWords,
+    departmentAccess,
   };
 }

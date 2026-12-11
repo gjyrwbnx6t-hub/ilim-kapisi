@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { getRearapcaWordById } from "@/lib/rearapca-data";
+import { getPersonalWordEntryById } from "@/lib/rearapca-personal-words";
 import { formatTurkishMeanings, isTurkishAnswerCorrect } from "@/lib/rearapca-learn";
 import {
   toProgressEventMetadata,
@@ -66,11 +67,6 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  const word = getRearapcaWordById(body.wordId);
-  if (!word) {
-    return NextResponse.json({ error: "Kelime bulunamadı." }, { status: 404 });
-  }
-
   const supabase = await createClient();
   const {
     data: { user },
@@ -81,6 +77,13 @@ export async function POST(request: NextRequest) {
       { error: "Rearapça tekrarları için giriş yapmanız gerekiyor." },
       { status: 401 },
     );
+  }
+
+  const word =
+    getRearapcaWordById(body.wordId) ??
+    (await getPersonalWordEntryById(supabase, user.id, body.wordId));
+  if (!word) {
+    return NextResponse.json({ error: "Kelime bulunamadı." }, { status: 404 });
   }
 
   const now = new Date();

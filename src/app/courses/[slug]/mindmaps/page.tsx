@@ -2,17 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumb from "@/components/layout/Breadcrumb";
+import DepartmentLockedNotice from "@/components/curriculum/DepartmentLockedNotice";
 import MindMapViewer from "@/components/course/MindMapViewer";
-import { courses, getCourseBySlug } from "@/data/courses";
+import { getCourseBySlug } from "@/data/courses";
 import { getDepartmentById } from "@/data/departments";
 import { getMindMap } from "@/lib/content";
+import {
+  canAccessCourseDepartments,
+  getRequestDepartmentAccess,
+} from "@/lib/department-access";
+
+export const dynamic = "force-dynamic";
 
 interface MindMapPageProps {
   params: Promise<{ slug: string }>;
-}
-
-export function generateStaticParams() {
-  return courses.map((course) => ({ slug: course.slug }));
 }
 
 export async function generateMetadata({
@@ -34,6 +37,31 @@ export default async function MindMapPage({ params }: MindMapPageProps) {
 
   if (!course) {
     notFound();
+  }
+
+  if (course.departments.length > 0) {
+    const access = await getRequestDepartmentAccess();
+    if (!canAccessCourseDepartments(access, course.departments)) {
+      const dept = getDepartmentById(course.departments[0]);
+      return (
+        <>
+          <Breadcrumb
+            items={[
+              { label: "Ana Sayfa", href: "/" },
+              dept
+                ? { label: dept.titleTr, href: `/departments/${dept.slug}` }
+                : { label: "Dersler" },
+              { label: course.titleAr },
+            ]}
+          />
+          <DepartmentLockedNotice
+            access={access}
+            titleTr={course.titleTr || dept?.titleTr || "Ders Kilitli"}
+            titleAr={course.titleAr}
+          />
+        </>
+      );
+    }
   }
 
   const mindMap = getMindMap(course.contentSlug);

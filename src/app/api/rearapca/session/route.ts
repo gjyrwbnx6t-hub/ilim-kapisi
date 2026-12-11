@@ -3,6 +3,10 @@ import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import type { ActivityEvent } from "@/lib/supabase/types";
 import { getRearapcaWordPool } from "@/lib/rearapca-data";
+import {
+  PERSONAL_COURSE_SLUG,
+  fetchPersonalLearnWordEntries,
+} from "@/lib/rearapca-personal-words";
 import { formatTurkishMeanings } from "@/lib/rearapca-learn";
 import { summarizeRearapcaStats } from "@/lib/rearapca-progress-events";
 import {
@@ -61,7 +65,13 @@ export async function POST(request: NextRequest) {
 
   const now = new Date();
   const dailyGoal = clampDailyGoal(body.dailyGoal);
-  const pool = getRearapcaWordPool(body.courseSlugs);
+  const includesPersonal =
+    !body.courseSlugs?.length ||
+    body.courseSlugs.includes(PERSONAL_COURSE_SLUG);
+  const personalPool = includesPersonal
+    ? await fetchPersonalLearnWordEntries(supabase, user.id)
+    : [];
+  const pool = [...personalPool, ...getRearapcaWordPool(body.courseSlugs)];
   const wordIds = pool.map((word) => word.key);
 
   if (wordIds.length === 0) {

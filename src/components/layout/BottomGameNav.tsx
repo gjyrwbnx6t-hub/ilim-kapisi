@@ -10,6 +10,7 @@ import {
   Layers3,
   ShieldCheck,
 } from "lucide-react";
+import { isBookReaderRoute } from "@/components/layout/RouteShells";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
 
 interface BottomGameNavProps {
@@ -70,6 +71,10 @@ export default function BottomGameNav({
   useEffect(() => {
     setPendingHref(null);
   }, [pathname]);
+
+  if (isBookReaderRoute(pathname)) {
+    return null;
+  }
 
   const effectivePath = pendingHref ?? pathname;
 

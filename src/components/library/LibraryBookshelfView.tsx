@@ -1,23 +1,14 @@
 "use client";
 
-import { useEffect } from "react";
-import Link from "next/link";
-import {
-  ArrowLeft,
-  ArrowRight,
-  BookMarked,
-  BookOpen,
-  ChevronLeft,
-  ChevronRight,
-  Library,
-  MapPin,
-  Sparkles,
-} from "lucide-react";
-import {
-  MADRASA_LEVELS,
-  type LibraryBook,
-  type MadrasaLevel,
-} from "@/data/madrasas";
+import { useEffect, useState } from "react";
+import { BookOpen, CheckCircle2, Sparkles } from "lucide-react";
+import type { MadrasaLevel } from "@/data/madrasas";
+import type {
+  BookReadingProgressRecord,
+  BookShelfSummary,
+} from "@/lib/book-types";
+import { readAllLocalBookProgress } from "@/lib/book-reader-storage";
+import BookPreviewModal from "@/components/library/BookPreviewModal";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
 
 const STORAGE_KEY = "ilim-kapisi-active-madrasa-level";
@@ -37,9 +28,6 @@ const DEFAULT_BOOK_COLORS = [
   "#9A6B1A",
 ] as const;
 
-/**
- * Kitaplık sol ve sağ iç kenarlarında yer alan ince İznik çini şeridi.
- */
 function IznikTileBorderStrip({ side }: { side: "left" | "right" }) {
   const patternId = `iznik-bookshelf-tile-${side}`;
 
@@ -56,9 +44,7 @@ function IznikTileBorderStrip({ side }: { side: "left" | "right" }) {
             height="36"
             patternUnits="userSpaceOnUse"
           >
-            {/* Çini tabanı */}
             <rect width="26" height="36" fill="#1D4E89" />
-            {/* Kenar altın ince cetvel */}
             <line
               x1="1"
               y1="0"
@@ -77,7 +63,6 @@ function IznikTileBorderStrip({ side }: { side: "left" | "right" }) {
               strokeOpacity="0.65"
               strokeWidth="1"
             />
-            {/* Krem 8 köşeli İznik baklava yıldızı */}
             <polygon
               points="13,3 22,18 13,33 4,18"
               fill="none"
@@ -94,7 +79,6 @@ function IznikTileBorderStrip({ side }: { side: "left" | "right" }) {
               strokeWidth="0.9"
             />
             <circle cx="13" cy="18" r="2.2" fill="#FAF6EE" />
-            {/* Üst / alt birleşim noktaları */}
             <circle cx="13" cy="0" r="1.4" fill="#E5A93C" />
             <circle cx="13" cy="36" r="1.4" fill="#E5A93C" />
           </pattern>
@@ -105,62 +89,6 @@ function IznikTileBorderStrip({ side }: { side: "left" | "right" }) {
   );
 }
 
-/**
- * 7. seviye (Sahn-ı Semân) görseli hazır olana kadar hero kartında gösterilen
- * küçük Osmanlı kubbe amblemi.
- */
-function HeroFallbackEmblem({ accentHex }: { accentHex: string }) {
-  return (
-    <svg
-      viewBox="0 0 120 120"
-      className="h-full w-full drop-shadow-sm"
-      aria-hidden="true"
-    >
-      <circle
-        cx="60"
-        cy="60"
-        r="52"
-        fill="#FAF6EE"
-        stroke="#DFCEAE"
-        strokeWidth="2.5"
-      />
-      <path
-        d="M34 74 C34 44, 86 44, 86 74 Z"
-        fill={accentHex}
-        stroke="#0F2A4A"
-        strokeWidth="2"
-      />
-      <rect
-        x="26"
-        y="74"
-        width="68"
-        height="12"
-        rx="4"
-        fill="#E8D8BC"
-        stroke="#B99B6B"
-        strokeWidth="1.6"
-      />
-      <line
-        x1="60"
-        y1="46"
-        x2="60"
-        y2="30"
-        stroke="#E5A93C"
-        strokeWidth="2.5"
-        strokeLinecap="round"
-      />
-      <circle cx="60" cy="35" r="3" fill="#E5A93C" />
-      <path
-        d="M56 28 A4.8 4.8 0 1 0 64 28 A3.4 3.4 0 1 1 56 28 Z"
-        fill="#E5A93C"
-      />
-    </svg>
-  );
-}
-
-/**
- * Boş raflara sıcak bir kütüphane atmosferi katan küçük pirinç kandil süsü.
- */
 function BrassShelfLantern() {
   return (
     <svg
@@ -185,10 +113,8 @@ function BrassShelfLantern() {
         stroke="#B67F1E"
         strokeWidth="1.4"
       />
-      {/* İç sıcak ışık */}
       <ellipse cx="18" cy="30" rx="3.4" ry="6" fill="#F4B942" opacity="0.8" />
       <ellipse cx="18" cy="31" rx="1.6" ry="3.2" fill="#FFFDF9" />
-      {/* Kubbe başlık */}
       <path
         d="M10 19 C10 11, 26 11, 26 19 Z"
         fill="#B67F1E"
@@ -207,48 +133,81 @@ function BrassShelfLantern() {
   );
 }
 
-/**
- * Kitap eklendiğinde raflarda görünecek bez ciltli kitap sırtı kartı.
- */
 function ShelfBookSpine({
   book,
   index,
   isAr,
+  progress,
+  onSelect,
 }: {
-  book: LibraryBook;
+  book: BookShelfSummary;
   index: number;
   isAr: boolean;
+  progress: BookReadingProgressRecord | null;
+  onSelect: () => void;
 }) {
   const color =
-    book.coverColor ?? DEFAULT_BOOK_COLORS[index % DEFAULT_BOOK_COLORS.length];
+    book.coverColor || DEFAULT_BOOK_COLORS[index % DEFAULT_BOOK_COLORS.length];
+  const percent = progress?.progressPercent ?? 0;
+  const isCompleted = Boolean(progress?.completedAt) || percent >= 100;
 
   return (
-    <div
+    <button
+      type="button"
+      onClick={onSelect}
       title={isAr ? book.titleAr : book.titleTr}
-      className="group relative flex h-24 w-16 shrink-0 flex-col justify-between overflow-hidden rounded-t-md rounded-b-[2px] border border-black/20 p-2 text-white shadow-[2px_0_6px_rgba(32,18,8,0.28)] transition-transform hover:-translate-y-1 sm:h-28 sm:w-20"
+      className="group relative flex h-28 w-20 shrink-0 flex-col justify-between overflow-hidden rounded-t-lg rounded-b-[3px] border border-black/25 p-2 text-center text-white shadow-[3px_0_8px_rgba(32,18,8,0.34),inset_2px_0_0_rgba(255,255,255,0.2)] transition-all hover:-translate-y-1.5 hover:shadow-[4px_6px_14px_rgba(32,18,8,0.4)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E5A93C] sm:h-32 sm:w-24"
       style={{ backgroundColor: color }}
     >
-      {/* Altın cilt şeridi */}
+      {isCompleted && (
+        <span
+          title={isAr ? "مكتمل" : "Tamamlandı"}
+          className="absolute end-1 top-1 flex h-4 w-4 items-center justify-center rounded-full bg-[#F4CC76] text-[#0F2A4A] shadow-sm"
+        >
+          <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+        </span>
+      )}
+
+      {/* Üst altın şerit */}
       <span
         aria-hidden="true"
-        className="h-[2px] w-full rounded-full bg-[#F4CC76]/80"
+        className="h-[2px] w-full rounded-full bg-[#F4CC76]/85"
       />
-      <p className="line-clamp-3 text-center text-[10px] font-extrabold leading-tight drop-shadow-sm sm:text-[11px]">
-        {isAr ? book.titleAr : book.titleTr}
-      </p>
-      <span
-        aria-hidden="true"
-        className="h-[2px] w-full rounded-full bg-[#F4CC76]/80"
-      />
-    </div>
+
+      <div className="my-auto space-y-1 px-0.5">
+        <p
+          dir="rtl"
+          className="font-arabic line-clamp-2 text-xs font-bold leading-snug drop-shadow-sm sm:text-[13px]"
+        >
+          {book.titleAr}
+        </p>
+        <p className="line-clamp-2 text-[9px] font-bold leading-tight text-white/85 sm:text-[10px]">
+          {book.titleTr}
+        </p>
+      </div>
+
+      {/* Alt ilerleme çizgisi veya altın cilt şeridi */}
+      {percent > 0 ? (
+        <div className="h-1.5 w-full overflow-hidden rounded-full bg-black/30">
+          <div
+            className="h-full rounded-full bg-[#F4CC76]"
+            style={{ width: `${Math.min(100, percent)}%` }}
+          />
+        </div>
+      ) : (
+        <span
+          aria-hidden="true"
+          className="h-[2px] w-full rounded-full bg-[#F4CC76]/85"
+        />
+      )}
+    </button>
   );
 }
 
-/**
- * 3 raf arasına kitapları dengeli dağıtır.
- */
-function distributeBooksToShelves(books: LibraryBook[]): LibraryBook[][] {
-  const shelves: LibraryBook[][] = [[], [], []];
+function distributeBooksToShelves(
+  books: BookShelfSummary[],
+): BookShelfSummary[][] {
+  const shelves: BookShelfSummary[][] = [[], [], []];
   books.forEach((book, idx) => {
     const shelfIndex = Math.min(2, Math.floor(idx / 5));
     shelves[shelfIndex].push(book);
@@ -258,198 +217,68 @@ function distributeBooksToShelves(books: LibraryBook[]): LibraryBook[][] {
 
 export default function LibraryBookshelfView({
   madrasa,
+  books,
+  serverProgressBySlug = {},
 }: {
   madrasa: MadrasaLevel;
+  books: BookShelfSummary[];
+  serverProgressBySlug?: Record<string, BookReadingProgressRecord>;
 }) {
   const { language, direction } = useSitePreferences();
   const isAr = language === "ar";
+  const [selectedBook, setSelectedBook] = useState<BookShelfSummary | null>(
+    null,
+  );
+  const [localProgressMap, setLocalProgressMap] = useState<
+    Record<string, BookReadingProgressRecord>
+  >({});
 
-  // Kullanıcı kütüphane içinden başka bir seviyeye geçtiyse ana sayfa karuselini de senkronla
   useEffect(() => {
     try {
       window.sessionStorage.setItem(STORAGE_KEY, String(madrasa.level));
     } catch {
       // yoksay
     }
+    setLocalProgressMap(readAllLocalBookProgress());
   }, [madrasa.level]);
 
-  const currentIdx = MADRASA_LEVELS.findIndex((m) => m.slug === madrasa.slug);
-  const prevMadrasa = currentIdx > 0 ? MADRASA_LEVELS[currentIdx - 1] : null;
-  const nextMadrasa =
-    currentIdx >= 0 && currentIdx < MADRASA_LEVELS.length - 1
-      ? MADRASA_LEVELS[currentIdx + 1]
-      : null;
+  const getProgressForBook = (
+    slug: string,
+  ): BookReadingProgressRecord | null => {
+    const server = serverProgressBySlug[slug];
+    const local = localProgressMap[`${madrasa.slug}:${slug}`];
+    if (server && local) {
+      return server.progressPercent >= local.progressPercent ? server : local;
+    }
+    return server ?? local ?? null;
+  };
 
   const title = isAr
     ? `مكتبة ${madrasa.nameAr}`
     : `${madrasa.nameTr} Kütüphanesi`;
-  const shortName = isAr ? madrasa.shortNameAr : madrasa.shortNameTr;
-  const city = isAr ? madrasa.cityAr : madrasa.cityTr;
-  const readingLevel = isAr ? madrasa.readingLevelAr : madrasa.readingLevelTr;
-  const description = isAr ? madrasa.descriptionAr : madrasa.descriptionTr;
-
-  const BackIcon = isAr ? ArrowRight : ArrowLeft;
-  const PrevChevron = isAr ? ChevronRight : ChevronLeft;
-  const NextChevron = isAr ? ChevronLeft : ChevronRight;
-
-  const shelves = distributeBooksToShelves(madrasa.books);
-  const hasBooks = madrasa.books.length > 0;
+  const shelves = distributeBooksToShelves(books);
+  const hasBooks = books.length > 0;
 
   return (
     <div
       dir={direction}
-      className={`mx-auto w-full max-w-4xl px-4 py-6 sm:px-6 sm:py-8 ${
+      className={`mx-auto w-full max-w-4xl px-4 py-5 sm:px-6 sm:py-7 ${
         isAr ? "font-arabic" : ""
       }`}
     >
-      {/* ============================================================
-          1. ÜST MEDRESE SEVİYE HERO KARTI
-         ============================================================ */}
-      <section className="lobby-card relative overflow-hidden rounded-3xl border border-cream-border bg-cream-light p-4 shadow-sm sm:p-6">
-        {/* Üst ince renk aksan şeridi */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-0 top-0 h-1.5"
-          style={{
-            background: `linear-gradient(90deg, #1D4E89 0%, ${madrasa.accentHex} 50%, #E5A93C 100%)`,
-          }}
-        />
-
-        {/* Üst Yardımcı Çubuk */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-1.5 rounded-full border border-cream-border bg-surface px-3 py-1 text-xs font-extrabold text-ink transition-colors hover:border-primary/50 hover:text-primary"
-          >
-            <BackIcon className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{isAr ? "العودة للرئيسية" : "Ana Sayfaya Dön"}</span>
-          </Link>
-
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-[#DFCEAE] bg-[#FAF2E1] px-3 py-1 text-xs font-extrabold text-[#8A5D12]">
-            <BookMarked className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>
-              {isAr
-                ? `${madrasa.books.length} كتاب`
-                : `${madrasa.books.length} Kitap`}
-            </span>
-          </span>
-        </div>
-
-        {/* Ana Bilgi Satırı */}
-        <div className="mt-4 flex flex-col items-center gap-4 text-center sm:flex-row sm:items-center sm:text-start">
-          {/* Minyatür Önizleme */}
-          <div className="relative flex h-24 w-24 shrink-0 items-center justify-center sm:h-28 sm:w-28">
-            <span
-              aria-hidden="true"
-              className="madrasa-ground-shadow pointer-events-none absolute bottom-0.5 left-1/2 h-4 w-[72%] -translate-x-1/2 rounded-full blur-[2px]"
-            />
-            {madrasa.image ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={madrasa.image}
-                alt={isAr ? madrasa.nameAr : madrasa.nameTr}
-                width={640}
-                height={640}
-                className="madrasa-diorama-img-sm relative z-10 h-full w-full object-contain"
-              />
-            ) : (
-              <HeroFallbackEmblem accentHex={madrasa.accentHex} />
-            )}
-          </div>
-
-          <div className="min-w-0 flex-1">
-            <div className="flex flex-wrap items-center justify-center gap-2 sm:justify-start">
-              <span
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-black text-white shadow-sm"
-                style={{ backgroundColor: madrasa.accentHex }}
-              >
-                {isAr
-                  ? `المستوى ${madrasa.level} / ٧`
-                  : `Seviye ${madrasa.level} / 7`}
-              </span>
-              <span className="inline-flex items-center gap-1 rounded-full border border-cream-border bg-surface px-2.5 py-0.5 text-[11px] font-bold text-surface-muted">
-                <MapPin className="h-3 w-3" aria-hidden="true" />
-                {city}
-              </span>
-            </div>
-
-            <h1 className="mt-1.5 text-xl font-black tracking-tight text-ink sm:text-2xl">
-              {title}
-            </h1>
-
-            <p className="mt-0.5 text-xs font-extrabold text-primary">
-              {readingLevel}
-            </p>
-
-            <p className="mt-1.5 text-sm leading-relaxed text-surface-muted">
-              {description}
-            </p>
-          </div>
-        </div>
-
-        {/* 1–7 Hızlı Seviye Geçiş Şeridi */}
-        <div className="mt-5 border-t border-cream-border/80 pt-3.5">
-          <div className="mb-2 flex items-center justify-between">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-surface-muted">
-              <Library className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
-              {isAr ? "جميع مستويات القراءة (١–٧)" : "Tüm Okuma Seviyeleri (1–7)"}
-            </span>
-          </div>
-
-          <nav
-            aria-label={isAr ? "التنقل بين المكتبات" : "Kütüphane seviyeleri"}
-            className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5"
-          >
-            {MADRASA_LEVELS.map((item) => {
-              const active = item.slug === madrasa.slug;
-              const pillName = isAr ? item.shortNameAr : item.shortNameTr;
-
-              return (
-                <Link
-                  key={item.slug}
-                  href={`/kutuphane/${item.slug}`}
-                  aria-current={active ? "page" : undefined}
-                  className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-extrabold transition-all ${
-                    active
-                      ? "border-transparent text-white shadow-sm"
-                      : "border-cream-border bg-surface text-ink hover:border-primary/50 hover:text-primary"
-                  }`}
-                  style={
-                    active ? { backgroundColor: item.accentHex } : undefined
-                  }
-                >
-                  <span
-                    className={`flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-black ${
-                      active
-                        ? "bg-white/25 text-white"
-                        : "bg-cream text-surface-muted"
-                    }`}
-                  >
-                    {item.level}
-                  </span>
-                  <span>{pillName}</span>
-                </Link>
-              );
-            })}
-          </nav>
-        </div>
-      </section>
-
-      {/* ============================================================
-          2. SICAK CEVİZ AHŞAP KİTAPLIK + İZNİK ÇİNİ KENAR SÜSLEMELERİ
-         ============================================================ */}
-      <section
-        aria-label={isAr ? "رفوف المكتبة" : "Kütüphane Rafları"}
-        className="mt-6"
-      >
+      {/* Sıcak Ceviz Ahşap Kitaplık + İznik Çini Kenar Süslemeleri */}
+      <section aria-label={isAr ? "رفوف المكتبة" : "Kütüphane Rafları"}>
         {/* Ahşap Kitaplık Üst Taç (Korniş) */}
         <div className="mx-2 rounded-t-[20px] border-x-2 border-t-2 border-[#3C2111] bg-gradient-to-b from-[#8B5833] via-[#6D4123] to-[#512D16] px-4 py-2.5 shadow-[inset_0_2px_0_rgba(244,204,118,0.35)] sm:mx-3">
           <div className="flex items-center justify-between gap-2">
             <span className="h-[2px] flex-1 rounded-full bg-gradient-to-r from-transparent via-[#E5A93C]/70 to-[#E5A93C]/85" />
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E5A93C]/70 bg-[#2E180B]/70 px-3.5 py-0.5 text-[11px] font-black tracking-wide text-[#F7DB9C] shadow-inner">
-              <BookOpen className="h-3.5 w-3.5 text-[#E5A93C]" aria-hidden="true" />
-              <span>{shortName}</span>
-            </span>
+            <h1 className="inline-flex items-center gap-1.5 rounded-full border border-[#E5A93C]/70 bg-[#2E180B]/70 px-3.5 py-0.5 text-xs font-black tracking-wide text-[#F7DB9C] shadow-inner sm:text-sm">
+              <BookOpen
+                className="h-3.5 w-3.5 shrink-0 text-[#E5A93C]"
+                aria-hidden="true"
+              />
+              <span>{title}</span>
+            </h1>
             <span className="h-[2px] flex-1 rounded-full bg-gradient-to-l from-transparent via-[#E5A93C]/70 to-[#E5A93C]/85" />
           </div>
         </div>
@@ -470,7 +299,7 @@ export default function LibraryBookshelfView({
                 return (
                   <div key={shelfIdx} className="relative flex flex-col">
                     {/* Raf Oyuğu Alanı */}
-                    <div className="relative flex min-h-[126px] items-end justify-center px-3 pt-6 sm:min-h-[146px] sm:px-6">
+                    <div className="relative flex min-h-[144px] items-end justify-center px-3 pt-7 sm:min-h-[164px] sm:px-6">
                       {/* İnce dikey ahşap lambri arka çizgileri */}
                       <div
                         aria-hidden="true"
@@ -488,29 +317,38 @@ export default function LibraryBookshelfView({
 
                       {hasBooks ? (
                         shelfBooks.length > 0 ? (
-                          <div className="relative z-10 flex w-full flex-wrap items-end justify-start gap-2.5 sm:gap-3">
+                          <div className="relative z-10 flex w-full flex-wrap items-end justify-start gap-3 sm:gap-4">
                             {shelfBooks.map((book, bookIdx) => (
                               <ShelfBookSpine
                                 key={book.id}
                                 book={book}
                                 index={shelfIdx * 5 + bookIdx}
                                 isAr={isAr}
+                                progress={getProgressForBook(book.slug)}
+                                onSelect={() => setSelectedBook(book)}
                               />
                             ))}
+                            {/* Yanına küçük pirinç kandil süsü */}
+                            {shelfBooks.length < 4 && (
+                              <div className="ms-auto hidden sm:block">
+                                <BrassShelfLantern />
+                              </div>
+                            )}
                           </div>
                         ) : (
                           <div className="relative z-10 flex w-full items-end justify-center gap-3 pb-0.5 opacity-60">
-                            {slotHeights.slice(0, 3).map((heightClass, sIdx) => (
-                              <div
-                                key={sIdx}
-                                aria-hidden="true"
-                                className={`library-empty-slot ${heightClass} w-11 rounded-t-md border border-dashed border-[#B7986C]/60 bg-[#FAF6EE]/40 sm:w-14`}
-                              />
-                            ))}
+                            {slotHeights
+                              .slice(0, 3)
+                              .map((heightClass, sIdx) => (
+                                <div
+                                  key={sIdx}
+                                  aria-hidden="true"
+                                  className={`library-empty-slot ${heightClass} w-11 rounded-t-md border border-b-0 border-dashed border-[#B7986C]/60 bg-[#FAF6EE]/40 sm:w-14`}
+                                />
+                              ))}
                           </div>
                         )
                       ) : isMiddleEmptyShelf ? (
-                        /* Orta Raf: Boş Durum Pirinç / Parşömen Bilgi Plaketi */
                         <div className="relative z-10 flex w-full items-end justify-between gap-2 pb-2 sm:gap-4">
                           <div
                             aria-hidden="true"
@@ -519,7 +357,10 @@ export default function LibraryBookshelfView({
 
                           <div className="library-plaque mx-auto my-auto flex max-w-md flex-col items-center rounded-2xl border border-[#D6B882] bg-gradient-to-b from-[#FFFDF8] to-[#F6ECDA] px-4 py-3 text-center shadow-[0_6px_16px_rgba(74,43,23,0.12)] sm:px-6 sm:py-3.5">
                             <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#E5A93C]/60 bg-[#FAF2E1] text-[#9A6B1A]">
-                              <Sparkles className="h-4 w-4" aria-hidden="true" />
+                              <Sparkles
+                                className="h-4 w-4"
+                                aria-hidden="true"
+                              />
                             </span>
                             <p className="mt-1.5 text-sm font-black text-ink">
                               {isAr
@@ -539,7 +380,6 @@ export default function LibraryBookshelfView({
                           />
                         </div>
                       ) : (
-                        /* Üst ve Alt Boş Raflar: Zarif Kitap Yuvası Silüetleri + Kandil */
                         <div className="relative z-10 flex w-full items-end justify-around gap-2 px-1 sm:gap-4">
                           {shelfIdx === 0 && (
                             <div className="hidden sm:block">
@@ -572,11 +412,8 @@ export default function LibraryBookshelfView({
 
                     {/* Pahlı Sıcak Ceviz Ahşap Raf Tahtası */}
                     <div aria-hidden="true" className="relative z-20">
-                      {/* Üst parlama kenarı */}
                       <div className="h-[3px] bg-gradient-to-r from-[#8D5B34] via-[#BC8858] to-[#8D5B34]" />
-                      {/* Ana ahşap kalınlığı */}
                       <div className="h-4 bg-gradient-to-b from-[#966136] via-[#7A4B28] to-[#563118] shadow-[inset_0_-1px_0_rgba(32,16,6,0.45)] sm:h-[18px]" />
-                      {/* Raf altı yumuşak gölge */}
                       {shelfIdx < 2 && (
                         <div className="h-2.5 bg-gradient-to-b from-[#2E1608]/30 to-transparent" />
                       )}
@@ -601,59 +438,14 @@ export default function LibraryBookshelfView({
         </div>
       </section>
 
-      {/* ============================================================
-          3. ALT ÖNCEKİ / SONRAKİ MEDRESE GEÇİŞ ÇUBUĞU
-         ============================================================ */}
-      <nav
-        aria-label={isAr ? "المستوى السابق والتالي" : "Önceki ve sonraki seviye"}
-        className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2"
-      >
-        {prevMadrasa ? (
-          <Link
-            href={`/kutuphane/${prevMadrasa.slug}`}
-            className="lobby-card group flex items-center gap-3 rounded-2xl border border-cream-border bg-cream-light px-4 py-3 shadow-sm transition-all hover:border-primary/50"
-          >
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-surface text-primary transition-transform group-hover:-translate-x-0.5">
-              <PrevChevron className="h-4 w-4" aria-hidden="true" />
-            </span>
-            <div className="min-w-0">
-              <p className="text-[11px] font-bold text-surface-muted">
-                {isAr
-                  ? `المستوى السابق · ${prevMadrasa.level}/٧`
-                  : `Önceki Seviye · ${prevMadrasa.level}/7`}
-              </p>
-              <p className="truncate text-sm font-black text-ink">
-                {isAr ? prevMadrasa.nameAr : prevMadrasa.nameTr}
-              </p>
-            </div>
-          </Link>
-        ) : (
-          <div className="hidden sm:block" />
-        )}
-
-        {nextMadrasa ? (
-          <Link
-            href={`/kutuphane/${nextMadrasa.slug}`}
-            className="lobby-card group flex items-center justify-between gap-3 rounded-2xl border border-cream-border bg-cream-light px-4 py-3 text-end shadow-sm transition-all hover:border-primary/50"
-          >
-            <div className="min-w-0 flex-1">
-              <p className="text-[11px] font-bold text-surface-muted">
-                {isAr
-                  ? `المستوى التالي · ${nextMadrasa.level}/٧`
-                  : `Sonraki Seviye · ${nextMadrasa.level}/7`}
-              </p>
-              <p className="truncate text-sm font-black text-ink">
-                {isAr ? nextMadrasa.nameAr : nextMadrasa.nameTr}
-              </p>
-            </div>
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-surface text-primary transition-transform group-hover:translate-x-0.5">
-              <NextChevron className="h-4 w-4" aria-hidden="true" />
-            </span>
-          </Link>
-        ) : (
-          <div className="hidden sm:block" />
-        )}
-      </nav>
+      {selectedBook && (
+        <BookPreviewModal
+          book={selectedBook}
+          madrasa={madrasa}
+          progress={getProgressForBook(selectedBook.slug)}
+          onClose={() => setSelectedBook(null)}
+        />
+      )}
     </div>
   );
 }

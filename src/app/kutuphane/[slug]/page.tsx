@@ -3,13 +3,14 @@ import { notFound } from "next/navigation";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import LibraryBookshelfView from "@/components/library/LibraryBookshelfView";
 import { MADRASA_LEVELS, getMadrasaBySlug } from "@/data/madrasas";
+import { getBooksByMadrasa, toBookShelfSummary } from "@/lib/books-store";
+import { fetchUserMadrasaProgressMap } from "@/lib/book-reading-store";
+import { getRequestAuth } from "@/lib/supabase/server";
+
+export const dynamic = "force-dynamic";
 
 interface MadrasaLibraryPageProps {
   params: Promise<{ slug: string }>;
-}
-
-export function generateStaticParams() {
-  return MADRASA_LEVELS.map((madrasa) => ({ slug: madrasa.slug }));
 }
 
 export async function generateMetadata({
@@ -38,6 +39,16 @@ export default async function MadrasaLibraryPage({
     notFound();
   }
 
+  const [books, { supabase, user }] = await Promise.all([
+    getBooksByMadrasa(madrasa.slug),
+    getRequestAuth(),
+  ]);
+
+  const serverProgressBySlug =
+    supabase && user
+      ? await fetchUserMadrasaProgressMap(supabase, user.id, madrasa.slug)
+      : {};
+
   return (
     <div className="flex flex-1 flex-col">
       <Breadcrumb
@@ -47,7 +58,11 @@ export default async function MadrasaLibraryPage({
           { label: `${madrasa.level}. ${madrasa.shortNameTr}` },
         ]}
       />
-      <LibraryBookshelfView madrasa={madrasa} />
+      <LibraryBookshelfView
+        madrasa={madrasa}
+        books={books.map(toBookShelfSummary)}
+        serverProgressBySlug={serverProgressBySlug}
+      />
     </div>
   );
 }

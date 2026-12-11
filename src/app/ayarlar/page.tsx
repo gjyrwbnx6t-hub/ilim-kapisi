@@ -59,31 +59,55 @@ export default async function AyarlarPage() {
       profile = profileData as Profile | null;
 
       if (profile?.role === "student") {
-        const [{ data: permissionData }, { data: feedbackData }] =
-          await Promise.all([
-            supabase
-              .from("teacher_permissions")
-              .select(
-                "id,student_id,teacher_id,allow_rearapca,allow_career,created_at,updated_at,teacher:profiles!teacher_permissions_teacher_id_fkey(full_name,teacher_code)",
-              )
-              .eq("student_id", user.id)
-              .order("updated_at", { ascending: false }),
-            supabase
-              .from("teacher_feedback")
-              .select(
-                "id,teacher_id,student_id,message,created_at,teacher:profiles!teacher_feedback_teacher_id_fkey(full_name)",
-              )
-              .eq("student_id", user.id)
-              .order("created_at", { ascending: false })
-              .limit(20),
-          ]);
+        const [
+          { data: permissionData },
+          { data: feedbackData },
+          departmentAccessRes,
+        ] = await Promise.all([
+          supabase
+            .from("teacher_permissions")
+            .select(
+              "id,student_id,teacher_id,allow_rearapca,allow_career,created_at,updated_at,teacher:profiles!teacher_permissions_teacher_id_fkey(full_name,teacher_code)",
+            )
+            .eq("student_id", user.id)
+            .order("updated_at", { ascending: false }),
+          supabase
+            .from("teacher_feedback")
+            .select(
+              "id,teacher_id,student_id,message,created_at,teacher:profiles!teacher_feedback_teacher_id_fkey(full_name)",
+            )
+            .eq("student_id", user.id)
+            .order("created_at", { ascending: false })
+            .limit(20),
+          supabase
+            .from("teacher_department_access")
+            .select("teacher_id,allow_usul_fiqh,allow_usul_din")
+            .eq("student_id", user.id),
+        ]);
+
+        const deptAccessByTeacher = new Map<
+          string,
+          { allow_usul_fiqh: boolean; allow_usul_din: boolean }
+        >();
+        if (!departmentAccessRes.error && Array.isArray(departmentAccessRes.data)) {
+          for (const row of departmentAccessRes.data as Array<{
+            teacher_id: string;
+            allow_usul_fiqh: boolean;
+            allow_usul_din: boolean;
+          }>) {
+            deptAccessByTeacher.set(row.teacher_id, row);
+          }
+        }
 
         permissions = ((permissionData ?? []) as PermissionRow[]).map((row) => {
           const teacher = firstJoin(row.teacher);
+          const deptAccess = deptAccessByTeacher.get(row.teacher_id);
           return {
             ...row,
             teacher_name: teacher?.full_name ?? null,
             teacher_code: teacher?.teacher_code ?? null,
+            allow_usul_fiqh: Boolean(deptAccess?.allow_usul_fiqh),
+            allow_usul_din: Boolean(deptAccess?.allow_usul_din),
           };
         });
 

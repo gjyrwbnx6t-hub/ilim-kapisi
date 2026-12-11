@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { KeyRound } from "lucide-react";
+import { BookOpen, KeyRound } from "lucide-react";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import StudentPanelCard from "@/components/panel/StudentPanelCard";
 import SupabaseNotice from "@/components/auth/SupabaseNotice";
+import {
+  fetchReadingStatsMapForStudents,
+  type UserReadingStatsSummary,
+} from "@/lib/book-reading-store";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { getRequestAuth } from "@/lib/supabase/server";
 import { getCourseBySlug } from "@/data/courses";
@@ -14,6 +18,7 @@ import type {
   CareerSnapshotSummary,
   Profile,
   StudyProgress,
+  TeacherDepartmentAccess,
   TeacherFeedback,
   TeacherPermission,
 } from "@/lib/supabase/types";
@@ -78,6 +83,10 @@ interface StudentPanelData {
   id: string;
   name: string;
   permission: TeacherPermission;
+  departmentAccess: {
+    allowUsulFiqh: boolean;
+    allowUsulDin: boolean;
+  };
   lastActivityLabel: string;
   scopes: string[];
   bestVocab: { title: string; score: number }[];
@@ -90,6 +99,7 @@ interface StudentPanelData {
   }[];
   career: CareerSnapshotSummary | null;
   gamification: GamificationCompactSummary | null;
+  readingStats: UserReadingStatsSummary | null;
   feedback: TeacherFeedback[];
 }
 
@@ -134,6 +144,8 @@ export default async function PanelPage() {
     { data: careerData },
     { data: feedbackData },
     gamificationByStudent,
+    departmentAccessRes,
+    readingStatsByStudent,
   ] =
     permittedStudentIds.length === 0
       ? [
@@ -143,6 +155,8 @@ export default async function PanelPage() {
           { data: [] as CareerSnapshot[] },
           { data: [] as TeacherFeedback[] },
           new Map<string, GamificationCompactSummary>(),
+          { data: [] as TeacherDepartmentAccess[], error: null },
+          new Map<string, UserReadingStatsSummary>(),
         ]
       : await Promise.all([
           fetchAllPages<Profile>((from, to) =>
@@ -182,7 +196,25 @@ export default async function PanelPage() {
             .order("created_at", { ascending: false })
             .limit(100),
           fetchGamificationCompactMap(supabase, permittedStudentIds),
+          supabase
+            .from("teacher_department_access")
+            .select("*")
+            .eq("teacher_id", user.id),
+          fetchReadingStatsMapForStudents(supabase, permittedStudentIds),
         ]);
+
+  const departmentAccessMissingSchema = Boolean(
+    departmentAccessRes.error &&
+      (departmentAccessRes.error.code === "42P01" ||
+        departmentAccessRes.error.message.includes("teacher_department_access") ||
+        departmentAccessRes.error.message.includes("schema cache")),
+  );
+  const departmentAccessRows = (
+    departmentAccessRes.error ? [] : (departmentAccessRes.data ?? [])
+  ) as TeacherDepartmentAccess[];
+  const departmentAccessByStudent = new Map(
+    departmentAccessRows.map((row) => [row.student_id, row]),
+  );
 
   const profiles = (profilesData ?? []) as Profile[];
   const events = (eventsData ?? []) as ActivityEvent[];
@@ -220,10 +252,16 @@ export default async function PanelPage() {
         totalSeconds: entry.totalSeconds,
       }));
 
+      const deptAccess = departmentAccessByStudent.get(student.id);
+
       return {
         id: student.id,
         name: student.full_name || "(isimsiz)",
         permission,
+        departmentAccess: {
+          allowUsulFiqh: Boolean(deptAccess?.allow_usul_fiqh),
+          allowUsulDin: Boolean(deptAccess?.allow_usul_din),
+        },
         lastActivityLabel: ownEvents[0]?.created_at
           ? formatDate(ownEvents[0].created_at)
           : "—",
@@ -238,6 +276,9 @@ export default async function PanelPage() {
         career: careerByStudent.get(student.id) ?? null,
         gamification: permission.allow_rearapca
           ? (gamificationByStudent.get(student.id) ?? null)
+          : null,
+        readingStats: permission.allow_rearapca
+          ? (readingStatsByStudent.get(student.id) ?? null)
           : null,
         feedback: feedbackByStudent.get(student.id) ?? [],
       };
@@ -275,6 +316,13 @@ export default async function PanelPage() {
               {teacherCode || "Kod yok"}
             </span>
             <Link
+              href="/panel/kitaplar"
+              className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
+            >
+              <BookOpen className="h-4 w-4" aria-hidden="true" />
+              Kitap Stüdyosu
+            </Link>
+            <Link
               href="/ayarlar"
               className="rounded-lg border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-600 transition-colors hover:bg-slate-50"
             >
@@ -282,6 +330,14 @@ export default async function PanelPage() {
             </Link>
           </div>
         </div>
+
+        {departmentAccessMissingSchema && (
+          <div className="mb-6 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm font-medium text-amber-900">
+            Bölüm kilit izinlerini (Usûl-i Fıkıh / Usûl-i Dîn) yönetebilmek için
+            Supabase SQL Editor’da <code>teacher_department_access</code>{" "}
+            tablosunu oluşturmanız gerekir.
+          </div>
+        )}
 
         {students.length === 0 ? (
           <div className="rounded-lg border border-dashed border-slate-300 bg-white p-12 text-center text-surface-muted shadow-sm">

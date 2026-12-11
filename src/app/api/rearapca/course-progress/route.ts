@@ -8,6 +8,10 @@ import {
 } from "@/lib/rearapca-progress-store";
 import { courses as courseCatalog } from "@/data/courses";
 import { getVocabulary } from "@/lib/content";
+import {
+  PERSONAL_COURSE_SLUG,
+  fetchPersonalLearnWordEntries,
+} from "@/lib/rearapca-personal-words";
 
 export async function GET() {
   if (!isSupabaseConfigured()) {
@@ -26,20 +30,36 @@ export async function GET() {
     );
   }
 
-  const { snapshots, error } = await fetchRearapcaProgressSnapshots(
-    supabase,
-    user.id,
-  );
+  const [
+    { snapshots, error },
+    personalWords,
+  ] = await Promise.all([
+    fetchRearapcaProgressSnapshots(supabase, user.id),
+    fetchPersonalLearnWordEntries(supabase, user.id),
+  ]);
 
   if (error) {
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
 
   const courseStats = buildCourseProgressStatsFromSnapshots(snapshots);
+  if (personalWords.length > 0) {
+    const progressedIds = new Set(snapshots.map((s) => s.word_id));
+    const knownWords = personalWords.filter((w) =>
+      progressedIds.has(w.key),
+    ).length;
+    courseStats.unshift({
+      courseSlug: PERSONAL_COURSE_SLUG,
+      totalWords: personalWords.length,
+      knownWords,
+      percent: Math.round((knownWords / personalWords.length) * 100),
+    });
+  }
   return NextResponse.json({ courses: courseStats });
 }
 
 function isValidCourseSlug(slug: string): boolean {
+  if (slug === PERSONAL_COURSE_SLUG) return true;
   const course = courseCatalog.find((entry) => entry.slug === slug);
   if (!course) return false;
   return Boolean(getVocabulary(course.contentSlug));

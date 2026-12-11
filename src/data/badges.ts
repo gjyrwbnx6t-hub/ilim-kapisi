@@ -3,7 +3,8 @@ export type BadgeCategory =
   | "words"
   | "mastery"
   | "streak"
-  | "discipline";
+  | "discipline"
+  | "reading";
 
 export type BadgeTier = "starter" | "bronze" | "silver" | "gold" | "emerald" | "diamond";
 
@@ -40,6 +41,7 @@ export const BADGE_CATEGORY_LABELS: Record<
   mastery: { tr: "Kalıcı Ezber", ar: "الإتقان والحفظ" },
   streak: { tr: "İstikrar ve Seri", ar: "الاستمرار والسلسلة" },
   discipline: { tr: "Disiplin ve Çok Yönlülük", ar: "الانضباط والتنوّع" },
+  reading: { tr: "Kitap Okuma", ar: "قراءة الكتب" },
 };
 
 export const BADGES: BadgeDefinition[] = [
@@ -304,6 +306,52 @@ export const BADGES: BadgeDefinition[] = [
     titleAr: "متعدد المجالات",
     descriptionTr: "Rearapça, Ders Kelimeleri ve Zihin Şemaları modüllerinin tümünde çalıştın.",
     descriptionAr: "درست في جميع الوحدات: Rearapça ومفردات الدروس والخرائط الذهنية.",
+  },
+
+  // Kitap Okuma (4)
+  {
+    id: "first_chapter",
+    category: "reading",
+    tier: "starter",
+    icon: "book",
+    target: 1,
+    titleTr: "İlk Bölüm",
+    titleAr: "أول فصل",
+    descriptionTr: "Medrese kütüphanelerinde ilk okuma bölümünü tamamladın.",
+    descriptionAr: "أنهيت أول فصل قراءة في مكتبات المدارس.",
+  },
+  {
+    id: "first_book",
+    category: "reading",
+    tier: "bronze",
+    icon: "award",
+    target: 1,
+    titleTr: "İlk Kitap",
+    titleAr: "أول كتاب",
+    descriptionTr: "İlk dereceli Arapça okuma kitabını baştan sona bitirdin.",
+    descriptionAr: "أكملت أول كتاب قراءة عربية من البداية إلى النهاية.",
+  },
+  {
+    id: "books_5",
+    category: "reading",
+    tier: "gold",
+    icon: "award",
+    target: 5,
+    titleTr: "5 Kitap",
+    titleAr: "5 كتب",
+    descriptionTr: "Kütüphanelerde toplam 5 kitabı tamamladın.",
+    descriptionAr: "أنهيت قراءة 5 كتب كاملة في المكتبات.",
+  },
+  {
+    id: "personal_words_10",
+    category: "reading",
+    tier: "silver",
+    icon: "sparkles",
+    target: 10,
+    titleTr: "Bana Özel 10 Kelime",
+    titleAr: "10 كلمات خاصة",
+    descriptionTr: "Kitap okurken 10 kelimeyi Rearapça “Bana Özel” listene ekledin.",
+    descriptionAr: "أضفت 10 كلمات من القراءة إلى قائمة كلماتك الخاصة في Rearapça.",
   },
 ];
 

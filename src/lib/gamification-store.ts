@@ -18,6 +18,7 @@ import {
   fetchRearapcaProgressSnapshots,
 } from "@/lib/rearapca-progress-store";
 import { DEFAULT_REARAPCA_DAILY_GOAL } from "@/lib/rearapca-srs.mjs";
+import { fetchUserReadingStatsSummary } from "@/lib/book-reading-store";
 import {
   fetchAllPages,
   isMissingTableError,
@@ -32,6 +33,9 @@ import {
   getEffectiveStreakView,
   getLevelProgress,
   getMindmapXpAward,
+  getReadingBookXpAward,
+  getReadingChapterXpAward,
+  getReadingQuizXpAward,
   getRearapcaXpAward,
   getStreakXpAward,
   normalizeDateKey,
@@ -138,6 +142,7 @@ async function computeMetricsForUser(
     courseVocabCountRes,
     dailyGoalCountRes,
     snapshotsRes,
+    readingStats,
   ] = await Promise.all([
     supabase
       .from("rearapca_word_progress")
@@ -175,6 +180,7 @@ async function computeMetricsForUser(
     options.skipPackCheck
       ? Promise.resolve(null)
       : fetchRearapcaProgressSnapshots(supabase, userId),
+    fetchUserReadingStatsSummary(supabase, userId),
   ]);
 
   // rearapca_word_progress henüz oluşturulmamışsa snapshots üzerinden fallback hesapla
@@ -222,6 +228,9 @@ async function computeMetricsForUser(
       mindmapWeeks,
       courseVocabTests,
       activeModulesCount,
+      completedChapters: readingStats.completedChaptersCount,
+      completedBooks: readingStats.completedBooksCount,
+      personalWords: readingStats.personalWordsCount,
     },
     error: null,
   };
@@ -1109,4 +1118,74 @@ export async function awardGamificationForActivity(
   }
 
   return null;
+}
+
+/**
+ * Kitap okuma bölüm/kitap/test tamamlama ve "Bana Özel" kelime ekleme
+ * olayları için XP, seri ve okuma rozetlerini işler.
+ */
+export async function awardGamificationForReading(
+  supabase: SupabaseServerClient,
+  {
+    userId,
+    madrasaSlug,
+    bookSlug,
+    justCompletedChapterId,
+    completedBook,
+    quizCompleted,
+    checkBadgesOnly,
+    localDate,
+  }: {
+    userId: string;
+    madrasaSlug?: string;
+    bookSlug?: string;
+    justCompletedChapterId?: string;
+    completedBook?: boolean;
+    quizCompleted?: boolean;
+    checkBadgesOnly?: boolean;
+    localDate?: string;
+  },
+): Promise<GamificationRewardDelta | null> {
+  const dateKey = normalizeDateKey(localDate);
+  const awards: XpAwardCandidate[] = [];
+
+  if (madrasaSlug && bookSlug && justCompletedChapterId) {
+    const chAward = getReadingChapterXpAward({
+      madrasaSlug,
+      bookSlug,
+      chapterId: justCompletedChapterId,
+    });
+    if (chAward) {
+      awards.push({
+        ...chAward,
+        metadata: { madrasaSlug, bookSlug, chapterId: justCompletedChapterId },
+      });
+    }
+  }
+
+  if (madrasaSlug && bookSlug && completedBook) {
+    const bookAward = getReadingBookXpAward({ madrasaSlug, bookSlug });
+    if (bookAward) {
+      awards.push({
+        ...bookAward,
+        metadata: { madrasaSlug, bookSlug },
+      });
+    }
+  }
+
+  if (madrasaSlug && bookSlug && quizCompleted) {
+    const quizAward = getReadingQuizXpAward({ madrasaSlug, bookSlug });
+    if (quizAward) {
+      awards.push({
+        ...quizAward,
+        metadata: { madrasaSlug, bookSlug },
+      });
+    }
+  }
+
+  if (awards.length === 0 && !checkBadgesOnly) {
+    return null;
+  }
+
+  return processGamificationAwards(supabase, { userId, dateKey, awards });
 }

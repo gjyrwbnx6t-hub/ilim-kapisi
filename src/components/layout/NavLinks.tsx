@@ -3,10 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, useTransition } from "react";
-import { Flame, Menu, Sparkles, X } from "lucide-react";
+import { Flame, Lock, Menu, Sparkles, X } from "lucide-react";
 import { signOut } from "@/app/auth/actions";
 import { useGamification } from "@/components/gamification/GamificationProvider";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
+import type { DepartmentAccessState } from "@/lib/department-access";
 import type { GamificationCompactSummary } from "@/lib/gamification-types";
 
 const baseLinks = [
@@ -26,12 +27,14 @@ interface NavLinksProps {
   isAuthed: boolean;
   isTeacher: boolean;
   initialGamification?: GamificationCompactSummary | null;
+  departmentAccess?: DepartmentAccessState;
 }
 
 export default function NavLinks({
   isAuthed,
   isTeacher,
   initialGamification = null,
+  departmentAccess,
 }: NavLinksProps) {
   const pathname = usePathname();
   const { copy, direction, language } = useSitePreferences();
@@ -100,20 +103,44 @@ export default function NavLinks({
   const drawerClosedClass =
     direction === "rtl" ? "translate-x-full" : "-translate-x-full";
 
+  const isLockedLink = (href: string) => {
+    if (!departmentAccess || departmentAccess.isTeacher) return false;
+    if (href === "/departments/usul-al-fiqh") {
+      return !departmentAccess.allowUsulFiqh;
+    }
+    if (href === "/departments/usul-al-din") {
+      return !departmentAccess.allowUsulDin;
+    }
+    return false;
+  };
+
   const renderLinks = (onNavigate?: () => void, stacked = false) =>
     links.map((link) => {
       const active = isActive(link.href);
+      const locked = isLockedLink(link.href);
       const label = copy.nav[link.labelKey];
       return (
         <li key={link.href}>
           <Link
             href={link.href}
             onClick={onNavigate}
-            className={`relative block font-medium transition-colors ${
+            className={`relative flex items-center gap-1.5 font-medium transition-colors ${
               stacked ? "py-3 text-lg" : ""
-            } ${active ? "text-gold" : "text-slate-200 hover:text-gold"}`}
+            } ${
+              active
+                ? "text-gold"
+                : locked
+                  ? "text-slate-300/75 hover:text-gold"
+                  : "text-slate-200 hover:text-gold"
+            }`}
           >
-            {label}
+            <span>{label}</span>
+            {locked && (
+              <Lock
+                className="h-3.5 w-3.5 shrink-0 text-gold/80"
+                aria-label={language === "ar" ? "مقفل" : "Kilitli"}
+              />
+            )}
             {active && !stacked && (
               <span className="absolute -bottom-1.5 left-0 h-0.5 w-full rounded-full bg-gold" />
             )}

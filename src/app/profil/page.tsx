@@ -6,6 +6,7 @@ import SupabaseNotice from "@/components/auth/SupabaseNotice";
 import ProfileGamificationSection from "@/components/gamification/ProfileGamificationSection";
 import RearapcaAnalyticsPanel from "@/components/rearapca/RearapcaAnalyticsPanel";
 import { signOut } from "@/app/auth/actions";
+import { fetchUserReadingStatsSummary } from "@/lib/book-reading-store";
 import { fetchGamificationSummary } from "@/lib/gamification-store";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { getRequestAuth } from "@/lib/supabase/server";
@@ -48,6 +49,7 @@ export default async function ProfilPage() {
     { data: progress },
     { data: timeEvents },
     { summary: gamificationSummary },
+    readingStats,
   ] = await Promise.all([
     supabase.from("profiles").select("*").eq("id", user.id).single(),
     fetchAllPages<StudyProgress>((from, to) =>
@@ -65,6 +67,7 @@ export default async function ProfilPage() {
       ascending: false,
     }),
     fetchGamificationSummary(supabase, user.id, { canWrite: true }),
+    fetchUserReadingStatsSummary(supabase, user.id),
   ]);
 
   const profile = profileData as Profile | null;
@@ -128,6 +131,57 @@ export default async function ProfilPage() {
         </div>
 
         <ProfileGamificationSection summary={gamificationSummary} />
+
+        {/* Kitap Okuma Özeti */}
+        <section className="mb-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div className="mb-4 flex items-center justify-between gap-2">
+            <h2 className="text-lg font-bold text-primary">
+              Kitap Okuma İstatistikleri
+            </h2>
+            <Link
+              href="/kutuphane"
+              className="text-xs font-bold text-primary hover:underline"
+            >
+              Kütüphaneye Git
+            </Link>
+          </div>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+              <p className="text-xs font-semibold text-surface-muted">
+                Tamamlanan Kitap
+              </p>
+              <p className="mt-1 text-xl font-bold text-primary">
+                {readingStats.completedBooksCount}
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+              <p className="text-xs font-semibold text-surface-muted">
+                Tamamlanan Bölüm
+              </p>
+              <p className="mt-1 text-xl font-bold text-slate-900">
+                {readingStats.completedChaptersCount}
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+              <p className="text-xs font-semibold text-surface-muted">
+                Toplam Okuma Süresi
+              </p>
+              <p className="mt-1 text-xl font-bold text-slate-900">
+                {readingStats.totalReadingSeconds > 0
+                  ? formatStudyDuration(readingStats.totalReadingSeconds)
+                  : "0 dk"}
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-surface p-3.5">
+              <p className="text-xs font-semibold text-surface-muted">
+                Bana Özel Kelime
+              </p>
+              <p className="mt-1 text-xl font-bold text-slate-900">
+                {readingStats.personalWordsCount}
+              </p>
+            </div>
+          </div>
+        </section>
 
         <section className="mb-6">
           <RearapcaAnalyticsPanel />

@@ -15,6 +15,9 @@ import { useSitePreferences } from "@/components/settings/SitePreferencesProvide
 
 const STORAGE_KEY = "ilim-kapisi-active-madrasa-level";
 
+// En yüksek seviye (7) en yukarıda, en düşük seviye (1) en aşağıda
+const CAROUSEL_LEVELS: MadrasaLevel[] = [...MADRASA_LEVELS].reverse();
+
 /**
  * 7. seviye (Sahn-ı Semân) görseli üretilene kadar aynı çerçevede görünen
  * zarif Osmanlı kubbeli geçici amblem.
@@ -152,37 +155,43 @@ export default function MadrasaVerticalCarousel() {
   const isAr = language === "ar";
   const scrollerRef = useRef<HTMLDivElement | null>(null);
   const rafRef = useRef<number | null>(null);
-  const [activeIndex, setActiveIndex] = useState(0);
+  const initializedRef = useRef(false);
+  const [activeIndex, setActiveIndex] = useState(CAROUSEL_LEVELS.length - 1);
 
-  // Son görüntülenen medrese seviyesini geri yükle
+  // Son görüntülenen medrese seviyesini geri yükle (varsayılan: Seviye 1 en altta)
   useEffect(() => {
     const el = scrollerRef.current;
     if (!el) return;
+    let targetIdx = CAROUSEL_LEVELS.length - 1;
     try {
       const savedRaw = window.sessionStorage.getItem(STORAGE_KEY);
       const savedLevel = savedRaw ? Number.parseInt(savedRaw, 10) : 1;
       if (
         Number.isFinite(savedLevel) &&
         savedLevel >= 1 &&
-        savedLevel <= MADRASA_LEVELS.length
+        savedLevel <= CAROUSEL_LEVELS.length
       ) {
-        const idx = savedLevel - 1;
-        setActiveIndex(idx);
-        if (idx > 0) {
-          el.scrollTo({
-            top: idx * el.clientHeight,
-            behavior: "auto",
-          });
-        }
+        const foundIdx = CAROUSEL_LEVELS.findIndex(
+          (item) => item.level === savedLevel,
+        );
+        if (foundIdx >= 0) targetIdx = foundIdx;
       }
     } catch {
       // sessionStorage kapalıysa varsayılan 1. seviyede kal
     }
+    setActiveIndex(targetIdx);
+    el.scrollTo({
+      top: targetIdx * el.clientHeight,
+      behavior: "auto",
+    });
+    initializedRef.current = true;
   }, []);
 
   const persistLevel = useCallback((index: number) => {
+    const level = CAROUSEL_LEVELS[index]?.level;
+    if (!level) return;
     try {
-      window.sessionStorage.setItem(STORAGE_KEY, String(index + 1));
+      window.sessionStorage.setItem(STORAGE_KEY, String(level));
     } catch {
       // yoksay
     }
@@ -192,7 +201,7 @@ export default function MadrasaVerticalCarousel() {
     (nextIndex: number) => {
       const clamped = Math.max(
         0,
-        Math.min(MADRASA_LEVELS.length - 1, nextIndex),
+        Math.min(CAROUSEL_LEVELS.length - 1, nextIndex),
       );
       setActiveIndex(clamped);
       persistLevel(clamped);
@@ -207,6 +216,7 @@ export default function MadrasaVerticalCarousel() {
   );
 
   const handleScroll = useCallback(() => {
+    if (!initializedRef.current) return;
     if (rafRef.current !== null) return;
     rafRef.current = window.requestAnimationFrame(() => {
       rafRef.current = null;
@@ -215,7 +225,7 @@ export default function MadrasaVerticalCarousel() {
       const idx = Math.max(
         0,
         Math.min(
-          MADRASA_LEVELS.length - 1,
+          CAROUSEL_LEVELS.length - 1,
           Math.round(el.scrollTop / el.clientHeight),
         ),
       );
@@ -236,7 +246,9 @@ export default function MadrasaVerticalCarousel() {
     };
   }, []);
 
-  const activeMadrasa = MADRASA_LEVELS[activeIndex] ?? MADRASA_LEVELS[0];
+  const activeMadrasa =
+    CAROUSEL_LEVELS[activeIndex] ??
+    CAROUSEL_LEVELS[CAROUSEL_LEVELS.length - 1];
   const EnterArrow = isAr ? ChevronLeft : ChevronRight;
 
   return (
@@ -261,16 +273,16 @@ export default function MadrasaVerticalCarousel() {
       <div
         ref={scrollerRef}
         onScroll={handleScroll}
-        className="no-scrollbar relative h-[264px] w-full snap-y snap-mandatory overflow-y-auto overscroll-y-contain scroll-smooth sm:h-[304px]"
+        className="no-scrollbar relative h-[214px] w-full snap-y snap-mandatory overflow-y-auto overscroll-y-contain scroll-smooth sm:h-[304px]"
       >
-        {MADRASA_LEVELS.map((madrasa, index) => {
+        {CAROUSEL_LEVELS.map((madrasa) => {
           const name = isAr ? madrasa.nameAr : madrasa.nameTr;
           const city = isAr ? madrasa.cityAr : madrasa.cityTr;
 
           return (
             <div
               key={madrasa.slug}
-              className="flex h-full w-full shrink-0 snap-center snap-always items-center justify-center px-10 sm:px-14"
+              className="flex h-full w-full shrink-0 snap-center snap-always items-center justify-center px-9 sm:px-14"
             >
               <Link
                 href={`/kutuphane/${madrasa.slug}`}
@@ -279,14 +291,14 @@ export default function MadrasaVerticalCarousel() {
                     ? `${madrasa.nameAr} — المستوى ${madrasa.level} من ٧ — ادخل المكتبة`
                     : `${madrasa.nameTr} — Seviye ${madrasa.level}/7 — Kütüphaneye gir`
                 }
-                className="group relative flex h-full w-full max-w-[330px] flex-col items-center justify-center py-1 text-center focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 focus-visible:rounded-3xl"
+                className="group relative flex h-full w-full max-w-[330px] flex-col items-center justify-center py-0.5 text-center focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 focus-visible:rounded-3xl sm:py-1"
               >
                 {/* 3D Şeffaf Minyatür Medrese Görseli + Tema Duyarlı Zemin Gölgesi */}
-                <div className="relative flex h-[170px] w-[178px] shrink-0 items-center justify-center sm:h-[202px] sm:w-[212px]">
+                <div className="relative flex h-[132px] w-[142px] shrink-0 items-center justify-center sm:h-[202px] sm:w-[212px]">
                   {/* İzometrik adanın altındaki eliptik temas gölgesi */}
                   <span
                     aria-hidden="true"
-                    className="madrasa-ground-shadow pointer-events-none absolute bottom-1.5 left-1/2 h-7 w-[74%] -translate-x-1/2 rounded-full blur-[3px] transition-all duration-300 group-hover:w-[68%] group-hover:opacity-75"
+                    className="madrasa-ground-shadow pointer-events-none absolute bottom-1 left-1/2 h-6 w-[74%] -translate-x-1/2 rounded-full blur-[3px] transition-all duration-300 group-hover:w-[68%] group-hover:opacity-75 sm:bottom-1.5 sm:h-7"
                   />
 
                   {madrasa.image ? (
@@ -296,7 +308,7 @@ export default function MadrasaVerticalCarousel() {
                       alt={name}
                       width={640}
                       height={640}
-                      loading={index <= 1 ? "eager" : "lazy"}
+                      loading={madrasa.level <= 2 ? "eager" : "lazy"}
                       decoding="async"
                       draggable={false}
                       className="madrasa-diorama-img relative z-10 h-full w-full select-none object-contain transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-[1.035] group-active:translate-y-0 group-active:scale-[0.98]"
@@ -326,18 +338,18 @@ export default function MadrasaVerticalCarousel() {
                     </span>
                   </div>
 
-                  <h2 className="mt-0.5 line-clamp-1 text-base font-black tracking-tight text-ink sm:text-xl">
+                  <h2 className="mt-0.5 line-clamp-1 text-sm font-black tracking-tight text-ink sm:text-xl">
                     {name}
                   </h2>
 
-                  <span className="mt-1 inline-flex items-center gap-1.5 rounded-full bg-[#163B68] px-3.5 py-1 text-[11px] font-extrabold text-[#FAF6EE] shadow-sm transition-all group-hover:bg-[#1D4E89] group-hover:shadow">
+                  <span className="mt-1 inline-flex items-center gap-1.5 rounded-full bg-[#163B68] px-3 py-0.5 text-[10px] font-extrabold text-[#FAF6EE] shadow-sm transition-all group-hover:bg-[#1D4E89] group-hover:shadow sm:px-3.5 sm:py-1 sm:text-[11px]">
                     <BookOpen
-                      className="h-3.5 w-3.5 text-[#F4CC76]"
+                      className="h-3 w-3 text-[#F4CC76] sm:h-3.5 sm:w-3.5"
                       aria-hidden="true"
                     />
                     <span>{isAr ? "ادخل المكتبة" : "Kütüphaneye Gir"}</span>
                     <EnterArrow
-                      className="h-3.5 w-3.5 text-[#F4CC76] transition-transform group-hover:translate-x-0.5"
+                      className="h-3 w-3 text-[#F4CC76] transition-transform group-hover:translate-x-0.5 sm:h-3.5 sm:w-3.5"
                       aria-hidden="true"
                     />
                   </span>
@@ -348,23 +360,23 @@ export default function MadrasaVerticalCarousel() {
         })}
       </div>
 
-      {/* Sağ Dikey Asansör: Yukarı / 1–7 Nokta Seçici / Aşağı */}
+      {/* Sağ Dikey Asansör: Yukarı (7) → Aşağı (1) */}
       <div
         aria-label={isAr ? "التنقل بين المدارس" : "Medreseler arası geçiş"}
-        className="lobby-card absolute end-0.5 top-1/2 z-20 flex -translate-y-1/2 flex-col items-center gap-0.5 rounded-full border border-[#DFCEAE] bg-[#FFFDF9]/90 px-1 py-1.5 shadow-sm backdrop-blur-sm sm:end-1.5"
+        className="lobby-card absolute end-0.5 top-1/2 z-20 flex -translate-y-1/2 flex-col items-center gap-0.5 rounded-full border border-[#DFCEAE] bg-[#FFFDF9]/90 px-1 py-1 shadow-sm backdrop-blur-sm sm:end-1.5 sm:py-1.5"
       >
         <button
           type="button"
           onClick={() => scrollToIndex(activeIndex - 1)}
           disabled={activeIndex === 0}
-          aria-label={isAr ? "المدرسة السابقة" : "Önceki medrese"}
-          className="flex h-6 w-6 items-center justify-center rounded-full text-ink transition-colors hover:bg-primary/10 hover:text-primary disabled:opacity-30 disabled:hover:bg-transparent"
+          aria-label={isAr ? "المستوى الأعلى" : "Üst seviye"}
+          className="flex h-5 w-5 items-center justify-center rounded-full text-ink transition-colors hover:bg-primary/10 hover:text-primary disabled:opacity-30 disabled:hover:bg-transparent sm:h-6 sm:w-6"
         >
-          <ChevronUp className="h-4 w-4" aria-hidden="true" />
+          <ChevronUp className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
         </button>
 
-        <div className="flex flex-col items-center gap-1 py-0.5">
-          {MADRASA_LEVELS.map((madrasa, idx) => {
+        <div className="flex flex-col items-center gap-0.5 py-0.5 sm:gap-1">
+          {CAROUSEL_LEVELS.map((madrasa, idx) => {
             const isActive = idx === activeIndex;
             const label = isAr
               ? `${madrasa.level}. ${madrasa.nameAr}`
@@ -380,8 +392,8 @@ export default function MadrasaVerticalCarousel() {
                 aria-current={isActive ? "true" : undefined}
                 className={`flex items-center justify-center rounded-full transition-all ${
                   isActive
-                    ? "h-6 w-6 text-[11px] font-black text-white shadow-sm"
-                    : "h-4 w-4 hover:scale-125"
+                    ? "h-5 w-5 text-[10px] font-black text-white shadow-sm sm:h-6 sm:w-6 sm:text-[11px]"
+                    : "h-3.5 w-3.5 hover:scale-125 sm:h-4 sm:w-4"
                 }`}
                 style={
                   isActive
@@ -392,7 +404,7 @@ export default function MadrasaVerticalCarousel() {
                 {isActive ? (
                   madrasa.level
                 ) : (
-                  <span className="h-2 w-2 rounded-full bg-[#C7B89E] transition-colors hover:bg-primary" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#C7B89E] transition-colors hover:bg-primary sm:h-2 sm:w-2" />
                 )}
               </button>
             );
@@ -402,11 +414,11 @@ export default function MadrasaVerticalCarousel() {
         <button
           type="button"
           onClick={() => scrollToIndex(activeIndex + 1)}
-          disabled={activeIndex === MADRASA_LEVELS.length - 1}
-          aria-label={isAr ? "المدرسة التالية" : "Sonraki medrese"}
-          className="flex h-6 w-6 items-center justify-center rounded-full text-ink transition-colors hover:bg-primary/10 hover:text-primary disabled:opacity-30 disabled:hover:bg-transparent"
+          disabled={activeIndex === CAROUSEL_LEVELS.length - 1}
+          aria-label={isAr ? "المستوى الأدنى" : "Alt seviye"}
+          className="flex h-5 w-5 items-center justify-center rounded-full text-ink transition-colors hover:bg-primary/10 hover:text-primary disabled:opacity-30 disabled:hover:bg-transparent sm:h-6 sm:w-6"
         >
-          <ChevronDown className="h-4 w-4" aria-hidden="true" />
+          <ChevronDown className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
         </button>
       </div>
     </section>

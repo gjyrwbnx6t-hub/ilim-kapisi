@@ -2,6 +2,10 @@ import { NextResponse, type NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { getRearapcaWordPool } from "@/lib/rearapca-data";
+import {
+  PERSONAL_COURSE_SLUG,
+  fetchPersonalLearnWordEntries,
+} from "@/lib/rearapca-personal-words";
 import { fetchRearapcaProgressSnapshots } from "@/lib/rearapca-progress-store";
 import {
   buildBrowseWordList,
@@ -39,17 +43,15 @@ export async function POST(request: NextRequest) {
   }
 
   const now = new Date();
-  const pool = getRearapcaWordPool(body.courseSlugs);
+  const basePool = getRearapcaWordPool(body.courseSlugs);
   const statusFilters = parseStatusFilters(body.statusFilters);
-  const wordIds = new Set(pool.map((word) => word.key));
-
-  if (pool.length === 0) {
-    return NextResponse.json({ words: [] });
-  }
+  const includesPersonal =
+    !body.courseSlugs?.length ||
+    body.courseSlugs.includes(PERSONAL_COURSE_SLUG);
 
   if (!isSupabaseConfigured()) {
     const words = buildBrowseWordList({
-      pool,
+      pool: basePool,
       progresses: [],
       filters: statusFilters,
       now,
@@ -64,12 +66,22 @@ export async function POST(request: NextRequest) {
 
   if (!user) {
     const words = buildBrowseWordList({
-      pool,
+      pool: basePool,
       progresses: [],
       filters: statusFilters,
       now,
     });
     return NextResponse.json({ words });
+  }
+
+  const personalPool = includesPersonal
+    ? await fetchPersonalLearnWordEntries(supabase, user.id)
+    : [];
+  const pool = [...personalPool, ...basePool];
+  const wordIds = new Set(pool.map((word) => word.key));
+
+  if (pool.length === 0) {
+    return NextResponse.json({ words: [] });
   }
 
   const { snapshots, error } = await fetchRearapcaProgressSnapshots(

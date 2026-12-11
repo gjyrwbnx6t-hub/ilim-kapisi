@@ -10,6 +10,7 @@ import {
   GraduationCap,
   Monitor,
   Briefcase,
+  Sparkles,
   type LucideIcon,
 } from "lucide-react";
 import type { DomainId } from "./domains";
@@ -19,6 +20,7 @@ import type { DomainId } from "./domains";
  * olarak kalsın diye ikon bileşenleri burada tutulur.
  */
 export const DOMAIN_ICONS: Record<DomainId, LucideIcon> = {
+  personal: Sparkles,
   "basic-arabic": Languages,
   "arabic-5000": BookOpen,
   fiqh: Scale,

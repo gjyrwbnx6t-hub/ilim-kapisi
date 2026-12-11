@@ -1,5 +1,10 @@
 import Link from "next/link";
 import NavLinks from "@/components/layout/NavLinks";
+import {
+  LOCKED_GUEST_DEPARTMENT_ACCESS,
+  resolveDepartmentAccess,
+  type DepartmentAccessState,
+} from "@/lib/department-access";
 import { fetchGamificationCompactSummary } from "@/lib/gamification-store";
 import type { GamificationCompactSummary } from "@/lib/gamification-types";
 import { getRequestAuth } from "@/lib/supabase/server";
@@ -14,6 +19,7 @@ export default async function Header() {
   let isAuthed = false;
   let isTeacher = false;
   let initialGamification: GamificationCompactSummary | null = null;
+  let departmentAccess: DepartmentAccessState = LOCKED_GUEST_DEPARTMENT_ACCESS;
 
   const { supabase, user } = await getRequestAuth();
 
@@ -40,6 +46,8 @@ export default async function Header() {
       isTeacher =
         (syncedRow as { role?: string } | null)?.role === "teacher";
     }
+
+    departmentAccess = await resolveDepartmentAccess(supabase, user, isTeacher);
   }
 
   return (
@@ -55,6 +63,7 @@ export default async function Header() {
         isAuthed={isAuthed}
         isTeacher={isTeacher}
         initialGamification={initialGamification}
+        departmentAccess={departmentAccess}
       />
     </header>
   );

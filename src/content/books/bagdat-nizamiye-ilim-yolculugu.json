@@ -1,0 +1,194 @@
+{
+  "slug": "ilim-yolculugu",
+  "madrasaSlug": "bagdat-nizamiye",
+  "titleAr": "رِحْلَةُ طَالِبِ الْعِلْمِ",
+  "titleTr": "İlim Talebesinin Yolculuğu (Örnek Kitap)",
+  "author": "İlim Kapısı — Seviye 1 Dereceli Okuma",
+  "summaryTr": "Bağdat Nizâmiye Medresesi’ne doğru yola çıkan genç bir talebenin hikâyesi. 1. seviye için tam harekeli, sade cümleli, paragraf çevirili, tıklanabilir sözlüklü ve bölüm sonu alıştırmalı örnek okuma kitabı.",
+  "summaryAr": "قِصَّةٌ قَصِيرَةٌ مُشَكَّلَةٌ لِلْمُبْتَدِئِينَ عَنْ طَالِبٍ يَرْحَلُ إِلَى الْمَدْرَسَةِ النِّظَامِيَّةِ فِي بَغْدَادَ.",
+  "coverColor": "#178A9C",
+  "estimatedMinutes": 6,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْفَصْلُ الْأَوَّلُ: بَابُ الْمَدْرَسَةِ",
+      "titleTr": "1. Bölüm: Medresenin Kapısı",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "فِي صَبَاحٍ جَمِيلٍ، وَصَلَ طَالِبٌ شَابٌّ اسْمُهُ سَالِمٌ إِلَى مَدِينَةِ بَغْدَادَ. كَانَ يَحْمِلُ فِي يَدِهِ كِتَابًا صَغِيرًا وَفِي قَلْبِهِ شَوْقٌ كَبِيرٌ إِلَى الْعِلْمِ.",
+          "turkish": "Güzel bir sabahta, Sâlim adında genç bir öğrenci Bağdat şehrine ulaştı. Elinde küçük bir kitap, kalbinde ise ilme karşı büyük bir iştiyak taşıyordu."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "مَشَى سَالِمٌ بِجَانِبِ نَهْرِ دِجْلَةَ حَتَّى رَأَى بَابَ الْمَدْرَسَةِ النِّظَامِيَّةِ. كَانَ الْبَابُ عَالِيًا وَمُزَيَّنًا بِالنُّقُوشِ الزَّرْقَاءِ الْجَمِيلَةِ.",
+          "turkish": "Sâlim, Bağdat Nizâmiye Medresesi’nin kapısını görünceye kadar Dicle Nehri boyunca yürüdü. Kapı yüksek ve güzel mavi nakışlarla süslüydü."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "دَخَلَ السَّاحَةَ الْوَاسِعَةَ، فَرَأَى نَافُورَةَ مَاءٍ فِي الْوَسَطِ وَأَشْجَارَ النَّخِيلِ حَوْلَهَا. كَانَ الطُّلَّابُ يَجْلِسُونَ فِي حَلَقَاتٍ وَيَقْرَؤُونَ الْكُتُبَ بِهُدُوءٍ.",
+          "turkish": "Geniş avluya girdi; ortada bir şadırvan ve etrafında hurma ağaçları gördü. Öğrenciler halkalar hâlinde oturuyor ve sakin bir şekilde kitap okuyorlardı."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْفَصْلُ الثَّانِي: دَرْسُ الصَّبَاحِ",
+      "titleTr": "2. Bölüm: Sabah Dersi",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "جَلَسَ سَالِمٌ فِي حَلْقَةِ أُسْتَاذٍ حَكِيمٍ. فَتَحَ الْأُسْتَاذُ كِتَابَهُ وَقَالَ بِصَوْتٍ وَاضِحٍ: الْعِلْمُ نُورٌ يُضِيءُ الطَّرِيقَ، وَالصَّبْرُ مِفْتَاحُ الْفَهْمِ.",
+          "turkish": "Sâlim, hikmet sahibi bir hocanın halkasına oturdu. Hoca kitabını açtı ve açık bir sesle şöyle dedi: İlim yolu aydınlatan bir nurdur; sabır ise anlamanın anahtarıdır."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "أَخَذَ سَالِمٌ الْقَلَمَ وَكَتَبَ كُلَّ كَلِمَةٍ جَدِيدَةٍ فِي دَفْتَرِهِ. عِنْدَمَا لَمْ يَفْهَمْ مَعْنَى كَلِمَةٍ، سَأَلَ أُسْتَاذَهُ بِأَدَبٍ وَاحْتِرَامٍ.",
+          "turkish": "Sâlim kalemi aldı ve her yeni kelimeyi defterine yazdı. Bir kelimenin anlamını anlamadığında, hocasına edep ve saygıyla sordu."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "ابْتَسَمَ الْأُسْتَاذُ وَقَالَ لَهُ: السُّؤَالُ الْجَيِّدُ نِصْفُ الْعِلْمِ، فَلَا تَخْجَلْ مِنَ السُّؤَالِ يَا بُنَيَّ.",
+          "turkish": "Hoca tebessüm etti ve ona şöyle dedi: Güzel soru ilmin yarısıdır; o hâlde sormaktan çekinme evladım."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْفَصْلُ الثَّالِثُ: فِي الْمَكْتَبَةِ",
+      "titleTr": "3. Bölüm: Kütüphanede",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "بَعْدَ الدَّرْسِ، ذَهَبَ سَالِمٌ إِلَى مَكْتَبَةِ الْمَدْرَسَةِ. كَانَتِ الرُّفُوفُ الْخَشَبِيَّةُ مَلِيئَةً بِالْمَخْطُوطَاتِ وَالْكُتُبِ فِي اللُّغَةِ وَالْفِقْهِ وَالتَّارِيخِ.",
+          "turkish": "Dersten sonra Sâlim medresenin kütüphanesine gitti. Ahşap raflar dil, fıkıh ve tarih alanlarında el yazmaları ve kitaplarla doluydu."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "قَرَأَ سَالِمٌ صَفَحَاتٍ قَلِيلَةً كُلَّ يَوْمٍ، وَلَكِنَّهُ لَمْ يَتْرُكِ الْقِرَاءَةَ أَبَدًا. وَبَعْدَ شُهُورٍ، صَارَ يَفْهَمُ النُّصُوصَ الْعَرَبِيَّةَ بِسُهُولَةٍ وَفَرَحٍ.",
+          "turkish": "Sâlim her gün az sayıda sayfa okudu fakat okumayı asla bırakmadı. Aylar sonra Arapça metinleri kolaylık ve sevinçle anlamaya başladı."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "صَبَاحٍ": { "arabic": "صَبَاح", "tr": "sabah", "root": "ص-ب-ح", "pos": "İsim" },
+    "جَمِيلٍ": { "arabic": "جَمِيل", "tr": "güzel", "root": "ج-م-ل", "pos": "Sıfat" },
+    "وَصَلَ": { "arabic": "وَصَلَ", "tr": "ulaştı, vardı", "root": "و-ص-ل", "pos": "Fiil (Mazi)" },
+    "طَالِبٌ": { "arabic": "طَالِب", "tr": "öğrenci, ilim talebesi", "root": "ط-ل-ب", "pos": "İsim" },
+    "شَابٌّ": { "arabic": "شَابّ", "tr": "genç", "root": "ش-ب-ب", "pos": "Sıfat / İsim" },
+    "مَدِينَةِ": { "arabic": "مَدِينَة", "tr": "şehir", "root": "م-د-ن", "pos": "İsim" },
+    "يَحْمِلُ": { "arabic": "يَحْمِلُ", "tr": "taşıyor", "root": "ح-م-ل", "pos": "Fiil (Muzari)" },
+    "كِتَابًا": { "arabic": "كِتَاب", "tr": "kitap", "root": "ك-ت-ب", "pos": "İsim" },
+    "شَوْقٌ": { "arabic": "شَوْق", "tr": "özlem, iştiyak, büyük arzu", "root": "ش-و-ق", "pos": "İsim" },
+    "الْعِلْمِ": { "arabic": "الْعِلْم", "tr": "ilim, bilgi", "root": "ع-ل-م", "pos": "İsim" },
+    "مَشَى": { "arabic": "مَشَى", "tr": "yürüdü", "root": "م-ش-ي", "pos": "Fiil (Mazi)" },
+    "نَهْرِ": { "arabic": "نَهْر", "tr": "nehir, ırmak", "root": "ن-ه-ر", "pos": "İsim" },
+    "بَابَ": { "arabic": "بَاب", "tr": "kapı", "root": "ب-و-ب", "pos": "İsim" },
+    "عَالِيًا": { "arabic": "عَالٍ", "tr": "yüksek", "root": "ع-ل-و", "pos": "Sıfat" },
+    "مُزَيَّنًا": { "arabic": "مُزَيَّن", "tr": "süslenmiş, bezeli", "root": "ز-ي-ن", "pos": "İsm-i Mef'ûl" },
+    "السَّاحَةَ": { "arabic": "سَاحَة", "tr": "avlu, meydan", "root": "س-و-ح", "pos": "İsim" },
+    "نَافُورَةَ": { "arabic": "نَافُورَة", "tr": "şadırvan, fıskiye", "root": "ن-ف-ر", "pos": "İsim" },
+    "النَّخِيلِ": { "arabic": "نَخِيل", "tr": "hurma ağaçları", "root": "ن-خ-ل", "pos": "İsim (Çoğul)" },
+    "حَلَقَاتٍ": { "arabic": "حَلْقَة", "tr": "ders halkaları", "root": "ح-ل-ق", "pos": "İsim (Çoğul)" },
+    "بِهُدُوءٍ": { "arabic": "هُدُوء", "tr": "sakinlik, huzur", "root": "ه-د-أ", "pos": "İsim" },
+    "أُسْتَاذٍ": { "arabic": "أُسْتَاذ", "tr": "hoca, üstad", "root": "أ-س-ت-ذ", "pos": "İsim" },
+    "حَكِيمٍ": { "arabic": "حَكِيم", "tr": "hikmet sahibi, bilge", "root": "ح-ك-م", "pos": "Sıfat" },
+    "نُورٌ": { "arabic": "نُور", "tr": "nur, ışık", "root": "ن-و-ر", "pos": "İsim" },
+    "يُضِيءُ": { "arabic": "يُضِيءُ", "tr": "aydınlatır", "root": "ض-و-أ", "pos": "Fiil (Muzari)" },
+    "الطَّرِيقَ": { "arabic": "طَرِيق", "tr": "yol", "root": "ط-ر-ق", "pos": "İsim" },
+    "الصَّبْرُ": { "arabic": "صَبْر", "tr": "sabır", "root": "ص-ب-ر", "pos": "İsim" },
+    "مِفْتَاحُ": { "arabic": "مِفْتَاح", "tr": "anahtar", "root": "ف-ت-ح", "pos": "İsm-i Âlet" },
+    "الْفَهْمِ": { "arabic": "فَهْم", "tr": "anlama, kavrayış", "root": "ف-ه-م", "pos": "Masdar" },
+    "دَفْتَرِهِ": { "arabic": "دَفْتَر", "tr": "defter", "root": "د-ف-ت-ر", "pos": "İsim" },
+    "أَدَبٍ": { "arabic": "أَدَب", "tr": "edep, nezaket", "root": "أ-د-ب", "pos": "İsim" },
+    "احْتِرَامٍ": { "arabic": "احْتِرَام", "tr": "saygı, hürmet", "root": "ح-ر-م", "pos": "Masdar" },
+    "ابْتَسَمَ": { "arabic": "ابْتَسَمَ", "tr": "tebessüm etti, gülümsedi", "root": "ب-س-م", "pos": "Fiil (Mazi)" },
+    "نِصْفُ": { "arabic": "نِصْف", "tr": "yarı, yarısı", "root": "ن-ص-ف", "pos": "İsim" },
+    "تَخْجَلْ": { "arabic": "خَجِلَ", "tr": "utanmak, çekinmek", "root": "خ-ج-ل", "pos": "Fiil" },
+    "مَكْتَبَةِ": { "arabic": "مَكْتَبَة", "tr": "kütüphane", "root": "ك-ت-ب", "pos": "İsm-i Mekân" },
+    "الرُّفُوفُ": { "arabic": "رَفّ / رُفُوف", "tr": "raflar", "root": "ر-ف-ف", "pos": "İsim (Çoğul)" },
+    "الْخَشَبِيَّةُ": { "arabic": "خَشَبِيّ", "tr": "ahşap, tahtadan", "root": "خ-ش-ب", "pos": "Sıfat" },
+    "الْمَخْطُوطَاتِ": { "arabic": "مَخْطُوطَة", "tr": "el yazmaları", "root": "خ-ط-ط", "pos": "İsim (Çoğul)" },
+    "بِسُهُولَةٍ": { "arabic": "سُهُولَة", "tr": "kolaylık", "root": "س-ه-ل", "pos": "İsim" },
+    "فَرَحٍ": { "arabic": "فَرَح", "tr": "sevinç, mutluluk", "root": "ف-ر-ح", "pos": "İsim" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "شَوْق", "turkish": "iştiyak, büyük arzu, özlem", "root": "ش-و-ق", "pos": "İsim", "exampleAr": "فِي قَلْبِهِ شَوْقٌ كَبِيرٌ إِلَى الْعِلْمِ." },
+    { "id": "fc-2", "arabic": "السَّاحَة", "turkish": "avlu, meydan", "root": "س-و-ح", "pos": "İsim", "exampleAr": "دَخَلَ السَّاحَةَ الْوَاسِعَةَ." },
+    { "id": "fc-3", "arabic": "حَلْقَة", "turkish": "ders halkası", "root": "ح-ل-ق", "pos": "İsim", "exampleAr": "جَلَسَ سَالِمٌ فِي حَلْقَةِ أُسْتَاذٍ حَكِيمٍ." },
+    { "id": "fc-4", "arabic": "يُضِيءُ", "turkish": "aydınlatır", "root": "ض-و-أ", "pos": "Fiil", "exampleAr": "الْعِلْمُ نُورٌ يُضِيءُ الطَّرِيقَ." },
+    { "id": "fc-5", "arabic": "مِفْتَاح", "turkish": "anahtar", "root": "ف-ت-ح", "pos": "İsm-i Âlet", "exampleAr": "الصَّبْرُ مِفْتَاحُ الْفَهْمِ." },
+    { "id": "fc-6", "arabic": "ابْتَسَمَ", "turkish": "tebessüm etti", "root": "ب-س-م", "pos": "Fiil", "exampleAr": "ابْتَسَمَ الْأُسْتَاذُ وَقَالَ لَهُ." },
+    { "id": "fc-7", "arabic": "الرُّفُوف", "turkish": "raflar", "root": "ر-ف-ف", "pos": "İsim (Çoğul)", "exampleAr": "كَانَتِ الرُّفُوفُ الْخَشَبِيَّةُ مَلِيئَةً بِالْكُتُبِ." },
+    { "id": "fc-8", "arabic": "الْمَخْطُوطَات", "turkish": "el yazmaları", "root": "خ-ط-ط", "pos": "İsim (Çoğul)", "exampleAr": "الرُّفُوفُ مَلِيئَةٌ بِالْمَخْطُوطَاتِ وَالْكُتُبِ." }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Sâlim Bağdat’a geldiğinde hangi nehrin kıyısından yürüyerek medreseye ulaştı?",
+      "questionAr": "بِجَانِبِ أَيِّ نَهْرٍ مَشَى سَالِمٌ؟",
+      "options": [
+        "نَهْرُ الْفُرَاتِ",
+        "نَهْرُ دِجْلَةَ",
+        "نَهْرُ النِّيلِ",
+        "نَهْرُ سَيْحَانَ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Metinde «مَشَى سَالِمٌ بِجَانِبِ نَهْرِ دِجْلَةَ» (Dicle Nehri boyunca yürüdü) geçmektedir."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Hikmet sahibi hocaya göre anlamanın anahtarı (مِفْتَاحُ الْفَهْمِ) nedir?",
+      "questionAr": "مَا هُوَ مِفْتَاحُ الْفَهْمِ فِي قَوْلِ الْأُسْتَاذِ؟",
+      "options": [
+        "الْقِرَاءَةُ السَّرِيعَةُ",
+        "الصَّبْرُ",
+        "كَثْرَةُ السَّفَرِ",
+        "السُّكُوتُ الدَّائِمُ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Hoca şöyle dedi: «الصَّبْرُ مِفْتَاحُ الْفَهْمِ» (Sabır anlamanın anahtarıdır)."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Sâlim bir kelimenin anlamını bilmediğinde ne yaptı?",
+      "questionAr": "مَاذَا فَعَلَ سَالِمٌ عِنْدَمَا لَمْ يَفْهَمْ مَعْنَى كَلِمَةٍ؟",
+      "options": [
+        "أَغْلَقَ الْكِتَابَ",
+        "تَرَكَ الْحَلْقَةَ",
+        "سَأَلَ أُسْتَاذَهُ بِأَدَبٍ وَاحْتِرَامٍ",
+        "مَرَّ دُونَ أَنْ يَسْأَلَ"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Metinde «سَأَلَ أُسْتَاذَهُ بِأَدَبٍ وَاحْتِرَامٍ» ifadesi yer alır."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Hoca güzel soru sormayı neye benzetti?",
+      "questionAr": "بِمَاذَا وَصَفَ الْأُسْتَاذُ السُّؤَالَ الْجَيِّدَ؟",
+      "options": [
+        "نِصْفُ الْعِلْمِ",
+        "نِهَايَةُ الدَّرْسِ",
+        "عُنْوَانُ الْكِتَابِ",
+        "بَابُ الْمَكْتَبَةِ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«السُّؤَالُ الْجَيِّدُ نِصْفُ الْعِلْمِ» — Güzel soru ilmin yarısıdır."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Sâlim aylar içinde Arapça metinleri kolaylıkla anlamayı nasıl başardı?",
+      "questionAr": "كَيْفَ أَصْبَحَ سَالِمٌ يَفْهَمُ النُّصُوصَ بِسُهُولَةٍ؟",
+      "options": [
+        "بِالْقِرَاءَةِ يَوْمًا وَاحِدًا فِي الْأُسْبُوعِ",
+        "بِقِرَاءَةِ صَفَحَاتٍ قَلِيلَةٍ كُلَّ يَوْمٍ دُونَ انْقِطَاعٍ",
+        "بِالِاسْتِمَاعِ فَقَطْ",
+        "بِإِنْهَاءِ كُلِّ الْمَكْتَبَةِ فِي يَوْمٍ وَاحِدٍ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«قَرَأَ سَالِمٌ صَفَحَاتٍ قَلِيلَةً كُلَّ يَوْمٍ، وَلَكِنَّهُ لَمْ يَتْرُكِ الْقِرَاءَةَ أَبَدًا» — Her gün az sayfa okudu ama okumayı hiç bırakmadı."
+    }
+  ]
+}

@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Breadcrumb from "@/components/layout/Breadcrumb";
+import DepartmentLockedNotice from "@/components/curriculum/DepartmentLockedNotice";
 import StatusBadge from "@/components/ui/StatusBadge";
 import FavoriteStar from "@/components/ui/FavoriteStar";
 import ModuleCard from "@/components/course/ModuleCard";
-import { courses, getCourseBySlug } from "@/data/courses";
+import { getCourseBySlug } from "@/data/courses";
 import { departmentTitleAr, getDepartmentById } from "@/data/departments";
 import { getMindMap, getVocabulary } from "@/lib/content";
+import {
+  canAccessCourseDepartments,
+  getRequestDepartmentAccess,
+} from "@/lib/department-access";
+
+export const dynamic = "force-dynamic";
 
 interface CoursePageProps {
   params: Promise<{ slug: string }>;
@@ -42,10 +49,6 @@ const STUDY_MODULES = [
 const DEFAULT_DESCRIPTION =
   "Bu ders çalışma alanında ders özetleri, zihin şemaları, anahtar kavramlar ve materyaller zamanla eklenecektir.";
 
-export function generateStaticParams() {
-  return courses.map((course) => ({ slug: course.slug }));
-}
-
 export async function generateMetadata({
   params,
 }: CoursePageProps): Promise<Metadata> {
@@ -65,6 +68,31 @@ export default async function CoursePage({ params }: CoursePageProps) {
 
   if (!course) {
     notFound();
+  }
+
+  if (course.departments.length > 0) {
+    const access = await getRequestDepartmentAccess();
+    if (!canAccessCourseDepartments(access, course.departments)) {
+      const dept = getDepartmentById(course.departments[0]);
+      return (
+        <>
+          <Breadcrumb
+            items={[
+              { label: "Ana Sayfa", href: "/" },
+              dept
+                ? { label: dept.titleTr, href: `/departments/${dept.slug}` }
+                : { label: "Dersler" },
+              { label: course.titleAr },
+            ]}
+          />
+          <DepartmentLockedNotice
+            access={access}
+            titleTr={course.titleTr || dept?.titleTr || "Ders Kilitli"}
+            titleAr={course.titleAr}
+          />
+        </>
+      );
+    }
   }
 
   const isShared = course.departments.length > 1;

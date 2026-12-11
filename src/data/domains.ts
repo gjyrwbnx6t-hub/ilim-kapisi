@@ -1,4 +1,5 @@
 export type DomainId =
+  | "personal"
   | "basic-arabic"
   | "arabic-5000"
   | "fiqh"
@@ -35,6 +36,24 @@ export interface DomainMeta {
  * Gökyüzü Mavisi ve Sıcak Bal/Krem ailesiyle uyumlu alt tonlar.
  */
 export const DOMAIN_META: Record<DomainId, DomainMeta> = {
+  personal: {
+    labelTr: "Bana Özel",
+    labelAr: "كلماتي الخاصة",
+    borderClass: "border-amber-200 border-l-gold",
+    badgeClass: "bg-amber-100 text-amber-900",
+    iconBgClass: "bg-amber-100",
+    iconClass: "text-amber-800",
+    cardTintClass: "bg-cream-light",
+    searchTerms: [
+      "bana özel",
+      "bana ozel",
+      "özel",
+      "kitap",
+      "okuma",
+      "كلماتي الخاصة",
+      "خاص",
+    ],
+  },
   "basic-arabic": {
     labelTr: "Temel Arapça",
     labelAr: "العربية الأساسية",
@@ -259,6 +278,7 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
 
 /** Filtre menülerinde sabit sıralama için. */
 export const DOMAIN_ORDER: DomainId[] = [
+  "personal",
   "basic-arabic",
   "arabic-5000",
   "fiqh",

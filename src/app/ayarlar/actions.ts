@@ -75,10 +75,6 @@ export async function saveTeacherPermission(
   const allowRearapca = formData.get("allow_rearapca") === "on";
   const allowCareer = formData.get("allow_career") === "on";
 
-  if (!allowRearapca && !allowCareer) {
-    return { error: "En az bir veri alanı seçmelisiniz." };
-  }
-
   let teacherId = String(formData.get("teacher_id") ?? "").trim();
 
   if (!teacherId) {
@@ -123,7 +119,10 @@ export async function saveTeacherPermission(
 
   revalidatePath("/ayarlar");
   revalidatePath("/panel");
-  return { message: "Öğretmen izni güncellendi." };
+  revalidatePath("/");
+  revalidatePath("/departments/usul-al-fiqh");
+  revalidatePath("/departments/usul-al-din");
+  return { message: "Öğretmen bağlantısı ve izinleri güncellendi." };
 }
 
 export async function revokeTeacherPermission(
@@ -150,5 +149,8 @@ export async function revokeTeacherPermission(
 
   revalidatePath("/ayarlar");
   revalidatePath("/panel");
-  return { message: "Öğretmen izni kaldırıldı." };
+  revalidatePath("/");
+  revalidatePath("/departments/usul-al-fiqh");
+  revalidatePath("/departments/usul-al-din");
+  return { message: "Öğretmen bağlantısı kaldırıldı." };
 }

@@ -4,16 +4,19 @@ import Breadcrumb from "@/components/layout/Breadcrumb";
 import CurriculumBrowser, {
   type ResolvedCategory,
 } from "@/components/curriculum/CurriculumBrowser";
-import { departments, getDepartmentBySlug } from "@/data/departments";
+import DepartmentLockedNotice from "@/components/curriculum/DepartmentLockedNotice";
+import { getDepartmentBySlug } from "@/data/departments";
 import { getCurriculum } from "@/data/curricula";
 import { getCourseById, type Course } from "@/data/courses";
+import {
+  canAccessDepartment,
+  getRequestDepartmentAccess,
+} from "@/lib/department-access";
+
+export const dynamic = "force-dynamic";
 
 interface DepartmentPageProps {
   params: Promise<{ slug: string }>;
-}
-
-export function generateStaticParams() {
-  return departments.map((department) => ({ slug: department.slug }));
 }
 
 export async function generateMetadata({
@@ -38,6 +41,25 @@ export default async function DepartmentPage({ params }: DepartmentPageProps) {
 
   if (!department) {
     notFound();
+  }
+
+  const access = await getRequestDepartmentAccess();
+  if (!canAccessDepartment(access, department.id)) {
+    return (
+      <>
+        <Breadcrumb
+          items={[
+            { label: "Ana Sayfa", href: "/" },
+            { label: department.titleTr },
+          ]}
+        />
+        <DepartmentLockedNotice
+          access={access}
+          titleTr={department.titleTr}
+          titleAr={department.titleAr}
+        />
+      </>
+    );
   }
 
   const curriculum = getCurriculum(department.id);

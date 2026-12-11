@@ -91,6 +91,18 @@ export interface TeacherPermission {
 export interface TeacherPermissionView extends TeacherPermission {
   teacher_name: string | null;
   teacher_code: string | null;
+  allow_usul_fiqh?: boolean;
+  allow_usul_din?: boolean;
+}
+
+export interface TeacherDepartmentAccess {
+  id: string;
+  teacher_id: string;
+  student_id: string;
+  allow_usul_fiqh: boolean;
+  allow_usul_din: boolean;
+  created_at: string;
+  updated_at: string;
 }
 
 export interface TeacherFeedback {
