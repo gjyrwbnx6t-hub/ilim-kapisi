@@ -1,24 +1,41 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useMemo, useRef, useState, useTransition, type ChangeEvent } from "react";
 import Link from "next/link";
 import {
+  AlertCircle,
   BookOpen,
+  Check,
+  CheckCircle2,
   Code2,
   Copy,
   ExternalLink,
   FilePlus2,
+  FileText,
+  Heading,
   Pencil,
   Plus,
   Save,
+  Sparkles,
   Trash2,
+  Upload,
 } from "lucide-react";
 import { MADRASA_LEVELS } from "@/data/madrasas";
 import {
+  buildBookAiPrompt,
+  DEFAULT_OCR_PARSE_OPTIONS,
+  ocrBlocksToChapters,
+  parseRawArabicBookText,
+  type OcrParseOptions,
+  type ParsedOcrBlock,
+} from "@/lib/book-ocr-parser";
+import {
+  parseAndValidateBookPayload,
   slugifyBookSlug,
   type BookChapter,
   type BookDocument,
   type BookFlashcard,
+  type BookGlossaryEntry,
   type BookQuizQuestion,
 } from "@/lib/book-types";
 import {
@@ -116,7 +133,7 @@ export default function BookStudioClient({
   codeBooks,
   schemaMissing,
 }: BookStudioClientProps) {
-  const [tab, setTab] = useState<"form" | "json">("form");
+  const [tab, setTab] = useState<"form" | "ocr" | "json">("form");
   const [statusMessage, setStatusMessage] = useState<{
     type: "ok" | "error";
     text: string;
@@ -141,11 +158,44 @@ export default function BookStudioClient({
       paragraphs: [{ id: "ch1-p1", arabic: "", turkish: "" }],
     },
   ]);
+  const [glossary, setGlossary] = useState<Record<string, BookGlossaryEntry>>({});
   const [flashcards, setFlashcards] = useState<BookFlashcard[]>([]);
   const [quiz, setQuiz] = useState<BookQuizQuestion[]>([]);
 
-  // JSON Sekmesi
+  // OCR / Ham Metin Ayrıştırıcı Sekmesi
+  const [ocrText, setOcrText] = useState("");
+  const [ocrOptions, setOcrOptions] = useState<OcrParseOptions>(
+    DEFAULT_OCR_PARSE_OPTIONS,
+  );
+  const [ocrBlocks, setOcrBlocks] = useState<ParsedOcrBlock[]>([]);
+  const ocrFileInputRef = useRef<HTMLInputElement | null>(null);
+
+  // JSON & AI Şablonu Sekmesi
   const [jsonInput, setJsonInput] = useState(SAMPLE_JSON_TEMPLATE);
+  const [promptMadrasaSlug, setPromptMadrasaSlug] = useState<string>(
+    MADRASA_LEVELS[0].slug,
+  );
+  const [promptCopied, setPromptCopied] = useState(false);
+  const jsonFileInputRef = useRef<HTMLInputElement | null>(null);
+
+  const liveJsonPreview = useMemo(() => {
+    const trimmed = jsonInput.trim();
+    if (!trimmed) {
+      return { book: null, error: "JSON alanı boş." };
+    }
+    try {
+      const parsed = JSON.parse(trimmed) as unknown;
+      return parseAndValidateBookPayload(parsed);
+    } catch {
+      return {
+        book: null,
+        error: "Geçerli JSON sözdizimi değil (tırnak veya virgül eksik olabilir).",
+      };
+    }
+  }, [jsonInput]);
+
+  const activePromptMadrasa =
+    MADRASA_LEVELS.find((m) => m.slug === promptMadrasaSlug) ?? MADRASA_LEVELS[0];
 
   const loadBookIntoForm = (book: BookDocument) => {
     setMadrasaSlug(book.madrasaSlug);
@@ -158,6 +208,7 @@ export default function BookStudioClient({
     setEstimatedMinutes(String(book.estimatedMinutes));
     setPublished(book.published);
     setChapters(book.chapters);
+    setGlossary(book.glossary ?? {});
     setFlashcards(book.flashcards);
     setQuiz(book.quiz);
     setJsonInput(bookToCleanJson(book));
@@ -183,13 +234,132 @@ export default function BookStudioClient({
         estimatedMinutes: Math.max(1, Number.parseInt(estimatedMinutes, 10) || 8),
         published,
         chapters,
-        glossary: {},
+        glossary,
         flashcards,
         quiz,
       },
       null,
       2,
     );
+  };
+
+  const runOcrParse = (sourceText = ocrText, opts = ocrOptions) => {
+    const parsed = parseRawArabicBookText(sourceText, opts);
+    setOcrBlocks(parsed);
+    if (parsed.length === 0) {
+      setStatusMessage({
+        type: "error",
+        text: "Ayrıştırılacak metin bulunamadı.",
+      });
+    } else {
+      const headingCount = parsed.filter((b) => b.kind === "heading").length;
+      const paraCount = parsed.filter((b) => b.kind === "paragraph").length;
+      setStatusMessage({
+        type: "ok",
+        text: `${headingCount} bölüm başlığı ve ${paraCount} paragraf algılandı. Önizlemede kontrol edip forma aktarabilirsiniz.`,
+      });
+    }
+  };
+
+  const handleOcrFileChange = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    event.target.value = "";
+    if (!file) return;
+    try {
+      const text = await file.text();
+      setOcrText(text);
+      runOcrParse(text, ocrOptions);
+    } catch {
+      setStatusMessage({
+        type: "error",
+        text: "Metin dosyası okunamadı.",
+      });
+    }
+  };
+
+  const applyOcrBlocksToForm = () => {
+    const parsedChapters = ocrBlocksToChapters(ocrBlocks);
+    if (parsedChapters.length === 0) {
+      setStatusMessage({
+        type: "error",
+        text: "En az 1 paragraf içeren bölüm bulunamadı.",
+      });
+      return;
+    }
+    setChapters(parsedChapters);
+    const totalWords = parsedChapters.reduce(
+      (sum, ch) =>
+        sum +
+        ch.paragraphs.reduce(
+          (pSum, p) => pSum + p.arabic.split(/\s+/).filter(Boolean).length,
+          0,
+        ),
+      0,
+    );
+    setEstimatedMinutes(String(Math.max(3, Math.round(totalWords / 85))));
+    setTab("form");
+    setStatusMessage({
+      type: "ok",
+      text: `${parsedChapters.length} bölüm forma aktarıldı. Kitap başlığını ve seviyesini kontrol edip yayınlayabilirsiniz.`,
+    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const handleJsonFileChange = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    event.target.value = "";
+    if (!file) return;
+    try {
+      const text = await file.text();
+      setJsonInput(text);
+      setStatusMessage({
+        type: "ok",
+        text: `“${file.name}” yüklendi. Doğrulama sonucunu kontrol edip kaydedebilirsiniz.`,
+      });
+    } catch {
+      setStatusMessage({
+        type: "error",
+        text: "JSON dosyası okunamadı.",
+      });
+    }
+  };
+
+  const copyAiPrompt = async () => {
+    const prompt = buildBookAiPrompt({
+      madrasaSlug: activePromptMadrasa.slug,
+      madrasaNameTr: activePromptMadrasa.nameTr,
+      level: activePromptMadrasa.level,
+    });
+    try {
+      await navigator.clipboard.writeText(prompt);
+      setPromptCopied(true);
+      setStatusMessage({
+        type: "ok",
+        text: `Seviye ${activePromptMadrasa.level} (${activePromptMadrasa.shortNameTr}) için hazır AI şablonu kopyalandı. Gemini veya Claude sohbetine yapıştırıp sonuna kitap metnini ekleyin.`,
+      });
+      window.setTimeout(() => setPromptCopied(false), 2500);
+    } catch {
+      setStatusMessage({
+        type: "error",
+        text: "Pano erişimi reddedildi.",
+      });
+    }
+  };
+
+  const handleSaveJsonWithPublishOverride = (publishFlag?: boolean) => {
+    if (typeof publishFlag !== "boolean") {
+      handleSaveJson(jsonInput);
+      return;
+    }
+    try {
+      const obj = JSON.parse(jsonInput) as Record<string, unknown>;
+      obj.published = publishFlag;
+      const nextJson = JSON.stringify(obj, null, 2);
+      setJsonInput(nextJson);
+      handleSaveJson(nextJson);
+    } catch {
+      handleSaveJson(jsonInput);
+    }
   };
 
   const handleSaveJson = (rawJson: string) => {
@@ -250,9 +420,9 @@ export default function BookStudioClient({
         </div>
       )}
 
-      {/* Sekme Seçici: Form ↔ Tek Tıkla JSON */}
+      {/* Sekme Seçici: Form ↔ OCR/Metin Ayrıştır ↔ JSON / AI Şablonu */}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="inline-flex rounded-full bg-cream p-1">
+        <div className="inline-flex flex-wrap rounded-2xl bg-cream p-1 sm:rounded-full">
           <button
             type="button"
             onClick={() => setTab("form")}
@@ -267,6 +437,18 @@ export default function BookStudioClient({
           </button>
           <button
             type="button"
+            onClick={() => setTab("ocr")}
+            className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-bold transition-colors ${
+              tab === "ocr"
+                ? "bg-white text-ink shadow-sm"
+                : "text-surface-muted hover:text-ink"
+            }`}
+          >
+            <FileText className="h-4 w-4" aria-hidden="true" />
+            OCR / Metin Ayrıştır
+          </button>
+          <button
+            type="button"
             onClick={() => setTab("json")}
             className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-bold transition-colors ${
               tab === "json"
@@ -275,7 +457,7 @@ export default function BookStudioClient({
             }`}
           >
             <Code2 className="h-4 w-4" aria-hidden="true" />
-            JSON Yapıştır / İçe Aktar
+            JSON Yükle / AI Şablonu
           </button>
         </div>
       </div>
@@ -657,45 +839,346 @@ export default function BookStudioClient({
             </div>
           </div>
         </div>
-      ) : (
+      ) : tab === "ocr" ? (
         /* ============================================================
-           SEKME 2: TEK TIKLA JSON YAPIŞTIR / İÇE AKTAR
+           SEKME 2: HAM METİN / OCR OTOMATİK BÖLÜM AYRIŞTIRICI
            ============================================================ */
-        <div className="space-y-4 rounded-2xl border border-cream-border bg-white p-6 shadow-sm">
-          <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="space-y-5 rounded-2xl border border-cream-border bg-white p-6 shadow-sm">
+          <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <h2 className="text-base font-black text-ink">
-                Tek Tıkla JSON İçe Aktar
+                Ham Metin / OCR Bölüm Ayrıştırıcı
               </h2>
-              <p className="text-xs text-surface-muted">
-                Hazırlanan kitap JSON’unu (bölümler, çeviriler, sözlük, hızlı
-                kartlar ve kavrama testi dahil) buraya yapıştırıp anında
-                yayınlayabilirsin.
+              <p className="mt-0.5 text-xs text-surface-muted">
+                Arapça OCR veya <code>.txt</code>/<code>.md</code> metnini
+                yükleyin; sayfa numaraları temizlenir,{" "}
+                <span className="font-arabic">الفصل / الباب / الدرس</span> ve
+                başlık satırları otomatik bölüm olarak ayrılır.
               </p>
             </div>
-            <button
-              type="button"
-              onClick={() => setJsonInput(SAMPLE_JSON_TEMPLATE)}
-              className="rounded-xl border border-cream-border bg-surface px-3 py-1.5 text-xs font-bold text-ink hover:border-primary"
-            >
-              Örnek Şablonu Doldur
-            </button>
+            <div className="flex items-center gap-2">
+              <input
+                ref={ocrFileInputRef}
+                type="file"
+                accept=".txt,.md,text/plain,text/markdown"
+                onChange={(e) => void handleOcrFileChange(e)}
+                className="hidden"
+              />
+              <button
+                type="button"
+                onClick={() => ocrFileInputRef.current?.click()}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-cream-border bg-surface px-3.5 py-2 text-xs font-bold text-ink transition-colors hover:border-primary"
+              >
+                <Upload className="h-3.5 w-3.5" aria-hidden="true" />
+                .txt / .md Dosya Seç
+              </button>
+            </div>
           </div>
 
           <textarea
-            rows={18}
+            dir="rtl"
+            rows={10}
+            value={ocrText}
+            onChange={(e) => setOcrText(e.target.value)}
+            placeholder={`Örnek:\nالْفَصْلُ الْأَوَّلُ: طَلَبُ الْعِلْمِ\nالْعِلْمُ نُورٌ يُضِيءُ الطَّرِيقَ...\n\nالْفَصْلُ الثَّانِي: أَدَبُ الطَّالِبِ\nمِنْ أَدَبِ الطَّالِبِ الصَّبْرُ وَالِاحْتِرَامُ...`}
+            className="font-arabic w-full rounded-xl border border-cream-border bg-surface p-3.5 text-base leading-relaxed text-ink outline-none focus:border-primary"
+          />
+
+          {/* Ayrıştırma Seçenekleri */}
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-cream-border bg-surface/70 px-4 py-3">
+            <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-ink">
+              <label className="inline-flex cursor-pointer items-center gap-1.5">
+                <input
+                  type="checkbox"
+                  checked={ocrOptions.stripPageNumbers}
+                  onChange={(e) =>
+                    setOcrOptions((prev) => ({
+                      ...prev,
+                      stripPageNumbers: e.target.checked,
+                    }))
+                  }
+                  className="h-3.5 w-3.5 rounded text-primary"
+                />
+                Sayfa numaralarını temizle
+              </label>
+              <label className="inline-flex cursor-pointer items-center gap-1.5">
+                <input
+                  type="checkbox"
+                  checked={ocrOptions.detectShortHeadings}
+                  onChange={(e) =>
+                    setOcrOptions((prev) => ({
+                      ...prev,
+                      detectShortHeadings: e.target.checked,
+                    }))
+                  }
+                  className="h-3.5 w-3.5 rounded text-primary"
+                />
+                Boş satır arası kısa başlıkları algıla
+              </label>
+              <label className="inline-flex cursor-pointer items-center gap-1.5">
+                <input
+                  type="checkbox"
+                  checked={ocrOptions.joinWrappedLines}
+                  onChange={(e) =>
+                    setOcrOptions((prev) => ({
+                      ...prev,
+                      joinWrappedLines: e.target.checked,
+                    }))
+                  }
+                  className="h-3.5 w-3.5 rounded text-primary"
+                />
+                Satır sonu kırılmalarını birleştir
+              </label>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => runOcrParse()}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-primary px-4 py-2 text-xs font-bold text-white shadow-sm hover:bg-primary-dark"
+            >
+              <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+              Bölümleri Otomatik Ayrıştır
+            </button>
+          </div>
+
+          {/* Canlı Önizleme + 1 Tıkla Başlık/Paragraf Düzeltme */}
+          {ocrBlocks.length > 0 && (
+            <div className="space-y-3 border-t border-cream-border pt-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h3 className="text-sm font-black text-ink">
+                    Önizleme ve Hızlı Düzeltme
+                  </h3>
+                  <p className="text-xs text-surface-muted">
+                    Yanlış algılanan satırı tek tıkla{" "}
+                    <strong>Başlık ↔ Paragraf</strong> yapabilir veya
+                    silebilirsiniz.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={applyOcrBlocksToForm}
+                  className="inline-flex items-center gap-1.5 rounded-xl border-2 border-[#C88E26] bg-gradient-to-b from-[#F8DC95] via-[#EBB951] to-[#D99B2E] px-4 py-2 text-xs font-black text-[#0F2A4A] shadow-[0_3px_0_#9A6B1A] hover:brightness-105"
+                >
+                  <Check className="h-4 w-4" aria-hidden="true" />
+                  Bölümleri Forma Aktar (
+                  {ocrBlocksToChapters(ocrBlocks).length} Bölüm)
+                </button>
+              </div>
+
+              <ul className="max-h-[420px] space-y-2 overflow-y-auto pe-1">
+                {ocrBlocks.map((block) => (
+                  <li
+                    key={block.id}
+                    className={`flex items-start justify-between gap-3 rounded-xl border p-3 ${
+                      block.kind === "heading"
+                        ? "border-primary/40 bg-primary-light/40"
+                        : "border-cream-border bg-surface/60"
+                    }`}
+                  >
+                    <div className="flex shrink-0 items-center gap-1">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setOcrBlocks((prev) =>
+                            prev.map((item) =>
+                              item.id === block.id
+                                ? {
+                                    ...item,
+                                    kind:
+                                      item.kind === "heading"
+                                        ? "paragraph"
+                                        : "heading",
+                                  }
+                                : item,
+                            ),
+                          )
+                        }
+                        className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-bold transition-colors ${
+                          block.kind === "heading"
+                            ? "bg-primary text-white hover:bg-primary-dark"
+                            : "border border-cream-border bg-white text-surface-muted hover:border-primary hover:text-primary"
+                        }`}
+                      >
+                        <Heading className="h-3 w-3" aria-hidden="true" />
+                        {block.kind === "heading" ? "Başlık" : "Paragraf"}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setOcrBlocks((prev) =>
+                            prev.filter((item) => item.id !== block.id),
+                          )
+                        }
+                        aria-label="Satırı sil"
+                        className="rounded-lg p-1 text-surface-muted hover:bg-red-50 hover:text-red-500"
+                      >
+                        <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                      </button>
+                    </div>
+
+                    <p
+                      dir="rtl"
+                      className={`font-arabic flex-1 text-right leading-relaxed text-ink ${
+                        block.kind === "heading"
+                          ? "text-base font-bold text-primary"
+                          : "text-sm"
+                      }`}
+                    >
+                      {block.text}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      ) : (
+        /* ============================================================
+           SEKME 3: JSON YÜKLE / YAPIŞTIR + HAZIR AI ŞABLONU
+           ============================================================ */
+        <div className="space-y-5 rounded-2xl border border-cream-border bg-white p-6 shadow-sm">
+          {/* Hazır AI Prompt Şablonu Kutusu */}
+          <div className="rounded-2xl border border-[#DFCEAE] bg-[#FAF6EE] p-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="min-w-0">
+                <p className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-primary">
+                  <Sparkles className="h-3.5 w-3.5 text-[#C88E26]" aria-hidden="true" />
+                  Tek Tıkla Hazır AI Şablonu (Çeviri + Sözlük + Arapça Test)
+                </p>
+                <p className="mt-1 text-xs leading-relaxed text-surface-muted">
+                  Seviyeyi seçip şablonu kopyalayın, Gemini/Claude sohbetine
+                  yapıştırıp sonuna kitap metninizi ekleyin. Çıkan JSON’ı aşağıya
+                  yükleyin veya yapıştırın.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <select
+                  value={promptMadrasaSlug}
+                  onChange={(e) => setPromptMadrasaSlug(e.target.value)}
+                  aria-label="Şablon için medrese seviyesi"
+                  className="rounded-xl border border-cream-border bg-white px-3 py-2 text-xs font-bold text-ink"
+                >
+                  {MADRASA_LEVELS.map((m) => (
+                    <option key={m.slug} value={m.slug}>
+                      Sv.{m.level} — {m.shortNameTr}
+                    </option>
+                  ))}
+                </select>
+                <button
+                  type="button"
+                  onClick={() => void copyAiPrompt()}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-primary px-3.5 py-2 text-xs font-bold text-white shadow-sm transition-colors hover:bg-primary-dark"
+                >
+                  {promptCopied ? (
+                    <>
+                      <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                      Kopyalandı
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                      AI Şablonunu Kopyala
+                    </>
+                  )}
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 className="text-base font-black text-ink">
+                JSON Dosyası Yükle veya Yapıştır
+              </h2>
+              <p className="text-xs text-surface-muted">
+                Hazırlanan kitap JSON’unu doğrudan dosya olarak seçebilir veya
+                aşağıya yapıştırabilirsiniz.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <input
+                ref={jsonFileInputRef}
+                type="file"
+                accept=".json,application/json"
+                onChange={(e) => void handleJsonFileChange(e)}
+                className="hidden"
+              />
+              <button
+                type="button"
+                onClick={() => jsonFileInputRef.current?.click()}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-cream-border bg-surface px-3 py-1.5 text-xs font-bold text-ink hover:border-primary"
+              >
+                <Upload className="h-3.5 w-3.5" aria-hidden="true" />
+                .json Dosya Seç
+              </button>
+              <button
+                type="button"
+                onClick={() => setJsonInput(SAMPLE_JSON_TEMPLATE)}
+                className="rounded-xl border border-cream-border bg-surface px-3 py-1.5 text-xs font-bold text-ink hover:border-primary"
+              >
+                Örnek Şablonu Doldur
+              </button>
+            </div>
+          </div>
+
+          {/* Anlık JSON Doğrulama Özeti */}
+          {liveJsonPreview.book ? (
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-2.5 text-xs font-semibold text-emerald-900">
+              <span className="inline-flex items-center gap-1.5">
+                <CheckCircle2
+                  className="h-4 w-4 shrink-0 text-emerald-600"
+                  aria-hidden="true"
+                />
+                Geçerli JSON:{" "}
+                <strong>{liveJsonPreview.book.titleTr}</strong> ·{" "}
+                {liveJsonPreview.book.chapters.length} bölüm ·{" "}
+                {liveJsonPreview.book.chapters.reduce(
+                  (sum, c) => sum + c.paragraphs.length,
+                  0,
+                )}{" "}
+                paragraf ·{" "}
+                {Object.keys(liveJsonPreview.book.glossary).length} sözlük ·{" "}
+                {liveJsonPreview.book.flashcards.length} kart ·{" "}
+                {liveJsonPreview.book.quiz.length} soru
+              </span>
+              <button
+                type="button"
+                onClick={() => loadBookIntoForm(liveJsonPreview.book!)}
+                className="rounded-lg bg-white px-2.5 py-1 text-[11px] font-bold text-emerald-800 shadow-sm hover:bg-emerald-100"
+              >
+                Formda Düzenle
+              </button>
+            </div>
+          ) : (
+            <div className="flex items-center gap-2 rounded-xl border border-red-200 bg-red-50 px-3.5 py-2.5 text-xs font-semibold text-red-700">
+              <AlertCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>{liveJsonPreview.error}</span>
+            </div>
+          )}
+
+          <textarea
+            rows={16}
             value={jsonInput}
             onChange={(e) => setJsonInput(e.target.value)}
             spellCheck={false}
             className="w-full rounded-xl border border-cream-border bg-surface p-3.5 font-mono text-xs leading-relaxed text-ink"
           />
 
-          <div className="flex justify-end">
+          <div className="flex flex-wrap items-center justify-end gap-2">
             <button
               type="button"
-              disabled={isPending}
-              onClick={() => handleSaveJson(jsonInput)}
-              className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-primary-dark disabled:opacity-60"
+              disabled={isPending || !liveJsonPreview.book}
+              onClick={() => handleSaveJsonWithPublishOverride(false)}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-cream-border bg-surface px-4 py-2.5 text-xs font-bold text-ink transition-colors hover:border-primary disabled:opacity-50"
+            >
+              Taslak Olarak Kaydet
+            </button>
+            <button
+              type="button"
+              disabled={isPending || !liveJsonPreview.book}
+              onClick={() => handleSaveJsonWithPublishOverride(true)}
+              className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-primary-dark disabled:opacity-50"
             >
               <Save className="h-4 w-4" aria-hidden="true" />
               {isPending ? "Yayınlanıyor..." : "JSON’dan Kaydet ve Yayınla"}
