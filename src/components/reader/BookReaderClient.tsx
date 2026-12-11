@@ -12,7 +12,6 @@ import {
 import Link from "next/link";
 import {
   ArrowLeft,
-  Bookmark,
   BookOpen,
   Check,
   CheckCircle2,
@@ -20,7 +19,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Columns2,
-  Highlighter,
   Languages,
   List,
   Palette,
@@ -30,9 +28,7 @@ import {
   RotateCcw,
   ScrollText,
   SlidersHorizontal,
-  StickyNote,
   Trash2,
-  Volume2,
   X,
 } from "lucide-react";
 import type { MadrasaLevel } from "@/data/madrasas";
@@ -40,7 +36,6 @@ import type {
   BookAnnotationRecord,
   BookChapter,
   BookDocument,
-  BookParagraph,
   BookReadingProgressRecord,
   BookWordLookupResult,
   HighlightColor,
@@ -583,25 +578,6 @@ export default function BookReaderClient({
     [playChunksSequentially, stopSpeaking],
   );
 
-  const toggleSpeakParagraph = useCallback(
-    (para: BookParagraph) => {
-      if (speakingParagraphId === para.id) {
-        stopSpeaking();
-        return;
-      }
-      stopSpeaking();
-      const runId = ttsRunIdRef.current;
-      setSpeakingParagraphId(para.id);
-      const chunks = splitArabicForTts(para.arabic);
-      void playChunksSequentially(chunks, runId).finally(() => {
-        if (ttsRunIdRef.current === runId) {
-          setSpeakingParagraphId(null);
-        }
-      });
-    },
-    [playChunksSequentially, speakingParagraphId, stopSpeaking],
-  );
-
   const toggleSpeakActiveChapter = useCallback(() => {
     if (speakingParagraphId) {
       stopSpeaking();
@@ -845,37 +821,6 @@ export default function BookReaderClient({
     },
     [book.slug, isAuthed, madrasa.slug],
   );
-
-  const toggleParagraphBookmark = (chapterId: string, paragraphId: string) => {
-    const existing = annotations.find(
-      (a) => a.kind === "bookmark" && a.paragraphId === paragraphId,
-    );
-    if (existing) {
-      void deleteAnnotation(existing.id);
-    } else {
-      void addAnnotation({ chapterId, paragraphId, kind: "bookmark" });
-    }
-  };
-
-  const toggleParagraphHighlight = (chapterId: string, paragraphId: string) => {
-    const existing = annotations.find(
-      (a) =>
-        a.kind === "highlight" &&
-        a.paragraphId === paragraphId &&
-        !a.selectedText,
-    );
-    if (existing && existing.color === activeHighlightColor) {
-      void deleteAnnotation(existing.id);
-    } else {
-      if (existing) void deleteAnnotation(existing.id);
-      void addAnnotation({
-        chapterId,
-        paragraphId,
-        kind: "highlight",
-        color: activeHighlightColor,
-      });
-    }
-  };
 
   // Rearapça "Bana Özel" kelime ekleme / çıkarma
   const handleSavePersonalWord = async (payload: {
@@ -1857,10 +1802,6 @@ export default function BookReaderClient({
                   <div className="mt-6 space-y-6">
                     {chapter.paragraphs.map((para) => {
                       const tokens = tokenizeArabicParagraph(para.arabic);
-                      const isBookmarked = annotations.some(
-                        (a) =>
-                          a.kind === "bookmark" && a.paragraphId === para.id,
-                      );
                       const paragraphHighlight = annotations.find(
                         (a) =>
                           a.kind === "highlight" &&
@@ -2068,12 +2009,12 @@ export default function BookReaderClient({
                             )}
                           </p>
 
-                          {/* İnce Paragraf Araç Şeridi */}
-                          <div
-                            data-reader-interactive="true"
-                            className={`mt-2 flex flex-wrap items-center justify-end gap-1.5 text-[11px] ${theme.muted}`}
-                          >
-                            {para.turkish && (
+                          {/* Sadece Türkçe çeviri varsa açılır-kapanır Çeviri tuşu */}
+                          {para.turkish && (
+                            <div
+                              data-reader-interactive="true"
+                              className={`mt-2 flex flex-wrap items-center justify-end gap-1.5 text-[11px] ${theme.muted}`}
+                            >
                               <button
                                 type="button"
                                 onClick={() =>
@@ -2091,73 +2032,8 @@ export default function BookReaderClient({
                                 <Languages className="h-3 w-3" aria-hidden="true" />
                                 Çeviri
                               </button>
-                            )}
-
-                            <button
-                              type="button"
-                              onClick={() => toggleSpeakParagraph(para)}
-                              title="Paragrafı sesli dinle"
-                              className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 font-bold transition-colors ${
-                                isSpeaking
-                                  ? "border-[#E5A93C] bg-[#E5A93C]/20 text-[#C88E26]"
-                                  : `${theme.border} opacity-75 hover:opacity-100`
-                              }`}
-                            >
-                              <Volume2 className="h-3 w-3" aria-hidden="true" />
-                              {isSpeaking ? "Durdur" : "Dinle"}
-                            </button>
-
-                            <button
-                              type="button"
-                              onClick={() =>
-                                toggleParagraphHighlight(chapter.id, para.id)
-                              }
-                              title="Paragrafı vurgula"
-                              className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 font-bold transition-colors ${
-                                paragraphHighlight
-                                  ? "border-[#E5A93C] bg-[#E5A93C]/20 text-[#C88E26]"
-                                  : `${theme.border} opacity-75 hover:opacity-100`
-                              }`}
-                            >
-                              <Highlighter className="h-3 w-3" aria-hidden="true" />
-                            </button>
-
-                            <button
-                              type="button"
-                              onClick={() =>
-                                toggleParagraphBookmark(chapter.id, para.id)
-                              }
-                              title="Yer imi ekle/kaldır"
-                              className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 font-bold transition-colors ${
-                                isBookmarked
-                                  ? "border-[#E5A93C] bg-[#E5A93C] text-[#0F2A4A]"
-                                  : `${theme.border} opacity-75 hover:opacity-100`
-                              }`}
-                            >
-                              <Bookmark className="h-3 w-3" aria-hidden="true" />
-                            </button>
-
-                            <button
-                              type="button"
-                              onClick={() => {
-                                setEditingNoteParagraphId((prev) =>
-                                  prev === para.id ? null : para.id,
-                                );
-                                setNoteDraft("");
-                              }}
-                              title="Kişisel not ekle"
-                              className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 font-bold transition-colors ${
-                                paragraphNotes.length > 0
-                                  ? "border-[#1D4E89] text-[#3B82C4]"
-                                  : `${theme.border} opacity-75 hover:opacity-100`
-                              }`}
-                            >
-                              <StickyNote className="h-3 w-3" aria-hidden="true" />
-                              {paragraphNotes.length > 0 && (
-                                <span>{paragraphNotes.length}</span>
-                              )}
-                            </button>
-                          </div>
+                            </div>
+                          )}
 
                           {/* Açılır-Kapanır Türkçe Çeviri */}
                           {para.turkish && translationVisible && (
