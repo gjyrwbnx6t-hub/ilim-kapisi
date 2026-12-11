@@ -8,6 +8,7 @@ import { signOut } from "@/app/auth/actions";
 import { useGamification } from "@/components/gamification/GamificationProvider";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
 import type { DepartmentAccessState } from "@/lib/department-access";
+import { GARIB_PUBLIC_OPEN } from "@/lib/garib-types";
 import type { GamificationCompactSummary } from "@/lib/gamification-types";
 
 const baseLinks = [
@@ -117,8 +118,33 @@ export default function NavLinks({
   const renderLinks = (onNavigate?: () => void, stacked = false) =>
     links.map((link) => {
       const active = isActive(link.href);
-      const locked = isLockedLink(link.href);
+      const isGaribDisabled =
+        link.href === "/garibul-kuran-vel-hadis" &&
+        !GARIB_PUBLIC_OPEN &&
+        !isTeacher;
+      const locked = isGaribDisabled || isLockedLink(link.href);
       const label = copy.nav[link.labelKey];
+
+      if (isGaribDisabled) {
+        return (
+          <li key={link.href}>
+            <span
+              aria-disabled="true"
+              title={language === "ar" ? "قريباً — قيد الإعداد" : "Kilitli — Hazırlanıyor"}
+              className={`relative flex cursor-not-allowed select-none items-center gap-1.5 font-medium text-slate-400/70 ${
+                stacked ? "py-3 text-lg" : ""
+              }`}
+            >
+              <span>{label}</span>
+              <Lock
+                className="h-3.5 w-3.5 shrink-0 text-gold/80"
+                aria-label={language === "ar" ? "مقفل" : "Kilitli"}
+              />
+            </span>
+          </li>
+        );
+      }
+
       return (
         <li key={link.href}>
           <Link

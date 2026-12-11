@@ -10,6 +10,7 @@ import {
 } from "@/components/layout/RouteShells";
 import GamificationProvider from "@/components/gamification/GamificationProvider";
 import SitePreferencesProvider from "@/components/settings/SitePreferencesProvider";
+import { GARIB_PUBLIC_OPEN } from "@/lib/garib-types";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -63,7 +64,14 @@ export default function RootLayout({
                 </Suspense>
               </RouteHeaderShell>
               <RouteMainShell>{children}</RouteMainShell>
-              <Suspense fallback={<BottomGameNav rearapcaDueCount={0} />}>
+              <Suspense
+                fallback={
+                  <BottomGameNav
+                    rearapcaDueCount={0}
+                    garibLocked={!GARIB_PUBLIC_OPEN}
+                  />
+                }
+              >
                 <AppBottomNav />
               </Suspense>
             </GamificationProvider>

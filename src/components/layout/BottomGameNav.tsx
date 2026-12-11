@@ -8,6 +8,7 @@ import {
   BookMarked,
   Compass,
   Layers3,
+  Lock,
   ShieldCheck,
 } from "lucide-react";
 import { isBookReaderRoute } from "@/components/layout/RouteShells";
@@ -15,6 +16,7 @@ import { useSitePreferences } from "@/components/settings/SitePreferencesProvide
 
 interface BottomGameNavProps {
   rearapcaDueCount?: number;
+  garibLocked?: boolean;
 }
 
 const TABS = [
@@ -62,6 +64,7 @@ const TABS = [
 
 export default function BottomGameNav({
   rearapcaDueCount = 0,
+  garibLocked = false,
 }: BottomGameNavProps) {
   const pathname = usePathname();
   const { language, direction } = useSitePreferences();
@@ -89,11 +92,35 @@ export default function BottomGameNav({
       <div className="mx-auto grid max-w-2xl grid-cols-5 items-end gap-1 px-1.5 pb-[max(0.45rem,env(safe-area-inset-bottom))] pt-1.5 sm:px-3">
         {TABS.map((tab) => {
           const Icon = tab.icon;
+          const isLocked =
+            tab.href === "/garibul-kuran-vel-hadis" && garibLocked;
           const active =
-            tab.href === "/"
+            !isLocked &&
+            (tab.href === "/"
               ? effectivePath === "/"
-              : effectivePath.startsWith(tab.href);
+              : effectivePath.startsWith(tab.href));
           const label = isAr ? tab.labelAr : tab.labelTr;
+
+          if (isLocked) {
+            return (
+              <div
+                key={tab.href}
+                aria-disabled="true"
+                title={isAr ? "قريباً — قيد الإعداد" : "Kilitli — Hazırlanıyor"}
+                className="relative flex cursor-not-allowed select-none flex-col items-center justify-center rounded-2xl px-1 py-1.5 text-[#8BA6C4]/75 opacity-75"
+              >
+                <span className="relative flex items-center justify-center">
+                  <Icon className="h-5 w-5" aria-hidden="true" />
+                  <span className="absolute -right-2 -top-1.5 flex h-4 w-4 items-center justify-center rounded-full border border-[#E5A93C]/80 bg-[#0F2A4A] text-[#F4CC76] shadow-sm">
+                    <Lock className="h-2.5 w-2.5" aria-hidden="true" />
+                  </span>
+                </span>
+                <span className="mt-1 truncate text-[10px] font-bold tracking-tight sm:text-[11px]">
+                  {label}
+                </span>
+              </div>
+            );
+          }
 
           return (
             <Link
