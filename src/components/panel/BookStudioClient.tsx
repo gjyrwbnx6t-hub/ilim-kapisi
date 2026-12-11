@@ -7,6 +7,7 @@ import {
   BookOpen,
   Check,
   CheckCircle2,
+  Clock,
   Code2,
   Copy,
   ExternalLink,
@@ -21,6 +22,12 @@ import {
   Upload,
 } from "lucide-react";
 import { MADRASA_LEVELS } from "@/data/madrasas";
+import {
+  countBookArabicWords,
+  estimateBookReadingMinutes,
+  generateAutoBookSummary,
+  resolveMadrasaLevelNumber,
+} from "@/lib/book-estimation";
 import {
   buildBookAiPrompt,
   DEFAULT_OCR_PARSE_OPTIONS,
@@ -148,7 +155,6 @@ export default function BookStudioClient({
   const [author, setAuthor] = useState("");
   const [summaryTr, setSummaryTr] = useState("");
   const [coverColor, setCoverColor] = useState<string>(COVER_SWATCHES[0]);
-  const [estimatedMinutes, setEstimatedMinutes] = useState("8");
   const [published, setPublished] = useState(true);
   const [chapters, setChapters] = useState<BookChapter[]>([
     {
@@ -197,6 +203,17 @@ export default function BookStudioClient({
   const activePromptMadrasa =
     MADRASA_LEVELS.find((m) => m.slug === promptMadrasaSlug) ?? MADRASA_LEVELS[0];
 
+  const formWordCount = useMemo(() => countBookArabicWords(chapters), [chapters]);
+  const autoDuration = useMemo(
+    () =>
+      estimateBookReadingMinutes({
+        wordCount: formWordCount,
+        madrasaLevel: resolveMadrasaLevelNumber(madrasaSlug),
+        quizCount: quiz.length,
+      }),
+    [formWordCount, madrasaSlug, quiz.length],
+  );
+
   const loadBookIntoForm = (book: BookDocument) => {
     setMadrasaSlug(book.madrasaSlug);
     setTitleTr(book.titleTr);
@@ -205,7 +222,6 @@ export default function BookStudioClient({
     setAuthor(book.author ?? "");
     setSummaryTr(book.summaryTr);
     setCoverColor(book.coverColor);
-    setEstimatedMinutes(String(book.estimatedMinutes));
     setPublished(book.published);
     setChapters(book.chapters);
     setGlossary(book.glossary ?? {});
@@ -222,6 +238,15 @@ export default function BookStudioClient({
 
   const buildJsonFromForm = () => {
     const cleanSlug = slug.trim() || slugifyBookSlug(titleTr);
+    const resolvedSummary =
+      summaryTr.trim() ||
+      generateAutoBookSummary({
+        titleTr,
+        madrasaSlug,
+        chapters,
+        quizCount: quiz.length,
+        flashcardCount: flashcards.length,
+      });
     return JSON.stringify(
       {
         slug: cleanSlug,
@@ -229,9 +254,9 @@ export default function BookStudioClient({
         titleAr: titleAr.trim(),
         titleTr: titleTr.trim(),
         author: author.trim() || undefined,
-        summaryTr: summaryTr.trim() || "Dereceli Arapça okuma metni.",
+        summaryTr: resolvedSummary,
         coverColor,
-        estimatedMinutes: Math.max(1, Number.parseInt(estimatedMinutes, 10) || 8),
+        estimatedMinutes: autoDuration.baseMinutes,
         published,
         chapters,
         glossary,
@@ -287,20 +312,21 @@ export default function BookStudioClient({
       return;
     }
     setChapters(parsedChapters);
-    const totalWords = parsedChapters.reduce(
-      (sum, ch) =>
-        sum +
-        ch.paragraphs.reduce(
-          (pSum, p) => pSum + p.arabic.split(/\s+/).filter(Boolean).length,
-          0,
-        ),
-      0,
-    );
-    setEstimatedMinutes(String(Math.max(3, Math.round(totalWords / 85))));
+    if (!summaryTr.trim()) {
+      setSummaryTr(
+        generateAutoBookSummary({
+          titleTr,
+          madrasaSlug,
+          chapters: parsedChapters,
+          quizCount: quiz.length,
+          flashcardCount: flashcards.length,
+        }),
+      );
+    }
     setTab("form");
     setStatusMessage({
       type: "ok",
-      text: `${parsedChapters.length} bölüm forma aktarıldı. Kitap başlığını ve seviyesini kontrol edip yayınlayabilirsiniz.`,
+      text: `${parsedChapters.length} bölüm forma aktarıldı; tahmini süre ve özet otomatik hesaplandı.`,
     });
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -553,19 +579,20 @@ export default function BookStudioClient({
               />
             </div>
 
-            <div className="flex flex-wrap items-end gap-4">
-              <div className="w-28">
-                <label className="block text-xs font-bold text-surface-muted">
-                  Tahmini Süre (dk)
-                </label>
-                <input
-                  type="number"
-                  min={1}
-                  max={600}
-                  value={estimatedMinutes}
-                  onChange={(e) => setEstimatedMinutes(e.target.value)}
-                  className="mt-1.5 w-full rounded-xl border border-cream-border bg-surface px-3 py-2.5 text-sm font-bold text-ink"
-                />
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div className="min-w-[180px] flex-1">
+                <span className="block text-xs font-bold text-surface-muted">
+                  Tahmini Okuma Süresi (Otomatik)
+                </span>
+                <div className="mt-1.5 flex items-center gap-2 rounded-xl border border-cream-border bg-surface px-3 py-2 text-xs text-ink">
+                  <Clock className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+                  <span className="font-black">
+                    ~{autoDuration.baseMinutes} dk
+                  </span>
+                  <span className="text-[11px] text-surface-muted">
+                    ({formWordCount} kelime · öğrenci hızına göre uyarlanır)
+                  </span>
+                </div>
               </div>
 
               <div>
@@ -593,14 +620,34 @@ export default function BookStudioClient({
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-surface-muted">
-              Kısa Özet (Kitap Önizleme Modalında görünür)
-            </label>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <label className="block text-xs font-bold text-surface-muted">
+                Kısa Özet (Boş bırakılırsa metinden otomatik üretilir, dilerseniz kendiniz yazabilirsiniz)
+              </label>
+              <button
+                type="button"
+                onClick={() =>
+                  setSummaryTr(
+                    generateAutoBookSummary({
+                      titleTr,
+                      madrasaSlug,
+                      chapters,
+                      quizCount: quiz.length,
+                      flashcardCount: flashcards.length,
+                    }),
+                  )
+                }
+                className="inline-flex items-center gap-1 rounded-lg border border-cream-border bg-surface px-2.5 py-1 text-[11px] font-bold text-primary transition-colors hover:border-primary hover:bg-primary-light/50"
+              >
+                <Sparkles className="h-3 w-3" aria-hidden="true" />
+                Otomatik Özet Oluştur
+              </button>
+            </div>
             <textarea
               rows={2}
               value={summaryTr}
               onChange={(e) => setSummaryTr(e.target.value)}
-              placeholder="Bu kitapta neler yer alıyor?"
+              placeholder="İsterseniz kendiniz yazın ya da yukarıdan otomatik oluşturun..."
               className="mt-1.5 w-full rounded-xl border border-cream-border bg-surface px-3 py-2.5 text-sm text-ink"
             />
           </div>

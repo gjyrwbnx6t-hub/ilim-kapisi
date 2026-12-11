@@ -4,7 +4,10 @@ import Breadcrumb from "@/components/layout/Breadcrumb";
 import LibraryBookshelfView from "@/components/library/LibraryBookshelfView";
 import { MADRASA_LEVELS, getMadrasaBySlug } from "@/data/madrasas";
 import { getBooksByMadrasa, toBookShelfSummary } from "@/lib/books-store";
-import { fetchUserMadrasaProgressMap } from "@/lib/book-reading-store";
+import {
+  fetchStudentReadingPaceProfile,
+  fetchUserMadrasaProgressMap,
+} from "@/lib/book-reading-store";
 import { getRequestAuth } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
@@ -44,10 +47,13 @@ export default async function MadrasaLibraryPage({
     getRequestAuth(),
   ]);
 
-  const serverProgressBySlug =
+  const [serverProgressBySlug, studentPaceProfile] =
     supabase && user
-      ? await fetchUserMadrasaProgressMap(supabase, user.id, madrasa.slug)
-      : {};
+      ? await Promise.all([
+          fetchUserMadrasaProgressMap(supabase, user.id, madrasa.slug),
+          fetchStudentReadingPaceProfile(supabase, user.id),
+        ])
+      : [{}, null];
 
   return (
     <div className="flex flex-1 flex-col">
@@ -62,6 +68,7 @@ export default async function MadrasaLibraryPage({
         madrasa={madrasa}
         books={books.map(toBookShelfSummary)}
         serverProgressBySlug={serverProgressBySlug}
+        studentPaceProfile={studentPaceProfile}
       />
     </div>
   );

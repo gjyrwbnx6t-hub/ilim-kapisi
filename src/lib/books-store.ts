@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
+import { countBookArabicWords } from "@/lib/book-estimation";
 import {
   parseAndValidateBookPayload,
   type BookDocument,
@@ -149,6 +150,7 @@ export function toBookShelfSummary(book: BookDocument): BookShelfSummary {
     summaryAr: book.summaryAr,
     coverColor: book.coverColor,
     estimatedMinutes: book.estimatedMinutes,
+    wordCount: countBookArabicWords(book.chapters),
     chapterCount: book.chapters.length,
     chapters: book.chapters.map((ch) => ({
       id: ch.id,

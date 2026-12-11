@@ -1,4 +1,5 @@
 import { createClient } from "@/lib/supabase/server";
+import type { StudentReadingPaceProfile } from "@/lib/book-estimation";
 import type {
   BookAnnotationRecord,
   BookReadingProgressRecord,
@@ -265,4 +266,40 @@ export async function fetchReadingStatsMapForStudents(
   }
 
   return map;
+}
+
+/**
+ * Öğrencinin kelime hazinesi, tamamladığı kitap/bölüm sayısı ve seviyesini
+ * toplayarak kişiselleştirilmiş tahmini okuma süresi profili oluşturur.
+ */
+export async function fetchStudentReadingPaceProfile(
+  supabase: SupabaseServerClient,
+  userId: string,
+): Promise<StudentReadingPaceProfile> {
+  const [wordsRes, readingStats, gamificationRes] = await Promise.all([
+    supabase
+      .from("rearapca_word_progress")
+      .select("*", { count: "exact", head: true })
+      .eq("user_id", userId)
+      .in("status", ["learning", "reviewing", "mastered"]),
+    fetchUserReadingStatsSummary(supabase, userId),
+    supabase
+      .from("user_gamification")
+      .select("level")
+      .eq("user_id", userId)
+      .maybeSingle(),
+  ]);
+
+  const gamificationLevel =
+    !gamificationRes.error &&
+    typeof (gamificationRes.data as { level?: unknown } | null)?.level === "number"
+      ? ((gamificationRes.data as { level: number }).level ?? 1)
+      : 1;
+
+  return {
+    learnedWordsCount: wordsRes.error ? 0 : (wordsRes.count ?? 0),
+    completedBooksCount: readingStats.completedBooksCount,
+    completedChaptersCount: readingStats.completedChaptersCount,
+    gamificationLevel,
+  };
 }

@@ -12,6 +12,10 @@ import {
   X,
 } from "lucide-react";
 import type { MadrasaLevel } from "@/data/madrasas";
+import {
+  estimateBookReadingMinutes,
+  type StudentReadingPaceProfile,
+} from "@/lib/book-estimation";
 import type {
   BookReadingProgressRecord,
   BookShelfSummary,
@@ -22,6 +26,7 @@ interface BookPreviewModalProps {
   book: BookShelfSummary;
   madrasa: MadrasaLevel;
   progress: BookReadingProgressRecord | null;
+  studentPaceProfile?: StudentReadingPaceProfile | null;
   onClose: () => void;
 }
 
@@ -29,6 +34,7 @@ export default function BookPreviewModal({
   book,
   madrasa,
   progress,
+  studentPaceProfile = null,
   onClose,
 }: BookPreviewModalProps) {
   const { language, direction } = useSitePreferences();
@@ -46,6 +52,14 @@ export default function BookPreviewModal({
   const completedIds = new Set(progress?.completedChapterIds ?? []);
   const hasStarted = progressPercent > 0 || completedIds.size > 0;
   const readerHref = `/kutuphane/${madrasa.slug}/${book.slug}`;
+  const durationEstimate = estimateBookReadingMinutes({
+    wordCount: book.wordCount,
+    madrasaLevel: madrasa.level,
+    quizCount: book.quizCount,
+    studentProfile: studentPaceProfile,
+  });
+  const displayMinutes =
+    book.wordCount > 0 ? durationEstimate.minutes : book.estimatedMinutes;
 
   return (
     <div
@@ -129,9 +143,21 @@ export default function BookPreviewModal({
               <BookOpen className="h-3.5 w-3.5 text-[#F4CC76]" aria-hidden="true" />
               {isAr ? `${book.chapterCount} فصول` : `${book.chapterCount} Bölüm`}
             </span>
-            <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-1">
+            <span
+              title={
+                isAr
+                  ? durationEstimate.labelAr
+                  : `${durationEstimate.labelTr} (${book.wordCount} kelime)`
+              }
+              className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-1"
+            >
               <Clock className="h-3.5 w-3.5 text-[#F4CC76]" aria-hidden="true" />
-              {isAr ? `~${book.estimatedMinutes} د` : `~${book.estimatedMinutes} dk`}
+              {isAr ? `~${displayMinutes} د` : `~${displayMinutes} dk`}
+              {durationEstimate.personalized && (
+                <span className="text-[10px] font-semibold text-[#F7DB9C]">
+                  · {isAr ? durationEstimate.labelAr : durationEstimate.labelTr}
+                </span>
+              )}
             </span>
             {book.quizCount > 0 && (
               <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-1">

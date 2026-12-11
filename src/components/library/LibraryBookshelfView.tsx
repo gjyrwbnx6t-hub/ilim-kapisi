@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { BookOpen, CheckCircle2, Sparkles } from "lucide-react";
 import type { MadrasaLevel } from "@/data/madrasas";
+import type { StudentReadingPaceProfile } from "@/lib/book-estimation";
 import type {
   BookReadingProgressRecord,
   BookShelfSummary,
@@ -219,10 +220,12 @@ export default function LibraryBookshelfView({
   madrasa,
   books,
   serverProgressBySlug = {},
+  studentPaceProfile = null,
 }: {
   madrasa: MadrasaLevel;
   books: BookShelfSummary[];
   serverProgressBySlug?: Record<string, BookReadingProgressRecord>;
+  studentPaceProfile?: StudentReadingPaceProfile | null;
 }) {
   const { language, direction } = useSitePreferences();
   const isAr = language === "ar";
@@ -443,6 +446,7 @@ export default function LibraryBookshelfView({
           book={selectedBook}
           madrasa={madrasa}
           progress={getProgressForBook(selectedBook.slug)}
+          studentPaceProfile={studentPaceProfile}
           onClose={() => setSelectedBook(null)}
         />
       )}

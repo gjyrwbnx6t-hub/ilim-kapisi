@@ -1,3 +1,10 @@
+import {
+  countBookArabicWords,
+  estimateBookReadingMinutes,
+  generateAutoBookSummary,
+  resolveMadrasaLevelNumber,
+} from "./book-estimation";
+
 export interface BookParagraph {
   id: string;
   arabic: string;
@@ -67,6 +74,7 @@ export interface BookShelfSummary {
   summaryAr?: string;
   coverColor: string;
   estimatedMinutes: number;
+  wordCount: number;
   chapterCount: number;
   chapters: Array<{ id: string; titleAr: string; titleTr: string }>;
   quizCount: number;
@@ -291,12 +299,31 @@ export function parseAndValidateBookPayload(
         .filter((item): item is BookQuizQuestion => Boolean(item))
     : [];
 
-  const estimatedRaw = Number(
-    obj.estimatedMinutes ?? obj.estimated_minutes ?? 10,
-  );
-  const estimatedMinutes = Number.isFinite(estimatedRaw)
-    ? Math.max(1, Math.min(600, Math.round(estimatedRaw)))
-    : 10;
+  const autoMinutes = estimateBookReadingMinutes({
+    wordCount: countBookArabicWords(chapters),
+    madrasaLevel: resolveMadrasaLevelNumber(madrasaSlug),
+    quizCount: quiz.length,
+  }).baseMinutes;
+  const rawEstValue = obj.estimatedMinutes ?? obj.estimated_minutes;
+  const estimatedRaw =
+    rawEstValue !== undefined && rawEstValue !== null && rawEstValue !== ""
+      ? Number(rawEstValue)
+      : Number.NaN;
+  const estimatedMinutes =
+    Number.isFinite(estimatedRaw) && estimatedRaw > 0
+      ? Math.max(1, Math.min(600, Math.round(estimatedRaw)))
+      : autoMinutes;
+
+  const rawSummaryTr = String(obj.summaryTr ?? obj.summary_tr ?? "").trim();
+  const resolvedSummaryTr =
+    rawSummaryTr ||
+    generateAutoBookSummary({
+      titleTr,
+      madrasaSlug,
+      chapters,
+      quizCount: quiz.length,
+      flashcardCount: flashcards.length,
+    });
 
   return {
     error: null,
@@ -307,9 +334,7 @@ export function parseAndValidateBookPayload(
       titleAr,
       titleTr,
       ...(obj.author ? { author: String(obj.author).trim() } : {}),
-      summaryTr: String(
-        obj.summaryTr ?? obj.summary_tr ?? "Dereceli Arapça okuma metni.",
-      ).trim(),
+      summaryTr: resolvedSummaryTr,
       ...(obj.summaryAr || obj.summary_ar
         ? { summaryAr: String(obj.summaryAr ?? obj.summary_ar).trim() }
         : {}),
