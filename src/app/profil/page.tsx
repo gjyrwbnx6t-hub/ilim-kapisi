@@ -130,9 +130,7 @@ export default async function ProfilPage() {
           </div>
         </div>
 
-        <ProfileGamificationSection summary={gamificationSummary} />
-
-        {/* Kitap Okuma Özeti */}
+        {/* Kitap Okuma İstatistikleri (Üstte) */}
         <section className="mb-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
           <div className="mb-4 flex items-center justify-between gap-2">
             <h2 className="text-lg font-bold text-primary">
@@ -182,6 +180,37 @@ export default async function ProfilPage() {
             </div>
           </div>
         </section>
+
+        {/* Modül Çalışma Süreleri (Üstte) */}
+        <section className="mb-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <h2 className="mb-4 text-lg font-bold text-primary">
+            Modül Çalışma Süreleri
+          </h2>
+          {moduleStudyTimes.length === 0 ? (
+            <p className="text-sm text-surface-muted">
+              Henüz kayıtlı çalışma süresi yok. Rearapça, anahtar kelimeler veya
+              zihin şeması bölümlerinde çalışmaya başlayın.
+            </p>
+          ) : (
+            <ul className="divide-y divide-slate-100">
+              {moduleStudyTimes.map((entry) => (
+                <li
+                  key={entry.moduleLabel}
+                  className="flex items-center justify-between gap-4 py-3 text-sm"
+                >
+                  <p className="font-semibold text-slate-800">
+                    {entry.moduleLabel}
+                  </p>
+                  <span className="shrink-0 rounded-lg bg-primary-light px-3 py-1.5 text-sm font-bold text-primary">
+                    {formatStudyDuration(entry.totalSeconds)}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+
+        <ProfileGamificationSection summary={gamificationSummary} />
 
         <section className="mb-6">
           <RearapcaAnalyticsPanel />
@@ -248,34 +277,6 @@ export default async function ProfilPage() {
             )}
           </section>
         </div>
-
-        <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-          <h2 className="mb-4 text-lg font-bold text-primary">
-            Modül Çalışma Süreleri
-          </h2>
-          {moduleStudyTimes.length === 0 ? (
-            <p className="text-sm text-surface-muted">
-              Henüz kayıtlı çalışma süresi yok. Rearapça, anahtar kelimeler veya
-              zihin şeması bölümlerinde çalışmaya başlayın.
-            </p>
-          ) : (
-            <ul className="divide-y divide-slate-100">
-              {moduleStudyTimes.map((entry) => (
-                <li
-                  key={entry.moduleLabel}
-                  className="flex items-center justify-between gap-4 py-3 text-sm"
-                >
-                  <p className="font-semibold text-slate-800">
-                    {entry.moduleLabel}
-                  </p>
-                  <span className="shrink-0 rounded-lg bg-primary-light px-3 py-1.5 text-sm font-bold text-primary">
-                    {formatStudyDuration(entry.totalSeconds)}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
       </div>
     </>
   );

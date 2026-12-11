@@ -4,6 +4,8 @@ import { useMemo, useState } from "react";
 import {
   Award,
   BookOpen,
+  ChevronDown,
+  ChevronUp,
   ClipboardCheck,
   Compass,
   Flame,
@@ -98,70 +100,11 @@ function BadgeIcon({
   }
 }
 
-function formatLedgerLabel(
-  source: string,
-  action: string,
-  isAr: boolean,
-): string {
-  const key = `${source}:${action}`;
-  const map: Record<string, { tr: string; ar: string }> = {
-    "rearapca:first_learned": {
-      tr: "Rearapça — Yeni kelime öğrenildi",
-      ar: "Rearapça — تعلّم كلمة جديدة",
-    },
-    "rearapca:review_success": {
-      tr: "Rearapça — Tekrar tamamlandı",
-      ar: "Rearapça — إتمام مراجعة",
-    },
-    "rearapca:mastered": {
-      tr: "Rearapça — Kalıcı ezber tamamlandı",
-      ar: "Rearapça — إتقان كلمة",
-    },
-    "rearapca:daily_goal": {
-      tr: "Rearapça — Günlük hedef bonusu",
-      ar: "Rearapça — مكافأة الهدف اليومي",
-    },
-    "course_vocab:unit_test": {
-      tr: "Ders Kelimeleri — Ünite testi",
-      ar: "مفردات الدروس — اختبار وحدة",
-    },
-    "course_vocab:unit_test_high_score": {
-      tr: "Ders Kelimeleri — Yüksek başarı testi",
-      ar: "مفردات الدروس — اختبار بتفوق",
-    },
-    "mindmap:week_explored": {
-      tr: "Zihin Şeması — Yeni hafta keşfi",
-      ar: "الخريطة الذهنية — استكشاف أسبوع",
-    },
-    "streak:daily_streak": {
-      tr: "Günlük çalışma serisi bonusu",
-      ar: "مكافأة السلسلة اليومية",
-    },
-    "streak:daily_streak_bonus": {
-      tr: "7+ gün seri bonusu",
-      ar: "مكافأة سلسلة 7+ أيام",
-    },
-  };
-
-  const match = map[key];
-  if (match) return isAr ? match.ar : match.tr;
-  return isAr ? "نشاط علمي" : "İlmi çalışma";
-}
-
 function formatShortDate(iso: string, isAr: boolean): string {
   return new Date(iso).toLocaleDateString(isAr ? "ar" : "tr-TR", {
     day: "numeric",
     month: "short",
     year: "numeric",
-  });
-}
-
-function formatDateTime(iso: string, isAr: boolean): string {
-  return new Date(iso).toLocaleString(isAr ? "ar" : "tr-TR", {
-    day: "2-digit",
-    month: "short",
-    hour: "2-digit",
-    minute: "2-digit",
   });
 }
 
@@ -184,6 +127,7 @@ export default function ProfileGamificationSection({
   const { language, direction } = useSitePreferences();
   const isAr = language === "ar";
   const [category, setCategory] = useState<FilterOption>("all");
+  const [badgesOpen, setBadgesOpen] = useState(false);
 
   const filteredBadges = useMemo(() => {
     const list =
@@ -350,13 +294,18 @@ export default function ProfileGamificationSection({
         </div>
       </div>
 
-      {/* Rozet Vitrini */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <h2 className="text-lg font-bold text-primary">
-              {isAr ? "معرض الأوسمة" : "Rozet Vitrini"}
-            </h2>
+      {/* Rozet Vitrini (Açılır-Kapanır) */}
+      <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+        <div className="flex items-center justify-between gap-3">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <h2 className="text-lg font-bold text-primary">
+                {isAr ? "معرض الأوسمة" : "Rozet Vitrini"}
+              </h2>
+              <span className="rounded-full bg-primary-light px-2.5 py-0.5 text-xs font-bold text-primary">
+                {summary.unlockedBadgeCount} / {summary.totalBadgeCount}
+              </span>
+            </div>
             <p className="mt-0.5 text-xs text-surface-muted">
               {isAr
                 ? "الأوسمة المفتوحة وتقدّمك نحو الأوسمة القادمة"
@@ -364,141 +313,138 @@ export default function ProfileGamificationSection({
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-1.5">
-            {FILTER_ORDER.map((item) => {
-              const active = category === item;
-              const label =
-                item === "all"
-                  ? isAr
-                    ? "الكل"
-                    : "Tümü"
-                  : isAr
-                    ? BADGE_CATEGORY_LABELS[item].ar
-                    : BADGE_CATEGORY_LABELS[item].tr;
-
-              return (
-                <button
-                  key={item}
-                  type="button"
-                  onClick={() => setCategory(item)}
-                  className={`rounded-full px-3 py-1 text-xs font-semibold transition-colors ${
-                    active
-                      ? "bg-primary text-white"
-                      : "bg-slate-100 text-slate-600 hover:bg-slate-200"
-                  }`}
-                >
-                  {label}
-                </button>
-              );
-            })}
-          </div>
+          <button
+            type="button"
+            onClick={() => setBadgesOpen((prev) => !prev)}
+            aria-expanded={badgesOpen}
+            className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-cream-border bg-surface px-3.5 py-2 text-xs font-bold text-ink transition-colors hover:border-primary/60 hover:bg-primary-light/50"
+          >
+            <span>
+              {badgesOpen
+                ? isAr
+                  ? "إخفاء"
+                  : "Gizle"
+                : isAr
+                  ? "عرض"
+                  : "Göster"}
+            </span>
+            {badgesOpen ? (
+              <ChevronUp className="h-4 w-4" aria-hidden="true" />
+            ) : (
+              <ChevronDown className="h-4 w-4" aria-hidden="true" />
+            )}
+          </button>
         </div>
 
-        <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {filteredBadges.map((badge) => {
-            const tierStyle = TIER_STYLES[badge.tier];
-            const title = isAr ? badge.titleAr : badge.titleTr;
-            const description = isAr ? badge.descriptionAr : badge.descriptionTr;
+        {badgesOpen && (
+          <div className="mt-4 border-t border-slate-100 pt-4">
+            <div className="flex flex-wrap gap-1.5">
+              {FILTER_ORDER.map((item) => {
+                const active = category === item;
+                const label =
+                  item === "all"
+                    ? isAr
+                      ? "الكل"
+                      : "Tümü"
+                    : isAr
+                      ? BADGE_CATEGORY_LABELS[item].ar
+                      : BADGE_CATEGORY_LABELS[item].tr;
 
-            return (
-              <article
-                key={badge.id}
-                className={`flex flex-col justify-between rounded-xl border p-4 transition-colors ${
-                  badge.unlocked
-                    ? tierStyle.ring
-                    : "border-slate-200 bg-slate-50 opacity-80"
-                }`}
-              >
-                <div className="flex items-start gap-3">
-                  <span
-                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${
-                      badge.unlocked
-                        ? tierStyle.iconBg
-                        : "bg-slate-200 text-slate-500"
+                return (
+                  <button
+                    key={item}
+                    type="button"
+                    onClick={() => setCategory(item)}
+                    className={`rounded-full px-3 py-1 text-xs font-semibold transition-colors ${
+                      active
+                        ? "bg-primary text-white"
+                        : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                     }`}
                   >
-                    {badge.unlocked ? (
-                      <BadgeIcon name={badge.icon} className="h-5 w-5" />
-                    ) : (
-                      <Lock className="h-4 w-4" aria-hidden="true" />
-                    )}
-                  </span>
+                    {label}
+                  </button>
+                );
+              })}
+            </div>
 
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center justify-between gap-2">
-                      <h3 className="truncate text-sm font-bold text-slate-900">
-                        {title}
-                      </h3>
-                      <span className="shrink-0 rounded-full bg-white/80 px-2 py-0.5 text-[10px] font-bold text-slate-600">
-                        {isAr ? tierStyle.labelAr : tierStyle.labelTr}
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {filteredBadges.map((badge) => {
+                const tierStyle = TIER_STYLES[badge.tier];
+                const title = isAr ? badge.titleAr : badge.titleTr;
+                const description = isAr ? badge.descriptionAr : badge.descriptionTr;
+
+                return (
+                  <article
+                    key={badge.id}
+                    className={`flex flex-col justify-between rounded-xl border p-4 transition-colors ${
+                      badge.unlocked
+                        ? tierStyle.ring
+                        : "border-slate-200 bg-slate-50 opacity-80"
+                    }`}
+                  >
+                    <div className="flex items-start gap-3">
+                      <span
+                        className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${
+                          badge.unlocked
+                            ? tierStyle.iconBg
+                            : "bg-slate-200 text-slate-500"
+                        }`}
+                      >
+                        {badge.unlocked ? (
+                          <BadgeIcon name={badge.icon} className="h-5 w-5" />
+                        ) : (
+                          <Lock className="h-4 w-4" aria-hidden="true" />
+                        )}
                       </span>
-                    </div>
-                    <p className="mt-1 text-xs leading-relaxed text-surface-muted">
-                      {description}
-                    </p>
-                  </div>
-                </div>
 
-                <div className="mt-3 pt-2">
-                  {badge.unlocked ? (
-                    <p className="text-[11px] font-semibold text-primary">
-                      {badge.unlockedAt
-                        ? `${isAr ? "فُتح في" : "Kazanıldı"} · ${formatShortDate(badge.unlockedAt, isAr)}`
-                        : isAr
-                          ? "مفتوح"
-                          : "Kazanıldı"}
-                    </p>
-                  ) : (
-                    <div>
-                      <div className="mb-1 flex items-center justify-between text-[11px] text-surface-muted">
-                        <span>
-                          {badge.current} / {badge.target}
-                        </span>
-                        <span>%{badge.progressPercent}</span>
-                      </div>
-                      <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-200">
-                        <div
-                          className="h-full rounded-full bg-primary"
-                          style={{ width: `${badge.progressPercent}%` }}
-                        />
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center justify-between gap-2">
+                          <h3 className="truncate text-sm font-bold text-slate-900">
+                            {title}
+                          </h3>
+                          <span className="shrink-0 rounded-full bg-white/80 px-2 py-0.5 text-[10px] font-bold text-slate-600">
+                            {isAr ? tierStyle.labelAr : tierStyle.labelTr}
+                          </span>
+                        </div>
+                        <p className="mt-1 text-xs leading-relaxed text-surface-muted">
+                          {description}
+                        </p>
                       </div>
                     </div>
-                  )}
-                </div>
-              </article>
-            );
-          })}
-        </div>
+
+                    <div className="mt-3 pt-2">
+                      {badge.unlocked ? (
+                        <p className="text-[11px] font-semibold text-primary">
+                          {badge.unlockedAt
+                            ? `${isAr ? "فُتح في" : "Kazanıldı"} · ${formatShortDate(badge.unlockedAt, isAr)}`
+                            : isAr
+                              ? "مفتوح"
+                              : "Kazanıldı"}
+                        </p>
+                      ) : (
+                        <div>
+                          <div className="mb-1 flex items-center justify-between text-[11px] text-surface-muted">
+                            <span>
+                              {badge.current} / {badge.target}
+                            </span>
+                            <span>%{badge.progressPercent}</span>
+                          </div>
+                          <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-200">
+                            <div
+                              className="h-full rounded-full bg-primary"
+                              style={{ width: `${badge.progressPercent}%` }}
+                            />
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        )}
       </div>
-
-      {/* Son XP Hareketleri */}
-      {summary.recentLedger.length > 0 && (
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-          <h2 className="mb-4 text-lg font-bold text-primary">
-            {isAr ? "آخر نقاط الخبرة" : "Son XP Hareketleri"}
-          </h2>
-          <ul className="divide-y divide-slate-100">
-            {summary.recentLedger.slice(0, 10).map((entry) => (
-              <li
-                key={entry.id}
-                className="flex items-center justify-between gap-4 py-2.5 text-sm"
-              >
-                <div className="min-w-0">
-                  <p className="truncate font-medium text-slate-800">
-                    {formatLedgerLabel(entry.source, entry.action, isAr)}
-                  </p>
-                  <p className="text-xs text-surface-muted">
-                    {formatDateTime(entry.createdAt, isAr)}
-                  </p>
-                </div>
-                <span className="shrink-0 rounded-full bg-primary-light px-2.5 py-1 text-xs font-bold text-primary">
-                  +{entry.amount} XP
-                </span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
     </section>
   );
 }
