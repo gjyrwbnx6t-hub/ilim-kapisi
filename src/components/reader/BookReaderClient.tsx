@@ -21,6 +21,7 @@ import {
   Columns2,
   Languages,
   List,
+  Loader2,
   Palette,
   Pause,
   PenLine,
@@ -277,9 +278,18 @@ export default function BookReaderClient({
   );
   const unsyncedSecondsRef = useRef<number>(0);
 
-  // Paragraf çevirileri & not editörü
+  // Paragraf / başlık çevirileri & not editörü
   const [openTranslations, setOpenTranslations] = useState<
     Record<string, boolean>
+  >({});
+  const [autoTranslations, setAutoTranslations] = useState<
+    Record<string, string>
+  >({});
+  const [translatingIds, setTranslatingIds] = useState<Record<string, boolean>>(
+    {},
+  );
+  const [translationErrors, setTranslationErrors] = useState<
+    Record<string, string>
   >({});
   const [editingNoteParagraphId, setEditingNoteParagraphId] = useState<
     string | null
@@ -1178,6 +1188,65 @@ export default function BookReaderClient({
     setBarsVisible((prev) => !prev);
   };
 
+  const toggleItemTranslation = useCallback(
+    async (opts: {
+      id: string;
+      arabic: string;
+      existingTurkish?: string;
+    }) => {
+      const currentlyOpen = Boolean(openTranslations[opts.id]);
+      if (currentlyOpen) {
+        setOpenTranslations((prev) => ({ ...prev, [opts.id]: false }));
+        return;
+      }
+
+      setOpenTranslations((prev) => ({ ...prev, [opts.id]: true }));
+      const preset = opts.existingTurkish?.trim();
+      if (preset || autoTranslations[opts.id] || translatingIds[opts.id]) {
+        return;
+      }
+
+      setTranslatingIds((prev) => ({ ...prev, [opts.id]: true }));
+      setTranslationErrors((prev) => {
+        if (!prev[opts.id]) return prev;
+        const next = { ...prev };
+        delete next[opts.id];
+        return next;
+      });
+
+      try {
+        const res = await fetch("/api/books/translate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text: opts.arabic }),
+        });
+        const data = (await res.json()) as {
+          translation?: string;
+          error?: string;
+        };
+        if (res.ok && data.translation) {
+          setAutoTranslations((prev) => ({
+            ...prev,
+            [opts.id]: data.translation!,
+          }));
+        } else {
+          setTranslationErrors((prev) => ({
+            ...prev,
+            [opts.id]: data.error ?? "Çeviri alınamadı.",
+          }));
+        }
+      } catch {
+        setTranslationErrors((prev) => ({
+          ...prev,
+          [opts.id]: "Çeviri hizmetine bağlanılamadı.",
+        }));
+      } finally {
+        setTranslatingIds((prev) => ({ ...prev, [opts.id]: false }));
+      }
+    },
+    [autoTranslations, openTranslations, translatingIds],
+  );
+
   const selectedLookup = selectedWord
     ? dictionary[selectedWord.normalized] ?? null
     : null;
@@ -1461,23 +1530,6 @@ export default function BookReaderClient({
               }`}
             >
               <span className="font-arabic text-sm leading-none">تشكيل</span>
-            </button>
-
-            {/* Tüm Çevirileri Aç / Kapa */}
-            <button
-              type="button"
-              onClick={() =>
-                updatePrefs({ showAllTranslations: !prefs.showAllTranslations })
-              }
-              aria-pressed={prefs.showAllTranslations}
-              title="Tüm Türkçe çevirileri aç/kapat"
-              className={`flex h-9 w-9 items-center justify-center rounded-xl border transition-colors ${
-                prefs.showAllTranslations
-                  ? "border-[#E5A93C] bg-[#E5A93C] text-[#0F2A4A]"
-                  : `${theme.border} ${theme.muted} hover:border-[#1D4E89]`
-              }`}
-            >
-              <Languages className="h-4 w-4" aria-hidden="true" />
             </button>
 
             {/* Bölümü Sesli Dinle */}
@@ -1774,8 +1826,8 @@ export default function BookReaderClient({
                   id={`chapter-${chapter.id}`}
                   className={`rounded-3xl border p-5 shadow-sm transition-colors sm:p-9 ${theme.paperBg} ${theme.border}`}
                 >
-                  {/* Bölüm Başlığı */}
-                  <div className={`border-b pb-4 text-center ${theme.border}`}>
+                  {/* Bölüm Başlığı + Yanında Tercüme Butonu */}
+                  <div className={`border-b pb-4 ${theme.border}`}>
                     <div className="flex items-center justify-center gap-2 text-[11px] font-extrabold uppercase tracking-wider">
                       <span className={theme.muted}>
                         Bölüm {index + 1} / {book.chapters.length}
@@ -1787,15 +1839,87 @@ export default function BookReaderClient({
                         />
                       )}
                     </div>
-                    <h1
-                      dir="rtl"
-                      style={{ fontFamily: arabicFontFamily }}
-                      className="mt-2 text-2xl font-bold leading-relaxed sm:text-3xl"
-                    >
-                      {showTashkeel
-                        ? chapter.titleAr
-                        : stripArabicTashkeel(chapter.titleAr)}
-                    </h1>
+                    {(() => {
+                      const titleKey = `title:${chapter.id}`;
+                      const titleOpen = Boolean(openTranslations[titleKey]);
+                      const titleLoading = Boolean(translatingIds[titleKey]);
+                      const isGenericTr = /^\d+\.\s*bölüm$/i.test(
+                        chapter.titleTr.trim(),
+                      );
+                      const presetTitleTr = isGenericTr
+                        ? undefined
+                        : chapter.titleTr.trim() || undefined;
+                      const resolvedTitleTr =
+                        presetTitleTr || autoTranslations[titleKey];
+
+                      return (
+                        <>
+                          <div className="mt-2 flex items-center gap-3">
+                            <button
+                              type="button"
+                              data-reader-interactive="true"
+                              onClick={() =>
+                                void toggleItemTranslation({
+                                  id: titleKey,
+                                  arabic: chapter.titleAr,
+                                  existingTurkish: presetTitleTr,
+                                })
+                              }
+                              aria-pressed={titleOpen}
+                              aria-label="Bölüm başlığını çevir"
+                              title="Başlık tercümesini göster/gizle"
+                              className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border transition-colors sm:h-10 sm:w-10 ${
+                                titleOpen
+                                  ? "border-[#1D4E89] bg-[#1D4E89] text-white"
+                                  : theme.isDark
+                                    ? "border-[#2A4D78] bg-[#152B47]/80 text-[#5CA4E8] hover:border-[#5CA4E8]"
+                                    : "border-[#D8CBB0] bg-white/80 text-[#1D4E89] hover:border-[#1D4E89]"
+                              }`}
+                            >
+                              {titleLoading ? (
+                                <Loader2
+                                  className="h-4 w-4 animate-spin"
+                                  aria-hidden="true"
+                                />
+                              ) : (
+                                <Languages className="h-4 w-4" aria-hidden="true" />
+                              )}
+                            </button>
+
+                            <h1
+                              dir="rtl"
+                              style={{ fontFamily: arabicFontFamily }}
+                              className="min-w-0 flex-1 text-center text-2xl font-bold leading-relaxed sm:text-3xl"
+                            >
+                              {showTashkeel
+                                ? chapter.titleAr
+                                : stripArabicTashkeel(chapter.titleAr)}
+                            </h1>
+
+                            <span
+                              aria-hidden="true"
+                              className="hidden h-9 w-9 shrink-0 sm:block sm:h-10 sm:w-10"
+                            />
+                          </div>
+
+                          {titleOpen && (
+                            <p
+                              className={`mt-2.5 rounded-xl border px-3.5 py-2 text-center text-xs font-semibold leading-relaxed sm:text-sm ${theme.border} ${
+                                theme.isDark
+                                  ? "bg-[#091526]/80 text-[#CBD6E4]"
+                                  : "bg-black/[0.03] text-[#3B4C5E]"
+                              }`}
+                            >
+                              {titleLoading
+                                ? "Çevriliyor..."
+                                : resolvedTitleTr ||
+                                  translationErrors[titleKey] ||
+                                  "Çeviri bulunamadı."}
+                            </p>
+                          )}
+                        </>
+                      );
+                    })()}
                   </div>
 
                   {/* Paragraflar */}
@@ -1834,9 +1958,12 @@ export default function BookReaderClient({
                       const paragraphNotes = annotations.filter(
                         (a) => a.kind === "note" && a.paragraphId === para.id,
                       );
-                      const translationVisible =
-                        prefs.showAllTranslations ||
-                        Boolean(openTranslations[para.id]);
+                      const translationVisible = Boolean(
+                        openTranslations[para.id],
+                      );
+                      const isTranslating = Boolean(translatingIds[para.id]);
+                      const resolvedParaTranslation =
+                        para.turkish?.trim() || autoTranslations[para.id];
                       const isSpeaking = speakingParagraphId === para.id;
 
                       const paraHighlightBg = paragraphHighlight?.color
@@ -1970,73 +2097,80 @@ export default function BookReaderClient({
                               : ""
                           }`}
                         >
-                          {/* Arapça Metin — kesintisiz pürüzsüz fosforlu vurgulama */}
-                          <p
-                            dir="rtl"
-                            data-para-id={para.id}
-                            data-chapter-id={chapter.id}
-                            style={{
-                              fontFamily: arabicFontFamily,
-                              fontSize: `${prefs.fontSize}px`,
-                              lineHeight: prefs.lineHeight,
-                            }}
-                            className="select-text text-right"
-                          >
-                            {tokenRuns.map((run, runIdx) =>
-                              run.colorHex ? (
-                                <mark
-                                  key={`hl-${runIdx}`}
-                                  style={{
-                                    backgroundColor: hexToHighlightRgba(
-                                      run.colorHex,
-                                      theme.isDark,
-                                    ),
-                                    color: "inherit",
-                                    WebkitBoxDecorationBreak: "clone",
-                                    boxDecorationBreak: "clone",
-                                  }}
-                                  className="rounded-[6px] px-[0.12em] py-[0.04em]"
-                                >
-                                  {run.items.map(({ token, tIdx }) =>
-                                    renderTokenItem(token, tIdx, true),
-                                  )}
-                                </mark>
-                              ) : (
-                                run.items.map(({ token, tIdx }) =>
-                                  renderTokenItem(token, tIdx, false),
-                                )
-                              ),
-                            )}
-                          </p>
-
-                          {/* Sadece Türkçe çeviri varsa açılır-kapanır Çeviri tuşu */}
-                          {para.turkish && (
-                            <div
+                          {/* Arapça Metin + Yanında Tercüme Butonu */}
+                          <div className="flex items-center gap-3">
+                            <button
+                              type="button"
                               data-reader-interactive="true"
-                              className={`mt-2 flex flex-wrap items-center justify-end gap-1.5 text-[11px] ${theme.muted}`}
+                              onClick={() =>
+                                void toggleItemTranslation({
+                                  id: para.id,
+                                  arabic: para.arabic,
+                                  existingTurkish: para.turkish,
+                                })
+                              }
+                              aria-pressed={translationVisible}
+                              aria-label="Paragrafı Türkçe’ye çevir"
+                              title="Paragraf tercümesini göster/gizle"
+                              className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border transition-colors sm:h-10 sm:w-10 ${
+                                translationVisible
+                                  ? "border-[#1D4E89] bg-[#1D4E89] text-white"
+                                  : theme.isDark
+                                    ? "border-[#2A4D78] bg-[#152B47]/80 text-[#5CA4E8] hover:border-[#5CA4E8]"
+                                    : "border-[#D8CBB0] bg-white/80 text-[#1D4E89] hover:border-[#1D4E89]"
+                              }`}
                             >
-                              <button
-                                type="button"
-                                onClick={() =>
-                                  setOpenTranslations((prev) => ({
-                                    ...prev,
-                                    [para.id]: !translationVisible,
-                                  }))
-                                }
-                                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 font-bold transition-colors ${
-                                  translationVisible
-                                    ? "border-[#1D4E89] bg-[#1D4E89]/15 text-[#3B82C4]"
-                                    : `${theme.border} opacity-75 hover:opacity-100`
-                                }`}
-                              >
-                                <Languages className="h-3 w-3" aria-hidden="true" />
-                                Çeviri
-                              </button>
-                            </div>
-                          )}
+                              {isTranslating ? (
+                                <Loader2
+                                  className="h-4 w-4 animate-spin"
+                                  aria-hidden="true"
+                                />
+                              ) : (
+                                <Languages className="h-4 w-4" aria-hidden="true" />
+                              )}
+                            </button>
+
+                            <p
+                              dir="rtl"
+                              data-para-id={para.id}
+                              data-chapter-id={chapter.id}
+                              style={{
+                                fontFamily: arabicFontFamily,
+                                fontSize: `${prefs.fontSize}px`,
+                                lineHeight: prefs.lineHeight,
+                              }}
+                              className="min-w-0 flex-1 select-text text-right"
+                            >
+                              {tokenRuns.map((run, runIdx) =>
+                                run.colorHex ? (
+                                  <mark
+                                    key={`hl-${runIdx}`}
+                                    style={{
+                                      backgroundColor: hexToHighlightRgba(
+                                        run.colorHex,
+                                        theme.isDark,
+                                      ),
+                                      color: "inherit",
+                                      WebkitBoxDecorationBreak: "clone",
+                                      boxDecorationBreak: "clone",
+                                    }}
+                                    className="rounded-[6px] px-[0.12em] py-[0.04em]"
+                                  >
+                                    {run.items.map(({ token, tIdx }) =>
+                                      renderTokenItem(token, tIdx, true),
+                                    )}
+                                  </mark>
+                                ) : (
+                                  run.items.map(({ token, tIdx }) =>
+                                    renderTokenItem(token, tIdx, false),
+                                  )
+                                ),
+                              )}
+                            </p>
+                          </div>
 
                           {/* Açılır-Kapanır Türkçe Çeviri */}
-                          {para.turkish && translationVisible && (
+                          {translationVisible && (
                             <p
                               className={`mt-2.5 rounded-xl border px-3.5 py-2.5 text-sm leading-relaxed ${theme.border} ${
                                 theme.isDark
@@ -2044,7 +2178,11 @@ export default function BookReaderClient({
                                   : "bg-black/[0.03] text-[#3B4C5E]"
                               }`}
                             >
-                              {para.turkish}
+                              {isTranslating
+                                ? "Çevriliyor..."
+                                : resolvedParaTranslation ||
+                                  translationErrors[para.id] ||
+                                  "Çeviri bulunamadı."}
                             </p>
                           )}
 
