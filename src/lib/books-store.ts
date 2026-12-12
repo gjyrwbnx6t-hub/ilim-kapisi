@@ -5,6 +5,7 @@ import { createClient as createSupabaseJsClient } from "@supabase/supabase-js";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { countBookArabicWords } from "@/lib/book-estimation";
+import { MADRASA_LEVELS } from "@/data/madrasas";
 import {
   parseAndValidateBookPayload,
   type BookDocument,
@@ -265,6 +266,83 @@ const readCachedPublishedBookBySlugs = unstable_cache(
   ["library-single-book-v1"],
   { tags: [LIBRARY_BOOKS_CACHE_TAG], revalidate: 3600 },
 );
+
+export interface PublishedBookShortcut {
+  madrasaSlug: string;
+  madrasaTitleTr: string;
+  slug: string;
+  titleTr: string;
+  titleAr: string;
+  coverColor: string;
+}
+
+const readCachedAllPublishedBookShortcuts = unstable_cache(
+  async (): Promise<PublishedBookShortcut[]> => {
+    const madrasaTitleMap = new Map(
+      MADRASA_LEVELS.map((m) => [m.slug, m.shortNameTr]),
+    );
+    const merged = new Map<string, PublishedBookShortcut>();
+
+    for (const book of readCodeBooks()) {
+      const key = `${book.madrasaSlug}:${book.slug}`;
+      merged.set(key, {
+        madrasaSlug: book.madrasaSlug,
+        madrasaTitleTr: madrasaTitleMap.get(book.madrasaSlug) ?? book.madrasaSlug,
+        slug: book.slug,
+        titleTr: book.titleTr,
+        titleAr: book.titleAr,
+        coverColor: book.coverColor,
+      });
+    }
+
+    if (isSupabaseConfigured()) {
+      const publicClient = createPublicReadClient();
+      if (publicClient) {
+        try {
+          const { data, error } = await publicClient
+            .from("library_books")
+            .select("madrasa_slug,slug,title_tr,title_ar,cover_color")
+            .eq("published", true)
+            .order("created_at", { ascending: true })
+            .limit(300);
+
+          if (!error && Array.isArray(data)) {
+            for (const row of data as Array<{
+              madrasa_slug: string;
+              slug: string;
+              title_tr: string;
+              title_ar: string;
+              cover_color: string | null;
+            }>) {
+              const key = `${row.madrasa_slug}:${row.slug}`;
+              merged.set(key, {
+                madrasaSlug: row.madrasa_slug,
+                madrasaTitleTr:
+                  madrasaTitleMap.get(row.madrasa_slug) ?? row.madrasa_slug,
+                slug: row.slug,
+                titleTr: row.title_tr,
+                titleAr: row.title_ar,
+                coverColor: row.cover_color || "#1D4E89",
+              });
+            }
+          }
+        } catch {
+          // Yerleşik kitaplar dönmeye devam eder
+        }
+      }
+    }
+
+    return [...merged.values()];
+  },
+  ["library-all-book-shortcuts-v1"],
+  { tags: [LIBRARY_BOOKS_CACHE_TAG], revalidate: 3600 },
+);
+
+export async function getAllPublishedBookShortcuts(): Promise<
+  PublishedBookShortcut[]
+> {
+  return readCachedAllPublishedBookShortcuts();
+}
 
 export async function getBookShelfSummariesByMadrasa(
   madrasaSlug: string,

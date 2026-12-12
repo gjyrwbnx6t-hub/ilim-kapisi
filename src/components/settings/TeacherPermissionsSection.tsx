@@ -7,7 +7,6 @@ import {
   Lock,
   LockOpen,
   MessageSquareText,
-  Save,
   ShieldCheck,
   Trash2,
 } from "lucide-react";
@@ -40,28 +39,6 @@ function formatDate(iso: string, locale: string) {
   });
 }
 
-function ScopeCheckbox({
-  defaultChecked,
-  label,
-  name,
-}: {
-  defaultChecked?: boolean;
-  label: string;
-  name: string;
-}) {
-  return (
-    <label className="flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm font-semibold text-slate-700">
-      <input
-        name={name}
-        type="checkbox"
-        defaultChecked={defaultChecked}
-        className="h-4 w-4 rounded border-slate-300 text-primary focus:ring-primary"
-      />
-      {label}
-    </label>
-  );
-}
-
 function PermissionMessage({ state }: { state: TeacherPermissionActionState }) {
   if (state.error) {
     return (
@@ -85,18 +62,12 @@ function PermissionMessage({ state }: { state: TeacherPermissionActionState }) {
 function PermissionCard({
   permission,
   revokeAction,
-  saveAction,
 }: {
   permission: TeacherPermissionView;
   revokeAction: TeacherPermissionAction;
-  saveAction: TeacherPermissionAction;
 }) {
   const { language } = useSitePreferences();
   const locale = language === "ar" ? "ar-JO" : "tr-TR";
-  const [saveState, saveFormAction, savePending] = useActionState(
-    saveAction,
-    initialState,
-  );
   const [revokeState, revokeFormAction, revokePending] = useActionState(
     revokeAction,
     initialState,
@@ -113,7 +84,7 @@ function PermissionCard({
             {permission.teacher_code || permission.teacher_id}
           </p>
           <p className="mt-2 text-xs text-surface-muted">
-            Güncelleme: {formatDate(permission.updated_at, locale)}
+            Bağlantı tarihi: {formatDate(permission.updated_at, locale)}
           </p>
         </div>
         <form action={revokeFormAction}>
@@ -161,33 +132,13 @@ function PermissionCard({
         </span>
       </div>
 
-      <form action={saveFormAction} className="mt-4 space-y-3">
-        <input type="hidden" name="teacher_id" value={permission.teacher_id} />
-        <div className="flex flex-wrap gap-2">
-          <ScopeCheckbox
-            name="allow_rearapca"
-            label="Rearapça verileri"
-            defaultChecked={permission.allow_rearapca}
-          />
-          <ScopeCheckbox
-            name="allow_career"
-            label="Kariyer verileri"
-            defaultChecked={permission.allow_career}
-          />
-        </div>
-        <div className="flex flex-wrap items-center gap-3">
-          <button
-            type="submit"
-            disabled={savePending}
-            className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark disabled:opacity-50"
-          >
-            <Save className="h-4 w-4" aria-hidden="true" />
-            {savePending ? "Kaydediliyor..." : "İzni Güncelle"}
-          </button>
-          <PermissionMessage state={saveState} />
-          <PermissionMessage state={revokeState} />
-        </div>
-      </form>
+      <p className="mt-3 text-xs font-medium text-surface-muted">
+        Çalışma ve ilerleme bilgileriniz bu öğretmenle otomatik olarak paylaşılır.
+      </p>
+
+      <div className="mt-2">
+        <PermissionMessage state={revokeState} />
+      </div>
     </article>
   );
 }
@@ -206,29 +157,31 @@ export default function TeacherPermissionsSection({
 
   if (isTeacher) {
     return (
-      <section className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm lg:col-span-2">
-        <div className="flex items-start gap-3">
-          <span className="rounded-lg bg-primary-light p-2 text-primary">
-            <KeyRound className="h-5 w-5" aria-hidden="true" />
-          </span>
-          <div>
-            <h2 className="text-lg font-bold text-slate-900">
-              Öğretmen Kodunuz
-            </h2>
-            <p className="mt-1 text-sm text-surface-muted">
-              Öğrenciler bu kodla size veri izni verebilir.
-            </p>
-          </div>
+      <section className="overflow-hidden rounded-2xl border border-cream-border bg-white shadow-xs">
+        <div className="border-b border-slate-100 bg-surface/60 px-4 py-2.5">
+          <h2 className="text-[11px] font-extrabold uppercase tracking-wider text-surface-muted">
+            Öğretmen Kodunuz
+          </h2>
         </div>
-        <div className="mt-5 flex flex-wrap items-center gap-3">
-          <code className="rounded-lg bg-slate-100 px-4 py-3 text-lg font-bold tracking-widest text-primary">
-            {teacherCode || "Kod oluşturulmadı"}
-          </code>
+        <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3.5">
+          <div className="flex items-center gap-3">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-amber-50 text-amber-800">
+              <KeyRound className="h-4 w-4" aria-hidden="true" />
+            </span>
+            <div>
+              <code className="block text-base font-black tracking-widest text-primary">
+                {teacherCode || "Kod oluşturulmadı"}
+              </code>
+              <p className="text-[11px] text-surface-muted">
+                Öğrenciler bu kodla size bağlanır
+              </p>
+            </div>
+          </div>
           <Link
             href="/panel"
-            className="inline-flex items-center gap-2 rounded-lg bg-ink px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-ink-light"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-ink px-3.5 py-2 text-xs font-bold text-white transition-colors hover:bg-ink-light"
           >
-            <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+            <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
             Öğretmen Paneli
           </Link>
         </div>
@@ -237,98 +190,85 @@ export default function TeacherPermissionsSection({
   }
 
   return (
-    <section className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm lg:col-span-2">
-      <div className="flex items-start gap-3">
-        <span className="rounded-lg bg-primary-light p-2 text-primary">
-          <ShieldCheck className="h-5 w-5" aria-hidden="true" />
-        </span>
-        <div>
-          <h2 className="text-lg font-bold text-slate-900">
-            Öğretmen İzinleri
-          </h2>
-          <p className="mt-1 text-sm text-surface-muted">
-            Öğretmen kodunu girerek öğretmeninize bağlanın; öğretmeniniz
-            panelinden Usûl-i Fıkıh ve Usûl-i Dîn erişiminizi açabilir. İsterseniz
-            aşağıdan paylaşmak istediğiniz veri alanlarını da seçebilirsiniz.
-          </p>
-        </div>
+    <section className="overflow-hidden rounded-2xl border border-cream-border bg-white shadow-xs">
+      <div className="border-b border-slate-100 bg-surface/60 px-4 py-2.5">
+        <h2 className="text-[11px] font-extrabold uppercase tracking-wider text-surface-muted">
+          Öğretmen Bağlantısı
+        </h2>
       </div>
+      <div className="p-4">
+        <p className="text-xs leading-relaxed text-surface-muted">
+          Öğretmen kodunu girerek öğretmeninize bağlanın. Bağlandığınızda
+          ilerleme bilgileriniz öğretmeninizle paylaşılır ve öğretmeniniz
+          panelinden bölüm erişimlerinizi açabilir.
+        </p>
 
-      <form action={formAction} className="mt-6 rounded-lg bg-slate-50 p-4">
-        <div className="grid gap-4 lg:grid-cols-[1fr_auto] lg:items-end">
-          <div>
-            <label
-              htmlFor="teacher_code"
-              className="block text-sm font-bold text-slate-800"
-            >
-              Öğretmen Kodu
-            </label>
+        <form action={formAction} className="mt-3">
+          <div className="flex flex-col gap-2 sm:flex-row">
             <input
               id="teacher_code"
               name="teacher_code"
               type="text"
               autoCapitalize="characters"
               autoComplete="off"
-              placeholder="ÖRN: A1B2C3D4"
-              className="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 font-semibold uppercase tracking-wide text-slate-900 outline-none transition-colors focus:border-primary"
+              aria-label="Öğretmen Kodu"
+              placeholder="Öğretmen Kodu (ÖRN: A1B2C3D4)"
+              className="flex-1 rounded-xl border border-slate-200 bg-surface px-3.5 py-2 text-sm font-bold uppercase tracking-wide text-slate-900 outline-none transition-colors focus:border-primary"
             />
+            <button
+              type="submit"
+              disabled={pending}
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-primary px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-primary-dark disabled:opacity-50"
+            >
+              <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+              {pending ? "Bağlanıyor..." : "Öğretmene Bağlan"}
+            </button>
           </div>
-          <button
-            type="submit"
-            disabled={pending}
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark disabled:opacity-50"
-          >
-            <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-            {pending ? "Kaydediliyor..." : "İzin Ver"}
-          </button>
-        </div>
-        <div className="mt-4 flex flex-wrap gap-2">
-          <ScopeCheckbox name="allow_rearapca" label="Rearapça verileri" />
-          <ScopeCheckbox name="allow_career" label="Kariyer verileri" />
-        </div>
-        <div className="mt-3">
-          <PermissionMessage state={state} />
-        </div>
-      </form>
-
-      {permissions.length > 0 && (
-        <div className="mt-6 space-y-3">
-          {permissions.map((permission) => (
-            <PermissionCard
-              key={permission.id}
-              permission={permission}
-              revokeAction={revokeAction}
-              saveAction={saveAction}
-            />
-          ))}
-        </div>
-      )}
-
-      {feedback.length > 0 && (
-        <div className="mt-6 rounded-lg border border-slate-200 p-4">
-          <div className="flex items-center gap-2">
-            <MessageSquareText className="h-5 w-5 text-primary" aria-hidden="true" />
-            <h3 className="font-bold text-slate-900">Öğretmen Geri Bildirimleri</h3>
+          <div className="mt-2">
+            <PermissionMessage state={state} />
           </div>
-          <ul className="mt-4 divide-y divide-slate-100">
-            {feedback.map((item) => (
-              <li key={item.id} className="py-3">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <p className="text-sm font-bold text-slate-800">
-                    {item.teacher_name || "Öğretmen"}
-                  </p>
-                  <p className="text-xs text-surface-muted">
-                    {formatDate(item.created_at, locale)}
-                  </p>
-                </div>
-                <p className="mt-2 text-sm leading-relaxed text-slate-700">
-                  {item.message}
-                </p>
-              </li>
+        </form>
+
+        {permissions.length > 0 && (
+          <div className="mt-4 space-y-2.5">
+            {permissions.map((permission) => (
+              <PermissionCard
+                key={permission.id}
+                permission={permission}
+                revokeAction={revokeAction}
+              />
             ))}
-          </ul>
-        </div>
-      )}
+          </div>
+        )}
+
+        {feedback.length > 0 && (
+          <div className="mt-4 rounded-xl border border-slate-200 p-3.5">
+            <div className="flex items-center gap-2">
+              <MessageSquareText className="h-4 w-4 text-primary" aria-hidden="true" />
+              <h3 className="text-xs font-extrabold text-slate-900">
+                Öğretmen Geri Bildirimleri
+              </h3>
+            </div>
+            <ul className="mt-2.5 divide-y divide-slate-100">
+              {feedback.map((item) => (
+                <li key={item.id} className="py-2.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <p className="text-xs font-bold text-slate-800">
+                      {item.teacher_name || "Öğretmen"}
+                    </p>
+                    <p className="text-[11px] text-surface-muted">
+                      {formatDate(item.created_at, locale)}
+                    </p>
+                  </div>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-700">
+                    {item.message}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
     </section>
   );
 }

@@ -1189,3 +1189,50 @@ export async function awardGamificationForReading(
 
   return processGamificationAwards(supabase, { userId, dateKey, awards });
 }
+
+/**
+ * Otomatik değerlendirilen bonus ödevler (test ve cevap anahtarlı boşluk doldurma)
+ * için öğrencinin kazandığı XP'yi anında ve tekil (idempotent) olarak işler.
+ */
+export async function awardGamificationForBonusAssignment(
+  supabase: SupabaseServerClient,
+  {
+    userId,
+    assignmentId,
+    title,
+    assignmentType,
+    xpAmount,
+    localDate,
+  }: {
+    userId: string;
+    assignmentId: string;
+    title: string;
+    assignmentType: string;
+    xpAmount: number;
+    localDate?: string;
+  },
+): Promise<GamificationRewardDelta | null> {
+  const safeXp = Math.max(0, Math.min(500, Math.floor(xpAmount)));
+  if (safeXp <= 0) return null;
+
+  const dateKey = normalizeDateKey(localDate);
+  const dedupeKey = `bonus_assignment:${assignmentId}:${userId}`;
+
+  return processGamificationAwards(supabase, {
+    userId,
+    dateKey,
+    awards: [
+      {
+        source: "bonus_assignment",
+        action: "bonus_assignment_auto_approved",
+        amount: safeXp,
+        dedupeKey,
+        metadata: {
+          assignment_id: assignmentId,
+          title,
+          assignment_type: assignmentType,
+        },
+      },
+    ],
+  });
+}

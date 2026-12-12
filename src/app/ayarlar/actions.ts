@@ -72,8 +72,9 @@ export async function saveTeacherPermission(
   const { error: authError, supabase, userId } = await getAuthedStudentId();
   if (authError || !userId) return { error: authError ?? "Oturum bulunamadı." };
 
-  const allowRearapca = formData.get("allow_rearapca") === "on";
-  const allowCareer = formData.get("allow_career") === "on";
+  // Öğretmen bağlantısında tüm ilerleme bilgileri zorunlu olarak paylaşılır
+  const allowRearapca = true;
+  const allowCareer = true;
 
   let teacherId = String(formData.get("teacher_id") ?? "").trim();
 
@@ -122,7 +123,7 @@ export async function saveTeacherPermission(
   revalidatePath("/");
   revalidatePath("/departments/usul-al-fiqh");
   revalidatePath("/departments/usul-al-din");
-  return { message: "Öğretmen bağlantısı ve izinleri güncellendi." };
+  return { message: "Öğretmen bağlantısı kuruldu." };
 }
 
 export async function revokeTeacherPermission(

@@ -5,6 +5,10 @@ import {
   resolveDepartmentAccess,
   type DepartmentAccessState,
 } from "@/lib/department-access";
+import {
+  getAllPublishedBookShortcuts,
+  type PublishedBookShortcut,
+} from "@/lib/books-store";
 import { fetchGamificationLobbySnapshot } from "@/lib/gamification-store";
 import {
   REARAPCA_DAILY_GOAL_COURSE,
@@ -47,6 +51,7 @@ export interface HomeLobbyData {
   dueCount: number;
   totalLearnedWords: number;
   departmentAccess: DepartmentAccessState;
+  availableBooks: PublishedBookShortcut[];
 }
 
 const DEFAULT_LOBBY_DATA: HomeLobbyData = {
@@ -70,6 +75,7 @@ const DEFAULT_LOBBY_DATA: HomeLobbyData = {
   dueCount: 0,
   totalLearnedWords: 0,
   departmentAccess: LOCKED_GUEST_DEPARTMENT_ACCESS,
+  availableBooks: [],
 };
 
 /**
@@ -115,9 +121,12 @@ export const getRequestRearapcaDueCount = cache(async (): Promise<number> => {
  * paralel ve paylaşımlı oturumla toplar.
  */
 export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
-  const { supabase, user } = await getRequestAuth();
+  const [{ supabase, user }, availableBooks] = await Promise.all([
+    getRequestAuth(),
+    getAllPublishedBookShortcuts(),
+  ]);
   if (!supabase || !user) {
-    return DEFAULT_LOBBY_DATA;
+    return { ...DEFAULT_LOBBY_DATA, availableBooks };
   }
 
   const now = new Date();
@@ -232,5 +241,6 @@ export async function fetchHomeLobbyData(): Promise<HomeLobbyData> {
     dueCount,
     totalLearnedWords,
     departmentAccess,
+    availableBooks,
   };
 }

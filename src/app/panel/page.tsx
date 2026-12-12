@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { BookMarked, BookOpen, KeyRound } from "lucide-react";
+import { BookMarked, BookOpen, KeyRound, Sparkles } from "lucide-react";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import StudentPanelList from "@/components/panel/StudentPanelList";
 import SupabaseNotice from "@/components/auth/SupabaseNotice";
@@ -328,6 +328,13 @@ export default async function PanelPage() {
             >
               <BookMarked className="h-4 w-4" aria-hidden="true" />
               Garip Kart Stüdyosu
+            </Link>
+            <Link
+              href="/panel/odevler"
+              className="inline-flex items-center gap-2 rounded-lg border border-amber-400 bg-gradient-to-b from-[#F9E2AA] to-[#E5A93C] px-4 py-2 text-sm font-bold text-ink shadow-xs transition-all hover:brightness-105"
+            >
+              <Sparkles className="h-4 w-4" aria-hidden="true" />
+              Ödev Stüdyosu
             </Link>
             <Link
               href="/ayarlar"

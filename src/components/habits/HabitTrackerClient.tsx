@@ -68,6 +68,7 @@ import {
   Star,
   Sun,
   Sunrise,
+  Table2,
   Target,
   Timer,
   Trash2,
@@ -84,6 +85,12 @@ import {
 } from "lucide-react";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
 import { useUserRecordSync } from "@/lib/user-record-sync";
+import RoutineTableView, {
+  DEFAULT_ROUTINE_TABLE_DATA,
+  isEmptyRoutineTableData,
+  normalizeRoutineTableData,
+  type RoutineTableData,
+} from "@/components/habits/RoutineTableView";
 
 const STORAGE_KEY = "ilim-kapisi-rutin-defteri-v1";
 
@@ -291,6 +298,7 @@ interface HabitEntry {
 interface HabitStore {
   habits: Habit[];
   entries: HabitEntry[];
+  routineTable?: RoutineTableData;
 }
 
 interface HabitStyle {
@@ -380,7 +388,7 @@ const HABIT_STYLES: Record<HabitStyleKey, HabitStyle> = {
   },
 };
 
-type TrackerView = "home" | "detail";
+type TrackerView = "home" | "detail" | "table";
 
 type HabitUnitKey =
   | "saat"
@@ -898,7 +906,13 @@ function normalizeEntry(raw: unknown): HabitEntry | null {
 }
 
 function parseStoredStore(raw: string | null): HabitStore {
-  if (!raw) return { habits: DEFAULT_HABITS, entries: [] };
+  if (!raw) {
+    return {
+      habits: DEFAULT_HABITS,
+      entries: [],
+      routineTable: DEFAULT_ROUTINE_TABLE_DATA,
+    };
+  }
   try {
     const parsed = JSON.parse(raw) as Partial<HabitStore>;
     const habits = Array.isArray(parsed.habits)
@@ -910,16 +924,22 @@ function parseStoredStore(raw: string | null): HabitStore {
     return {
       habits: habits.length > 0 ? (habits as Habit[]) : DEFAULT_HABITS,
       entries: entries as HabitEntry[],
+      routineTable: normalizeRoutineTableData(parsed.routineTable),
     };
   } catch {
-    return { habits: DEFAULT_HABITS, entries: [] };
+    return {
+      habits: DEFAULT_HABITS,
+      entries: [],
+      routineTable: DEFAULT_ROUTINE_TABLE_DATA,
+    };
   }
 }
 
 function isEmptyHabitStore(store: HabitStore) {
   return (
     store.entries.length === 0 &&
-    JSON.stringify(store.habits) === JSON.stringify(DEFAULT_HABITS)
+    JSON.stringify(store.habits) === JSON.stringify(DEFAULT_HABITS) &&
+    isEmptyRoutineTableData(store.routineTable)
   );
 }
 
@@ -2167,6 +2187,30 @@ export default function HabitTrackerClient() {
     isEmpty: isEmptyHabitStore,
   });
   const [view, setView] = useState<TrackerView>("home");
+
+  // Ana sayfa hızlı kısayollarından `/rutin?view=table` veya `/rutin?view=heatmap` ile doğrudan ilgili görünüme aç
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const requested = params.get("view");
+    if (requested === "table" || requested === "heatmap") {
+      setView("table");
+      setStore((prev) => {
+        const currentTable = prev.routineTable ?? DEFAULT_ROUTINE_TABLE_DATA;
+        if (currentTable.settings.viewMode === requested) return prev;
+        return {
+          ...prev,
+          routineTable: {
+            ...currentTable,
+            settings: {
+              ...currentTable.settings,
+              viewMode: requested,
+            },
+          },
+        };
+      });
+    }
+  }, [setStore]);
   const [searchQuery, setSearchQuery] = useState("");
   const [showSearch, setShowSearch] = useState(false);
   const [today, setToday] = useState("");
@@ -2804,33 +2848,73 @@ export default function HabitTrackerClient() {
     </div>
   ) : null;
 
+  if (view === "table") {
+    return (
+      <RoutineTableView
+        data={store.routineTable ?? DEFAULT_ROUTINE_TABLE_DATA}
+        today={today}
+        direction={direction}
+        language={language}
+        onChange={(updater) =>
+          setStore((prev) => ({
+            ...prev,
+            routineTable: updater(prev.routineTable ?? DEFAULT_ROUTINE_TABLE_DATA),
+          }))
+        }
+        onBack={() => setView("home")}
+      />
+    );
+  }
+
   if (view === "home") {
     return (
       <div dir={direction} className={cx(language === "ar" && "font-arabic", "min-h-screen bg-slate-100")}>
         <div className="mx-auto w-full max-w-lg px-4 pb-28 pt-4 sm:px-5">
-          <div className="mb-8 flex items-center justify-between gap-3">
-            <button
-              type="button"
-              onClick={openSettings}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-colors hover:border-primary/30 hover:text-primary"
-              aria-label="Ayarlar"
-            >
-              <Settings className="h-5 w-5" aria-hidden="true" />
-            </button>
+          <div className="mb-8 flex items-center justify-between gap-2">
+            <div className="flex shrink-0 items-center gap-2">
+              <button
+                type="button"
+                onClick={openSettings}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-colors hover:border-primary/30 hover:text-primary"
+                aria-label="Ayarlar"
+                title="Ayarlar"
+              >
+                <Settings className="h-5 w-5" aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setView("home")}
+                aria-current="page"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-primary bg-primary text-white shadow-sm transition-colors"
+                aria-label="İstatistikler"
+                title="İstatistikler"
+              >
+                <BarChart3 className="h-5 w-5" aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setView("table")}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-colors hover:border-primary/30 hover:text-primary"
+                aria-label="Tablo"
+                title="Tablo"
+              >
+                <Table2 className="h-5 w-5" aria-hidden="true" />
+              </button>
+            </div>
 
-            <div className="flex items-center gap-2">
-              <span className="relative flex h-8 w-8 items-center justify-center">
+            <div className="flex min-w-0 items-center gap-2">
+              <span className="relative flex h-8 w-8 shrink-0 items-center justify-center">
                 <span className="absolute h-5 w-5 rounded-full bg-primary/25" />
                 <span className="absolute h-5 w-5 translate-x-1 rounded-full bg-gold/35" />
                 <span className="absolute h-5 w-5 -translate-x-1 rounded-full bg-skyline/35" />
               </span>
-              <span className="text-2xl font-bold text-primary">{copy.nav.routine}</span>
+              <span className="truncate text-2xl font-bold text-primary">{copy.nav.routine}</span>
             </div>
 
             <button
               type="button"
               onClick={openAddHabit}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-slate-800 shadow-sm transition-colors hover:bg-primary-light hover:text-primary"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-slate-800 shadow-sm transition-colors hover:bg-primary-light hover:text-primary"
               aria-label="Takip ekle"
             >
               <Plus className="h-5 w-5" aria-hidden="true" />
@@ -2903,26 +2987,39 @@ export default function HabitTrackerClient() {
     <div dir={direction} className={cx(language === "ar" && "font-arabic", "bg-slate-100")}>
       <div className="mx-auto w-full max-w-lg">
         <div className="px-4 pb-8 pt-4 sm:px-5">
-          <div className="mb-5 flex items-center justify-between gap-3">
-            <button
-              type="button"
-              onClick={() => setView("home")}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-slate-700 shadow-sm transition-colors hover:bg-primary-light hover:text-primary"
-              aria-label="Geri"
-            >
-              <ChevronLeft className="h-5 w-5" aria-hidden="true" />
-            </button>
-            <h1 className="truncate px-2 text-center text-xl font-bold text-slate-900">
+          <div className="mb-5 flex items-center justify-between gap-2">
+            <div className="flex shrink-0 items-center gap-2">
+              <button
+                type="button"
+                onClick={openSettings}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-colors hover:border-primary/30 hover:text-primary"
+                aria-label="Ayarlar"
+                title="Ayarlar"
+              >
+                <Settings className="h-5 w-5" aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setView("home")}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-primary bg-primary text-white shadow-sm transition-colors hover:bg-primary-dark"
+                aria-label="İstatistikler"
+                title="İstatistikler (Rutin ana sayfası)"
+              >
+                <BarChart3 className="h-5 w-5" aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setView("table")}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm transition-colors hover:border-primary/30 hover:text-primary"
+                aria-label="Tablo"
+                title="Tablo"
+              >
+                <Table2 className="h-5 w-5" aria-hidden="true" />
+              </button>
+            </div>
+            <h1 className="min-w-0 truncate px-1 text-right text-lg font-bold text-slate-900 sm:text-xl">
               {selectedHabit.name}
             </h1>
-            <button
-              type="button"
-              onClick={openSettings}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-slate-700 shadow-sm transition-colors hover:bg-primary-light hover:text-primary"
-              aria-label="Ayarlar"
-            >
-              <SlidersHorizontal className="h-5 w-5" aria-hidden="true" />
-            </button>
           </div>
 
           <HabitLineChart

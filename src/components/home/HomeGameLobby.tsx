@@ -30,11 +30,11 @@ import {
 } from "lucide-react";
 import type { BadgeIconName, BadgeTier } from "@/data/badges";
 import type { DepartmentId } from "@/data/departments";
-import { getCourseBySlug } from "@/data/courses";
 import { useGamification } from "@/components/gamification/GamificationProvider";
 import MadrasaVerticalCarousel from "@/components/home/MadrasaVerticalCarousel";
+import BonusAssignmentsWidget from "@/components/home/BonusAssignmentsWidget";
+import HomeShortcutsSection from "@/components/home/HomeShortcutsSection";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
-import { useFavorites } from "@/hooks/useFavorites";
 import type { HomeLobbyData } from "@/lib/home-lobby-data";
 import {
   clampDailyGoal,
@@ -87,7 +87,6 @@ function LobbyBadgeIcon({
 export default function HomeGameLobby({ data }: { data: HomeLobbyData }) {
   const { language, direction } = useSitePreferences();
   const { liveState } = useGamification();
-  const { favorites } = useFavorites();
   const isAr = language === "ar";
 
   const [dailyGoal, setDailyGoal] = useState(data.dailyGoal);
@@ -192,31 +191,6 @@ export default function HomeGameLobby({ data }: { data: HomeLobbyData }) {
     Math.round((data.learnedToday / Math.max(1, dailyGoal)) * 100),
   );
   const dailyGoalDone = data.learnedToday >= dailyGoal;
-
-  // 4'lü Favori Dersler & Görevler yuvaları
-  const favoriteCourses = favorites
-    .map((slug) => getCourseBySlug(slug))
-    .filter((course): course is NonNullable<typeof course> => Boolean(course))
-    .slice(0, 4);
-
-  type SlotEntry =
-    | { kind: "course"; slug: string; title: string }
-    | { kind: "due"; count: number }
-    | { kind: "empty"; index: number };
-
-  const slots: SlotEntry[] = favoriteCourses.map((course) => ({
-    kind: "course",
-    slug: course.slug,
-    title: isAr ? course.titleAr : course.titleTr || course.titleAr,
-  }));
-
-  if (slots.length < 4 && data.dueCount > 0) {
-    slots.push({ kind: "due", count: data.dueCount });
-  }
-
-  while (slots.length < 4) {
-    slots.push({ kind: "empty", index: slots.length });
-  }
 
   return (
     <div
@@ -506,6 +480,13 @@ export default function HomeGameLobby({ data }: { data: HomeLobbyData }) {
                 />
               </div>
             </button>
+
+            {/* Günlük Bonus Ödevler: Küçük, yuvarlak, ışık saçan buton -> aynı sayfada büyüyen pencere */}
+            <BonusAssignmentsWidget
+              isAuthed={data.isAuthed}
+              isTeacher={data.isTeacher}
+              isAr={isAr}
+            />
           </div>
         </section>
 
@@ -518,102 +499,14 @@ export default function HomeGameLobby({ data }: { data: HomeLobbyData }) {
             4. ALT AKSİYON ALANI: 4'LÜ FAVORİ YUVASI + 3'LÜ ÇİNİ & ALTIN DOCK
            ============================================================ */}
         <section className="space-y-2 sm:space-y-3">
-          {/* 4'lü Favori Dersler & Görevler Tepsisi */}
-          <div className="lobby-tray rounded-2xl border border-[#DFD5C3] bg-[#F1E9DA]/90 p-2 shadow-inner sm:p-3">
-            <div className="mb-1.5 flex items-center justify-between px-1 sm:mb-2">
-              <span className="text-[11px] font-extrabold text-ink sm:text-xs">
-                {isAr ? "الدروس المفضلة والمهام" : "Favori Dersler & Görevler"}
-              </span>
-              <span className="text-[10px] font-bold text-surface-muted sm:text-[11px]">
-                {favoriteCourses.length}/4
-              </span>
-            </div>
-
-            <div className="grid grid-cols-4 gap-1.5 sm:gap-2">
-              {slots.map((slot) => {
-                if (slot.kind === "course") {
-                  return (
-                    <Link
-                      key={slot.slug}
-                      href={`/courses/${slot.slug}`}
-                      className="lobby-card group relative flex flex-col items-center justify-center rounded-xl border border-[#DDD3BF] bg-[#FFFDF9] px-1 py-1.5 text-center shadow-[0_2px_0_#DDD3BF] transition-all hover:border-primary/60 hover:-translate-y-0.5 sm:px-1.5 sm:py-2.5"
-                    >
-                      <Star
-                        className="absolute right-1 top-1 h-3 w-3 fill-[#E5A93C] text-[#C88E26] sm:right-1.5 sm:top-1.5 sm:h-3.5 sm:w-3.5"
-                        aria-hidden="true"
-                      />
-                      <BookOpen
-                        className="h-4 w-4 text-[#1D4E89] sm:h-5 sm:w-5"
-                        aria-hidden="true"
-                      />
-                      <span className="mt-1 line-clamp-2 min-h-[22px] text-[9px] font-extrabold leading-tight text-ink sm:mt-1.5 sm:min-h-[26px] sm:text-[11px]">
-                        {slot.title}
-                      </span>
-                    </Link>
-                  );
-                }
-
-                if (slot.kind === "due") {
-                  return (
-                    <Link
-                      key="due-mission"
-                      href="/rearapca"
-                      className="group flex flex-col items-center justify-center rounded-xl border-2 border-[#7FAEDB] bg-[#EAF2FA] px-1 py-1.5 text-center shadow-[0_2px_0_#B8D2EC] transition-all hover:-translate-y-0.5 sm:px-1.5 sm:py-2.5"
-                    >
-                      <Target
-                        className="h-4 w-4 text-[#1D4E89] sm:h-5 sm:w-5"
-                        aria-hidden="true"
-                      />
-                      <span className="mt-1 min-h-[22px] text-[9px] font-black leading-tight text-[#0F2A4A] sm:mt-1.5 sm:min-h-[26px] sm:text-[11px]">
-                        {isAr ? `${slot.count} مراجعة` : `${slot.count} Tekrar`}
-                      </span>
-                    </Link>
-                  );
-                }
-
-                const addFavHref = canAccessUsulFiqh
-                  ? "/departments/usul-al-fiqh"
-                  : canAccessUsulDin
-                    ? "/departments/usul-al-din"
-                    : null;
-
-                if (!addFavHref) {
-                  return (
-                    <button
-                      key={`empty-${slot.index}`}
-                      type="button"
-                      onClick={() => setLockedModalDept("usul-al-fiqh")}
-                      className="group flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#C7B99F] bg-[#FAF6EE]/70 px-1 py-1.5 text-center transition-colors hover:border-primary/60 hover:bg-[#FFFDF9] sm:px-1.5 sm:py-2.5"
-                    >
-                      <Lock
-                        className="h-3.5 w-3.5 text-[#8A7D66] transition-colors group-hover:text-primary sm:h-4 sm:w-4"
-                        aria-hidden="true"
-                      />
-                      <span className="mt-1 text-[9px] font-bold leading-tight text-[#786D5A] group-hover:text-ink sm:mt-1.5 sm:text-[10px]">
-                        {isAr ? "أضف درساً" : "Favori Ekle"}
-                      </span>
-                    </button>
-                  );
-                }
-
-                return (
-                  <Link
-                    key={`empty-${slot.index}`}
-                    href={addFavHref}
-                    className="group flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#C7B99F] bg-[#FAF6EE]/70 px-1 py-1.5 text-center transition-colors hover:border-primary/60 hover:bg-[#FFFDF9] sm:px-1.5 sm:py-2.5"
-                  >
-                    <Plus
-                      className="h-4 w-4 text-[#8A7D66] transition-colors group-hover:text-primary sm:h-5 sm:w-5"
-                      aria-hidden="true"
-                    />
-                    <span className="mt-1 text-[9px] font-bold leading-tight text-[#786D5A] group-hover:text-ink sm:mt-1.5 sm:text-[10px]">
-                      {isAr ? "أضف درساً" : "Favori Ekle"}
-                    </span>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
+          {/* 4'lü Hızlı Kısayollar Tepsisi (Kitaplar, Modüller, Açık Dersler) */}
+          <HomeShortcutsSection
+            availableBooks={data.availableBooks}
+            departmentAccess={data.departmentAccess}
+            isTeacher={data.isTeacher}
+            isAr={isAr}
+            dueCount={data.dueCount}
+          />
 
           {/* 3'lü Ana Aksiyon Dock: Usûl-i Fıkıh · [Çalışmaya Başla] · Usûl-i Dîn */}
           <div className="rounded-[20px] border-2 border-[#4B82BD] bg-gradient-to-b from-[#255D9B] via-[#1D4E89] to-[#143761] p-1.5 shadow-[0_5px_0_#0F2A4A,0_10px_20px_rgba(15,42,74,0.2)] sm:rounded-[22px] sm:p-2 sm:shadow-[0_6px_0_#0F2A4A,0_12px_24px_rgba(15,42,74,0.2)]">
