@@ -246,11 +246,126 @@ function getDaysInMonth(year: number, monthIndex: number): number {
 }
 
 function formatNumberSummary(value: number): string {
-  if (Number.isInteger(value)) return value.toLocaleString("tr-TR");
-  return value.toLocaleString("tr-TR", {
+  const rounded = Math.round(value * 1000) / 1000;
+  if (Number.isInteger(rounded)) return rounded.toLocaleString("tr-TR");
+  return rounded.toLocaleString("tr-TR", {
     minimumFractionDigits: 0,
     maximumFractionDigits: 2,
   });
+}
+
+function formatEditableNumber(val: RoutineTableCellValue | undefined): string {
+  if (val === "-") return "-";
+  if (typeof val === "number" && Number.isFinite(val)) {
+    return String(val).replace(".", ",");
+  }
+  return "";
+}
+
+export interface RoutineNumberInputProps {
+  value: RoutineTableCellValue | undefined;
+  onCommit: (raw: string) => void;
+  ariaLabel: string;
+  placeholder?: string;
+  title?: string;
+  className?: string;
+  disabled?: boolean;
+  autoFocus?: boolean;
+}
+
+/**
+ * Ondalıklı sayıları (1,5 / 1.5 / 0,5) ve "yapılmadı" işareti olarak "-"
+ * karakterini yazarken virgül/noktayı silmeden kabul eden kontrollü hücre girdisi.
+ */
+export function RoutineNumberInput({
+  value,
+  onCommit,
+  ariaLabel,
+  placeholder = "·",
+  title = "Sayı girin (örn. 1,5) veya yapılmadı için - yazın",
+  className = "",
+  disabled = false,
+  autoFocus = false,
+}: RoutineNumberInputProps) {
+  const [isFocused, setIsFocused] = useState(false);
+  const [draft, setDraft] = useState("");
+
+  const externalText = formatEditableNumber(value);
+  const displayValue = isFocused ? draft : externalText;
+
+  const handleChange = (rawInput: string) => {
+    const normalized = rawInput.replace(/[—–]/g, "-").trim();
+
+    if (normalized === "") {
+      setDraft("");
+      onCommit("");
+      return;
+    }
+
+    if (normalized === "-") {
+      setDraft("-");
+      onCommit("-");
+      return;
+    }
+
+    // Yalnızca rakam ve en fazla bir ondalık ayırıcı (, veya .) kabul et
+    if (!/^\d*[.,]?\d*$/.test(normalized)) {
+      return;
+    }
+
+    setDraft(normalized);
+
+    // Ara durumlar ("." veya ",") hariç geçerli sayı oluştuğunda anında kaydet
+    const numericStr = normalized.replace(",", ".");
+    if (numericStr !== "." && !numericStr.endsWith(".")) {
+      const parsed = Number(numericStr);
+      if (Number.isFinite(parsed) && parsed >= 0) {
+        onCommit(numericStr);
+      }
+    }
+  };
+
+  const handleBlur = () => {
+    const normalized = draft.replace(/[—–]/g, "-").trim();
+    if (!normalized || normalized === "." || normalized === ",") {
+      onCommit("");
+    } else if (normalized === "-") {
+      onCommit("-");
+    } else {
+      const numericStr = normalized.replace(",", ".");
+      const parsed = Number(numericStr);
+      if (Number.isFinite(parsed) && parsed >= 0) {
+        onCommit(String(parsed));
+      }
+    }
+    setIsFocused(false);
+  };
+
+  return (
+    <input
+      type="text"
+      inputMode="text"
+      autoFocus={autoFocus}
+      disabled={disabled}
+      value={displayValue}
+      onFocus={(e) => {
+        setDraft(externalText);
+        setIsFocused(true);
+        e.currentTarget.select();
+      }}
+      onChange={(e) => handleChange(e.target.value)}
+      onBlur={handleBlur}
+      onKeyDown={(e) => {
+        if (e.key === "Enter") {
+          e.currentTarget.blur();
+        }
+      }}
+      aria-label={ariaLabel}
+      placeholder={placeholder}
+      title={title}
+      className={className}
+    />
+  );
 }
 
 interface RoutineTableViewProps {
@@ -282,6 +397,7 @@ export default function RoutineTableView({
   const [selectedYear, setSelectedYear] = useState(initialDate.year);
   const [selectedMonth, setSelectedMonth] = useState(initialDate.month);
   const [monthsBarOpen, setMonthsBarOpen] = useState(false);
+  const tableScrollRef = useRef<HTMLDivElement | null>(null);
   const todayRowRef = useRef<HTMLTableRowElement | null>(null);
 
   const viewMode: RoutineTableViewMode =
@@ -307,15 +423,36 @@ export default function RoutineTableView({
   const [colStartDate, setColStartDate] = useState<string>("");
   const [settingsOpen, setSettingsOpen] = useState(false);
 
-  // Tablo açıldığında veya bugünün bulunduğu aya gelindiğinde bugünün satırını ekranın ortasına kaydır
+  // Tablo açıldığında veya bugünün bulunduğu aya gelindiğinde bugünün satırını tablo içinde ortaya kaydır
   useEffect(() => {
     if (viewMode !== "table") return;
     if (!today) return;
     const timer = window.setTimeout(() => {
-      todayRowRef.current?.scrollIntoView({
-        behavior: "smooth",
-        block: "center",
-      });
+      const rowEl = todayRowRef.current;
+      if (!rowEl) return;
+      const container = tableScrollRef.current;
+      if (container) {
+        const containerRect = container.getBoundingClientRect();
+        const rowRect = rowEl.getBoundingClientRect();
+        const theadHeight =
+          container.querySelector("thead")?.getBoundingClientRect().height ?? 44;
+        const rowTopInContainer =
+          rowRect.top - containerRect.top + container.scrollTop;
+        const visibleHeight = container.clientHeight - theadHeight;
+        const targetScrollTop =
+          rowTopInContainer -
+          theadHeight -
+          Math.max(0, (visibleHeight - rowRect.height) / 2);
+        container.scrollTo({
+          top: Math.max(0, targetScrollTop),
+          behavior: "smooth",
+        });
+      } else {
+        rowEl.scrollIntoView({
+          behavior: "smooth",
+          block: "center",
+        });
+      }
     }, 90);
     return () => window.clearTimeout(timer);
   }, [selectedMonth, selectedYear, today, viewMode]);
@@ -605,14 +742,14 @@ export default function RoutineTableView({
     onChange((prev) => {
       const prevRow = prev.cells[iso] ?? {};
       const nextRow = { ...prevRow };
-      if (!cleaned) {
+      if (!cleaned || cleaned === ".") {
         delete nextRow[columnId];
       } else if (cleaned === "-" || cleaned === "—" || cleaned === "–") {
         nextRow[columnId] = "-";
       } else {
         const parsed = Number(cleaned);
-        if (!Number.isFinite(parsed)) return prev;
-        nextRow[columnId] = parsed;
+        if (!Number.isFinite(parsed) || parsed < 0) return prev;
+        nextRow[columnId] = Math.round(parsed * 1000) / 1000;
       }
       const nextCells = { ...prev.cells };
       if (Object.keys(nextRow).length > 0) {
@@ -658,7 +795,7 @@ export default function RoutineTableView({
       dir={direction}
       className={`min-h-screen bg-slate-100 ${language === "ar" ? "font-arabic" : ""}`}
     >
-      <div className="mx-auto w-full max-w-5xl px-4 pb-28 pt-4 sm:px-5">
+      <div className="mx-auto w-full max-w-5xl px-4 pb-6 pt-4 sm:px-5">
         {/* Üst Çubuk (3 sabit yuvarlak buton + başlık + ekle) */}
         <div className="mb-5 flex items-center justify-between gap-2">
           <div className="flex shrink-0 items-center gap-2">
@@ -942,18 +1079,21 @@ export default function RoutineTableView({
             </div>
           )}
 
-          {/* Dijital Çizelge Tablosu */}
-          <div className="overflow-x-auto">
+          {/* Dijital Çizelge Tablosu (Başlıklar dikey kaydırmada, Günler yatay kaydırmada sabit) */}
+          <div
+            ref={tableScrollRef}
+            className="max-h-[calc(100dvh-136px)] min-h-[320px] overflow-auto overscroll-contain"
+          >
             <table
-              className={`w-full border-collapse text-center ${
+              className={`w-full border-separate border-spacing-0 text-center ${
                 colCount >= 3 ? "table-fixed" : ""
               }`}
             >
               <thead>
-                <tr className="border-b-[3px] border-ink bg-surface">
+                <tr className="bg-surface">
                   <th
                     scope="col"
-                    className={`sticky left-0 z-10 border-r-2 border-ink bg-surface py-2.5 text-left text-xs font-black text-ink sm:text-sm ${density.dayColClass}`}
+                    className={`sticky left-0 top-0 z-30 border-b-[3px] border-r-2 border-ink bg-surface py-2.5 text-left text-xs font-black text-ink shadow-[0_2px_4px_rgba(15,42,74,0.08)] sm:text-sm ${density.dayColClass}`}
                   >
                     Günler
                   </th>
@@ -962,7 +1102,7 @@ export default function RoutineTableView({
                     <th
                       key={col.id}
                       scope="col"
-                      className={`border-r-2 border-ink align-middle ${density.dataColClass} ${density.headerPadClass}`}
+                      className={`sticky top-0 z-20 border-b-[3px] border-r-2 border-ink bg-surface align-middle shadow-[0_2px_4px_rgba(15,42,74,0.08)] ${density.dataColClass} ${density.headerPadClass}`}
                     >
                       <button
                         type="button"
@@ -1004,7 +1144,7 @@ export default function RoutineTableView({
                   {/* Tablo içi + Sütun Ekle hücresi */}
                   <th
                     scope="col"
-                    className={`bg-surface px-1 py-2 ${density.addColClass}`}
+                    className={`sticky top-0 z-20 border-b-[3px] border-ink bg-surface px-1 py-2 shadow-[0_2px_4px_rgba(15,42,74,0.08)] ${density.addColClass}`}
                   >
                     <button
                       type="button"
@@ -1020,26 +1160,27 @@ export default function RoutineTableView({
               </thead>
 
               <tbody>
-                {monthRows.map((row) => {
-                  const rowBorderClass = row.isWeekStart
-                    ? "border-t-[3px] border-ink"
-                    : "border-t border-slate-300";
+                {monthRows.map((row, rowIdx) => {
+                  const cellTopBorderClass =
+                    rowIdx === 0
+                      ? ""
+                      : row.isWeekStart
+                        ? "border-t-[3px] border-t-ink"
+                        : "border-t border-t-slate-300";
 
                   return (
                     <tr
                       key={row.iso}
                       ref={row.isToday ? todayRowRef : undefined}
                       data-today-row={row.isToday ? "true" : undefined}
-                      className={`${rowBorderClass} ${
-                        row.isToday ? "bg-amber-100/75" : ""
-                      }`}
+                      className={row.isToday ? "bg-amber-100/75" : ""}
                     >
                       {/* Gün hücresi (solda sabit) */}
                       <th
                         scope="row"
-                        className={`sticky left-0 z-10 border-r-2 border-ink py-1.5 text-left text-[11px] font-bold whitespace-nowrap sm:text-xs ${density.dayColClass} ${
+                        className={`sticky left-0 z-10 border-r-2 border-r-ink py-1.5 text-left text-[11px] font-bold whitespace-nowrap sm:text-xs ${cellTopBorderClass} ${density.dayColClass} ${
                           row.isToday
-                            ? "bg-amber-200/90 font-black text-primary shadow-[inset_4px_0_0_#D99B2E]"
+                            ? "bg-amber-200 font-black text-primary shadow-[inset_4px_0_0_#D99B2E]"
                             : "bg-white text-ink"
                         }`}
                       >
@@ -1073,7 +1214,7 @@ export default function RoutineTableView({
                               key={col.id}
                               aria-disabled="true"
                               title={`Başlangıç tarihinden (${col.startDate}) önce`}
-                              className="border-r-2 border-ink bg-[#2B313C] p-0 align-middle"
+                              className={`border-r-2 border-r-ink bg-[#2B313C] p-0 align-middle ${cellTopBorderClass}`}
                             >
                               <div
                                 className={`flex w-full cursor-not-allowed select-none items-center justify-center ${density.cellHeightClass}`}
@@ -1124,7 +1265,7 @@ export default function RoutineTableView({
                           return (
                             <td
                               key={col.id}
-                              className="border-r-2 border-ink p-0 align-middle"
+                              className={`border-r-2 border-r-ink p-0 align-middle ${cellTopBorderClass}`}
                             >
                               <button
                                 type="button"
@@ -1159,29 +1300,22 @@ export default function RoutineTableView({
                         }
 
                         const isDash = cellVal === "-";
-                        const numText = isDash
-                          ? "-"
-                          : typeof cellVal === "number" && Number.isFinite(cellVal)
-                            ? String(cellVal)
-                            : "";
 
                         return (
                           <td
                             key={col.id}
-                            className={`border-r-2 border-ink p-0 align-middle ${
+                            className={`border-r-2 border-r-ink p-0 align-middle ${cellTopBorderClass} ${
                               isDash ? "bg-red-50/60" : ""
                             }`}
                           >
-                            <input
-                              type="text"
-                              inputMode="text"
-                              value={numText}
-                              onChange={(e) =>
-                                updateNumberCell(row.iso, col.id, e.target.value)
+                            <RoutineNumberInput
+                              value={cellVal}
+                              onCommit={(raw) =>
+                                updateNumberCell(row.iso, col.id, raw)
                               }
-                              aria-label={`${row.label} — ${col.name}`}
+                              ariaLabel={`${row.label} — ${col.name}`}
                               placeholder="·"
-                              title="Sayı girin veya yapılmadı için - yazın"
+                              title="Sayı girin (örn. 1,5) veya yapılmadı için - yazın"
                               className={`w-full bg-transparent text-center font-bold outline-none placeholder:text-slate-300 focus:bg-primary-light/40 ${density.cellHeightClass} ${density.inputTextClass} ${
                                 isDash ? "text-red-500" : "text-ink"
                               }`}
@@ -1192,9 +1326,9 @@ export default function RoutineTableView({
 
                       {/* Sağdaki + sütunu için boş gövde hücresi */}
                       <td
-                        className={
+                        className={`${cellTopBorderClass} ${
                           row.isToday ? "bg-amber-100/75" : "bg-slate-50/40"
-                        }
+                        }`}
                       />
                     </tr>
                   );
@@ -1203,9 +1337,9 @@ export default function RoutineTableView({
 
               {data.columns.length > 0 && (
                 <tfoot>
-                  <tr className="border-t-[3px] border-ink bg-surface font-black text-ink">
+                  <tr className="bg-surface font-black text-ink">
                     <td
-                      className={`sticky left-0 z-10 border-r-2 border-ink bg-surface py-2 text-left text-[10px] uppercase tracking-wider text-primary sm:text-xs ${density.dayColClass}`}
+                      className={`sticky left-0 z-10 border-r-2 border-t-[3px] border-ink bg-surface py-2 text-left text-[10px] uppercase tracking-wider text-primary sm:text-xs ${density.dayColClass}`}
                     >
                       Toplam
                     </td>
@@ -1217,7 +1351,7 @@ export default function RoutineTableView({
                       return (
                         <td
                           key={col.id}
-                          className="truncate border-r-2 border-ink px-1 py-2 text-[10px] font-black text-primary sm:text-xs"
+                          className="truncate border-r-2 border-t-[3px] border-ink bg-surface px-1 py-2 text-[10px] font-black text-primary sm:text-xs"
                         >
                           {col.type === "check"
                             ? colCount >= 5
@@ -1229,7 +1363,7 @@ export default function RoutineTableView({
                         </td>
                       );
                     })}
-                    <td className="bg-surface" />
+                    <td className="border-t-[3px] border-ink bg-surface" />
                   </tr>
                 </tfoot>
               )}

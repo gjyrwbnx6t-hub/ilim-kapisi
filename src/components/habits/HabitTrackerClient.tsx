@@ -89,6 +89,7 @@ import RoutineTableView, {
   DEFAULT_ROUTINE_TABLE_DATA,
   isEmptyRoutineTableData,
   normalizeRoutineTableData,
+  type RoutineTableColumn,
   type RoutineTableData,
 } from "@/components/habits/RoutineTableView";
 
@@ -283,6 +284,12 @@ interface Habit {
   target: number | null;
   styleKey: HabitStyleKey;
   fields: HabitPageField[];
+  /** Rutin Tablosu'ndaki sayısal bir sütunla bağlantılıysa o sütunun kimliği */
+  routineColumnId?: string;
+  /** Rutin Tablosu'ndan otomatik yansıtılan (store.habits'te ayrıca kaydı olmayan) takip */
+  fromRoutineTable?: boolean;
+  /** Tablo sütununun özel kart rengi */
+  accentColor?: string;
 }
 
 interface HabitEntry {
@@ -293,6 +300,8 @@ interface HabitEntry {
   note: string;
   field: string;
   createdAt: string;
+  /** Rutin Tablosu hücresinden otomatik yansıtıldıysa ilgili sütun kimliği */
+  routineColumnId?: string;
 }
 
 interface HabitStore {
@@ -845,7 +854,149 @@ function formatHabitValue(habit: Habit, value: number) {
   if (usesDurationFormat(habit)) {
     return formatDurationHours(value);
   }
-  return `${formatNumber(value)} ${habit.unit}`;
+  const formatted = formatNumber(value, 2);
+  return habit.unit ? `${formatted} ${habit.unit}` : formatted;
+}
+
+function normalizeHabitMatchName(name: string): string {
+  return name.trim().toLocaleLowerCase("tr-TR").replace(/\s+/g, " ");
+}
+
+function inferStyleKeyForTableColumn(col: RoutineTableColumn): HabitStyleKey {
+  const lower = normalizeHabitMatchName(`${col.name} ${col.unit ?? ""}`);
+  if (/(uyku|sleep|gece)/.test(lower)) return "sleep";
+  if (/(kur['’]?an|kuran|cüz|hatim|yasin|delail|vird)/.test(lower)) return "quran";
+  if (/(kitap|okuma|sayfa|mütalaa)/.test(lower)) return "book";
+  if (/(ders|çalışma|etüt|tekrar|ezber)/.test(lower)) return "study";
+  return "custom";
+}
+
+function inferUnitForTableColumn(col: RoutineTableColumn): string {
+  const explicit = col.unit?.trim();
+  if (explicit) {
+    if (explicit.toLocaleLowerCase("tr-TR") === "dk") return "dakika";
+    return explicit;
+  }
+  const lower = normalizeHabitMatchName(col.name);
+  if (/(uyku|sleep)/.test(lower)) return "saat";
+  if (/(kitap|kur['’]?an|kuran|sayfa)/.test(lower)) return "sayfa";
+  return "";
+}
+
+/**
+ * Rutin Tablosu'ndaki tüm sayısal (type === "number") sütunları İstatistikler
+ * görünümüne otomatik olarak bağlar:
+ * - İsim eşleşmesi olanlar (örn. "Uyku") mevcut grafik kartına bağlanır.
+ * - Yeni sayısal sütunlar (örn. "Rabıta") otomatik olarak grafik kartı olarak eklenir.
+ * - Tablodaki tüm sayısal hücreler grafiğe ve istatistiklere canlı yansır.
+ */
+function buildSyncedHabitsAndEntries(
+  baseHabits: Habit[],
+  baseEntries: HabitEntry[],
+  routineTable?: RoutineTableData,
+): { habits: Habit[]; entries: HabitEntry[] } {
+  const numericColumns = (routineTable?.columns ?? []).filter(
+    (col) => col.type === "number",
+  );
+  if (numericColumns.length === 0) {
+    return { habits: baseHabits, entries: baseEntries };
+  }
+
+  const baseHabitByName = new Map<string, Habit>();
+  for (const h of baseHabits) {
+    const key = normalizeHabitMatchName(h.name);
+    if (!baseHabitByName.has(key)) {
+      baseHabitByName.set(key, h);
+    }
+  }
+
+  const matchedColumnByHabitId = new Map<string, RoutineTableColumn>();
+  const columnToHabitId = new Map<string, string>();
+  const projectedTableHabits: Habit[] = [];
+
+  for (const col of numericColumns) {
+    const key = normalizeHabitMatchName(col.name);
+    const existing = baseHabitByName.get(key);
+    if (existing && !matchedColumnByHabitId.has(existing.id)) {
+      matchedColumnByHabitId.set(existing.id, col);
+      columnToHabitId.set(col.id, existing.id);
+    } else {
+      const virtualId = `rt-col:${col.id}`;
+      columnToHabitId.set(col.id, virtualId);
+      projectedTableHabits.push({
+        id: virtualId,
+        name: col.name,
+        unit: inferUnitForTableColumn(col),
+        target: null,
+        styleKey: inferStyleKeyForTableColumn(col),
+        fields: [],
+        routineColumnId: col.id,
+        fromRoutineTable: true,
+        accentColor: col.color,
+      });
+    }
+  }
+
+  const linkedExisting: Habit[] = [];
+  const otherExisting: Habit[] = [];
+  for (const h of baseHabits) {
+    const matchedCol = matchedColumnByHabitId.get(h.id);
+    if (matchedCol) {
+      linkedExisting.push({
+        ...h,
+        routineColumnId: matchedCol.id,
+        accentColor: matchedCol.color ?? h.accentColor,
+      });
+    } else {
+      otherExisting.push(h);
+    }
+  }
+
+  // Tablo bağlantılı takipler en üstte görünür, ardından diğer takipler gelir
+  const mergedHabits = [...linkedExisting, ...projectedTableHabits, ...otherExisting];
+
+  const colById = new Map(numericColumns.map((col) => [col.id, col]));
+  const tableEntries: HabitEntry[] = [];
+  const tableDatesByHabitId = new Map<string, Set<string>>();
+
+  for (const [dateIso, row] of Object.entries(routineTable?.cells ?? {})) {
+    for (const [colId, val] of Object.entries(row)) {
+      const col = colById.get(colId);
+      if (!col) continue;
+      if (col.startDate && dateIso < col.startDate) continue;
+      if (typeof val !== "number" || !Number.isFinite(val)) continue;
+      const habitId = columnToHabitId.get(colId);
+      if (!habitId) continue;
+
+      let dateSet = tableDatesByHabitId.get(habitId);
+      if (!dateSet) {
+        dateSet = new Set<string>();
+        tableDatesByHabitId.set(habitId, dateSet);
+      }
+      dateSet.add(dateIso);
+
+      tableEntries.push({
+        id: `rt-cell:${colId}:${dateIso}`,
+        habitId,
+        date: dateIso,
+        value: val,
+        note: "",
+        field: "",
+        createdAt: `${dateIso}T12:00:00.000Z`,
+        routineColumnId: colId,
+      });
+    }
+  }
+
+  // Aynı tarihte hem tablo değeri hem eski manuel kayıt varsa tablo değerini esas al (çift sayma)
+  const keptManualEntries = baseEntries.filter(
+    (entry) => !tableDatesByHabitId.get(entry.habitId)?.has(entry.date),
+  );
+
+  return {
+    habits: mergedHabits,
+    entries: [...tableEntries, ...keptManualEntries],
+  };
 }
 
 function getStep(habit: Habit) {
@@ -2150,7 +2301,9 @@ function HabitTrackerCard({
     ? formatHabitValue(habit, latestEntry.value)
     : usesDurationFormat(habit)
       ? "0:00"
-      : `0 ${habit.unit}`;
+      : habit.unit
+        ? `0 ${habit.unit}`
+        : "0";
 
   return (
     <button
@@ -2159,8 +2312,18 @@ function HabitTrackerCard({
       className="w-full rounded-[28px] bg-white p-5 text-left shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md"
     >
       <div className="mb-8 flex items-center justify-between gap-3">
-        <span className="text-lg font-semibold text-slate-900">{habit.name}</span>
-        <ChevronRight className="h-5 w-5 text-slate-300" aria-hidden="true" />
+        <div className="flex min-w-0 items-center gap-2">
+          <span className="truncate text-lg font-semibold text-slate-900">
+            {habit.name}
+          </span>
+          {habit.routineColumnId && (
+            <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-primary-light px-2 py-0.5 text-[10px] font-bold text-primary">
+              <Table2 className="h-3 w-3" aria-hidden="true" />
+              Tablo
+            </span>
+          )}
+        </div>
+        <ChevronRight className="h-5 w-5 shrink-0 text-slate-300" aria-hidden="true" />
       </div>
       <div className="flex items-end justify-between gap-4">
         <strong className="text-4xl font-bold tracking-tight text-slate-900">
@@ -2170,7 +2333,7 @@ function HabitTrackerCard({
           entries={getHabitEntries(entries, habit.id)}
           habit={habit}
           today={today}
-          color={style.color}
+          color={habit.accentColor ?? style.color}
         />
       </div>
     </button>
@@ -2245,17 +2408,24 @@ export default function HabitTrackerClient() {
     setDistributionAnchor(nextToday);
   }, []);
 
+  const { habits: effectiveHabits, entries: effectiveEntries } = useMemo(
+    () => buildSyncedHabitsAndEntries(store.habits, store.entries, store.routineTable),
+    [store.entries, store.habits, store.routineTable],
+  );
+
   useEffect(() => {
     if (!hasLoaded || hasInitializedSelection.current) return;
     hasInitializedSelection.current = true;
-    setSelectedHabitId(store.habits[0]?.id ?? DEFAULT_HABITS[0].id);
-  }, [hasLoaded, store.habits]);
+    setSelectedHabitId(effectiveHabits[0]?.id ?? DEFAULT_HABITS[0].id);
+  }, [effectiveHabits, hasLoaded]);
 
   const selectedHabit =
-    store.habits.find((habit) => habit.id === selectedHabitId) ?? store.habits[0] ?? DEFAULT_HABITS[0];
+    effectiveHabits.find((habit) => habit.id === selectedHabitId) ??
+    effectiveHabits[0] ??
+    DEFAULT_HABITS[0];
   const selectedEntries = useMemo(
-    () => getHabitEntries(store.entries, selectedHabit.id),
-    [selectedHabit.id, store.entries],
+    () => getHabitEntries(effectiveEntries, selectedHabit.id),
+    [effectiveEntries, selectedHabit.id],
   );
   const rangedEntries = useMemo(
     () => filterEntriesByRange(selectedEntries, range, today, customRange),
@@ -2302,11 +2472,63 @@ export default function HabitTrackerClient() {
 
   const handleSaveEntry = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const value = Number(entryValue);
+    const value = Number(String(entryValue).replace(",", "."));
     if (!entryDate || !Number.isFinite(value) || value < 0) return;
     if (hasConfiguredPageFields(selectedHabit) && !entryField) return;
 
+    const roundedValue = Math.round(value * 1000) / 1000;
     const entryFieldValue = hasConfiguredPageFields(selectedHabit) ? entryField : "";
+
+    // Tablo bağlantılı bir takip (ve alt alan kullanılmıyorsa) -> Rutin Tablosu hücresini de senkron güncelle
+    const linkedColId = selectedHabit.routineColumnId;
+    if (linkedColId && !hasConfiguredPageFields(selectedHabit)) {
+      const editingSynced = editingEntryId?.startsWith("rt-cell:")
+        ? effectiveEntries.find((e) => e.id === editingEntryId)
+        : null;
+
+      setStore((current) => {
+        const currentTable = current.routineTable ?? DEFAULT_ROUTINE_TABLE_DATA;
+        const nextCells = { ...currentTable.cells };
+
+        // Düzenlemede tarih değiştiyse eski hücreyi temizle
+        if (editingSynced && editingSynced.date !== entryDate) {
+          const oldRow = { ...(nextCells[editingSynced.date] ?? {}) };
+          delete oldRow[linkedColId];
+          if (Object.keys(oldRow).length > 0) {
+            nextCells[editingSynced.date] = oldRow;
+          } else {
+            delete nextCells[editingSynced.date];
+          }
+        }
+
+        const targetRow = { ...(nextCells[entryDate] ?? {}) };
+        const existingCell = targetRow[linkedColId];
+        const nextCellValue =
+          editingEntryId || typeof existingCell !== "number"
+            ? roundedValue
+            : Math.round((existingCell + roundedValue) * 1000) / 1000;
+        targetRow[linkedColId] = nextCellValue;
+        nextCells[entryDate] = targetRow;
+
+        // Eğer manuel kayıttan düzenleniyorsa eski manuel kaydı da kaldır ki çift görünmesin
+        const cleanedEntries = editingEntryId && !editingEntryId.startsWith("rt-cell:")
+          ? current.entries.filter((entry) => entry.id !== editingEntryId)
+          : current.entries;
+
+        return {
+          ...current,
+          entries: cleanedEntries,
+          routineTable: {
+            ...currentTable,
+            cells: nextCells,
+          },
+        };
+      });
+
+      setShowEntrySheet(false);
+      setEditingEntryId(null);
+      return;
+    }
 
     setStore((current) => {
       const existingEntry = editingEntryId
@@ -2314,7 +2536,7 @@ export default function HabitTrackerClient() {
         : findEntryForLog(current.entries, selectedHabit.id, entryDate, entryFieldValue);
 
       if (existingEntry) {
-        const nextValue = editingEntryId ? value : existingEntry.value + value;
+        const nextValue = editingEntryId ? roundedValue : existingEntry.value + roundedValue;
         const trimmedNote = entryNote.trim();
         const nextNote = editingEntryId
           ? trimmedNote
@@ -2343,7 +2565,7 @@ export default function HabitTrackerClient() {
             id: createId("entry"),
             habitId: selectedHabit.id,
             date: entryDate,
-            value,
+            value: roundedValue,
             note: entryNote.trim(),
             field: entryFieldValue,
             createdAt: new Date().toISOString(),
@@ -2405,43 +2627,140 @@ export default function HabitTrackerClient() {
 
   const handleUpdateSelectedHabit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    const parsedTarget = parseOptionalTarget(editHabitTarget);
+    const nextFields = resolveUnitKey(editHabitUnit) === "sayfa" ? editHabitFields : [];
 
-    setStore((current) => ({
-      ...current,
-      habits: current.habits.map((habit) =>
-        habit.id === selectedHabit.id
-          ? {
-              ...habit,
-              unit: editHabitUnit,
-              target: parseOptionalTarget(editHabitTarget),
-              fields: resolveUnitKey(editHabitUnit) === "sayfa" ? editHabitFields : [],
-            }
-          : habit,
-      ),
-    }));
+    setStore((current) => {
+      const currentTable = current.routineTable ?? DEFAULT_ROUTINE_TABLE_DATA;
+      const nextRoutineTable = selectedHabit.routineColumnId
+        ? {
+            ...currentTable,
+            columns: currentTable.columns.map((col) =>
+              col.id === selectedHabit.routineColumnId
+                ? { ...col, unit: editHabitUnit }
+                : col,
+            ),
+          }
+        : current.routineTable;
+
+      // Tablodan yansıtılan bir takip ilk kez ayarlanıyorsa store.habits'e de bağlayıp hedef/alanlarını sakla
+      if (selectedHabit.fromRoutineTable) {
+        const promoted: Habit = {
+          id: createId("habit"),
+          name: selectedHabit.name,
+          unit: editHabitUnit,
+          target: parsedTarget,
+          styleKey: selectedHabit.styleKey,
+          fields: nextFields,
+        };
+        setSelectedHabitId(promoted.id);
+        return {
+          ...current,
+          habits: [...current.habits, promoted],
+          routineTable: nextRoutineTable,
+        };
+      }
+
+      return {
+        ...current,
+        habits: current.habits.map((habit) =>
+          habit.id === selectedHabit.id
+            ? {
+                ...habit,
+                unit: editHabitUnit,
+                target: parsedTarget,
+                fields: nextFields,
+              }
+            : habit,
+        ),
+        ...(nextRoutineTable ? { routineTable: nextRoutineTable } : {}),
+      };
+    });
   };
 
   const handleDeleteHabit = (habitId: string) => {
-    const habit = store.habits.find((item) => item.id === habitId);
-    if (!habit || store.habits.length <= 1) return;
+    const habit = effectiveHabits.find((item) => item.id === habitId);
+    if (!habit || effectiveHabits.length <= 1) return;
+
+    if (habit.fromRoutineTable && habit.routineColumnId) {
+      const confirmed = window.confirm(
+        `${habit.name} sütunu Rutin Tablosu'ndan ve grafiklerden silinsin mi?`,
+      );
+      if (!confirmed) return;
+      const colIdToRemove = habit.routineColumnId;
+
+      setStore((current) => {
+        const currentTable = current.routineTable ?? DEFAULT_ROUTINE_TABLE_DATA;
+        const nextCells: Record<string, Record<string, number | boolean | "check" | "cross" | "question" | "-">> = {};
+        for (const [iso, row] of Object.entries(currentTable.cells)) {
+          const rest = { ...row };
+          delete rest[colIdToRemove];
+          if (Object.keys(rest).length > 0) nextCells[iso] = rest;
+        }
+        return {
+          ...current,
+          routineTable: {
+            ...currentTable,
+            columns: currentTable.columns.filter((c) => c.id !== colIdToRemove),
+            cells: nextCells,
+          },
+        };
+      });
+
+      if (selectedHabitId === habitId) {
+        const nextHabit = effectiveHabits.find((item) => item.id !== habitId);
+        if (nextHabit) setSelectedHabitId(nextHabit.id);
+      }
+      return;
+    }
+
     const confirmed = window.confirm(`${habit.name} ve kayıtları silinsin mi?`);
     if (!confirmed) return;
 
     setStore((current) => {
       const nextHabits = current.habits.filter((item) => item.id !== habitId);
       return {
+        ...current,
         habits: nextHabits,
         entries: current.entries.filter((entry) => entry.habitId !== habitId),
       };
     });
 
     if (selectedHabitId === habitId) {
-      const nextHabit = store.habits.find((item) => item.id !== habitId);
+      const nextHabit = effectiveHabits.find((item) => item.id !== habitId);
       if (nextHabit) setSelectedHabitId(nextHabit.id);
     }
   };
 
   const handleDeleteEntry = (entryId: string) => {
+    if (entryId.startsWith("rt-cell:")) {
+      const target = effectiveEntries.find((entry) => entry.id === entryId);
+      const colId = target?.routineColumnId;
+      const dateIso = target?.date;
+      if (!colId || !dateIso) return;
+      setStore((current) => {
+        const currentTable = current.routineTable ?? DEFAULT_ROUTINE_TABLE_DATA;
+        const prevRow = currentTable.cells[dateIso];
+        if (!prevRow || !(colId in prevRow)) return current;
+        const nextRow = { ...prevRow };
+        delete nextRow[colId];
+        const nextCells = { ...currentTable.cells };
+        if (Object.keys(nextRow).length > 0) {
+          nextCells[dateIso] = nextRow;
+        } else {
+          delete nextCells[dateIso];
+        }
+        return {
+          ...current,
+          routineTable: {
+            ...currentTable,
+            cells: nextCells,
+          },
+        };
+      });
+      return;
+    }
+
     setStore((current) => ({
       ...current,
       entries: current.entries.filter((entry) => entry.id !== entryId),
@@ -2463,11 +2782,11 @@ export default function HabitTrackerClient() {
   const visibleEntries = selectedEntries;
   const filteredHabits = useMemo(() => {
     const query = searchQuery.trim().toLocaleLowerCase(language === "ar" ? "ar" : "tr-TR");
-    if (!query) return store.habits;
-    return store.habits.filter((habit) =>
+    if (!query) return effectiveHabits;
+    return effectiveHabits.filter((habit) =>
       habit.name.toLocaleLowerCase(language === "ar" ? "ar" : "tr-TR").includes(query),
     );
-  }, [language, searchQuery, store.habits]);
+  }, [effectiveHabits, language, searchQuery]);
 
   const openHabitDetail = (habitId: string) => {
     setSelectedHabitId(habitId);
@@ -2490,7 +2809,7 @@ export default function HabitTrackerClient() {
   };
 
   const entrySheet = showEntrySheet ? (
-    <div className="fixed inset-0 z-40 flex items-end justify-center bg-slate-900/40 px-4 pb-4 sm:items-center">
+    <div className="fixed inset-0 z-[60] flex items-end justify-center bg-slate-900/40 px-4 pb-6 sm:items-center">
       <div className="w-full max-w-lg rounded-3xl bg-white p-5 shadow-xl">
         <div className="mb-4 flex items-center justify-between gap-3">
           <h2 className="text-lg font-bold text-slate-900">
@@ -2559,12 +2878,12 @@ export default function HabitTrackerClient() {
           ) : (
             <label className="block">
               <span className="mb-1 block text-sm font-semibold text-slate-700">
-                Değer ({selectedHabit.unit})
+                Değer{selectedHabit.unit ? ` (${selectedHabit.unit})` : ""}
               </span>
               <input
                 type="number"
                 min="0"
-                step={getStep(selectedHabit)}
+                step="any"
                 value={entryValue}
                 onChange={(event) => setEntryValue(event.target.value)}
                 className="w-full rounded-xl border border-slate-200 bg-white px-3 py-3 text-base font-semibold text-slate-900 outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15"
@@ -2616,7 +2935,7 @@ export default function HabitTrackerClient() {
   ) : null;
 
   const settingsSheet = showSettingsSheet ? (
-    <div className="fixed inset-0 z-40 flex items-end justify-center bg-slate-900/40 px-4 pb-4 sm:items-center">
+    <div className="fixed inset-0 z-[60] flex items-end justify-center bg-slate-900/40 px-4 pb-6 sm:items-center">
       <div className="max-h-[85vh] w-full max-w-lg overflow-y-auto rounded-3xl bg-white p-5 shadow-xl">
         <div className="mb-5 flex items-center justify-between gap-3">
           <h2 className="text-lg font-bold text-slate-900">Ayarlar</h2>
@@ -2676,7 +2995,7 @@ export default function HabitTrackerClient() {
             </div>
 
             <div className="space-y-2">
-              {store.habits.map((habit) => {
+              {effectiveHabits.map((habit) => {
                 const style = HABIT_STYLES[habit.styleKey];
                 const Icon = style.Icon;
                 const active = habit.id === selectedHabit.id;
@@ -2705,15 +3024,20 @@ export default function HabitTrackerClient() {
                         <Icon className="h-5 w-5" aria-hidden="true" />
                       </span>
                       <span className="min-w-0">
-                        <span className="block truncate font-semibold text-slate-900">
-                          {habit.name}
+                        <span className="flex items-center gap-1.5 truncate font-semibold text-slate-900">
+                          <span className="truncate">{habit.name}</span>
+                          {habit.routineColumnId && (
+                            <span className="rounded-full bg-primary-light px-1.5 py-0.5 text-[9px] font-bold text-primary">
+                              Tablo
+                            </span>
+                          )}
                         </span>
                         <span className="block text-xs text-surface-muted">
                           {formatHabitTarget(habit)}
                         </span>
                       </span>
                     </button>
-                    {store.habits.length > 1 && (
+                    {effectiveHabits.length > 1 && (
                       <button
                         type="button"
                         onClick={() => handleDeleteHabit(habit.id)}
@@ -2944,7 +3268,7 @@ export default function HabitTrackerClient() {
                 <HabitTrackerCard
                   key={habit.id}
                   habit={habit}
-                  entries={store.entries}
+                  entries={effectiveEntries}
                   today={today}
                   onOpen={() => openHabitDetail(habit.id)}
                 />
@@ -2964,7 +3288,7 @@ export default function HabitTrackerClient() {
               className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 shadow-lg"
             >
               <Menu className="h-4 w-4 text-primary" aria-hidden="true" />
-              Tüm Takipler · {store.habits.length}
+              Tüm Takipler · {effectiveHabits.length}
             </button>
             <button
               type="button"

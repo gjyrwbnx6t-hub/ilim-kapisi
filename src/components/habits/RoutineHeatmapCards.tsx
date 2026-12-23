@@ -9,11 +9,12 @@ import {
   Plus,
   X,
 } from "lucide-react";
-import type {
-  RoutineCheckStatus,
-  RoutineTableCellValue,
-  RoutineTableColumn,
-  RoutineTableData,
+import {
+  RoutineNumberInput,
+  type RoutineCheckStatus,
+  type RoutineTableCellValue,
+  type RoutineTableColumn,
+  type RoutineTableData,
 } from "@/components/habits/RoutineTableView";
 
 export const HABIT_CARD_COLORS = [
@@ -220,21 +221,13 @@ function HeatmapCardItem({
   const todayVal = allCells[activeTodayIso]?.[col.id];
   const todayIsDone =
     col.type === "check" && resolveStatus(todayVal) === "check";
-  const todayNumText =
-    col.type === "number"
-      ? todayVal === "-"
-        ? "-"
-        : typeof todayVal === "number" && Number.isFinite(todayVal)
-          ? String(todayVal)
-          : ""
-      : "";
 
   const subtitle =
     col.type === "check"
       ? summary.streak > 0
         ? `${MONTHS_TR[selectedMonth]}: ${summary.monthCount} gün · ${summary.streak} gün seri`
         : `${MONTHS_TR[selectedMonth]}: ${summary.monthCount} gün tamamlandı`
-      : `${MONTHS_TR[selectedMonth]}: ${summary.monthSum.toLocaleString("tr-TR")}${
+      : `${MONTHS_TR[selectedMonth]}: ${(Math.round(summary.monthSum * 1000) / 1000).toLocaleString("tr-TR", { maximumFractionDigits: 2 })}${
           col.unit ? ` ${col.unit}` : ""
         } (${summary.monthCount} gün)`;
 
@@ -322,15 +315,11 @@ function HeatmapCardItem({
               borderColor: hexWithAlpha(accent, 0.55),
             }}
           >
-            <input
-              type="text"
-              inputMode="text"
+            <RoutineNumberInput
               disabled={isTodayBeforeStart}
-              value={todayNumText}
-              onChange={(e) =>
-                onUpdateNumber(activeTodayIso, col.id, e.target.value)
-              }
-              aria-label={`Bugün — ${col.name}`}
+              value={todayVal}
+              onCommit={(raw) => onUpdateNumber(activeTodayIso, col.id, raw)}
+              ariaLabel={`Bugün — ${col.name}`}
               placeholder="Bugün"
               className="w-12 bg-transparent text-center text-sm font-black text-white outline-none placeholder:text-[11px] placeholder:font-semibold placeholder:text-slate-300/70 disabled:cursor-not-allowed"
             />
@@ -455,21 +444,11 @@ function HeatmapCardItem({
             </div>
           ) : (
             <div className="flex items-center gap-1.5">
-              <input
-                type="text"
-                inputMode="text"
+              <RoutineNumberInput
                 autoFocus
-                value={
-                  selectedCellVal === "-"
-                    ? "-"
-                    : typeof selectedCellVal === "number" &&
-                        Number.isFinite(selectedCellVal)
-                      ? String(selectedCellVal)
-                      : ""
-                }
-                onChange={(e) =>
-                  onUpdateNumber(selectedDayIso, col.id, e.target.value)
-                }
+                value={selectedCellVal}
+                onCommit={(raw) => onUpdateNumber(selectedDayIso, col.id, raw)}
+                ariaLabel={`${formatShortDateTr(selectedDayIso)} — ${col.name}`}
                 placeholder="Sayı / -"
                 className="w-16 rounded-lg border border-white/25 bg-[#0A192B] px-2 py-0.5 text-center text-xs font-bold text-white outline-none focus:border-gold"
               />
