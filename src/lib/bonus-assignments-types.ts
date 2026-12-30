@@ -497,7 +497,7 @@ export function parseQuickQuizInput(raw: string): {
   }
 
   const finalized: DraftQuestion[] = [];
-  let preambleLines: string[] = [];
+  const preambleLines: string[] = [];
   let current: DraftQuestion | null = null;
   let inAnswerKeySection = false;
   const bottomAnswerKey = new Map<

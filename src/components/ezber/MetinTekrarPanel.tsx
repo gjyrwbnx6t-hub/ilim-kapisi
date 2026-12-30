@@ -383,6 +383,8 @@ export default function MetinTekrarPanel({
   const horizontalTrackRef = useRef<HTMLDivElement | null>(null);
   const scrollSyncRafRef = useRef<number | null>(null);
   const pendingInitialJumpRef = useRef<number | null>(null);
+  const currentPageIndexRef = useRef(0);
+  currentPageIndexRef.current = currentPageIndex;
 
   // Masaüstü fare ile yatay sürükleme (touch zaten native scroll-snap ile 60fps akıyor!)
   const mouseDragRef = useRef<{
@@ -466,7 +468,7 @@ export default function MetinTekrarPanel({
     const target =
       pendingInitialJumpRef.current !== null
         ? Math.max(0, Math.min(readerPages.length - 1, pendingInitialJumpRef.current))
-        : Math.max(0, Math.min(readerPages.length - 1, currentPageIndex));
+        : Math.max(0, Math.min(readerPages.length - 1, currentPageIndexRef.current));
     pendingInitialJumpRef.current = null;
 
     const rafId = window.requestAnimationFrame(() => {
