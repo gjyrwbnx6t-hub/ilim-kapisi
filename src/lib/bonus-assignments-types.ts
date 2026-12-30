@@ -362,12 +362,62 @@ const OPTION_LETTER_INDEX: Record<string, number> = {
   ه: 4,
 };
 
+const DIVIDER_LINE_RE = /^[-_*=─—–•·\s]{3,}$/;
+
+function isDividerLine(line: string): boolean {
+  const t = line.trim();
+  if (!t) return false;
+  return DIVIDER_LINE_RE.test(t) && /[-_*=─—–]{3,}/.test(t);
+}
+
+/** Markdown başlık (#), alıntı (>) ve kalın (**...**) süslemelerini temizler. */
+function cleanMarkdownText(line: string): string {
+  return line
+    .trim()
+    .replace(/^#{1,6}\s+/, "")
+    .replace(/^>\s*/, "")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/__([^_]+)__/g, "$1")
+    .replace(/`([^`]+)`/g, "$1")
+    .trim();
+}
+
+/** Tek satıra yazılmış birden fazla şıkkı (A) ... B) ... C) ... D) ...) ayrı satırlara böler. */
+function expandInlineOptionLines(lines: string[]): string[] {
+  const out: string[] = [];
+  const optPrefix =
+    /^(?:\*\*)?(?:\*+|✅|✓)?\s*(?:\([A-Ea-eأابجده]\)|[A-Ea-eأابجده][\)\.\-:])\s+\S/;
+  const splitBeforeNextOpt =
+    /\s+(?=(?:\*\*)?(?:\*+|✅|✓)?\s*(?:\([A-Ea-eأابجده]\)|[A-Ea-eأابجده][\)\.\-:])\s+\S)/g;
+
+  for (const rawLine of lines) {
+    // Satır başındaki "- " veya "• " madde işaretini önce soy ki "-" ile "A)" ayrılmasın
+    const strippedBullet = rawLine.trim().replace(/^[-•]\s+/, "");
+    if (optPrefix.test(strippedBullet)) {
+      const parts = strippedBullet
+        .split(splitBeforeNextOpt)
+        .map((p) => p.trim())
+        .filter(Boolean);
+      if (parts.length >= 2 && parts.every((p) => optPrefix.test(p))) {
+        out.push(...parts);
+        continue;
+      }
+    }
+    out.push(rawLine);
+  }
+  return out;
+}
+
 /**
- * Öğretmenin Word, Google Form, WhatsApp veya yapay zekâdan yapıştırdığı
- * JSON veya düz metin soru bloklarını otomatik olarak site içi test sorularına dönüştürür.
+ * Öğretmenin Word, Google Form, WhatsApp veya yapay zekâdan (ChatGPT/Gemini)
+ * yapıştırdığı JSON veya düz metin soru bloklarını otomatik olarak site içi
+ * test sorularına dönüştürür.
  */
 export function parseQuickQuizInput(raw: string): {
   questions: BonusQuizQuestion[];
+  extractedTitle?: string;
+  extractedDescription?: string;
+  missingAnswerCount?: number;
   error: string | null;
 } {
   const trimmed = raw
@@ -423,7 +473,7 @@ export function parseQuickQuizInput(raw: string): {
           });
         }
         if (questions.length > 0) {
-          return { questions, error: null };
+          return { questions, missingAnswerCount: 0, error: null };
         }
       }
     } catch {
@@ -431,103 +481,355 @@ export function parseQuickQuizInput(raw: string): {
     }
   }
 
-  // 2. Düz metin (1. Soru / A) Şık / B) *Doğru şık / Cevap: B / Açıklama: ...) ayrıştırıcı
-  const lines = trimmed
+  // 2. Düz metin ayrıştırıcı (Markdown, ChatGPT, Gemini, Word, WhatsApp uyumlu)
+  const rawLines = trimmed
     .replace(/\r\n/g, "\n")
     .replace(/\r/g, "\n")
     .split("\n");
+  const lines = expandInlineOptionLines(rawLines);
 
-  const questions: BonusQuizQuestion[] = [];
-  let currentQuestionLines: string[] = [];
-  let currentOptions: string[] = [];
-  let currentCorrectIndex: number | null = null;
-  let currentExplanation = "";
+  interface DraftQuestion {
+    questionLines: string[];
+    options: string[];
+    correctIndex: number | null;
+    boldOptionIndices: number[];
+    explanation: string;
+  }
 
-  const flush = () => {
-    const qText = currentQuestionLines.join(" ").trim();
-    if (qText && currentOptions.length >= 2) {
-      questions.push({
-        id: `q-${Date.now()}-${questions.length + 1}`,
-        question: qText,
-        options: currentOptions,
-        correctIndex:
-          currentCorrectIndex !== null &&
-          currentCorrectIndex >= 0 &&
-          currentCorrectIndex < currentOptions.length
-            ? currentCorrectIndex
-            : 0,
-        ...(currentExplanation ? { explanation: currentExplanation } : {}),
-      });
+  const finalized: DraftQuestion[] = [];
+  let preambleLines: string[] = [];
+  let current: DraftQuestion | null = null;
+  let inAnswerKeySection = false;
+  const bottomAnswerKey = new Map<
+    number,
+    { letter?: string; text?: string; explanation?: string }
+  >();
+
+  const flushCurrent = () => {
+    if (current && current.questionLines.length > 0 && current.options.length >= 2) {
+      finalized.push(current);
     }
-    currentQuestionLines = [];
-    currentOptions = [];
-    currentCorrectIndex = null;
-    currentExplanation = "";
+    current = null;
   };
 
-  const OPTION_RE = /^\s*(\*)?\s*([A-Ea-e1-5أابجده])\s*[\)\.\-:]\s*(.+)$/;
-  const ANSWER_RE =
-    /^\s*(?:cevap|doğru(?:\s+cevap|\s+şık)?|answer|الإجابة|الجواب)\s*[:\-]\s*([A-Ea-e1-5أابجده])/i;
+  // Yalnızca harf şıkları (A-E / a-e / أ ا ب ج د ه) — RAKAMLAR (1-5) ASLA şık olarak yakalanmaz!
+  const LETTER_OPT_RE =
+    /^(?:[-•]\s*)?(\*+|✅|✓)?\s*(?:\(([A-Ea-eأابجده])\)|([A-Ea-eأابجده])\s*[\)\.\-:])\s+(.+)$/;
+  const ANSWER_KEY_HEADER_RE =
+    /^(?:✅\s*)?(?:cevap\s*anahtar[ıi]|yan[ıi]t\s*anahtar[ıi]|doğru\s*cevaplar|cevaplar|answer\s*key|الإجابات(?:\s+الصحيحة)?)\s*[:\-]?\s*(.*)$/i;
+  const SINGLE_ANSWER_RE =
+    /^(?:✅\s*)?(?:cevap|doğru(?:\s+cevap|\s+ş[ıi]k)?|yan[ıi]t|answer|الإجابة(?:\s+الصحيحة)?|الجواب)\s*[:\-]\s*(.+)$/i;
   const EXPLANATION_RE =
-    /^\s*(?:açıklama|not|şerh|explanation|التوضيح)\s*[:\-]\s*(.+)$/i;
-  const NUMBERED_Q_RE = /^\s*(?:soru\s*)?(\d+)\s*[\)\.\-:]\s*(.+)$/i;
+    /^(?:💡\s*)?(?:aç[ıi]klama|çözüm|şerh|[iİ]pucu|not|explanation|التوضيح|الشرح)\s*[:\-]\s*(.+)$/i;
+  const NUMBERED_Q_RE =
+    /^(?:soru\s*#?\s*(\d+)\s*[\)\.\-:]?|(\d+)\s*[\)\.\-:])\s*(.+)$/i;
+  const STANDALONE_Q_HEADER_RE = /^(?:soru\s*#?\s*\d+|\d+\s*\.\s*soru)\s*[:\-]?$/i;
+
+  const resolveAnswerIndex = (
+    rawAns: string,
+    options: string[],
+  ): number | null => {
+    const clean = cleanMarkdownText(rawAns).replace(/^[✅✓*]+\s*/, "").trim();
+    if (!clean) return null;
+
+    // 1) "B", "B)", "B) هُمَا", "(B)", "ب)"
+    const letterM = clean.match(
+      /^(?:\(([A-Ea-e1-5أابجده])\)|([A-Ea-e1-5أابجده])(?:\s*[\)\.\-:]|\s|$))/,
+    );
+    if (letterM) {
+      const key = (letterM[1] || letterM[2]).toUpperCase();
+      if (key in OPTION_LETTER_INDEX) {
+        const idx = OPTION_LETTER_INDEX[key];
+        if (idx >= 0 && idx < options.length) return idx;
+      }
+    }
+
+    // 2) Metin eşleşmesi ("Cevap: هُمَا" veya "Cevap: Anahtar")
+    const normAns = normalizeBaseAnswer(clean);
+    if (normAns) {
+      const byExact = options.findIndex(
+        (opt) => normalizeBaseAnswer(opt) === normAns,
+      );
+      if (byExact >= 0) return byExact;
+    }
+
+    return null;
+  };
+
+  const parseAnswerKeyFragment = (fragment: string) => {
+    // "1-B, 2-C, 3-A, 4-C, 5-D" veya "1) B  2) C" veya "1. B (Açıklama: ...)"
+    const singleLinePairs = [
+      ...fragment.matchAll(
+        /(?:^|[,،;\s])(?:soru\s*)?(\d+)\s*[\.\)\-:]\s*\(?([A-Ea-eأابجده])\)?(?=\s*[,،;\)\s]|$)/gi,
+      ),
+    ];
+    if (singleLinePairs.length >= 2) {
+      for (const m of singleLinePairs) {
+        const qNum = Number(m[1]);
+        if (qNum >= 1) {
+          bottomAnswerKey.set(qNum, { letter: m[2].toUpperCase() });
+        }
+      }
+      return;
+    }
+
+    const lineM = fragment.match(
+      /^(?:[-•*]\s*)?(?:soru\s*)?(\d+)\s*[\.\)\-:]\s*(.+)$/i,
+    );
+    if (lineM) {
+      const qNum = Number(lineM[1]);
+      const rest = lineM[2].trim();
+      const expSplit = rest.match(
+        /^(.*?)\s*(?:[\(\[—–\-]\s*(?:açıklama\s*[:\-]\s*)?(.+?)[\)\]]?)$/i,
+      );
+      const ansPart = expSplit ? expSplit[1].trim() : rest;
+      const expPart = expSplit ? expSplit[2].trim() : undefined;
+      const letterM = ansPart.match(
+        /^\(?([A-Ea-eأابجده])\)?(?:\s*[\)\.\-:]|\s|$)/i,
+      );
+      if (qNum >= 1) {
+        bottomAnswerKey.set(qNum, {
+          letter: letterM ? letterM[1].toUpperCase() : undefined,
+          text: ansPart,
+          explanation: expPart,
+        });
+      }
+    }
+  };
 
   for (const rawLine of lines) {
-    const line = rawLine.trim();
-    if (!line) {
-      if (currentOptions.length >= 2) {
-        flush();
+    const trimmedRaw = rawLine.trim();
+    if (!trimmedRaw || isDividerLine(trimmedRaw)) {
+      continue;
+    }
+
+    // Kalınlık (**...**) şık tespiti için satırın orijinal halini incele
+    const hasWholeLineBold =
+      /^(?:[-•]\s*)?\*\*[^*]+\*\*$/.test(trimmedRaw) ||
+      /^(?:[-•]\s*)?(?:\*\*)?[A-Ea-eأابجده][\)\.\-:]\s*\*\*[^*]+\*\*$/.test(
+        trimmedRaw,
+      );
+    const line = cleanMarkdownText(trimmedRaw);
+    if (!line || isDividerLine(line)) continue;
+
+    // Cevap anahtarı bloğu kontrolü
+    if (inAnswerKeySection) {
+      parseAnswerKeyFragment(line);
+      continue;
+    }
+
+    const keyHeaderM = line.match(ANSWER_KEY_HEADER_RE);
+    if (
+      keyHeaderM &&
+      (finalized.length > 0 || (current && current.options.length >= 2))
+    ) {
+      flushCurrent();
+      inAnswerKeySection = true;
+      if (keyHeaderM[1]?.trim()) {
+        parseAnswerKeyFragment(keyHeaderM[1].trim());
       }
       continue;
     }
 
-    const ansMatch = line.match(ANSWER_RE);
-    if (ansMatch) {
-      const key = ansMatch[1].toUpperCase();
-      if (key in OPTION_LETTER_INDEX) {
-        currentCorrectIndex = OPTION_LETTER_INDEX[key];
+    // Tek soru Cevap satırı (Cevap: B / Doğru cevap: B) ... )
+    const singleAnsM = line.match(SINGLE_ANSWER_RE);
+    if (singleAnsM) {
+      const target =
+        current && current.options.length >= 2
+          ? current
+          : finalized.length > 0
+            ? finalized[finalized.length - 1]
+            : null;
+      if (target) {
+        const idx = resolveAnswerIndex(singleAnsM[1], target.options);
+        if (idx !== null) target.correctIndex = idx;
       }
       continue;
     }
 
-    const expMatch = line.match(EXPLANATION_RE);
-    if (expMatch) {
-      currentExplanation = expMatch[1].trim();
-      continue;
-    }
-
-    const optMatch = line.match(OPTION_RE);
-    if (optMatch && currentQuestionLines.length > 0) {
-      const hasLeadingStar = Boolean(optMatch[1]);
-      let optText = optMatch[3].trim();
-      const hasInnerStar =
-        optText.startsWith("*") ||
-        optText.endsWith("*") ||
-        optText.endsWith("(doğru)") ||
-        optText.endsWith("✓");
-      optText = optText
-        .replace(/^\*+\s*/, "")
-        .replace(/\s*\*+$/, "")
-        .replace(/\s*\(doğru\)$/i, "")
-        .replace(/\s*✓$/, "")
-        .trim();
-
-      if (hasLeadingStar || hasInnerStar) {
-        currentCorrectIndex = currentOptions.length;
+    // Açıklama satırı (Açıklama: ... / Çözüm: ...)
+    const expM = line.match(EXPLANATION_RE);
+    if (expM) {
+      const target =
+        current && current.options.length >= 2
+          ? current
+          : finalized.length > 0
+            ? finalized[finalized.length - 1]
+            : null;
+      if (target) {
+        target.explanation = target.explanation
+          ? `${target.explanation} ${expM[1].trim()}`
+          : expM[1].trim();
       }
-      if (optText) currentOptions.push(optText);
       continue;
     }
 
-    // Yeni soru başlıyor
-    if (currentOptions.length >= 2) {
-      flush();
+    // ÖNCE numaralı yeni soru kontrolü (1., 2., Soru 2: ...) — şıkların içine ASLA karışmasın!
+    const standaloneQHeader = STANDALONE_Q_HEADER_RE.test(line);
+    if (standaloneQHeader) {
+      if (current && current.options.length >= 2) flushCurrent();
+      if (!current) {
+        current = {
+          questionLines: [],
+          options: [],
+          correctIndex: null,
+          boldOptionIndices: [],
+          explanation: "",
+        };
+      }
+      continue;
     }
 
-    const numMatch = line.match(NUMBERED_Q_RE);
-    currentQuestionLines.push(numMatch ? numMatch[2].trim() : line);
+    const numQM = line.match(NUMBERED_Q_RE);
+    if (numQM) {
+      const qBody = numQM[3].trim();
+      // İlk numaralı soruya geçerken öncesinde biriken üst başlık satırlarını soru 1'den ayır
+      if (!current && finalized.length === 0 && preambleLines.length > 0) {
+        // preambleLines başlık/yönerge olarak saklanır
+      } else if (current && current.options.length >= 2) {
+        flushCurrent();
+      } else if (current && current.questionLines.length > 0 && current.options.length === 0) {
+        // Henüz şıkkı olmayan yarım üst metinler başlıktı -> preamble'a aktar
+        if (finalized.length === 0) {
+          preambleLines.push(...current.questionLines);
+        }
+        current = null;
+      }
+
+      current = {
+        questionLines: [qBody],
+        options: [],
+        correctIndex: null,
+        boldOptionIndices: [],
+        explanation: "",
+      };
+      continue;
+    }
+
+    // Harf şıkkı kontrolü (A), B), C), D), أ), ب)...)
+    const optM = line.match(LETTER_OPT_RE);
+    if (optM) {
+      // Eğer henüz soru başlamadıysa ama preamble'da soru cümlesi varsa onu soru yap
+      if (!current && preambleLines.length > 0) {
+        const lastPre = preambleLines.pop()!;
+        current = {
+          questionLines: [lastPre],
+          options: [],
+          correctIndex: null,
+          boldOptionIndices: [],
+          explanation: "",
+        };
+      }
+
+      if (current && current.questionLines.length > 0) {
+        const optLetter = (optM[2] || optM[3]).toUpperCase();
+        // Aynı soruda şıkların ardından tekrar "A)" gelirse yeni soru başlangıcı bekleniyor ama metin atlanmış demektir — normalde üstte yakalanır
+        const hasLeadingMark = Boolean(optM[1]);
+        let optText = optM[4].trim();
+        const hasInlineMark =
+          /^\*(?!\*)/.test(optText) ||
+          /(?<!\*)\*$/.test(optText) ||
+          /\(\s*(?:doğru(?:\s+cevap)?|correct)\s*\)\s*$/i.test(optText) ||
+          /[✓✅]\s*$/.test(optText);
+
+        optText = optText
+          .replace(/^\*+\s*/, "")
+          .replace(/\s*\*+$/, "")
+          .replace(/\s*\(\s*(?:doğru(?:\s+cevap)?|correct)\s*\)\s*$/i, "")
+          .replace(/\s*[✓✅]\s*$/, "")
+          .trim();
+
+        const optIdx = current.options.length;
+        if (hasLeadingMark || hasInlineMark) {
+          current.correctIndex = optIdx;
+        }
+        if (hasWholeLineBold) {
+          current.boldOptionIndices.push(optIdx);
+        }
+        if (optText) {
+          // Eğer tekrar 'A' geldiyse ve zaten >= 2 şık varsa şıkları koru, şişirme
+          if (optLetter === "A" && current.options.length >= 2) {
+            flushCurrent();
+          } else {
+            current.options.push(optText);
+          }
+        }
+        continue;
+      }
+    }
+
+    // Numarasız yeni soru veya mevcut sorunun devam satırı
+    if (current && current.options.length >= 2) {
+      // Zaten şıklar bitti -> yeni numarasız soru başlıyor!
+      flushCurrent();
+      current = {
+        questionLines: [line],
+        options: [],
+        correctIndex: null,
+        boldOptionIndices: [],
+        explanation: "",
+      };
+    } else if (current) {
+      current.questionLines.push(line);
+    } else {
+      preambleLines.push(line);
+    }
   }
-  flush();
+  flushCurrent();
+
+  // Alt cevap anahtarını sorulara uygula
+  for (const [qNum, entry] of bottomAnswerKey.entries()) {
+    const target = finalized[qNum - 1];
+    if (!target) continue;
+    if (entry.letter && entry.letter in OPTION_LETTER_INDEX) {
+      const idx = OPTION_LETTER_INDEX[entry.letter];
+      if (idx >= 0 && idx < target.options.length) {
+        target.correctIndex = idx;
+      }
+    } else if (entry.text) {
+      const idx = resolveAnswerIndex(entry.text, target.options);
+      if (idx !== null) target.correctIndex = idx;
+    }
+    if (entry.explanation && !target.explanation) {
+      target.explanation = entry.explanation;
+    }
+  }
+
+  let missingAnswerCount = 0;
+  const questions: BonusQuizQuestion[] = finalized.map((draft, i) => {
+    let resolvedCorrect = draft.correctIndex;
+    // Açık yıldız/cevap yoksa ama yalnızca TEK şık kalın (**...**) yazılmışsa onu doğru kabul et
+    if (resolvedCorrect === null && draft.boldOptionIndices.length === 1) {
+      resolvedCorrect = draft.boldOptionIndices[0];
+    }
+    if (resolvedCorrect === null) {
+      missingAnswerCount += 1;
+      resolvedCorrect = 0;
+    }
+    return {
+      id: `q-${Date.now()}-${i + 1}`,
+      question: draft.questionLines.join(" ").trim(),
+      options: draft.options,
+      correctIndex:
+        resolvedCorrect >= 0 && resolvedCorrect < draft.options.length
+          ? resolvedCorrect
+          : 0,
+      ...(draft.explanation ? { explanation: draft.explanation } : {}),
+    };
+  });
+
+  // Preamble'dan varsa başlık ve yönergeyi çıkar
+  let extractedTitle: string | undefined;
+  let extractedDescription: string | undefined;
+  if (preambleLines.length > 0) {
+    const first = preambleLines[0].replace(/:$/, "").trim();
+    if (first.length <= 90 && !/[?؟]$/.test(first)) {
+      extractedTitle = first;
+      if (preambleLines.length > 1) {
+        extractedDescription = preambleLines.slice(1).join(" ").trim();
+      }
+    }
+  }
 
   if (questions.length === 0) {
     return {
@@ -537,7 +839,13 @@ export function parseQuickQuizInput(raw: string): {
     };
   }
 
-  return { questions, error: null };
+  return {
+    questions,
+    ...(extractedTitle ? { extractedTitle } : {}),
+    ...(extractedDescription ? { extractedDescription } : {}),
+    missingAnswerCount,
+    error: null,
+  };
 }
 
 export function buildBonusQuizAiPrompt(topicHint = "Arapça / İslami İlimler"): string {
@@ -565,6 +873,8 @@ export interface SmartParsedBonusAssignment {
   maxXp: number;
   content: BonusAssignmentContent;
   detectedReason: string;
+  /** Test sorularında açıkça işaretlenmiş cevap anahtarı bulunamayan soru sayısı */
+  missingAnswerCount?: number;
 }
 
 const ARABIC_CHAR_RE = /[\u0600-\u06FF]/g;
@@ -588,13 +898,559 @@ function extractShortTitleFromText(text: string, fallback: string): string {
   return words.length < clean.length ? `${words}…` : words;
 }
 
+interface ParsedMetaContext {
+  metaTitle: string;
+  metaDesc: string;
+  metaXp: number;
+  metaHint: string;
+  metaModelTr: string;
+  metaUrl: string;
+  metaFillAnswers: string[];
+  bodyText: string;
+  nonEmptyLines: string[];
+  lowerAll: string;
+}
+
+function extractMetaContext(trimmed: string): ParsedMetaContext {
+  const rawLines = trimmed
+    .replace(/\r\n/g, "\n")
+    .replace(/\r/g, "\n")
+    .split("\n");
+
+  let metaTitle = "";
+  let metaDesc = "";
+  let metaXp = 0;
+  let metaHint = "";
+  let metaModelTr = "";
+  let metaUrl = "";
+  const metaFillAnswers: string[] = [];
+  const bodyLines: string[] = [];
+
+  let inFillAnswerBlock = false;
+  // Eğer metin çoktan seçmeli test içeriyorsa "Cevap Anahtarı" bloğunu quiz ayrıştırıcısına bırak
+  const looksLikeQuiz =
+    /(?:^|\n)\s*(?:[-•]\s*)?(?:\*\*)?(?:\([A-Ea-eأابجده]\)|[A-Ea-eأابجده][\)\.\-:])\s+\S/.test(
+      trimmed,
+    );
+
+  for (const rawLine of rawLines) {
+    if (isDividerLine(rawLine)) continue;
+    const t = cleanMarkdownText(rawLine);
+    if (!t) {
+      bodyLines.push("");
+      continue;
+    }
+
+    if (inFillAnswerBlock) {
+      const itemAns = t.replace(/^(?:[-•*]|\d+[\)\.\-:])\s*/, "").trim();
+      if (itemAns) {
+        const splitMulti = itemAns
+          .split(/[,،;]+/)
+          .map((p) => p.replace(/^\d+[\)\.\-:]\s*/, "").trim())
+          .filter(Boolean);
+        metaFillAnswers.push(...splitMulti);
+      }
+      continue;
+    }
+
+    const matchLabeledMeta = (
+      labels: string[],
+    ): string | null => {
+      const colonIdx = t.search(/[:\-]/);
+      if (colonIdx <= 0) return null;
+      const key = t.slice(0, colonIdx).trim().toLocaleLowerCase("tr-TR");
+      if (!labels.includes(key)) return null;
+      return t.slice(colonIdx + 1).trim();
+    };
+
+    const titleVal = matchLabeledMeta(["başlık", "konu", "title"]);
+    if (titleVal && !metaTitle) {
+      metaTitle = titleVal;
+      continue;
+    }
+    const descVal = matchLabeledMeta(["yönerge", "açıklama notu"]);
+    if (descVal && !metaDesc) {
+      metaDesc = descVal;
+      continue;
+    }
+    const xpVal = matchLabeledMeta(["xp", "puan", "ödül"]);
+    if (xpVal && !metaXp) {
+      const xpDigits = xpVal.match(/^\+?(\d+)\s*(?:xp)?$/i);
+      if (xpDigits) {
+        metaXp = Number(xpDigits[1]);
+        continue;
+      }
+    }
+    const hintVal = matchLabeledMeta(["ipucu", "kelimeler", "hint"]);
+    if (hintVal && !metaHint) {
+      metaHint = hintVal;
+      continue;
+    }
+    const modelVal = matchLabeledMeta([
+      "örnek tercüme",
+      "model tercüme",
+      "tercümesi",
+    ]);
+    if (modelVal && !metaModelTr) {
+      metaModelTr = modelVal;
+      continue;
+    }
+    const urlVal = matchLabeledMeta(["link", "kaynak", "bağlantı", "url"]);
+    if (urlVal && !metaUrl && /^\S+$/.test(urlVal)) {
+      metaUrl = urlVal;
+      continue;
+    }
+
+    if (!looksLikeQuiz) {
+      const lowLine = t.toLocaleLowerCase("tr-TR");
+      const fillAnsM = lowLine.match(
+        /^(?:cevaplar|doğru\s*cevaplar|cevap\s*anahtarı|anahtar|answers)\s*[:\-]?\s*(.*)$/,
+      );
+      if (fillAnsM && metaFillAnswers.length === 0) {
+        const sepIdx = t.search(/[:\-]/);
+        const inlineRest = sepIdx >= 0 ? t.slice(sepIdx + 1).trim() : "";
+        if (inlineRest) {
+          metaFillAnswers.push(
+            ...inlineRest
+              .split(/[,،;]+/)
+              .map((part) => part.replace(/^\d+[\)\.\-:]\s*/, "").trim())
+              .filter(Boolean),
+          );
+        } else {
+          inFillAnswerBlock = true;
+        }
+        continue;
+      }
+    }
+
+    bodyLines.push(rawLine);
+  }
+
+  const bodyText = bodyLines.join("\n").trim() || trimmed;
+  const nonEmptyLines = bodyText
+    .split("\n")
+    .map((l) => cleanMarkdownText(l))
+    .filter((l) => Boolean(l) && !isDividerLine(l));
+
+  if (!metaUrl) {
+    const inlineUrl = bodyText.match(/(?:https?:\/\/\S+|\/kutuphane\/\S+)/i);
+    if (inlineUrl) metaUrl = inlineUrl[0];
+  }
+
+  return {
+    metaTitle,
+    metaDesc,
+    metaXp,
+    metaHint,
+    metaModelTr,
+    metaUrl,
+    metaFillAnswers,
+    bodyText,
+    nonEmptyLines,
+    lowerAll: trimmed.toLocaleLowerCase("tr-TR"),
+  };
+}
+
+function buildFillIrabFromContext(
+  ctx: ParsedMetaContext,
+  reasonPrefix?: string,
+): SmartParsedBonusAssignment {
+  let { metaTitle } = ctx;
+  const { metaDesc, metaXp, metaFillAnswers, bodyText, nonEmptyLines, lowerAll } =
+    ctx;
+
+  const arabicLines: string[] = [];
+  const promptItems: BonusFillIrabItem[] = [];
+  let instruction = "";
+
+  const extractInlineAnswer = (
+    rawLine: string,
+  ): { prompt: string; expectedAnswer?: string } => {
+    // 1) (Cevap: ...), [Cevap: ...]
+    const parenM = rawLine.match(
+      /^(.*?)\s*[\(\[]\s*(?:cevap|doğru(?:\s+cevap)?|answer)\s*[:\-]\s*([^\)\]]+)[\)\]]\s*$/i,
+    );
+    if (parenM && parenM[1].trim() && parenM[2].trim()) {
+      return { prompt: parenM[1].trim(), expectedAnswer: parenM[2].trim() };
+    }
+    // 2) | Cevap: ... veya | ...
+    const pipeM = rawLine.match(
+      /^(.*?)\s*\|\s*(?:(?:cevap|doğru(?:\s+cevap)?|answer)\s*[:\-]\s*)?(.+)$/i,
+    );
+    if (pipeM && pipeM[1].trim() && pipeM[2].trim()) {
+      return { prompt: pipeM[1].trim(), expectedAnswer: pipeM[2].trim() };
+    }
+    // 3) -> ..., → ..., => ..., = ...
+    const arrowM = rawLine.match(/^(.*?)\s*(?:->|→|=>|=)\s*(.+)$/);
+    if (arrowM && arrowM[1].trim() && arrowM[2].trim()) {
+      return { prompt: arrowM[1].trim(), expectedAnswer: arrowM[2].trim() };
+    }
+    // 4) Satır içinde tek [cevap] köşeli parantezi varsa boşluğa çevir
+    const inlineBracket = rawLine.match(/\[([^\]]+)\]/);
+    if (inlineBracket && !/(i['’]?rab|irab|irap|tahlil)/i.test(rawLine)) {
+      const inner = inlineBracket[1].trim();
+      const eqM = inner.match(/^([^=|]*?)\s*[=|]\s*(.+)$/);
+      if (eqM) {
+        const vis = eqM[1].trim();
+        const ans = eqM[2].trim();
+        return {
+          prompt: rawLine.replace(/\[[^\]]+\]/, vis ? `[${vis}]` : "_____"),
+          expectedAnswer: ans,
+        };
+      }
+      return {
+        prompt: rawLine.replace(/\[[^\]]+\]/, "_____"),
+        expectedAnswer: inner,
+      };
+    }
+    return { prompt: rawLine.trim() };
+  };
+
+  for (const l of nonEmptyLines) {
+    const isBullet = /^(?:[-•*]|\d+[\)\.\-:])\s+/.test(l);
+    const strippedBullet = l.replace(/^(?:[-•*]|\d+[\)\.\-:])\s+/, "").trim();
+
+    if (isBullet) {
+      const extracted = extractInlineAnswer(strippedBullet);
+      promptItems.push({
+        id: `irab-${Date.now()}-${promptItems.length + 1}`,
+        prompt: extracted.prompt,
+        ...(extracted.expectedAnswer
+          ? { expectedAnswer: extracted.expectedAnswer }
+          : {}),
+      });
+    } else if (countArabicRatio(l) >= 0.35) {
+      arabicLines.push(l);
+    } else if (
+      /(i['’]?rab|irab|irap|harekele|boşluk|yazınız|doldur|tahlil)/i.test(l) &&
+      !instruction
+    ) {
+      instruction = l;
+    } else if (!metaTitle && l.length <= 70 && nonEmptyLines.length > 1) {
+      metaTitle = l.replace(/:$/, "");
+    } else {
+      arabicLines.push(l);
+    }
+  }
+
+  // Eğer maddeler zaten kendi cümlelerini taşıyorsa (numaralı boşluk soruları), üstte tekrar metin kutusu gösterme!
+  let passageAr =
+    arabicLines.length > 0
+      ? arabicLines.join("\n").trim()
+      : promptItems.length > 0
+        ? ""
+        : bodyText;
+
+  const hasBlankSyntax = /_{2,}|\.{4,}|\[[^\]]+\]/.test(bodyText);
+  const isOpenIrabEssay =
+    /(i['’]?rab|irab|irap|tahlil|إعراب|أعرب)/i.test(
+      `${instruction} ${metaTitle} ${lowerAll}`,
+    ) && !/(boşluk|doldur|فراغ)/i.test(`${instruction} ${metaTitle} ${lowerAll}`);
+
+  if (promptItems.length === 0) {
+    const bracketMatches = [...passageAr.matchAll(/\[([^\]]+)\]/g)];
+    if (bracketMatches.length > 0) {
+      let blankIdx = 0;
+      passageAr = passageAr.replace(/\[([^\]]+)\]/g, (_full, innerRaw: string) => {
+        blankIdx += 1;
+        const idx = blankIdx;
+        const inner = innerRaw.trim();
+        const eqMatch = inner.match(/^([^=|]*?)\s*[=|]\s*(.+)$/);
+        if (eqMatch) {
+          const visiblePart = eqMatch[1].trim();
+          const answerPart = eqMatch[2].trim();
+          if (visiblePart) {
+            promptItems.push({
+              id: `irab-${Date.now()}-${idx}`,
+              prompt: `"${visiblePart}" kelimesinin doğru şekli / cevabı`,
+              expectedAnswer: answerPart,
+            });
+            return `[${visiblePart}]`;
+          }
+          promptItems.push({
+            id: `irab-${Date.now()}-${idx}`,
+            prompt: `${idx}. boşluğa gelecek kelime`,
+            expectedAnswer: answerPart,
+          });
+          return `___(${idx})___`;
+        }
+
+        if (!isOpenIrabEssay) {
+          promptItems.push({
+            id: `irab-${Date.now()}-${idx}`,
+            prompt: `${idx}. boşluğa gelecek kelime`,
+            expectedAnswer: inner,
+          });
+          return `___(${idx})___`;
+        }
+
+        const mappedAns = metaFillAnswers[idx - 1];
+        promptItems.push({
+          id: `irab-${Date.now()}-${idx}`,
+          prompt: `"${inner}" kelimesinin harekesi / i'rabı`,
+          ...(mappedAns ? { expectedAnswer: mappedAns } : {}),
+        });
+        return `[${inner}]`;
+      });
+    } else {
+      const blankMatches = [...passageAr.matchAll(/_{2,}|\.{4,}/g)];
+      const count = Math.max(1, blankMatches.length);
+      for (let i = 0; i < count; i += 1) {
+        const mappedAns = metaFillAnswers[i];
+        promptItems.push({
+          id: `irab-${Date.now()}-${i + 1}`,
+          prompt:
+            blankMatches.length > 0
+              ? `${i + 1}. boşluğa gelecek kelime`
+              : "İ'rab / hareke cevabın",
+          ...(mappedAns ? { expectedAnswer: mappedAns } : {}),
+        });
+      }
+    }
+  } else if (metaFillAnswers.length > 0) {
+    promptItems.forEach((it, idx) => {
+      if (!it.expectedAnswer && metaFillAnswers[idx]) {
+        it.expectedAnswer = metaFillAnswers[idx];
+      }
+    });
+  }
+
+  const keyedCount = promptItems.filter((it) =>
+    Boolean(getFillIrabExpectedAnswer(it)),
+  ).length;
+
+  return {
+    title:
+      metaTitle ||
+      (hasBlankSyntax && !isOpenIrabEssay
+        ? "Boşluk Doldurma Alıştırması"
+        : "İ'rab ve Hareke Çalışması"),
+    assignmentType: "fill_irab",
+    description: metaDesc,
+    maxXp:
+      metaXp > 0
+        ? roundXpTo5(metaXp)
+        : roundXpTo5(20 + promptItems.length * 15),
+    content: {
+      passageAr,
+      instruction:
+        instruction ||
+        (hasBlankSyntax && !isOpenIrabEssay
+          ? "Cümledeki boşlukları uygun kelimelerle doldurunuz."
+          : "İbaredeki hedef kelimelerin hareke ve i'rabını yazınız."),
+      items: promptItems,
+    } satisfies BonusFillIrabContent,
+    detectedReason:
+      reasonPrefix ||
+      (keyedCount > 0
+        ? `Boşluk doldurma (${promptItems.length} madde · otomatik puanlamalı)`
+        : `İ'rab / boşluk doldurma (${promptItems.length} madde · öğretmen onaylı)`),
+  };
+}
+
+function buildPracticeFromContext(
+  ctx: ParsedMetaContext,
+  reasonPrefix?: string,
+): SmartParsedBonusAssignment {
+  const { metaTitle, metaDesc, metaXp, metaUrl, nonEmptyLines } = ctx;
+  const BULLET_RE = /^(?:[-•*☐✓]|\[[ xX]?\]|\d+[\)\.\-:])\s+/;
+  const bulletLines = nonEmptyLines.filter((l) => BULLET_RE.test(l));
+  const useLines = bulletLines.length >= 1 ? bulletLines : nonEmptyLines;
+  const firstLineIsHeader =
+    bulletLines.length >= 1 &&
+    !BULLET_RE.test(nonEmptyLines[0]) &&
+    nonEmptyLines[0].length <= 80;
+
+  const checklist = useLines
+    .map((l) =>
+      l
+        .replace(BULLET_RE, "")
+        .replace(/^\[[ xX]?\]\s*/, "")
+        .replace(/(?:https?:\/\/\S+|\/kutuphane\/\S+)/gi, "")
+        .trim(),
+    )
+    .filter(Boolean);
+
+  return {
+    title:
+      metaTitle ||
+      (firstLineIsHeader
+        ? nonEmptyLines[0].replace(/:$/, "")
+        : `Günlük Pratik Görevler (${checklist.length} Madde)`),
+    assignmentType: "practice",
+    description: metaDesc,
+    maxXp:
+      metaXp > 0
+        ? roundXpTo5(metaXp)
+        : roundXpTo5(15 + checklist.length * 15),
+    content: {
+      checklist: checklist.length > 0 ? checklist : [ctx.bodyText],
+      ...(metaUrl ? { resourceUrl: metaUrl } : {}),
+    } satisfies BonusPracticeContent,
+    detectedReason:
+      reasonPrefix ||
+      `${checklist.length} maddelik pratik görev listesi otomatik algılandı`,
+  };
+}
+
+function buildReadingQaFromContext(
+  ctx: ParsedMetaContext,
+  reasonPrefix?: string,
+): SmartParsedBonusAssignment | null {
+  let { metaTitle } = ctx;
+  const { metaDesc, metaXp, metaUrl, nonEmptyLines } = ctx;
+
+  const isExplicitQuestionLine = (l: string) =>
+    /^(?:soru|sorular|özet\s*sorusu|anlama\s*sorusu|soru\s*\d*)\s*[:\-]/i.test(l);
+
+  const firstQuestionIdx = nonEmptyLines.findIndex(
+    (l, idx) =>
+      idx > 0 && (isExplicitQuestionLine(l) || /[?؟]\s*$/.test(l)),
+  );
+
+  if (firstQuestionIdx <= 0 && !reasonPrefix) return null;
+
+  let questionLines: string[] = [];
+  let passageParts: string[] = [];
+
+  if (firstQuestionIdx > 0) {
+    passageParts = nonEmptyLines
+      .slice(0, firstQuestionIdx)
+      .filter((l) => l !== metaUrl && !/^(?:metin|okuma\s*parçası|parça)\s*[:\-]?$/i.test(l))
+      .map((l) => l.replace(/^(?:metin|okuma\s*parçası|parça)\s*[:\-]\s*/i, "").trim())
+      .filter(Boolean);
+    questionLines = nonEmptyLines
+      .slice(firstQuestionIdx)
+      .filter((l) => l !== metaUrl)
+      .map((l) =>
+        l
+          .replace(
+            /^(?:soru|sorular|özet\s*sorusu|anlama\s*sorusu|soru\s*\d*)\s*[:\-]\s*/i,
+            "",
+          )
+          .trim(),
+      )
+      .filter(Boolean);
+  } else {
+    passageParts = nonEmptyLines.filter((l) => l !== metaUrl);
+    questionLines = ["Metinden çıkardığın ana fikri kısaca özetle."];
+  }
+
+  if (
+    !metaTitle &&
+    passageParts.length > 1 &&
+    passageParts[0].length <= 65 &&
+    countArabicRatio(passageParts[0]) < 0.2
+  ) {
+    metaTitle = passageParts.shift()!.replace(/:$/, "");
+  }
+
+  const passage = passageParts.join("\n\n").trim();
+  const question = questionLines.join("\n").trim();
+  if (!passage || !question) return null;
+
+  const words = passage.split(/\s+/).filter(Boolean).length;
+  return {
+    title: metaTitle || "Kısa Okuma ve Anlama Görevi",
+    assignmentType: "reading_qa",
+    description: metaDesc,
+    maxXp:
+      metaXp > 0
+        ? roundXpTo5(metaXp)
+        : roundXpTo5(30 + Math.min(60, words * 0.6)),
+    content: {
+      passage,
+      passageIsArabic: countArabicRatio(passage) >= 0.3,
+      question,
+      ...(metaUrl ? { bookUrl: metaUrl } : {}),
+    } satisfies BonusReadingQaContent,
+    detectedReason:
+      reasonPrefix || "Okuma metni + anlama sorusu otomatik algılandı",
+  };
+}
+
+function buildTranslationFromContext(
+  ctx: ParsedMetaContext,
+  reasonPrefix?: string,
+): SmartParsedBonusAssignment {
+  let { metaTitle, metaDesc } = ctx;
+  const { metaXp, metaHint, metaModelTr, bodyText, nonEmptyLines, lowerAll } =
+    ctx;
+
+  const cleanedLines = nonEmptyLines
+    .filter((l) => !/^(?:metin|arapça\s*metin|tercüme\s*metni)\s*[:\-]?$/i.test(l))
+    .map((l) =>
+      l.replace(/^(?:metin|arapça\s*metin|tercüme\s*metni)\s*[:\-]\s*/i, "").trim(),
+    )
+    .filter(Boolean);
+
+  if (
+    cleanedLines.length > 1 &&
+    /(tercüme|çevir|ترجم|aşağıdaki)/i.test(cleanedLines[0])
+  ) {
+    const first = cleanedLines.shift()!;
+    if (!metaDesc) metaDesc = first;
+  } else if (
+    !metaTitle &&
+    cleanedLines.length > 1 &&
+    cleanedLines[0].length <= 65 &&
+    countArabicRatio(cleanedLines[0]) < 0.2 &&
+    countArabicRatio(cleanedLines.slice(1).join(" ")) >= 0.3
+  ) {
+    metaTitle = cleanedLines.shift()!.replace(/:$/, "");
+  }
+
+  const sourceText = cleanedLines.join("\n").trim() || bodyText;
+  const arabicRatio = countArabicRatio(sourceText);
+  const direction: "ar-to-tr" | "tr-to-ar" =
+    /(arapça['’]?ya|to arabic|إلى العربية)/i.test(lowerAll)
+      ? "tr-to-ar"
+      : arabicRatio >= 0.25
+        ? "ar-to-tr"
+        : "tr-to-ar";
+
+  const wordCount = sourceText.split(/\s+/).filter(Boolean).length;
+  const autoTitle =
+    metaTitle ||
+    (direction === "ar-to-tr"
+      ? `Tercüme: ${extractShortTitleFromText(sourceText, "Arapça → Türkçe")}`
+      : `Arapçaya Tercüme: ${extractShortTitleFromText(sourceText, "Türkçe → Arapça")}`);
+
+  return {
+    title: autoTitle,
+    assignmentType: "translation",
+    description:
+      metaDesc ||
+      (direction === "ar-to-tr"
+        ? "Aşağıdaki Arapça metni akıcı Türkçeye tercüme et."
+        : "Aşağıdaki Türkçe cümleyi Arapçaya tercüme et."),
+    maxXp:
+      metaXp > 0
+        ? roundXpTo5(metaXp)
+        : roundXpTo5(25 + Math.min(75, wordCount * 1.6)),
+    content: {
+      direction,
+      sourceText,
+      ...(metaHint ? { hint: metaHint } : {}),
+      ...(metaModelTr ? { modelTranslation: metaModelTr } : {}),
+    } satisfies BonusTranslationContent,
+    detectedReason:
+      reasonPrefix ||
+      (direction === "ar-to-tr"
+        ? "Arapça → Türkçe tercüme ödevi otomatik algılandı"
+        : "Türkçe → Arapça tercüme ödevi otomatik algılandı"),
+  };
+}
+
 /**
  * Tek bir metin kutusuna yapıştırılan herhangi bir ödevi (düz metin, soru listesi,
  * Arapça tercüme parçası, i'rab/boşluk doldurma, okuma+soru, görev listesi veya JSON)
  * otomatik tanıyıp başlığını, XP'sini ve yapılandırılmış formunu üretir.
+ * İsteğe bağlı `forcedType` ile öğretmen tek tıkla türü değiştirebilir.
  */
 export function parseSmartBonusAssignment(
   raw: string,
+  forcedType?: BonusAssignmentType | null,
 ): { parsed: SmartParsedBonusAssignment | null; error: string | null } {
   const trimmed = raw
     .trim()
@@ -606,8 +1462,8 @@ export function parseSmartBonusAssignment(
     return { parsed: null, error: null };
   }
 
-  // 1. JSON biçiminde yapıştırılmışsa doğrudan oku
-  if (trimmed.startsWith("{") || trimmed.startsWith("[")) {
+  // 1. JSON biçiminde yapıştırılmışsa (tür elle zorlanmadıysa) doğrudan oku
+  if (!forcedType && (trimmed.startsWith("{") || trimmed.startsWith("["))) {
     try {
       const obj = JSON.parse(trimmed) as Record<string, unknown> | unknown[];
       if (Array.isArray(obj)) {
@@ -621,6 +1477,7 @@ export function parseSmartBonusAssignment(
               maxXp: roundXpTo5(quizRes.questions.length * 15),
               content: { questions: quizRes.questions },
               detectedReason: `${quizRes.questions.length} soruluk JSON test algılandı`,
+              missingAnswerCount: 0,
             },
             error: null,
           };
@@ -631,11 +1488,18 @@ export function parseSmartBonusAssignment(
         const explicitDesc = String(obj.description ?? "").trim();
         const explicitXp = Number(obj.maxXp ?? obj.xp ?? 0);
 
-        // Quiz JSON
-        if (rawType === "quiz" || Array.isArray(obj.questions) || Array.isArray((obj.content as Record<string, unknown> | undefined)?.questions)) {
+        if (
+          rawType === "quiz" ||
+          Array.isArray(obj.questions) ||
+          Array.isArray(
+            (obj.content as Record<string, unknown> | undefined)?.questions,
+          )
+        ) {
           const qSource = Array.isArray(obj.questions)
             ? JSON.stringify(obj.questions)
-            : JSON.stringify((obj.content as Record<string, unknown>)?.questions ?? []);
+            : JSON.stringify(
+                (obj.content as Record<string, unknown>)?.questions ?? [],
+              );
           const quizRes = parseQuickQuizInput(qSource);
           if (quizRes.questions.length > 0) {
             return {
@@ -652,6 +1516,7 @@ export function parseSmartBonusAssignment(
                     : roundXpTo5(quizRes.questions.length * 15),
                 content: { questions: quizRes.questions },
                 detectedReason: `${quizRes.questions.length} soruluk JSON test algılandı`,
+                missingAnswerCount: 0,
               },
               error: null,
             };
@@ -708,10 +1573,14 @@ export function parseSmartBonusAssignment(
               if (typeof it === "string") {
                 return { id: `irab-${Date.now()}-${idx + 1}`, prompt: it.trim() };
               }
-              const obj = (it as Record<string, unknown>) ?? {};
-              const p = String(obj.prompt ?? "").trim();
+              const itemObj = (it as Record<string, unknown>) ?? {};
+              const p = String(itemObj.prompt ?? "").trim();
               const exp = String(
-                obj.expectedAnswer ?? obj.answer ?? obj.expected ?? obj.expectedHint ?? "",
+                itemObj.expectedAnswer ??
+                  itemObj.answer ??
+                  itemObj.expected ??
+                  itemObj.expectedHint ??
+                  "",
               ).trim();
               return {
                 id: `irab-${Date.now()}-${idx + 1}`,
@@ -720,7 +1589,7 @@ export function parseSmartBonusAssignment(
               };
             })
             .filter((it) => it.prompt);
-          if (passageAr && items.length > 0) {
+          if (items.length > 0) {
             return {
               parsed: {
                 title: explicitTitle || "İ'rab ve Boşluk Doldurma",
@@ -806,426 +1675,146 @@ export function parseSmartBonusAssignment(
     }
   }
 
-  // 2. Düz metinden üst meta satırlarını (Başlık:, XP:, Yönerge:, İpucu:, Örnek Tercüme:, Link:) ayıkla
-  const rawLines = trimmed
-    .replace(/\r\n/g, "\n")
-    .replace(/\r/g, "\n")
-    .split("\n");
+  const ctx = extractMetaContext(trimmed);
 
-  let metaTitle = "";
-  let metaDesc = "";
-  let metaXp = 0;
-  let metaHint = "";
-  let metaModelTr = "";
-  let metaUrl = "";
-  let metaFillAnswers: string[] = [];
-  const bodyLines: string[] = [];
-
-  for (const line of rawLines) {
-    const t = line.trim();
-    const titleM = t.match(/^(?:başlık|konu|title)\s*[:\-]\s*(.+)$/i);
-    if (titleM && !metaTitle) {
-      metaTitle = titleM[1].trim();
-      continue;
+  // Öğretmen önizlemeden türü elle seçtiyse doğrudan o türde ayrıştır
+  if (forcedType) {
+    if (forcedType === "quiz") {
+      const quizAttempt = parseQuickQuizInput(ctx.bodyText);
+      if (quizAttempt.questions.length > 0) {
+        const qCount = quizAttempt.questions.length;
+        return {
+          parsed: {
+            title:
+              ctx.metaTitle ||
+              quizAttempt.extractedTitle ||
+              `Günün Testi (${qCount} Soru)`,
+            assignmentType: "quiz",
+            description:
+              ctx.metaDesc ||
+              quizAttempt.extractedDescription ||
+              "Soruları dikkatlice okuyup doğru şıkkı işaretle.",
+            maxXp:
+              ctx.metaXp > 0 ? roundXpTo5(ctx.metaXp) : roundXpTo5(qCount * 15),
+            content: { questions: quizAttempt.questions },
+            detectedReason: `${qCount} soruluk test olarak ayarlandı`,
+            missingAnswerCount: quizAttempt.missingAnswerCount ?? 0,
+          },
+          error: null,
+        };
+      }
+      return {
+        parsed: null,
+        error:
+          "Test modu için her sorunun altında en az 2 harf şıkkı (A) ... B) ...) bulunmalıdır.",
+      };
     }
-    const descM = t.match(/^(?:yönerge|açıklama\s*notu|not)\s*[:\-]\s*(.+)$/i);
-    if (descM && !metaDesc) {
-      metaDesc = descM[1].trim();
-      continue;
+    if (forcedType === "fill_irab") {
+      return {
+        parsed: buildFillIrabFromContext(ctx, "Boşluk / İ'rab olarak ayarlandı"),
+        error: null,
+      };
     }
-    const xpM = t.match(/^(?:xp|puan|ödül)\s*[:\-]\s*\+?(\d+)\s*(?:xp)?$/i);
-    if (xpM && !metaXp) {
-      metaXp = Number(xpM[1]);
-      continue;
+    if (forcedType === "practice") {
+      return {
+        parsed: buildPracticeFromContext(ctx, "Pratik görev listesi olarak ayarlandı"),
+        error: null,
+      };
     }
-    const hintM = t.match(/^(?:ipucu|kelimeler|hint)\s*[:\-]\s*(.+)$/i);
-    if (hintM && !metaHint) {
-      metaHint = hintM[1].trim();
-      continue;
+    if (forcedType === "reading_qa") {
+      const r = buildReadingQaFromContext(ctx, "Okuma & Özet olarak ayarlandı");
+      return { parsed: r, error: r ? null : "Okuma metni oluşturulamadı." };
     }
-    const modelM = t.match(/^(?:örnek\s*tercüme|model\s*tercüme|tercümesi)\s*[:\-]\s*(.+)$/i);
-    if (modelM && !metaModelTr) {
-      metaModelTr = modelM[1].trim();
-      continue;
-    }
-    const urlM = t.match(/^(?:link|kaynak|bağlantı|url)\s*[:\-]\s*(\S+)$/i);
-    if (urlM && !metaUrl) {
-      metaUrl = urlM[1].trim();
-      continue;
-    }
-    const fillAnsM = t.match(
-      /^(?:cevaplar|doğru\s*cevaplar|anahtar|answers)\s*[:\-]\s*(.+)$/i,
-    );
-    if (fillAnsM && metaFillAnswers.length === 0) {
-      metaFillAnswers = fillAnsM[1]
-        .split(/[,،;]+/)
-        .map((part) => part.replace(/^\d+[\)\.\-]\s*/, "").trim())
-        .filter(Boolean);
-      continue;
-    }
-    bodyLines.push(line);
-  }
-
-  const bodyText = bodyLines.join("\n").trim() || trimmed;
-  const nonEmptyLines = bodyText
-    .split("\n")
-    .map((l) => l.trim())
-    .filter(Boolean);
-
-  // Eğer satırların içinde çıplak URL varsa al
-  if (!metaUrl) {
-    const inlineUrl = bodyText.match(/(?:https?:\/\/\S+|\/kutuphane\/\S+)/i);
-    if (inlineUrl) metaUrl = inlineUrl[0];
+    return {
+      parsed: buildTranslationFromContext(ctx, "Tercüme ödevi olarak ayarlandı"),
+      error: null,
+    };
   }
 
   // ---- ÖNCELİK 1: ÇOKTAN SEÇMELİ TEST ----
-  const quizAttempt = parseQuickQuizInput(bodyText);
+  const quizAttempt = parseQuickQuizInput(ctx.bodyText);
   if (quizAttempt.questions.length > 0) {
-    // İlk satır başlıksa (soru şıkkı değilse) başlık olarak kullanmayı dene
     const qCount = quizAttempt.questions.length;
     return {
       parsed: {
         title:
-          metaTitle ||
+          ctx.metaTitle ||
+          quizAttempt.extractedTitle ||
           `Günün Testi (${qCount} Soru)`,
         assignmentType: "quiz",
         description:
-          metaDesc || "Soruları dikkatlice okuyup doğru şıkkı işaretle.",
-        maxXp: metaXp > 0 ? roundXpTo5(metaXp) : roundXpTo5(qCount * 15),
+          ctx.metaDesc ||
+          quizAttempt.extractedDescription ||
+          "Soruları dikkatlice okuyup doğru şıkkı işaretle.",
+        maxXp:
+          ctx.metaXp > 0 ? roundXpTo5(ctx.metaXp) : roundXpTo5(qCount * 15),
         content: { questions: quizAttempt.questions },
         detectedReason: `${qCount} soruluk çoktan seçmeli test otomatik algılandı`,
+        missingAnswerCount: quizAttempt.missingAnswerCount ?? 0,
       },
       error: null,
     };
   }
 
-  const lowerAll = trimmed.toLocaleLowerCase("tr-TR");
-
   // ---- ÖNCELİK 2: İ'RAB / BOŞLUK DOLDURMA ----
-  const hasBlankSyntax = /_{2,}|\.{4,}|\[[^\]]*\]/.test(bodyText);
+  // Yatay çizgiler (___) ve Markdown görev kutucukları (- [ ] / - [x]) hariç gerçek boşluk veya [kelime]
+  const textForBlankCheck = ctx.nonEmptyLines
+    .map((l) => l.replace(/^(?:[-•*]\s*)?\[[ xX✓]?\]\s+/, ""))
+    .join("\n");
+  const hasBlankSyntax = /_{2,}|\.{4,}|\[[^\s\]]+[^\]]*\]/.test(
+    textForBlankCheck,
+  );
   const hasIrabKeyword =
     /(i['’]?rab|irab|irap|harekele|hareke|boşluk|إعراب|أعرب|تشكيل|فراغ)/i.test(
-      lowerAll,
+      ctx.lowerAll,
     );
 
   if (hasBlankSyntax || hasIrabKeyword) {
-    const arabicLines: string[] = [];
-    const promptItems: BonusFillIrabItem[] = [];
-    let instruction = "";
-
-    const extractInlineAnswer = (
-      rawLine: string,
-    ): { prompt: string; expectedAnswer?: string } => {
-      // (Cevap: ...), [Cevap: ...], | Cevap: ..., -> ..., → ..., = ...
-      const parenM = rawLine.match(
-        /^(.*?)\s*[\(\[]\s*(?:cevap|doğru|answer)\s*[:\-]\s*([^\)\]]+)[\)\]]\s*$/i,
-      );
-      if (parenM && parenM[1].trim() && parenM[2].trim()) {
-        return { prompt: parenM[1].trim(), expectedAnswer: parenM[2].trim() };
-      }
-      const pipeM = rawLine.match(
-        /^(.*?)\s*\|\s*(?:(?:cevap|doğru|answer)\s*[:\-]\s*)?(.+)$/i,
-      );
-      if (pipeM && pipeM[1].trim() && pipeM[2].trim()) {
-        return { prompt: pipeM[1].trim(), expectedAnswer: pipeM[2].trim() };
-      }
-      const arrowM = rawLine.match(/^(.*?)\s*(?:->|→|=>|=)\s*(.+)$/);
-      if (arrowM && arrowM[1].trim() && arrowM[2].trim()) {
-        return { prompt: arrowM[1].trim(), expectedAnswer: arrowM[2].trim() };
-      }
-      return { prompt: rawLine.trim() };
-    };
-
-    for (const l of nonEmptyLines) {
-      const strippedBullet = l.replace(/^(?:[-•*]|\d+[\)\.\-])\s*/, "").trim();
-      const isBullet = /^(?:[-•*]|\d+[\)\.\-])\s+/.test(l);
-
-      if (isBullet) {
-        const extracted = extractInlineAnswer(strippedBullet);
-        promptItems.push({
-          id: `irab-${Date.now()}-${promptItems.length + 1}`,
-          prompt: extracted.prompt,
-          ...(extracted.expectedAnswer
-            ? { expectedAnswer: extracted.expectedAnswer }
-            : {}),
-        });
-      } else if (countArabicRatio(l) >= 0.35) {
-        arabicLines.push(l);
-      } else if (
-        /(i['’]?rab|irab|irap|harekele|boşluk|yazınız|doldur|tahlil)/i.test(l) &&
-        !instruction
-      ) {
-        instruction = l;
-      } else if (!metaTitle && l.length <= 65 && nonEmptyLines.length > 1) {
-        metaTitle = l;
-      } else {
-        arabicLines.push(l);
-      }
-    }
-
-    let passageAr = arabicLines.join("\n").trim() || bodyText;
-    const isOpenIrabEssay =
-      /(i['’]?rab|irab|irap|tahlil|إعراب|أعرب)/i.test(
-        `${instruction} ${metaTitle} ${lowerAll}`,
-      ) && !/(boşluk|doldur|فراغ)/i.test(`${instruction} ${metaTitle} ${lowerAll}`);
-
-    if (promptItems.length === 0) {
-      // Metinde [kelime] veya [kelime=cevap] veya ___ varsa otomatik madde çıkar
-      const bracketMatches = [...passageAr.matchAll(/\[([^\]]+)\]/g)];
-      if (bracketMatches.length > 0) {
-        let blankIdx = 0;
-        passageAr = passageAr.replace(/\[([^\]]+)\]/g, (_full, innerRaw: string) => {
-          blankIdx += 1;
-          const idx = blankIdx;
-          const inner = innerRaw.trim();
-          const eqMatch = inner.match(/^([^=|]*?)\s*[=|]\s*(.+)$/);
-          if (eqMatch) {
-            const visiblePart = eqMatch[1].trim();
-            const answerPart = eqMatch[2].trim();
-            if (visiblePart) {
-              promptItems.push({
-                id: `irab-${Date.now()}-${idx}`,
-                prompt: `"${visiblePart}" kelimesinin doğru şekli / cevabı`,
-                expectedAnswer: answerPart,
-              });
-              return `[${visiblePart}]`;
-            }
-            promptItems.push({
-              id: `irab-${Date.now()}-${idx}`,
-              prompt: `${idx}. boşluğa gelecek kelime`,
-              expectedAnswer: answerPart,
-            });
-            return `___(${idx})___`;
-          }
-
-          if (!isOpenIrabEssay) {
-            // Boşluk doldurma: köşeli parantez içindeki kelime doğru cevaptır, metinde gizlenir!
-            promptItems.push({
-              id: `irab-${Date.now()}-${idx}`,
-              prompt: `${idx}. boşluğa gelecek kelime`,
-              expectedAnswer: inner,
-            });
-            return `___(${idx})___`;
-          }
-
-          // Açık uçlu i'rab: kelime görünür, varsa Cevaplar satırından eşlenir
-          const mappedAns = metaFillAnswers[idx - 1];
-          promptItems.push({
-            id: `irab-${Date.now()}-${idx}`,
-            prompt: `"${inner}" kelimesinin harekesi / i'rabı`,
-            ...(mappedAns ? { expectedAnswer: mappedAns } : {}),
-          });
-          return `[${inner}]`;
-        });
-      } else {
-        const blankMatches = [...passageAr.matchAll(/_{2,}|\.{4,}/g)];
-        const count = Math.max(1, blankMatches.length);
-        for (let i = 0; i < count; i += 1) {
-          const mappedAns = metaFillAnswers[i];
-          promptItems.push({
-            id: `irab-${Date.now()}-${i + 1}`,
-            prompt:
-              blankMatches.length > 0
-                ? `${i + 1}. boşluğa gelecek kelime`
-                : "İ'rab / hareke cevabın",
-            ...(mappedAns ? { expectedAnswer: mappedAns } : {}),
-          });
-        }
-      }
-    } else if (metaFillAnswers.length > 0) {
-      promptItems.forEach((it, idx) => {
-        if (!it.expectedAnswer && metaFillAnswers[idx]) {
-          it.expectedAnswer = metaFillAnswers[idx];
-        }
-      });
-    }
-
-    const keyedCount = promptItems.filter((it) =>
-      Boolean(getFillIrabExpectedAnswer(it)),
-    ).length;
-
     return {
-      parsed: {
-        title:
-          metaTitle ||
-          (hasBlankSyntax && !isOpenIrabEssay
-            ? "Boşluk Doldurma Alıştırması"
-            : "İ'rab ve Hareke Çalışması"),
-        assignmentType: "fill_irab",
-        description: metaDesc,
-        maxXp:
-          metaXp > 0
-            ? roundXpTo5(metaXp)
-            : roundXpTo5(20 + promptItems.length * 15),
-        content: {
-          passageAr,
-          instruction:
-            instruction ||
-            (hasBlankSyntax && !isOpenIrabEssay
-              ? "Cümledeki boşlukları uygun kelimelerle doldurunuz."
-              : "İbaredeki hedef kelimelerin hareke ve i'rabını yazınız."),
-          items: promptItems,
-        } satisfies BonusFillIrabContent,
-        detectedReason:
-          keyedCount > 0
-            ? `Boşluk doldurma (${promptItems.length} madde · otomatik puanlamalı)`
-            : `İ'rab / boşluk doldurma (${promptItems.length} madde · öğretmen onaylı)`,
-      },
+      parsed: buildFillIrabFromContext(ctx),
       error: null,
     };
   }
 
-  // ---- ÖNCELİK 3: PRATİK GÖREV LİSTESİ ----
-  const bulletLines = nonEmptyLines.filter((l) =>
-    /^(?:[-•*☐✓]|\[[ xX]?\]|\d+[\)\.\-])\s+/.test(l),
+  const hasTranslationKeyword = /(tercüme|çevir|ترجم)/i.test(ctx.lowerAll);
+
+  // ---- ÖNCELİK 3: KISA OKUMA & SORU-CEVAP (Açık Metin:/Soru: veya paragraf + ? soruları) ----
+  const hasExplicitReadingStructure = ctx.nonEmptyLines.some((l) =>
+    /^(?:metin|okuma\s*parçası|soru|sorular|özet\s*sorusu|anlama\s*sorusu)\s*[:\-]?/i.test(
+      l.toLocaleLowerCase("tr-TR"),
+    ),
   );
-  const hasTranslationKeyword = /(tercüme|çevir|ترجم)/i.test(lowerAll);
+  if (!hasTranslationKeyword && hasExplicitReadingStructure) {
+    const readingParsed = buildReadingQaFromContext(ctx);
+    if (readingParsed) {
+      return { parsed: readingParsed, error: null };
+    }
+  }
 
-  if (bulletLines.length >= 2 && !hasTranslationKeyword) {
-    const firstLineIsHeader =
-      !/^(?:[-•*☐✓]|\[[ xX]?\]|\d+[\)\.\-])\s+/.test(nonEmptyLines[0]) &&
-      nonEmptyLines[0].length <= 80;
-    const checklist = bulletLines
-      .map((l) =>
-        l
-          .replace(/^(?:[-•*☐✓]|\[[ xX]?\]|\d+[\)\.\-])\s+/, "")
-          .replace(/(?:https?:\/\/\S+|\/kutuphane\/\S+)/gi, "")
-          .trim(),
-      )
-      .filter(Boolean);
-
+  // ---- ÖNCELİK 4: PRATİK GÖREV LİSTESİ ----
+  const bulletLines = ctx.nonEmptyLines.filter((l) =>
+    /^(?:[-•*☐✓]|\[[ xX]?\]|\d+[\)\.\-:])\s+/.test(l),
+  );
+  const allBulletsAreQuestions =
+    bulletLines.length > 0 && bulletLines.every((l) => /[?؟]\s*$/.test(l));
+  if (bulletLines.length >= 2 && !hasTranslationKeyword && !allBulletsAreQuestions) {
     return {
-      parsed: {
-        title:
-          metaTitle ||
-          (firstLineIsHeader
-            ? nonEmptyLines[0].replace(/:$/, "")
-            : `Günlük Pratik Görevler (${checklist.length} Madde)`),
-        assignmentType: "practice",
-        description: metaDesc,
-        maxXp:
-          metaXp > 0
-            ? roundXpTo5(metaXp)
-            : roundXpTo5(15 + checklist.length * 15),
-        content: {
-          checklist,
-          ...(metaUrl ? { resourceUrl: metaUrl } : {}),
-        } satisfies BonusPracticeContent,
-        detectedReason: `${checklist.length} maddelik pratik görev listesi otomatik algılandı`,
-      },
+      parsed: buildPracticeFromContext(ctx),
       error: null,
     };
   }
 
-  // ---- ÖNCELİK 4: KISA OKUMA & SORU-CEVAP ----
-  const questionLineIdx = nonEmptyLines.findIndex(
-    (l, idx) =>
-      idx > 0 &&
-      (/^(?:soru|özet\s*sorusu|soru\s*\d*)\s*[:\-]/i.test(l) ||
-        /[?؟]\s*$/.test(l)),
-  );
-
-  if (questionLineIdx > 0 && !hasTranslationKeyword) {
-    const questionRaw = nonEmptyLines[questionLineIdx]
-      .replace(/^(?:soru|özet\s*sorusu|soru\s*\d*)\s*[:\-]\s*/i, "")
-      .trim();
-    const passageParts = nonEmptyLines
-      .filter((_, idx) => idx !== questionLineIdx)
-      .filter((l) => l !== metaUrl);
-
-    // İlk satır kısa Türkçe başlık ise ayır
-    if (
-      !metaTitle &&
-      passageParts.length > 1 &&
-      passageParts[0].length <= 65 &&
-      countArabicRatio(passageParts[0]) < 0.2
-    ) {
-      metaTitle = passageParts.shift()!.replace(/:$/, "");
-    }
-
-    const passage = passageParts.join("\n\n").trim();
-    if (passage && questionRaw) {
-      const words = passage.split(/\s+/).filter(Boolean).length;
-      return {
-        parsed: {
-          title: metaTitle || "Kısa Okuma ve Anlama Görevi",
-          assignmentType: "reading_qa",
-          description: metaDesc,
-          maxXp:
-            metaXp > 0
-              ? roundXpTo5(metaXp)
-              : roundXpTo5(30 + Math.min(60, words * 0.6)),
-          content: {
-            passage,
-            passageIsArabic: countArabicRatio(passage) >= 0.3,
-            question: questionRaw,
-            ...(metaUrl ? { bookUrl: metaUrl } : {}),
-          } satisfies BonusReadingQaContent,
-          detectedReason: "Okuma metni + anlama sorusu otomatik algılandı",
-        },
-        error: null,
-      };
+  // ---- ÖNCELİK 5: KISA OKUMA & SORU-CEVAP (Başlıksız paragraf + sonundaki soru) ----
+  if (!hasTranslationKeyword) {
+    const readingParsed = buildReadingQaFromContext(ctx);
+    if (readingParsed) {
+      return { parsed: readingParsed, error: null };
     }
   }
 
-  // ---- ÖNCELİK 5: TERCÜME ÖDEVİ (Varsayılan Arapça/Türkçe metin) ----
-  const cleanedLines = [...nonEmptyLines];
-  if (
-    cleanedLines.length > 1 &&
-    /(tercüme|çevir|ترجم|aşağıdaki)/i.test(cleanedLines[0])
-  ) {
-    const first = cleanedLines.shift()!;
-    if (!metaDesc) metaDesc = first;
-  } else if (
-    !metaTitle &&
-    cleanedLines.length > 1 &&
-    cleanedLines[0].length <= 60 &&
-    countArabicRatio(cleanedLines[0]) < 0.2 &&
-    countArabicRatio(cleanedLines.slice(1).join(" ")) >= 0.3
-  ) {
-    metaTitle = cleanedLines.shift()!.replace(/:$/, "");
-  }
-
-  const sourceText = cleanedLines.join("\n").trim() || bodyText;
-  const arabicRatio = countArabicRatio(sourceText);
-  const direction: "ar-to-tr" | "tr-to-ar" =
-    /(arapça['’]?ya|to arabic|إلى العربية)/i.test(lowerAll)
-      ? "tr-to-ar"
-      : arabicRatio >= 0.25
-        ? "ar-to-tr"
-        : "tr-to-ar";
-
-  const wordCount = sourceText.split(/\s+/).filter(Boolean).length;
-  const autoTitle =
-    metaTitle ||
-    (direction === "ar-to-tr"
-      ? `Tercüme: ${extractShortTitleFromText(sourceText, "Arapça → Türkçe")}`
-      : `Arapçaya Tercüme: ${extractShortTitleFromText(sourceText, "Türkçe → Arapça")}`);
-
+  // ---- ÖNCELİK 6: TERCÜME ÖDEVİ ----
   return {
-    parsed: {
-      title: autoTitle,
-      assignmentType: "translation",
-      description:
-        metaDesc ||
-        (direction === "ar-to-tr"
-          ? "Aşağıdaki Arapça metni akıcı Türkçeye tercüme et."
-          : "Aşağıdaki Türkçe cümleyi Arapçaya tercüme et."),
-      maxXp:
-        metaXp > 0
-          ? roundXpTo5(metaXp)
-          : roundXpTo5(25 + Math.min(75, wordCount * 1.6)),
-      content: {
-        direction,
-        sourceText,
-        ...(metaHint ? { hint: metaHint } : {}),
-        ...(metaModelTr ? { modelTranslation: metaModelTr } : {}),
-      } satisfies BonusTranslationContent,
-      detectedReason:
-        direction === "ar-to-tr"
-          ? "Arapça → Türkçe tercüme ödevi otomatik algılandı"
-          : "Türkçe → Arapça tercüme ödevi otomatik algılandı",
-    },
+    parsed: buildTranslationFromContext(ctx),
     error: null,
   };
 }

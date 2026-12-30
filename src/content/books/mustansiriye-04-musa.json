@@ -1,0 +1,221 @@
+{
+  "slug": "kissa-musa",
+  "madrasaSlug": "mustansiriye",
+  "titleAr": "مُوسَى عَلَيْهِ السَّلَامُ",
+  "titleTr": "Hz. Mûsâ (a.s.)",
+  "author": "Dr. Enes ez-Züyûd · Seviye 3 · Peygamber Kıssaları (4/5)",
+  "summaryTr": "Hz. Mûsâ’nın (a.s.) Firavun’un zulmünden kurtulup sarayında büyümesini, Medyen yolculuğunu, Tûr’da asa ve beyaz el mucizelerini almasını, sihirbazlarla karşılaşmasını ve denizin yarılıp Firavun’un boğulmasını anlatan 3. seviye tam harekeli Arapça kıssa.",
+  "summaryAr": "قِصَّةُ نَبِيِّ اللَّهِ مُوسَى عَلَيْهِ السَّلَامُ مُنْذُ وِلَادَتِهِ وَنَشْأَتِهِ فِي قَصْرِ فِرْعَوْنَ، وَخُرُوجِهِ إِلَى مَدْيَنَ، وَدَعْوَتِهِ فِرْعَوْنَ، وَانْفِلَاقِ الْبَحْرِ.",
+  "coverColor": "#8B3A3A",
+  "estimatedMinutes": 8,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: النَّشْأَةُ فِي قَصْرِ فِرْعَوْنَ",
+      "titleTr": "1. Bölüm: Firavun’un Sarayında Büyümek",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "حَكَمَ بِلَادَ مِصْرَ مَلِكٌ اسْمُهُ فِرْعَوْنُ، كَانَ طَاغِيًا وَيَبْطُشُ بِالنَّاسِ، وَكَانَ بَنُو إِسْرَائِيلَ مِنَ النَّاسِ الَّذِينَ حَكَمَهُمْ فِرْعَوْنُ وَتَجَبَّرَ فِيهِمْ.",
+          "turkish": "Mısır topraklarını Firavun adında azgın ve halka şiddetle zulmeden bir kral yönetiyordu. İsrâiloğulları da Firavun’un hükmettiği ve üzerlerinde zorbalık kurduğu insanlardandı."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "انْتَشَرَ خَبَرٌ فِي بِلَادِ مِصْرَ أَنَّ غُلَامًا سَيَخْرُجُ مِنْ بَنِي إِسْرَائِيلَ، سَيَزُولُ عَلَى يَدَيْهِ مُلْكُ فِرْعَوْنَ الظَّالِمِ. شَعَرَ فِرْعَوْنُ بِالْخَطَرِ عِنْدَمَا وَصَلَ إِلَيْهِ هَذَا الْخَبَرُ، وَقَرَّرَ قَتْلَ كُلِّ مَوْلُودٍ ذَكَرٍ مِنْ بَنِي إِسْرَائِيلَ لِيَأْمَنَ عَلَى مُلْكِهِ.",
+          "turkish": "Mısır diyarında, İsrâiloğulları içinden çıkacak bir erkek çocuğun eliyle zalim Firavun’un saltanatının yıkılacağı haberi yayıldı. Bu haber kendisine ulaşınca Firavun tehlikeyi hissetti ve iktidarını güvenceye almak için İsrâiloğullarından doğan her erkek çocuğun öldürülmesine karar verdi."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "أَنْجَبَتِ امْرَأَةٌ مِنْ بَنِي إِسْرَائِيلَ وَلَدًا اسْمُهُ مُوسَى. خَافَتْ أُمُّ مُوسَى عَلَى ابْنِهَا مِنَ الْقَتْلِ، فَجَاءَهَا أَمْرٌ إِلَهِيٌّ أَنْ تُرْضِعَهُ وَتُلْقِيَهُ فِي الْيَمِّ (الْبَحْرِ)، وَسَيَرُدُّهُ اللَّهُ إِلَيْهَا.",
+          "turkish": "İsrâiloğullarından bir kadın Mûsâ adında bir erkek çocuk dünyaya getirdi. Mûsâ’nın annesi oğlunun öldürülmesinden korktu; bunun üzerine kendisine çocuğu emzirip suya (denize) bırakmasını ve Allah’ın onu kendisine geri döndüreceğini bildiren ilahi bir emir geldi."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "حَمَلَتْ مِيَاهُ الْبَحْرِ الصُّنْدُوقَ الَّذِي فِيهِ الطِّفْلُ مُوسَى إِلَى أَنْ وَصَلَتْ بِهِ قَصْرَ فِرْعَوْنَ، فَأُعْجِبَتْ زَوْجَةُ فِرْعَوْنَ بِالطِّفْلِ الرَّضِيعِ لِأَنَّهَا كَانَتْ لَا تُنْجِبُ. عَلِمَ فِرْعَوْنُ بِالْقِصَّةِ، فَقَرَّرَ أَنْ يَقْتُلَ الطِّفْلَ مُوسَى، لَكِنَّ زَوْجَتَهُ الْحَنُونَةَ تَوَسَّلَتْ إِلَيْهِ أَنْ يَتْرُكَ الطِّفْلَ لِيَمْلَأَ حَيَاتَهَا، فَاسْتَجَابَ فِرْعَوْنُ لِرَغْبَةِ زَوْجَتِهِ.",
+          "turkish": "Sular, içinde bebek Mûsâ’nın bulunduğu sandığı Firavun’un sarayına kadar taşıdı. Firavun’un hanımı çocuğu olmadığı için bu emzikli bebeğe hayran kaldı. Durumu öğrenen Firavun, bebek Mûsâ’yı öldürmeye karar verdi; fakat şefkatli hanımı hayatına neşe katması için çocuğu bağışlaması hususunda ona yalvarınca Firavun eşinin isteğini kabul etti."
+        },
+        {
+          "id": "ch1-p5",
+          "arabic": "أَمَرَتْ زَوْجَةُ فِرْعَوْنَ بِإِحْضَارِ الْمُرْضِعَاتِ، لَكِنَّ الطِّفْلَ لَمْ يَقْبَلْ أَيَّ مُرْضِعَةٍ، وَعِنْدَمَا عَرَفَتْ أُخْتُ مُوسَى بِذَلِكَ دَلَّتْهُمْ عَلَى أُمِّهَا، فَحَضَرَتْ أُمُّ مُوسَى وَقَبِلَ الطِّفْلُ الرَّضَاعَةَ مِنْهَا، وَقَدْ طَلَبَتْ مِنْهَا زَوْجَةُ فِرْعَوْنَ أَنْ تُرْضِعَهُ حَتَّى الْفِطَامِ، فَعَاشَ مُوسَى فِي قَصْرِ فِرْعَوْنَ حَتَّى كَبُرَ.",
+          "turkish": "Firavun’un hanımı sütanneler getirilmesini emretti; ancak bebek hiçbir sütanneyi kabul etmedi. Mûsâ’nın ablası bunu öğrenince onları kendi annesine yönlendirdi. Mûsâ’nın annesi geldi ve bebek ondan süt emmeyi kabul etti. Firavun’un hanımı ondan sütten kesilinceye kadar bebeği emzirmesini istedi; böylece Mûsâ büyüyünceye kadar Firavun’un sarayında yaşadı."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: الْخُرُوجُ إِلَى مَدْيَنَ وَالنِّدَاءُ الْإِلَهِيُّ",
+      "titleTr": "2. Bölüm: Medyen’e Yolculuk ve İlahi Nida",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "وَعِنْدَمَا أَصْبَحَ مُوسَى شَابًّا، آتَاهُ اللَّهُ الْحِكْمَةَ وَالْعِلْمَ، وَأَنْعَمَ عَلَيْهِ بِقُوَّةِ الْجَسَدِ وَرَجَاحَةِ الْعَقْلِ. وَفِي أَحَدِ الْأَيَّامِ رَأَى رَجُلَيْنِ يَتَصَارَعَانِ، أَحَدُهُمَا مِنْ بَنِي إِسْرَائِيلَ، وَالْآخَرُ مِنْ آلِ فِرْعَوْنَ، فَاسْتَغَاثَ الرَّجُلُ الْإِسْرَائِيلِيُّ بِمُوسَى، فَوَكَزَ مُوسَى الرَّجُلَ الْآخَرَ فَمَاتَ، وَلَمْ يَقْصِدْ قَتْلَهُ، فَنَدِمَ عَلَى فِعْلَتِهِ، وَطَلَبَ مِنَ اللَّهِ الْعَفْوَ وَالْمَغْفِرَةَ.",
+          "turkish": "Mûsâ gençlik çağına eriştiğinde Allah ona hikmet ve ilim verdi, beden kuvveti ve üstün bir akıl ihsan etti. Bir gün biri İsrâiloğullarından, diğeri Firavun’un adamlarından iki kişinin kavga ettiğini gördü. İsrâiloğullarından olan adam Mûsâ’dan yardım istedi; Mûsâ diğer adama bir yumruk vurdu ve adam öldü. Onu öldürmeye niyeti yoktu; yaptığından pişman oldu ve Allah’tan af ve bağışlanma diledi."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "وَفِي الْيَوْمِ التَّالِي وَجَدَ مُوسَى الرَّجُلَ الْإِسْرَائِيلِيَّ الَّذِي نَصَرَهُ يَسْتَغِيثُ بِهِ عَلَى رَجُلٍ آخَرَ، وَعِنْدَمَا اقْتَرَبَ مُوسَى مِنَ الرَّجُلَيْنِ قَالَ الرَّجُلُ: ﴿يَا مُوسَى أَتُرِيدُ أَنْ تَقْتُلَنِي كَمَا قَتَلْتَ نَفْسًا بِالْأَمْسِ﴾. عَلِمَ فِرْعَوْنُ أَنَّ مُوسَى قَتَلَ رَجُلًا مِنْ قَوْمِهِ، فَأَرْسَلَ جُنُودَهُ لِقَتْلِ مُوسَى، وَفِي تِلْكَ الْأَثْنَاءِ جَاءَ رَجُلٌ مِنْ أَقْصَى الْمَدِينَةِ، حَذَّرَ مُوسَى وَنَصَحَهُ بِالْخُرُوجِ مِنَ الْمَدِينَةِ قَبْلَ أَنْ يَقْتُلَهُ الْجُنُودُ.",
+          "turkish": "Ertesi gün Mûsâ, dün yardım ettiği İsrâiloğullarından adamın yine başka birine karşı kendisinden yardım istediğini gördü. Mûsâ ikisine yaklaşınca adam «Ey Mûsâ! Dün bir cana kıydığın gibi beni de mi öldürmek istiyorsun?» dedi. Firavun, Mûsâ’nın kendi kavminden birini öldürdüğünü öğrendi ve onu öldürmeleri için askerlerini gönderdi. Bu sırada şehrin öbür ucundan koşarak gelen bir adam Mûsâ’yı uyardı ve askerler kendisini öldürmeden şehirden çıkmasını tavsiye etti."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "خَرَجَ مُوسَى مِنْ مِصْرَ، فَوَصَلَ إِلَى أَرْضِ مَدْيَنَ، وَهُنَاكَ وَجَدَ بِئْرًا اسْتَرَاحَ عِنْدَهَا، وَوَجَدَ جَمَاعَةً مِنَ النَّاسِ يَسْقُونَ مَوَاشِيَهُمْ، وَبِالْقُرْبِ مِنَ الْبِئْرِ وَجَدَ فَتَاتَيْنِ لَا تَسْتَطِيعَانِ سِقَايَةَ غَنَمِهِمَا، فَسَاعَدَهُمَا مُوسَى. أَخْبَرَتْ إِحْدَى الْفَتَاتَيْنِ وَالِدَهَا وَكَانَ شَيْخًا صَالِحًا أَنَّ رَجُلًا شَهْمًا قَدْ سَاعَدَهُمَا دُونَ مُقَابِلٍ، فَطَلَبَ الشَّيْخُ مِنِ ابْنَتِهِ الذَّهَابَ إِلَى مُوسَى وَتُخْبِرَهُ بِالْحُضُورِ إِلَيْهِ.",
+          "turkish": "Mûsâ Mısır’dan çıkıp Medyen topraklarına ulaştı; orada bir kuyu bulup yanında dinlendi. Bir topluluğun hayvanlarını suladığını, kuyunun yakınında ise koyunlarını sulayamayan iki genç kızın beklediğini görünce onlara yardım etti. Kızlardan biri salih bir ihtiyar olan babasına, mert bir adamın karşılıksız olarak kendilerine yardım ettiğini anlattı; ihtiyar da kızından Mûsâ’nın yanına gidip onu davet etmesini istedi."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "حَضَرَ مُوسَى عَلَيْهِ السَّلَامُ، وَرَوَى قِصَّةَ هُرُوبِهِ لِلشَّيْخِ، فَطَلَبَتْ إِحْدَى الْفَتَاتَيْنِ مِنْ أَبِيهَا أَنْ يَسْتَأْجِرَ مُوسَى لِقُوَّتِهِ وَأَمَانَتِهِ، فَيَبْقَى عِنْدَهُمْ وَيُسَاعِدَهُمْ. وَافَقَ الشَّيْخُ وَعَرَضَ عَلَى مُوسَى أَنْ يَتَزَوَّجَ إِحْدَى ابْنَتَيْهِ مُقَابِلَ الْعَمَلِ عِنْدَهُ ثَمَانِيَ سَنَوَاتٍ، فَقَبِلَ مُوسَى وَعَمِلَ عِنْدَ الشَّيْخِ عَشْرَ سَنَوَاتٍ، وَاسْتَأْذَنَهُ بَعْدَهَا بِالرَّحِيلِ.",
+          "turkish": "Hz. Mûsâ (a.s.) gelip kaçış hikâyesini ihtiyara anlattı. Kızlardan biri, güçlü ve güvenilir olduğu için Mûsâ’yı ücretle çalıştırmasını, böylece yanlarında kalıp onlara yardım etmesini babasından istedi. İhtiyar bunu uygun gördü ve yanında sekiz yıl çalışması karşılığında kızlarından biriyle evlenmesini teklif etti. Mûsâ kabul etti, ihtiyarın yanında on yıl çalıştı ve ardından ayrılmak için ondan izin istedi."
+        },
+        {
+          "id": "ch2-p5",
+          "arabic": "وَفِي طَرِيقِ الْعَوْدَةِ أَثْنَاءَ اللَّيْلِ، رَأَى مُوسَى عَلَيْهِ السَّلَامُ نَارًا، وَعِنْدَمَا اقْتَرَبَ مِنَ النَّارِ جَاءَ نِدَاءٌ إِلَهِيٌّ، قَالَ تَعَالَى: ﴿أَنْ بُورِكَ مَنْ فِي النَّارِ وَمَنْ حَوْلَهَا وَسُبْحَانَ اللَّهِ رَبِّ الْعَالَمِينَ﴾. كَانَ فِي يَدِ مُوسَى عَصًا، فَجَاءَهُ السُّؤَالُ: ﴿وَمَا تِلْكَ بِيَمِينِكَ يَا مُوسَى﴾، أَجَابَ مُوسَى بِأَنَّهَا عَصًا يَتَوَكَّأُ عَلَيْهَا وَيَهُشُّ بِهَا عَلَى غَنَمِهِ، وَلَهُ فِيهَا أَغْرَاضٌ أُخْرَى. أَمَرَ اللَّهُ مُوسَى بِإِلْقَاءِ الْعَصَا، فَأَلْقَاهَا، فَتَحَوَّلَتِ الْعَصَا إِلَى حَيَّةٍ، ثُمَّ أَمَرَهُ اللَّهُ بِالْتِقَاطِهَا، فَعَادَتِ الْحَيَّةُ كَمَا كَانَتْ عَصًا. بَعْدَ ذَلِكَ أَمَرَ اللَّهُ مُوسَى بِإِدْخَالِ يَدِهِ فِي جَيْبِهِ ثُمَّ إِخْرَاجِهَا، فَإِذَا الْيَدُ صَارَتْ بَيْضَاءَ تَسُرُّ النَّاظِرِينَ.",
+          "turkish": "Dönüş yolunda gece vakti Hz. Mûsâ (a.s.) bir ateş gördü. Ateşe yaklaşınca ilahi bir ses geldi: «Ateşin bulunduğu yerdeki ve çevresindekiler mübarek kılınmıştır; âlemlerin Rabbi olan Allah bütün eksikliklerden münezzehtir.» Mûsâ’nın elinde bir asa vardı; kendisine «Sağ elindeki nedir ey Mûsâ?» diye soruldu. Mûsâ onun, dayandığı, koyunlarına yaprak silkelediği ve başka işlerinde kullandığı asası olduğunu söyledi. Allah asayı yere atmasını emretti; atınca asa bir yılana dönüştü, sonra onu tutmasını emrettiğinde tekrar eski hâline, asaya döndü. Ardından elini koynuna sokup çıkarmasını emretti; çıkardığında eli bakanları hayran bırakan bembeyaz bir nura bürünmüştü."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: مُوَاجَهَةُ فِرْعَوْنَ وَانْفِلَاقُ الْبَحْرِ",
+      "titleTr": "3. Bölüm: Firavun’la Mücadele ve Denizin Yarılması",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "أَمَرَ اللَّهُ مُوسَى عَلَيْهِ السَّلَامُ بِالذَّهَابِ إِلَى فِرْعَوْنَ وَدَعْوَتِهِ بِاللِّينِ، لَعَلَّ فِرْعَوْنَ يَتَوَقَّفُ عَنِ الظُّلْمِ وَالطُّغْيَانِ، وَقَدْ أَيَّدَ اللَّهُ مُوسَى بِأَخِيهِ هَارُونَ لِيَشُدَّ بِهِ أَزْرَهُ.",
+          "turkish": "Allah, Hz. Mûsâ’ya (a.s.) Firavun’a gitmesini ve belki zulüm ve azgınlıktan vazgeçer diye onu yumuşak bir dille davet etmesini emretti; sırtını pek tutması için de onu kardeşi Hârûn ile destekledi."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "ذَهَبَ مُوسَى عَلَيْهِ السَّلَامُ وَهَارُونُ إِلَى فِرْعَوْنَ، وَأَظْهَرَ مُوسَى عَلَيْهِ السَّلَامُ مُعْجِزَاتِهِ، لَكِنَّ فِرْعَوْنَ لَمْ يَهْتَدِ، وَكَذَّبَ مُوسَى عَلَيْهِ السَّلَامُ وَاتَّهَمَهُ بِالسِّحْرِ، وَتَحَدَّى فِرْعَوْنُ مُوسَى بِمُقَابَلَةِ السَّحَرَةِ.",
+          "turkish": "Hz. Mûsâ (a.s.) ve Hârûn, Firavun’un huzuruna çıktılar; Hz. Mûsâ (a.s.) mucizelerini gösterdi. Ancak Firavun hidayete gelmedi, Hz. Mûsâ’yı (a.s.) yalanlayıp sihirbazlıkla suçladı ve sihirbazlarla karşılaşmaya davet ederek ona meydan okudu."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "جَمَعَ فِرْعَوْنُ السَّحَرَةَ، فَأَلْقَوْا عِصِيَّهُمْ وَحِبَالَهُمْ، وَسَحَرُوا أَعْيُنَ النَّاسِ، فَأَمَرَ اللَّهُ مُوسَى بِأَنْ يُلْقِيَ عَصَاهُ، فَأَلْقَاهَا، فَإِذَا هِيَ حَيَّةٌ أَكَلَتْ كُلَّ مَا أَلْقَاهُ السَّحَرَةُ، فَآمَنَ السَّحَرَةُ بِرَبِّ هَارُونَ وَمُوسَى. غَضِبَ فِرْعَوْنُ مِنَ السَّحَرَةِ، وَأَمَرَ بِقَتْلِهِمْ.",
+          "turkish": "Firavun sihirbazları topladı; onlar değneklerini ve iplerini attılar ve insanların gözlerini büyülediler. Allah, Mûsâ’ya asasını atmasını emretti; atınca asa büyük bir yılana dönüşüp sihirbazların ortaya attığı her şeyi yuttu. Bunun üzerine sihirbazlar Hârûn ve Mûsâ’nın Rabbine iman ettiler. Firavun sihirbazlara öfkelendi ve öldürülmelerini emretti."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "أَمَرَ اللَّهُ مُوسَى عَلَيْهِ السَّلَامُ بِالْخُرُوجِ مِنْ أَرْضِ مِصْرَ، عَلِمَ فِرْعَوْنُ بِذَلِكَ وَجَمَعَ جُنُودَهُ لِلَّحَاقِ بِمُوسَى، وَعِنْدَمَا وَصَلَ مُوسَى عَلَيْهِ السَّلَامُ وَأَتْبَاعُهُ إِلَى الْبَحْرِ، أَوْحَى اللَّهُ إِلَى مُوسَى عَلَيْهِ السَّلَامُ أَنْ يَضْرِبَ بِعَصَاهُ الْبَحْرَ، فَانْفَلَقَ الْبَحْرُ، وَعَبَرَ مُوسَى وَأَتْبَاعُهُ فَنَجَوْا مِنَ الْغَرَقِ.",
+          "turkish": "Allah, Hz. Mûsâ’ya (a.s.) Mısır topraklarından çıkmasını emretti. Firavun bunu haber alıp Mûsâ’ya yetişmek üzere ordusunu topladı. Hz. Mûsâ (a.s.) ve inananlar denize ulaştıklarında Allah, Mûsâ’ya asasıyla denize vurmasını vahyetti; deniz ikiye yarıldı, Mûsâ ve beraberindekiler karşıya geçerek boğulmaktan kurtuldular."
+        },
+        {
+          "id": "ch3-p5",
+          "arabic": "تَبِعَ فِرْعَوْنُ وَجُنُودُهُ مُوسَى عَلَيْهِ السَّلَامُ، وَلَمَّا صَارُوا فِي مُنْتَصَفِ الْبَحْرِ، أَطْبَقَتِ الْأَمْوَاجُ عَلَيْهِمْ، فَغَرِقَ فِرْعَوْنُ وَجُنُودُهُ، وَلَمَّا أَوْشَكَ فِرْعَوْنُ عَلَى الْمَوْتِ قَالَ: ﴿آمَنْتُ أَنَّهُ لَا إِلَٰهَ إِلَّا الَّذِي آمَنَتْ بِهِ بَنُو إِسْرَائِيلَ وَأَنَا مِنَ الْمُسْلِمِينَ﴾. وَقَدْ أَبْقَى اللَّهُ جُثَّةَ فِرْعَوْنَ لِيَكُونَ عِبْرَةً لِلْعَالَمِينَ.",
+          "turkish": "Firavun ve ordusu Hz. Mûsâ’nın (a.s.) peşinden ilerlediler; denizin ortasına geldiklerinde dalgalar üzerlerine kapandı ve Firavun ile askerleri boğuldu. Firavun ölmek üzereyken «İsrâiloğullarının iman ettiğinden başka ilah olmadığına inandım, ben de teslim olanlardanım» dedi. Allah, âlemlere ibret olması için Firavun’un cesedini koruyup geride bıraktı."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "طَاغِيًا": { "arabic": "طَاغِي", "tr": "azgın, haddi aşan zalim", "root": "ط-غ-ي", "pos": "İsm-i Fâil" },
+    "يَبْطُشُ": { "arabic": "بَطَشَ / يَبْطُشُ", "tr": "şiddetle yakalayıp zulmediyor", "root": "ب-ط-ش", "pos": "Fiil (Muzari)" },
+    "تَجَبَّرَ": { "arabic": "تَجَبَّرَ", "tr": "zorbalık yaptı, kibirlendi", "root": "ج-ب-ر", "pos": "Fiil (Mazi)" },
+    "سَيَزُولُ": { "arabic": "زَالَ / يَزُولُ", "tr": "sona erecek, yıkılacak", "root": "ز-و-ل", "pos": "Fiil (Muzari)" },
+    "الْيَمِّ": { "arabic": "يَمّ", "tr": "deniz, büyük nehir", "root": "ي-م-م", "pos": "İsim" },
+    "تَوَسَّلَتْ": { "arabic": "تَوَسَّلَ", "tr": "yalvardı, rica etti", "root": "و-س-ل", "pos": "Fiil (Mazi)" },
+    "الْمُرْضِعَاتِ": { "arabic": "مُرْضِعَة / مُرْضِعَات", "tr": "sütanneler", "root": "ر-ض-ع", "pos": "İsim (Çoğul)" },
+    "الْفِطَامِ": { "arabic": "فِطَام", "tr": "sütten kesilme", "root": "ف-ط-م", "pos": "Mastar" },
+    "رَجَاحَةِ": { "arabic": "رَجَاحَةُ الْعَقْلِ", "tr": "akıl üstünlüğü, sağduyu", "root": "ر-ج-ح", "pos": "Mastar" },
+    "يَتَصَارَعَانِ": { "arabic": "تَصَارَعَ / يَتَصَارَعُ", "tr": "güreşiyorlar, kavga ediyorlar", "root": "ص-ر-ع", "pos": "Fiil (Muzari)" },
+    "فَاسْتَغَاثَ": { "arabic": "اسْتَغَاثَ", "tr": "imdat istedi, yardım diledi", "root": "غ-و-ث", "pos": "Fiil (Mazi)" },
+    "فَوَكَزَ": { "arabic": "وَكَزَ", "tr": "yumruk vurdu", "root": "و-ك-ز", "pos": "Fiil (Mazi)" },
+    "أَقْصَى": { "arabic": "أَقْصَى", "tr": "en uzak uç", "root": "ق-ص-و", "pos": "İsm-i Tafdîl" },
+    "مَوَاشِيَهُمْ": { "arabic": "مَاشِيَة / مَوَاشِي", "tr": "davarları, hayvanları", "root": "م-ش-ي", "pos": "İsim (Çoğul)" },
+    "شَهْمًا": { "arabic": "شَهْم", "tr": "mert, yiğit, alicenap", "root": "ش-ه-م", "pos": "Sıfat" },
+    "يَسْتَأْجِرَ": { "arabic": "اسْتَأْجَرَ / يَسْتَأْجِرُ", "tr": "ücretle çalıştırsın", "root": "أ-ج-ر", "pos": "Fiil (Muzari)" },
+    "يَتَوَكَّأُ": { "arabic": "تَوَكَّأَ / يَتَوَكَّأُ", "tr": "dayanıyor, yaslanıyor", "root": "و-ك-أ", "pos": "Fiil (Muzari)" },
+    "يَهُشُّ": { "arabic": "هَشَّ / يَهُشُّ", "tr": "yaprak silkeliyor", "root": "ه-ش-ش", "pos": "Fiil (Muzari)" },
+    "حَيَّةٍ": { "arabic": "حَيَّة", "tr": "yılan", "root": "ح-ي-ي", "pos": "İsim" },
+    "بِالْتِقَاطِهَا": { "arabic": "الْتِقَاط", "tr": "onu yerden alıp tutması", "root": "ل-ق-ط", "pos": "Mastar" },
+    "بِاللِّينِ": { "arabic": "لِين", "tr": "yumuşaklık, nezaket", "root": "ل-ي-ن", "pos": "Mastar" },
+    "أَيَّدَ": { "arabic": "أَيَّدَ", "tr": "destekledi, güçlendirdi", "root": "أ-ي-د", "pos": "Fiil (Mazi)" },
+    "أَزْرَهُ": { "arabic": "شَدَّ أَزْرَهُ", "tr": "sırtını pek tuttu, destek oldu", "root": "أ-ز-ر", "pos": "İsim" },
+    "تَحَدَّى": { "arabic": "تَحَدَّى", "tr": "meydan okudu", "root": "ح-د-ي", "pos": "Fiil (Mazi)" },
+    "عِصِيَّهُمْ": { "arabic": "عَصًا / عِصِيّ", "tr": "değnekleri, asaları", "root": "ع-ص-و", "pos": "İsim (Çoğul)" },
+    "فَانْفَلَقَ": { "arabic": "انْفَلَقَ", "tr": "ikiye yarıldı", "root": "ف-ل-ق", "pos": "Fiil (Mazi)" },
+    "أَطْبَقَتِ": { "arabic": "أَطْبَقَ", "tr": "üzerine kapandı", "root": "ط-ب-ق", "pos": "Fiil (Mazi)" },
+    "أَوْشَكَ": { "arabic": "أَوْشَكَ", "tr": "neredeyse oldu, yaklaştı", "root": "و-ش-ك", "pos": "Fiil (Mazi)" },
+    "جُثَّةَ": { "arabic": "جُثَّة", "tr": "ceset, beden", "root": "ج-ث-ث", "pos": "İsim" },
+    "عِبْرَةً": { "arabic": "عِبْرَة", "tr": "ibret, ders", "root": "ع-ب-ر", "pos": "İsim" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "رَجَاحَةُ الْعَقْلِ", "turkish": "akıl üstünlüğü, sağduyu", "root": "ر-ج-ح", "pos": "İsim Tamlaması" },
+    { "id": "fc-2", "arabic": "اسْتَغَاثَ بِهِ", "turkish": "ondan yardım diledi", "root": "غ-و-ث", "pos": "Fiil Cümlesi" },
+    { "id": "fc-3", "arabic": "رَجُلٌ شَهْمٌ", "turkish": "mert ve yiğit adam", "root": "ش-ه-م", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-4", "arabic": "يَتَوَكَّأُ عَلَى الْعَصَا", "turkish": "asaya dayanıyor", "root": "و-ك-أ", "pos": "Fiil Cümlesi" },
+    { "id": "fc-5", "arabic": "يَشُدُّ بِهِ أَزْرَهُ", "turkish": "onunla sırtını güçlendiriyor", "root": "أ-ز-ر", "pos": "İfade" },
+    { "id": "fc-6", "arabic": "تَحَدَّى بِمُقَابَلَةِ السَّحَرَةِ", "turkish": "sihirbazlarla karşılaşmaya meydan okudu", "root": "ح-د-ي", "pos": "Fiil Cümlesi" },
+    { "id": "fc-7", "arabic": "انْفَلَقَ الْبَحْرُ", "turkish": "deniz ikiye yarıldı", "root": "ف-ل-ق", "pos": "Fiil Cümlesi" },
+    { "id": "fc-8", "arabic": "أَطْبَقَتِ الْأَمْوَاجُ", "turkish": "dalgalar üzerine kapandı", "root": "ط-ب-ق", "pos": "Fiil Cümlesi" },
+    { "id": "fc-9", "arabic": "أَوْشَكَ عَلَى الْمَوْتِ", "turkish": "ölmek üzereydi", "root": "و-ش-ك", "pos": "İfade" },
+    { "id": "fc-10", "arabic": "عِبْرَةً لِلْعَالَمِينَ", "turkish": "âlemlere ibret olarak", "root": "ع-ب-ر", "pos": "İfade" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Firavun neden İsrâiloğullarından doğan her erkek çocuğun öldürülmesini emretti?",
+      "questionAr": "لِمَاذَا قَرَّرَ فِرْعَوْنُ قَتْلَ كُلِّ مَوْلُودٍ ذَكَرٍ مِنْ بَنِي إِسْرَائِيلَ؟",
+      "options": [
+        "لِأَنَّ خَبَرًا انْتَشَرَ أَنَّ غُلَامًا مِنْهُمْ سَيَزُولُ عَلَى يَدَيْهِ مُلْكُ فِرْعَوْنَ",
+        "لِأَنَّ بَنِي إِسْرَائِيلَ رَفَضُوا الْعَمَلَ فِي الزِّرَاعَةِ",
+        "لِأَنَّ سَحَرَةَ مِصْرَ طَلَبُوا ذَلِكَ مِنْهُ",
+        "لِأَنَّ قَحْطًا شَدِيدًا حَلَّ بِبِلَادِ مِصْرَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "İsrâiloğullarından çıkacak bir çocuğun eliyle saltanatının yıkılacağı haberi yayılınca iktidarından korktu."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Hz. Mûsâ (a.s.) bebekken kendi annesine nasıl geri kavuştu?",
+      "questionAr": "كَيْفَ عَادَ الطِّفْلُ مُوسَى إِلَى أُمِّهِ لِتُرْضِعَهُ؟",
+      "options": [
+        "وَجَدَتْهُ أُمُّهُ عَلَى شَاطِئِ الْبَحْرِ",
+        "لَمْ يَقْبَلْ أَيَّ مُرْضِعَةٍ، فَدَلَّتْهُمْ أُخْتُهُ عَلَى أُمِّهِ فَقَبِلَ الرَّضَاعَةَ مِنْهَا",
+        "أَرْسَلَهُ فِرْعَوْنُ إِلَى بَيْتِ أُمِّهِ",
+        "حَمَلَهُ جُنُودُ الْقَصْرِ إِلَى مَدْيَنَ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Hiçbir sütanneyi kabul etmeyince ablası onları kendi annesine yönlendirdi; bebek annesinden süt emdi."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Hz. Mûsâ (a.s.) Medyen’deki salih ihtiyarın yanında kaç yıl çalıştı?",
+      "questionAr": "كَمْ سَنَةً عَمِلَ مُوسَى عَلَيْهِ السَّلَامُ عِنْدَ الشَّيْخِ الصَّالِحِ فِي مَدْيَنَ؟",
+      "options": [
+        "ثَلَاثَ سَنَوَاتٍ",
+        "سَبْعَ سَنَوَاتٍ",
+        "عَشْرَ سَنَوَاتٍ",
+        "ثَلَاثِينَ سَنَةً"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "İhtiyar sekiz yıl teklif etmişti; Hz. Mûsâ ise on yıl çalışıp süresini tamamladı."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Allah’ın Hz. Mûsâ’ya (a.s.) ateşin yanında verdiği iki büyük mucize nelerdir?",
+      "questionAr": "مَا الْمُعْجِزَتَانِ اللَّتَانِ أَعْطَاهُمَا اللَّهُ لِمُوسَى عِنْدَ النَّارِ؟",
+      "options": [
+        "شِفَاءُ الْمَرْضَى وَإِحْيَاءُ الْمَوْتَى",
+        "تَفْسِيرُ الرُّؤْيَا وَإِنْزَالُ الْمَائِدَةِ",
+        "شَهَادَةُ الشَّجَرَةِ وَتَسْخِيرُ الْحُوتِ",
+        "تَحَوُّلُ الْعَصَا إِلَى حَيَّةٍ وَخُرُوجُ يَدِهِ بَيْضَاءَ تَسُرُّ النَّاظِرِينَ"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Asası yere atılınca yılana dönüştü, koynundan çıkardığı eli ise bakanları sevindiren bembeyaz bir nura büründü."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Sihirbazlar Hz. Mûsâ’nın asasının kendi yaptıklarını yuttuğunu görünce ne yaptılar?",
+      "questionAr": "مَاذَا فَعَلَ السَّحَرَةُ عِنْدَمَا أَكَلَتْ حَيَّةُ مُوسَى كُلَّ مَا أَلْقَوْهُ؟",
+      "options": [
+        "آمَنُوا بِرَبِّ هَارُونَ وَمُوسَى",
+        "هَرَبُوا إِلَى بِلَادِ مَدْيَنَ",
+        "جَمَعُوا حِبَالًا وَعِصِيًّا أُخْرَى",
+        "انْضَمُّوا إِلَى جُنُودِ فِرْعَوْنَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Bunun sihir değil ilahi bir mucize olduğunu derhal anlayıp Hârûn ve Mûsâ’nın Rabbine iman ettiler."
+    }
+  ]
+}

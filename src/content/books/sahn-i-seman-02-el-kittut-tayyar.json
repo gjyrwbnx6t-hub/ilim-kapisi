@@ -1,0 +1,199 @@
+{
+  "slug": "el-kittut-tayyar",
+  "madrasaSlug": "sahn-i-seman",
+  "titleAr": "الْقِطُّ الطَّيَّارُ",
+  "titleTr": "Uçan Kedi",
+  "author": "Seviye 1 · Dereceli Arapça Hikâyeler (2/5)",
+  "summaryTr": "Muhsin’in uçurtma yaparken kedisinin uçurtmanın kuyruğuna dolanıp gökyüzüne yükselmesini ve insanların merdivenle kediyi kurtarmasını anlatan eğlenceli, tam harekeli başlangıç seviyesi Arapça hikâye.",
+  "summaryAr": "قِصَّةٌ مُشَوِّقَةٌ مُشَكَّلَةٌ لِلْمُسْتَوَى الْأَوَّلِ عَنْ مُحْسِنٍ وَقِطِّهِ الَّذِي طَارَ مَعَ الطَّائِرَةِ الْوَرَقِيَّةِ.",
+  "coverColor": "#178A9C",
+  "estimatedMinutes": 4,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: الطَّائِرَةُ وَالْبَالُونَاتُ",
+      "titleTr": "1. Bölüm: Uçurtma ve Balonlar",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "أَحْضَرَ مُحْسِنٌ الْعِصِيَّ وَالْخَيْطَ لِيَصْنَعَ طَائِرَةً وَيُطَيِّرَهَا فِي الْهَوَاءِ، وَكَانَ الْقِطُّ أَمَامَهُ.",
+          "turkish": "Muhsin bir uçurtma yapıp havada uçurmak için çıtaları ve ipi getirdi; kedi de onun önündeydi."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "مَرَّ بِالطَّرِيقِ بَائِعُ الْبَالُونَاتِ، فَاشْتَرَى مِنْهُ مُحْسِنٌ ثَلَاثًا لِيَرْبِطَهَا فِي الطَّائِرَةِ.",
+          "turkish": "Yoldan balon satıcısı geçti; Muhsin uçurtmaya bağlamak için ondan üç tane balon satın aldı."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "وَقَفَ مُحْسِنٌ يَرْبِطُ الْبَالُونَاتِ، وَلَعِبَ الْقِطُّ بِذَيْلِ الطَّائِرَةِ، فَالْتَفَّ الذَّيْلُ عَلَيْهِ.",
+          "turkish": "Muhsin durup balonları bağlarken kedi uçurtmanın kuyruğuyla oynadı ve kuyruk kedinin etrafına dolandı."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "طَيَّرَ مُحْسِنٌ الطَّائِرَةَ فِي الْهَوَاءِ، فَارْتَفَعَتْ وَهِيَ تَحْمِلُ الْقِطَّ، وَالْقِطُّ فَرْحَانُ.",
+          "turkish": "Muhsin uçurtmayı havalandırdı; uçurtma kediyi taşıyarak yükseldi ve kedi çok mutluydu."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: انْقِطَاعُ الْخَيْطِ",
+      "titleTr": "2. Bölüm: İpin Kopması",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "انْقَطَعَ خَيْطُ الطَّائِرَةِ مِنْ يَدِ مُحْسِنٍ، فَطَارَتْ بِالْقِطِّ، وَجَرَى مُحْسِنٌ وَرَاءَهَا.",
+          "turkish": "Uçurtmanın ipi Muhsin’in elinden koptu; uçurtma kediyle birlikte uçtu, Muhsin de arkasından koştu."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "طَارَتِ الطَّائِرَةُ بَعِيدًا، وَمُحْسِنٌ يَجْرِي وَلَا يَرَاهَا، حَتَّى وَصَلَ إِلَى السِّكَّةِ الْحَدِيدِيَّةِ.",
+          "turkish": "Uçurtma uzağa uçtu; Muhsin onu göremeden koştu ve sonunda demiryoluna ulaştı."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "كَانَ الْقِطَارُ يَمُرُّ عَلَى السِّكَّةِ الْحَدِيدِيَّةِ، فَوَقَفَ مُحْسِنٌ فِي مَكَانِهِ حَتَّى مَرَّ الْقِطَارُ.",
+          "turkish": "Demiryolundan tren geçiyordu; Muhsin tren geçinceye kadar olduğu yerde durdu."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "تَعَلَّقَتِ الطَّائِرَةُ فِي أَسْلَاكِ الْهَاتِفِ، فَصَارَ الْقِطُّ يَلْعَبُ فِي الْهَوَاءِ وَهُوَ فَرْحَانُ.",
+          "turkish": "Uçurtma telefon tellerine takıldı; kedi de havada neşeyle oynamaya başladı."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: إِنْقَاذُ الْقِطِّ",
+      "titleTr": "3. Bölüm: Kedinin Kurtarılması",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "رَأَى مُحْسِنٌ الطَّائِرَةَ عَلَى الْأَسْلَاكِ، فَجَرَى إِلَى النَّاسِ؛ لِيُخَلِّصُوا الْقِطَّ وَالطَّائِرَةَ.",
+          "turkish": "Muhsin uçurtmayı tellerin üzerinde gördü; kediyi ve uçurtmayı kurtarmaları için insanlara doğru koştu."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "جَرَى النَّاسُ إِلَى الْقِطِّ، وَمَعَهُمْ سُلَّمٌ كَبِيرٌ، لِيُنْزِلُوا الْقِطَّ الْمُعَلَّقَ فِي الْهَوَاءِ.",
+          "turkish": "İnsanlar havada asılı kalan kediyi indirmek için yanlarında büyük bir merdivenle kediye doğru koştular."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "وَضَعَ النَّاسُ السُّلَّمَ عَلَى الْعَمُودِ، وَصَعِدَ وَاحِدٌ مِنْهُمْ، وَشَدَّ الْقِطَّ إِلَيْهِ بِالْعَصَا.",
+          "turkish": "İnsanlar merdiveni direğe dayadılar; içlerinden biri yukarı çıktı ve bir sopayla kediyi kendine doğru çekti."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "فَرِحَ مُحْسِنٌ، وَشَكَرَ النَّاسَ، وَجَلَسَ الْقِطُّ يُفَكِّرُ فِي رِحْلَتِهِ اللَّطِيفَةِ.",
+          "turkish": "Muhsin sevindi ve insanlara teşekkür etti; kedi ise oturup bu hoş yolculuğunu düşünmeye başladı."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "أَحْضَرَ": { "arabic": "أَحْضَرَ", "tr": "getirdi, hazırladı", "root": "ح-ض-ر", "pos": "Fiil (Mazi)" },
+    "الْعِصِيَّ": { "arabic": "عَصًا / عِصِيّ", "tr": "çubuklar, çıtalar, sopalar", "root": "ع-ص-و", "pos": "İsim (Çoğul)" },
+    "الْخَيْطَ": { "arabic": "خَيْط", "tr": "ip, iplik", "root": "خ-ي-ط", "pos": "İsim" },
+    "طَائِرَةً": { "arabic": "طَائِرَة", "tr": "uçurtma / uçak", "root": "ط-ي-ر", "pos": "İsim" },
+    "الْهَوَاءِ": { "arabic": "هَوَاء", "tr": "hava, gökyüzü", "root": "ه-و-ي", "pos": "İsim" },
+    "بَائِعُ": { "arabic": "بَائِع", "tr": "satıcı", "root": "ب-ي-ع", "pos": "İsim" },
+    "اشْتَرَى": { "arabic": "اشْتَرَى", "tr": "satın aldı", "root": "ش-ر-ي", "pos": "Fiil (Mazi)" },
+    "يَرْبِطُ": { "arabic": "رَبَطَ / يَرْبِطُ", "tr": "bağlıyor", "root": "ر-ب-ط", "pos": "Fiil (Muzari)" },
+    "ذَيْلِ": { "arabic": "ذَيْل", "tr": "kuyruk", "root": "ذ-ي-ل", "pos": "İsim" },
+    "الْتَفَّ": { "arabic": "الْتَفَّ", "tr": "dolandı, sarıldı", "root": "ل-ف-ف", "pos": "Fiil (Mazi)" },
+    "ارْتَفَعَتْ": { "arabic": "ارْتَفَعَ", "tr": "yükseldi", "root": "ر-ف-ع", "pos": "Fiil (Mazi)" },
+    "تَحْمِلُ": { "arabic": "حَمَلَ / يَحْمِلُ", "tr": "taşıyor", "root": "ح-م-ل", "pos": "Fiil (Muzari)" },
+    "انْقَطَعَ": { "arabic": "انْقَطَعَ", "tr": "koptu, kesildi", "root": "ق-ط-ع", "pos": "Fiil (Mazi)" },
+    "جَرَى": { "arabic": "جَرَى", "tr": "koştu", "root": "ج-ر-ي", "pos": "Fiil (Mazi)" },
+    "السِّكَّةِ": { "arabic": "سِكَّة حَدِيدِيَّة", "tr": "demiryolu, tren rayı", "root": "س-ك-ك", "pos": "İsim" },
+    "الْقِطَارُ": { "arabic": "قِطَار", "tr": "tren", "root": "ق-ط-ر", "pos": "İsim" },
+    "تَعَلَّقَتْ": { "arabic": "تَعَلَّقَ", "tr": "takıldı, asılı kaldı", "root": "ع-ل-ق", "pos": "Fiil (Mazi)" },
+    "أَسْلَاكِ": { "arabic": "سِلْك / أَسْلَاك", "tr": "teller, kablolar", "root": "س-ل-ك", "pos": "İsim (Çoğul)" },
+    "الْهَاتِفِ": { "arabic": "هَاتِف", "tr": "telefon", "root": "ه-ت-ف", "pos": "İsim" },
+    "يُخَلِّصُوا": { "arabic": "خَلَّصَ / يُخَلِّصُ", "tr": "kurtarsınlar", "root": "خ-ل-ص", "pos": "Fiil (Muzari)" },
+    "سُلَّمٌ": { "arabic": "سُلَّم", "tr": "merdiven", "root": "س-ل-م", "pos": "İsim" },
+    "الْمُعَلَّقَ": { "arabic": "مُعَلَّق", "tr": "asılı kalmış", "root": "ع-ل-ق", "pos": "İsm-i Mef'ûl" },
+    "الْعَمُودِ": { "arabic": "عَمُود", "tr": "direk, sütun", "root": "ع-م-د", "pos": "İsim" },
+    "صَعِدَ": { "arabic": "صَعِدَ", "tr": "tırmandı, çıktı", "root": "ص-ع-د", "pos": "Fiil (Mazi)" },
+    "شَدَّ": { "arabic": "شَدَّ", "tr": "çekti, asıldı", "root": "ش-د-د", "pos": "Fiil (Mazi)" },
+    "شَكَرَ": { "arabic": "شَكَرَ", "tr": "teşekkür etti", "root": "ش-ك-ر", "pos": "Fiil (Mazi)" },
+    "رِحْلَتِهِ": { "arabic": "رِحْلَة", "tr": "yolculuk, gezi", "root": "ر-ح-ل", "pos": "İsim" },
+    "اللَّطِيفَةِ": { "arabic": "لَطِيف", "tr": "hoş, güzel, latif", "root": "ل-ط-ف", "pos": "Sıfat" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "الْعِصِيُّ وَالْخَيْطُ", "turkish": "çıtalar ve ip", "root": "خ-ي-ط", "pos": "İsim" },
+    { "id": "fc-2", "arabic": "بَائِعُ الْبَالُونَاتِ", "turkish": "balon satıcısı", "root": "ب-ي-ع", "pos": "İsim Tamlaması" },
+    { "id": "fc-3", "arabic": "الْتَفَّ", "turkish": "dolandı, sarıldı", "root": "ل-ف-ف", "pos": "Fiil (Mazi)" },
+    { "id": "fc-4", "arabic": "انْقَطَعَ الْخَيْطُ", "turkish": "ip koptu", "root": "ق-ط-ع", "pos": "Fiil Cümlesi" },
+    { "id": "fc-5", "arabic": "السِّكَّةُ الْحَدِيدِيَّةُ", "turkish": "demiryolu", "root": "س-ك-ك", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-6", "arabic": "أَسْلَاكُ الْهَاتِفِ", "turkish": "telefon telleri", "root": "س-ل-ك", "pos": "İsim Tamlaması" },
+    { "id": "fc-7", "arabic": "تَعَلَّقَ", "turkish": "takıldı, asılı kaldı", "root": "ع-ل-ق", "pos": "Fiil (Mazi)" },
+    { "id": "fc-8", "arabic": "سُلَّمٌ كَبِيرٌ", "turkish": "büyük merdiven", "root": "س-ل-م", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-9", "arabic": "صَعِدَ", "turkish": "çıktı, tırmandı", "root": "ص-ع-د", "pos": "Fiil (Mazi)" },
+    { "id": "fc-10", "arabic": "رِحْلَةٌ لَطِيفَةٌ", "turkish": "hoş bir yolculuk", "root": "ر-ح-ل", "pos": "Sıfat Tamlaması" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Muhsin çıtalar ve iple ne yaptı?",
+      "questionAr": "مَاذَا صَنَعَ مُحْسِنٌ بِالْعِصِيِّ وَالْخَيْطِ؟",
+      "options": ["مَرْكَبًا", "طَائِرَةً", "سُلَّمًا", "قِطَارًا"],
+      "correctIndex": 1,
+      "explanationTr": "«أَحْضَرَ مُحْسِنٌ الْعِصِيَّ وَالْخَيْطَ لِيَصْنَعَ طَائِرَةً» — Muhsin uçurtma yapmak için çıta ve ip getirdi."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Muhsin balonları neden satın aldı?",
+      "questionAr": "لِمَاذَا اشْتَرَى مُحْسِنٌ الْبَالُونَاتِ؟",
+      "options": [
+        "لِيُعْطِيَهَا لِلْقِطِّ",
+        "لِيَرْبِطَهَا فِي الطَّائِرَةِ",
+        "لِيَضَعَهَا عَلَى السُّلَّمِ",
+        "لِيَبِيعَهَا فِي الطَّرِيقِ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«فَاشْتَرَى مِنْهُ مُحْسِنٌ ثَلَاثًا لِيَرْبِطَهَا فِي الطَّائِرَةِ» — Uçurtmaya bağlamak için üç balon aldı."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Kedi uçurtmayla birlikte nasıl havalandı?",
+      "questionAr": "كَيْفَ طَارَ الْقِطُّ بِالطَّائِرَةِ؟",
+      "options": [
+        "لَعِبَ بِذَيْلِ الطَّائِرَةِ فَالْتَفَّ عَلَيْهِ",
+        "صَعِدَ عَلَى السُّلَّمِ",
+        "رَكِبَ الْقِطَارَ",
+        "قَفَزَ مِنَ النَّافِذَةِ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«وَلَعِبَ الْقِطُّ بِذَيْلِ الطَّائِرَةِ، فَالْتَفَّ الذَّيْلُ عَلَيْهِ» — Kedi kuyrukla oynayınca kuyruk ona dolandı."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Cümleyi tamamlayın: Uçurtma nereye takıldı?",
+      "questionAr": "أَكْمِلْ: تَعَلَّقَتِ الطَّائِرَةُ فِي ........... .",
+      "options": [
+        "أَسْلَاكِ الْهَاتِفِ",
+        "السِّكَّةِ الْحَدِيدِيَّةِ",
+        "بَيْتِ مُحْسِنٍ",
+        "أَشْجَارِ النَّخِيلِ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«تَعَلَّقَتِ الطَّائِرَةُ فِي أَسْلَاكِ الْهَاتِفِ» — Uçurtma telefon tellerine takıldı."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Muhsin insanlara doğru neden koştu?",
+      "questionAr": "لِمَاذَا جَرَى مُحْسِنٌ إِلَى النَّاسِ؟",
+      "options": [
+        "لِيَشْتَرِيَ بَالُونَاتٍ أُخْرَى",
+        "لِيُخَلِّصُوا الْقِطَّ وَالطَّائِرَةَ",
+        "لِيَرْكَبَ الْقِطَارَ",
+        "لِيَصْنَعَ طَائِرَةً جَدِيدَةً"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«فَجَرَى إِلَى النَّاسِ؛ لِيُخَلِّصُوا الْقِطَّ وَالطَّائِرَةَ» — Kediyi ve uçurtmayı kurtarmaları için insanlara koştu."
+    }
+  ]
+}

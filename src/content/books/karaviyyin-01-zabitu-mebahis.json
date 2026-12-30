@@ -1,0 +1,204 @@
+{
+  "slug": "zabitu-mebahis",
+  "madrasaSlug": "karaviyyin",
+  "titleAr": "ضَابِطُ مَبَاحِثَ",
+  "titleTr": "Araştırma Komiseri",
+  "author": "Seviye 2 · Dereceli Arapça Hikâyeler (1/4)",
+  "summaryTr": "Bilezikleri çalınan farecik Ferfûra’nın polise başvurmasını ve halkın hizmetindeki zeki kedi komiserin karganın yuvasındaki bilezikleri bularak olayı çözmesini anlatan, tam harekeli 2. seviye Arapça hikâye.",
+  "summaryAr": "قِصَّةٌ بُولِيسِيَّةٌ طَرِيفَةٌ مُشَكَّلَةٌ لِلْمُسْتَوَى الثَّانِي عَنْ فَرْفُورَةَ وَضَابِطِ الْمَبَاحِثِ الذَّكِيِّ.",
+  "coverColor": "#1A7A4C",
+  "estimatedMinutes": 5,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: سَرِقَةُ الْأَسَاوِرِ",
+      "titleTr": "1. Bölüm: Bileziklerin Çalınması",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "خَلَعَتْ فَرْفُورَةُ أَسَاوِرَهَا وَنَامَتْ. وَفِي الصَّبَاحِ لَمْ تَجِدِ الْأَسَاوِرَ فِي مَكَانِهَا. فَتَّشَتْ بَيْتَهَا، فَلَمْ تَجِدْهَا فَقَالَتْ: أُبَلِّغُ الشُّرْطَةَ.",
+          "turkish": "Ferfûra bileziklerini çıkardı ve uyudu. Sabahleyin bilezikleri yerinde bulamadı. Evini aradı, bulamayınca «Polise haber vereyim» dedi."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "دَخَلَتْ مَكْتَبَ ضَابِطِ الْمَبَاحِثِ، فَوَجَدَتِ الضَّابِطَ قِطًّا يَلْبَسُ مَلَابِسَ الضُّبَّاطِ، فَقَالَتْ: يَا لَلْمُصِيبَةِ! جِئْتُ لِيَأْكُلَنِي! وَخَرَجَتْ تَجْرِي.",
+          "turkish": "Araştırma komiserinin odasına girdi; komiserin subay üniforması giymiş bir kedi olduğunu görünce «Eyvah başıma gelenler! Beni yesin diye mi geldim!» dedi ve koşarak dışarı çıktı."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "لَكِنَّ الْقِطَّ عَرَفَ سَبَبَ خَوْفِهَا، فَنَادَاهَا: تَعَالَيْ، لَا تَخَافِي مِنِّي! أَنَا هُنَا فِي خِدْمَةِ الشَّعْبِ! اطْمَأَنَّتْ وَرَجَعَتْ تَقُولُ لَهُ: سُرِقَ بَيْتِي وَضَاعَتْ أَسَاوِرِي!",
+          "turkish": "Fakat kedi onun korkusunun sebebini anladı ve ona seslendi: «Gel, benden korkma! Ben burada halkın hizmetindeyim!» Ferfûra rahatlayıp geri döndü ve ona «Evim soyuldu, bileziklerim kayboldu!» dedi."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "خَرَجَ الضَّابِطُ وَمُسَاعِدُهُ مَعَ فَرْفُورَةَ؛ خَرَجَ لِيُعَايِنَ الْبَيْتَ، وَيَعْرِفَ كَيْفَ حَدَثَتِ السَّرِقَةُ، وَكَانَ يُفَكِّرُ وَهُوَ يَمْشِي مَعَهَا فِي الطَّرِيقِ.",
+          "turkish": "Komiser ve yardımcısı Ferfûra ile birlikte yola çıktılar; evi inceleyip hırsızlığın nasıl gerçekleştiğini anlamak için gidiyordu ve yolda onunla yürürken düşünüyordu."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: الْبَحْثُ فِي جُحْرِ الثُّعْبَانِ",
+      "titleTr": "2. Bölüm: Yılanın Deliğinde Arama",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "وَصَلُوا إِلَى حَدِيقَةِ الْبَيْتِ. وَنَظَرَ الْمُسَاعِدُ إِلَى الْأَرْضِ وَصَاحَ قَائِلًا: كَانَ هُنَا ثُعْبَانٌ! لَا بُدَّ أَنْ يَكُونَ هُوَ اللِّصَّ الْخَبِيثَ.",
+          "turkish": "Evin bahçesine ulaştılar. Yardımcı yere baktı ve şöyle bağırarak dedi ki: «Burada bir yılan varmış! O kötü hırsız kesinlikle odur.»"
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "مَشَى الثَّلَاثَةُ وَرَاءَ طَرِيقِ الثُّعْبَانِ حَتَّى وَصَلُوا إِلَى جُحْرِهِ، فَقَالَ الْمُسَاعِدُ: هُنَا اخْتَفَى اللِّصُّ، وَأَخْفَى الْمَسْرُوقَاتِ.",
+          "turkish": "Üçü yılanın izini takip ederek onun deliğine ulaştılar; yardımcı «Hırsız burada saklandı ve çaldıklarını da buraya gizledi» dedi."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "وَأَمْسَكَ مِجْرَفَةً وَأَخَذَ يَحْفِرُ الْجُحْرَ. وَاسْتَعَدَّ الضَّابِطُ لِقَتْلِ الثُّعْبَانِ بِالْمُسَدَّسِ. أَمَّا فَرْفُورَةُ فَقَالَتْ: الثُّعْبَانُ سَيَأْكُلُنِي! وَوَقَفَتْ بَعِيدًا.",
+          "turkish": "Bir kürek aldı ve deliği kazmaya başladı. Komiser ise tabancasıyla yılanı vurmaya hazırlandı. Ferfûra ise «Yılan beni yiyecek!» diyerek uzakta durdu."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "حَفَرَ الْمُسَاعِدُ وَحَفَرَ، حَتَّى قَلَبَ الْجُحْرَ، لَكِنَّهُ لَمْ يَجِدِ الثُّعْبَانَ وَلَمْ يَجِدِ الْأَسَاوِرَ. فَقَالَ الضَّابِطُ: نَبْحَثُ فِي مَكَانٍ آخَرَ.",
+          "turkish": "Yardımcı kazdı da kazdı, deliğin altını üstüne getirdi; fakat ne yılanı ne de bilezikleri bulabildi. Komiser «Başka bir yerde arayalım» dedi."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: سِرُّ النَّافِذَةِ الْمَفْتُوحَةِ",
+      "titleTr": "3. Bölüm: Açık Pencerenin Sırrı",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "وَصَعِدَ الثَّلَاثَةُ إِلَى حُجْرَةِ النَّوْمِ، وَنَظَرَ الضَّابِطُ فِي كُلِّ مَكَانٍ فِيهَا، ثُمَّ سَأَلَ فَرْفُورَةَ قَائِلًا:",
+          "turkish": "Üçü yatak odasına çıktılar; komiser odanın her yerine baktı, sonra Ferfûra’ya şöyle sordu:"
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "أَيْنَ وَضَعْتِ الْأَسَاوِرَ بَعْدَ خَلْعِهَا؟ فَأَشَارَتْ إِلَى النَّافِذَةِ وَقَالَتْ: هُنَا، هُنَا وَضَعْتُهَا كَمَا تَعَوَّدْتُ أَنْ أَضَعَهَا كُلَّ لَيْلَةٍ.",
+          "turkish": "«Bilezikleri çıkardıktan sonra nereye koydun?» Ferfûra pencereyi işaret ederek «İşte buraya, her gece koymaya alıştığım gibi buraya koydum» dedi."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "نَظَرَ الضَّابِطُ مِنَ النَّافِذَةِ وَضَحِكَ. وَنَزَلَ الثَّلَاثَةُ يَجْرُونَ، وَقَالَ الضَّابِطُ لِمُسَاعِدِهِ: تَسَلَّقْ هَذِهِ الشَّجَرَةَ وَانْظُرْ فِي عُشِّ الْغُرَابِ الَّذِي عَلَيْهَا.",
+          "turkish": "Komiser pencereden dışarı baktı ve güldü. Üçü koşarak aşağı indiler; komiser yardımcısına «Şu ağaca tırman ve üzerindeki karga yuvasına bak» dedi."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "وَجَدَ الْمُسَاعِدُ الْأَسَاوِرَ فِي الْعُشِّ، فَأَمْسَكَهَا بِيَدِهِ، وَصَاحَ: وَجَدْتُهَا! وَجَدْتُهَا! فَقَالَ الضَّابِطُ لِفَرْفُورَةَ: لَا تَتْرُكِي النَّافِذَةَ مَفْتُوحَةً عِنْدَ النَّوْمِ!",
+          "turkish": "Yardımcı bilezikleri yuvada buldu; eline alıp «Buldum! Buldum!» diye bağırdı. Komiser de Ferfûra’ya «Uyurken pencereyi açık bırakma!» dedi."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "خَلَعَتْ": { "arabic": "خَلَعَ", "tr": "çıkardı (takı/elbise)", "root": "خ-ل-ع", "pos": "Fiil (Mazi)" },
+    "أَسَاوِرَهَا": { "arabic": "سِوَار / أَسَاوِر", "tr": "bilezikleri", "root": "س-و-ر", "pos": "İsim (Çoğul)" },
+    "فَتَّشَتْ": { "arabic": "فَتَّشَ", "tr": "aradı, araştırdı", "root": "ف-ت-ش", "pos": "Fiil (Mazi)" },
+    "أُبَلِّغُ": { "arabic": "بَلَّغَ / يُبَلِّغُ", "tr": "haber veririm, ihbar ederim", "root": "ب-ل-غ", "pos": "Fiil (Muzari)" },
+    "الشُّرْطَةَ": { "arabic": "شُرْطَة", "tr": "polis, emniyet", "root": "ش-ر-ط", "pos": "İsim" },
+    "ضَابِطِ": { "arabic": "ضَابِطُ مَبَاحِثَ", "tr": "araştırma komiseri / dedektif", "root": "ض-ب-ط", "pos": "İsim" },
+    "الْمُصِيبَةِ": { "arabic": "مُصِيبَة", "tr": "felaket, musibet", "root": "ص-و-ب", "pos": "İsim" },
+    "خِدْمَةِ": { "arabic": "خِدْمَة", "tr": "hizmet", "root": "خ-د-م", "pos": "İsim" },
+    "الشَّعْبِ": { "arabic": "شَعْب", "tr": "halk, millet", "root": "ش-ع-ب", "pos": "İsim" },
+    "اطْمَأَنَّتْ": { "arabic": "اطْمَأَنَّ", "tr": "rahatladı, içi huzur buldu", "root": "ط-م-أ-ن", "pos": "Fiil (Mazi)" },
+    "سُرِقَ": { "arabic": "سَرَقَ / سُرِقَ", "tr": "soyuldu, çalındı", "root": "س-ر-ق", "pos": "Fiil (Meçhul)" },
+    "مُسَاعِدُهُ": { "arabic": "مُسَاعِد", "tr": "yardımcısı", "root": "س-ع-د", "pos": "İsm-i Fâil" },
+    "يُعَايِنَ": { "arabic": "عَايَنَ / يُعَايِنُ", "tr": "yerinde incelesin, keşif yapsın", "root": "ع-ي-ن", "pos": "Fiil (Muzari)" },
+    "السَّرِقَةُ": { "arabic": "سَرِقَة", "tr": "hırsızlık", "root": "س-ر-ق", "pos": "Mastar" },
+    "حَدِيقَةِ": { "arabic": "حَدِيقَة", "tr": "bahçe", "root": "ح-د-ق", "pos": "İsim" },
+    "اللِّصَّ": { "arabic": "لِصّ", "tr": "hırsız", "root": "ل-ص-ص", "pos": "İsim" },
+    "الْخَبِيثَ": { "arabic": "خَبِيث", "tr": "kötü, habis", "root": "خ-ب-ث", "pos": "Sıfat" },
+    "جُحْرِهِ": { "arabic": "جُحْر", "tr": "yuvası, deliği (hayvan)", "root": "ج-ح-ر", "pos": "İsim" },
+    "أَخْفَى": { "arabic": "أَخْفَى", "tr": "gizledi, sakladı", "root": "خ-ف-ي", "pos": "Fiil (Mazi)" },
+    "الْمَسْرُوقَاتِ": { "arabic": "مَسْرُوقَات", "tr": "çalıntı eşyalar", "root": "س-ر-ق", "pos": "İsim (Çoğul)" },
+    "مِجْرَفَةً": { "arabic": "مِجْرَفَة", "tr": "kürek", "root": "ج-ر-ف", "pos": "İsm-i Âlet" },
+    "يَحْفِرُ": { "arabic": "حَفَرَ / يَحْفِرُ", "tr": "kazıyor", "root": "ح-ف-ر", "pos": "Fiil (Muzari)" },
+    "اسْتَعَدَّ": { "arabic": "اسْتَعَدَّ", "tr": "hazırlandı", "root": "ع-د-د", "pos": "Fiil (Mazi)" },
+    "بِالْمُسَدَّسِ": { "arabic": "مُسَدَّس", "tr": "tabanca", "root": "س-د-س", "pos": "İsim" },
+    "أَشَارَتْ": { "arabic": "أَشَارَ", "tr": "işaret etti", "root": "ش-و-ر", "pos": "Fiil (Mazi)" },
+    "تَعَوَّدْتُ": { "arabic": "تَعَوَّدَ", "tr": "alıştım", "root": "ع-و-د", "pos": "Fiil (Mazi)" },
+    "تَسَلَّقْ": { "arabic": "تَسَلَّقَ", "tr": "tırman", "root": "س-ل-ق", "pos": "Emir Fiili" },
+    "الْغُرَابِ": { "arabic": "غُرَاب", "tr": "karga", "root": "غ-ر-ب", "pos": "İsim" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "خَلَعَ الْأَسَاوِرَ", "turkish": "bilezikleri çıkardı", "root": "خ-ل-ع", "pos": "Fiil Cümlesi" },
+    { "id": "fc-2", "arabic": "فَتَّشَ الْبَيْتَ", "turkish": "evi aradı", "root": "ف-ت-ش", "pos": "Fiil Cümlesi" },
+    { "id": "fc-3", "arabic": "فِي خِدْمَةِ الشَّعْبِ", "turkish": "halkın hizmetinde", "root": "خ-د-م", "pos": "İfade" },
+    { "id": "fc-4", "arabic": "اطْمَأَنَّ", "turkish": "rahatladı, güvendi", "root": "ط-م-أ-ن", "pos": "Fiil (Mazi)" },
+    { "id": "fc-5", "arabic": "عَايَنَ الْبَيْتَ", "turkish": "evi yerinde inceledi", "root": "ع-ي-ن", "pos": "Fiil Cümlesi" },
+    { "id": "fc-6", "arabic": "اللِّصُّ الْخَبِيثُ", "turkish": "kötü hırsız", "root": "ل-ص-ص", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-7", "arabic": "جُحْرُ الثُّعْبَانِ", "turkish": "yılanın deliği", "root": "ج-ح-ر", "pos": "İsim Tamlaması" },
+    { "id": "fc-8", "arabic": "مِجْرَفَةٌ", "turkish": "kürek", "root": "ج-ر-ف", "pos": "İsm-i Âlet" },
+    { "id": "fc-9", "arabic": "تَسَلَّقَ الشَّجَرَةَ", "turkish": "ağaca tırmandı", "root": "س-ل-ق", "pos": "Fiil Cümlesi" },
+    { "id": "fc-10", "arabic": "عُشُّ الْغُرَابِ", "turkish": "karga yuvası", "root": "غ-ر-ب", "pos": "İsim Tamlaması" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Ferfûra polis merkezine neden gitti?",
+      "questionAr": "لِمَاذَا ذَهَبَتْ فَرْفُورَةُ إِلَى مَرْكَزِ الشُّرْطَةِ؟",
+      "options": [
+        "لِأَنَّ أَسَاوِرَهَا سُرِقَتْ وَضَاعَتْ",
+        "لِأَنَّهَا رَأَتْ غُرَابًا فِي الْحَدِيقَةِ",
+        "لِتَشْتَرِيَ مِجْرَفَةً",
+        "لِتَزُورَ الْقِطَّ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«سُرِقَ بَيْتِي وَضَاعَتْ أَسَاوِرِي!» — Evinin soyulduğunu ve bileziklerinin kaybolduğunu bildirmek için gitti."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Kedi komiser Ferfûra’yı neden yemedi?",
+      "questionAr": "لِمَاذَا لَمْ يَأْكُلِ الْقِطُّ فَرْفُورَةَ؟",
+      "options": [
+        "لِأَنَّهُ كَانَ نَائِمًا",
+        "لِأَنَّهُ ضَابِطُ شُرْطَةٍ فِي خِدْمَةِ الشَّعْبِ",
+        "لِأَنَّهُ خَافَ مِنَ الثُّعْبَانِ",
+        "لِأَنَّ الْمُسَاعِدَ مَنَعَهُ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«تَعَالَيْ، لَا تَخَافِي مِنِّي! أَنَا هُنَا فِي خِدْمَةِ الشَّعْبِ!» — Görevi gereği halkın hizmetinde olduğu için ona güvence verdi."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Yardımcı, bilezikleri nerede buldu?",
+      "questionAr": "أَيْنَ وَجَدَ الْمُسَاعِدُ الْأَسَاوِرَ؟",
+      "options": [
+        "فِي جُحْرِ الثُّعْبَانِ",
+        "تَحْتَ السَّرِيرِ",
+        "فِي عُشِّ الْغُرَابِ فَوْقَ الشَّجَرَةِ",
+        "فِي مَكْتَبِ الشُّرْطَةِ"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "«وَجَدَ الْمُسَاعِدُ الْأَسَاوِرَ فِي الْعُشِّ» — Ağaçtaki karga yuvasında buldu."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Komiser pencereden dışarı bakınca neden güldü?",
+      "questionAr": "لِمَاذَا ضَحِكَ الضَّابِطُ وَهُوَ يَنْظُرُ مِنَ النَّافِذَةِ؟",
+      "options": [
+        "لِأَنَّهُ رَأَى عُشَّ الْغُرَابِ قَرِيبًا مِنَ النَّافِذَةِ وَعَرَفَ اللِّصَّ",
+        "لِأَنَّ الثُّعْبَانَ كَانَ يَلْعَبُ فِي الْحَدِيقَةِ",
+        "لِأَنَّ الْمُسَاعِدَ سَقَطَ مِنَ الشَّجَرَةِ",
+        "لِأَنَّ الْأَسَاوِرَ كَانَتْ فِي جَيْبِهِ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Pencere önündeki ağacın üstündeki karga yuvasını görünce gerçek hırsızın karga olduğunu anladı."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Komiser hikâyenin sonunda Ferfûra’ya hangi tavsiyeyi verdi?",
+      "questionAr": "مَا النَّصِيحَةُ الَّتِي نَصَحَ بِهَا الضَّابِطُ فَرْفُورَةَ؟",
+      "options": [
+        "لَا تَلْبَسِي الْأَسَاوِرَ أَبَدًا",
+        "لَا تَتْرُكِي النَّافِذَةَ مَفْتُوحَةً عِنْدَ النَّوْمِ",
+        "احْفِرِي الْحَدِيقَةَ كُلَّ صَبَاحٍ",
+        "اسْكُنِي فِي بَيْتٍ آخَرَ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«لَا تَتْرُكِي النَّافِذَةَ مَفْتُوحَةً عِنْدَ النَّوْمِ!» — Uyurken pencereyi açık bırakmamasını tavsiye etti."
+    }
+  ]
+}

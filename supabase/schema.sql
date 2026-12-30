@@ -1352,6 +1352,33 @@ end;
 $$;
 
 -- ============================================================
+-- 7b. Ezber Takip (İlmî Metin Tekrarları & 606 Sayfa Kur'ân Ezberi)
+-- ============================================================
+create table if not exists public.ezber_records (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  data jsonb not null default '{}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+
+alter table public.ezber_records enable row level security;
+
+drop policy if exists "ezber_records_own_select" on public.ezber_records;
+create policy "ezber_records_own_select"
+  on public.ezber_records for select
+  using (auth.uid() = user_id);
+
+drop policy if exists "ezber_records_own_insert" on public.ezber_records;
+create policy "ezber_records_own_insert"
+  on public.ezber_records for insert
+  with check (auth.uid() = user_id);
+
+drop policy if exists "ezber_records_own_update" on public.ezber_records;
+create policy "ezber_records_own_update"
+  on public.ezber_records for update
+  using (auth.uid() = user_id)
+  with check (auth.uid() = user_id);
+
+-- ============================================================
 -- 8. Öğretmen atama (elle) - ihtiyaç oldukça çalıştırın
 -- ============================================================
 -- Bir kullanıcıyı öğretmen yapmak için (e-postasını yazın):

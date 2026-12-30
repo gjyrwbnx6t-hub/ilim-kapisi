@@ -1,0 +1,214 @@
+{
+  "slug": "kissa-yunus",
+  "madrasaSlug": "mustansiriye",
+  "titleAr": "يُونُسُ عَلَيْهِ السَّلَامُ",
+  "titleTr": "Hz. Yûnus (a.s.)",
+  "author": "Dr. Enes ez-Züyûd · Seviye 3 · Peygamber Kıssaları (1/5)",
+  "summaryTr": "Hz. Yûnus’un (a.s.) Ninova halkını tevhide davetini, kavminin pişman olup azaptan kurtulmasını, gemide kur’a çekilerek denize atılmasını, balığın karnındaki duasını ve kavmine yeniden kavuşmasını anlatan 3. seviye tam harekeli Arapça kıssa.",
+  "summaryAr": "قِصَّةُ نَبِيِّ اللَّهِ يُونُسَ عَلَيْهِ السَّلَامُ مَعَ أَهْلِ نِينَوَى، وَرُكُوبِهِ السَّفِينَةَ، وَدُعَائِهِ فِي بَطْنِ الْحُوتِ، وَعَوْدَتِهِ إِلَى قَوْمِهِ.",
+  "coverColor": "#0F766E",
+  "estimatedMinutes": 7,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: دَعْوَةُ أَهْلِ نِينَوَى",
+      "titleTr": "1. Bölüm: Ninova Halkına Davet",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "فِي قَرْيَةٍ اسْمُهَا نِينَوَى فِي الْعِرَاقِ، عَاشَ أَهْلُهَا زَمَنًا طَوِيلًا فِي الْجَهْلِ وَالشِّرْكِ بِاللَّهِ، لِذَا أَرْسَلَ اللَّهُ إِلَيْهِمُ النَّبِيَّ يُونُسَ عَلَيْهِ السَّلَامُ لِيَدْعُوَهُمْ إِلَى عِبَادَةِ اللَّهِ وَتَرْكِ عِبَادَةِ الْأَصْنَامِ الَّتِي لَا تَضُرُّ وَلَا تَنْفَعُ.",
+          "turkish": "Irak’ta Ninova adında bir beldede halk uzun bir süre cehalet ve Allah’a şirk koşma içinde yaşadı. Bu yüzden Allah onlara, kendilerini Allah’a ibadete davet etmesi ve ne zarar ne de fayda veren putlara tapmayı bırakmalarını söylemesi için Hz. Yûnus’u (a.s.) peygamber olarak gönderdi."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "لَكِنَّ أَهْلَ الْقَرْيَةِ اسْتَمَرُّوا عَلَى كُفْرِهِمْ وَشِرْكِهِمْ بِالرَّغْمِ مِنْ دَعَوَاتِ يُونُسَ عَلَيْهِ السَّلَامُ الْمُتَكَرِّرَةِ وَالْمُسْتَمِرَّةِ لَهُمْ.",
+          "turkish": "Fakat belde halkı, Hz. Yûnus’un (a.s.) tekrarlanan ve aralıksız süren davetlerine rağmen küfür ve şirkleri üzerinde ısrar etmeye devam ettiler."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "حَزِنَ يُونُسُ عَلَيْهِ السَّلَامُ مِنْ عِنَادِ أَهْلِ الْقَرْيَةِ وَعِصْيَانِهِمْ، وَيَئِسَ مِنْهُمْ، فَخَرَجَ مِنَ الْقَرْيَةِ غَاضِبًا مِنْ قَوْمِهِ دُونَ إِذْنٍ مِنَ اللَّهِ، وَتَوَعَّدَ أَهْلَ الْقَرْيَةِ بِنُزُولِ الْعَذَابِ عَلَيْهِمْ بَعْدَ ثَلَاثَةِ أَيَّامٍ.",
+          "turkish": "Hz. Yûnus (a.s.) belde halkının inadına ve isyanına üzüldü, onlardan ümidini kesti; Allah’tan izin almadan kavmine öfkeli bir hâlde beldeden ayrıldı ve üç gün sonra üzerlerine azabın ineceği uyarısında bulundu."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "تَعَجَّلَ يُونُسُ عَلَيْهِ السَّلَامُ فِي قَرَارِ الرَّحِيلِ، وَغَادَرَ الْقَرْيَةَ وَهُوَ حَزِينٌ وَغَاضِبٌ، فَلَمْ يُدْرِكْ أَنَّهُ أَخْطَأَ وَأَنَّ مُهِمَّتَهُ هِيَ دَعْوَةُ النَّاسِ إِلَى عِبَادَةِ اللَّهِ، وَلَيْسَتْ هِدَايَتَهُمْ، فَالْهِدَايَةُ لَا يَمْلِكُهَا إِلَّا اللَّهُ وَحْدَهُ.",
+          "turkish": "Hz. Yûnus (a.s.) ayrılma kararında acele etti; üzgün ve öfkeli bir şekilde beldeyi terk etti. Hata yaptığını, görevinin insanları Allah’a ibadete davet etmek olup hidayet vermek olmadığını o an fark edemedi; çünkü hidayete yalnızca Allah tek başına maliktir."
+        },
+        {
+          "id": "ch1-p5",
+          "arabic": "أَحَسَّ أَهْلُ الْقَرْيَةِ بِقُرْبِ نُزُولِ الْعَذَابِ عَلَيْهِمْ، فَقَذَفَ اللَّهُ فِي قُلُوبِهِمُ الْخَوْفَ وَالرَّهْبَةَ، وَشَعَرَ أَهْلُ الْقَرْيَةِ بِالنَّدَمِ عَلَى مَا فَعَلُوا مَعَ يُونُسَ عَلَيْهِ السَّلَامُ.",
+          "turkish": "Belde halkı azabın üzerlerine inmek üzere olduğunu hissetti; Allah onların kalplerine korku ve ürperti saldı ve halk Hz. Yûnus’a (a.s.) karşı yaptıklarından dolayı derin bir pişmanlık duydu."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: السَّفِينَةُ وَبَطْنُ الْحُوتِ",
+      "titleTr": "2. Bölüm: Gemi ve Balığın Karnı",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "فَأَخَذَ الرِّجَالُ وَالنِّسَاءُ وَالْبَنُونَ وَالْبَنَاتُ يَبْكُونَ وَيَدْعُونَ اللَّهَ أَنْ يَرْحَمَهُمْ وَيَصْرِفَ الْعَذَابَ عَنْهُمْ، وَجَأَرَتِ الْحَيَوَانَاتُ بِصَوْتٍ عَالٍ، كَأَنَّ عَذَابًا شَدِيدًا سَيَحُلُّ بِالْقَرْيَةِ، فَكَشَفَ اللَّهُ الْعَذَابَ عَنْهُمْ.",
+          "turkish": "Erkekler, kadınlar, oğullar ve kızlar ağlayarak Allah’a kendilerine merhamet etmesi ve azabı üzerlerinden kaldırması için yalvarmaya başladılar. Hayvanlar dahi sanki beldeye şiddetli bir azap inmek üzereymiş gibi yüksek sesle feryat ediyordu. Bunun üzerine Allah azabı onlardan kaldırdı."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "انْقَضَتِ الْأَيَّامُ الثَّلَاثَةُ الَّتِي تَوَعَّدَ بِهَا يُونُسُ عَلَيْهِ السَّلَامُ أَهْلَ الْقَرْيَةِ بِنُزُولِ عَذَابِ اللَّهِ عَلَيْهِمْ، لَكِنَّ نَبِيَّ اللَّهِ يُونُسَ لَمْ يَعْلَمْ بِتَوْبَةِ أَهْلِ الْقَرْيَةِ، فَعِنْدَمَا أَطَلَّ عَلَيْهَا وَجَدَ أَهْلَهَا سَالِمِينَ، وَكَانَ جَزَاءُ الْكَاذِبِ عِنْدَهُمُ الْقَتْلَ، لِذَا رَحَلَ يُونُسُ عَلَيْهِ السَّلَامُ عَنِ الْقَرْيَةِ، وَصَعِدَ فِي سَفِينَةٍ رَكِبَتِ الْبَحْرَ.",
+          "turkish": "Hz. Yûnus’un (a.s.) belde halkını Allah’ın azabıyla uyardığı üç gün gelip geçti; ancak Allah’ın peygamberi Yûnus halkın tövbe ettiğini bilmiyordu. Beldeye uzaktan baktığında halkı sağ salim gördü. Onların yanında yalancının cezası ölümdü; bu sebeple Hz. Yûnus (a.s.) beldeden uzaklaştı ve denize açılan bir gemiye bindi."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "وَأَثْنَاءَ الرِّحْلَةِ اشْتَدَّتْ أَمْوَاجُ الْبَحْرِ، وَأَصْبَحَتِ السَّفِينَةُ تَتَمَايَلُ مِنْ ثِقْلِ حُمُولَتِهَا، وَكَادَتْ تَغْرَقُ، فَاقْتَرَحَ أَحَدُ رُكَّابِهَا أَنْ يُلْقُوا وَاحِدًا مِنْهُمْ فِي الْبَحْرِ لِيَنْجُوَ الْبَاقُونَ، وَأَجْرَوْا قُرْعَةً ثَلَاثَ مَرَّاتٍ، وَفِي كُلِّ مَرَّةٍ كَانَتِ الْقُرْعَةُ تَقَعُ عَلَى يُونُسَ عَلَيْهِ السَّلَامُ، فَلَمْ يَجِدْ رُكَّابُ السَّفِينَةِ مَفَرًّا مِنْ إِلْقَائِهِ فِي الْبَحْرِ.",
+          "turkish": "Yolculuk sırasında denizin dalgaları şiddetlendi; gemi yükünün ağırlığından sağa sola yalpalamaya başladı ve neredeyse batacaktı. Yolculardan biri geriye kalanların kurtulması için içlerinden birini denize atmayı önerdi. Üç kez kur’a çektiler ve her seferinde kur’a Hz. Yûnus’a (a.s.) çıktı. Böylece gemi yolcuları onu denize atmaktan başka çare bulamadılar."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "بَعْدَ إِلْقَاءِ يُونُسَ فِي الْبَحْرِ، بَعَثَ اللَّهُ حُوتًا ابْتَلَعَهُ، وَقَدْ أَمَرَ اللَّهُ الْحُوتَ بِأَلَّا يَأْكُلَ يُونُسَ، فَطَافَ الْحُوتُ بِيُونُسَ عَلَيْهِ السَّلَامُ الْبِحَارَ كُلَّهَا، وَلَمَّا اسْتَقَرَّ يُونُسُ فِي بَطْنِ الْحُوتِ حَرَّكَ أَعْضَاءَهُ، فَعَرَفَ أَنَّهُ مَا زَالَ حَيًّا، وَسَجَدَ لِلَّهِ تَعَالَى.",
+          "turkish": "Hz. Yûnus denize atıldıktan sonra Allah büyük bir balık gönderdi ve balık onu yuttu; Allah balığa Yûnus’u yememesini emretmişti. Balık, Hz. Yûnus’u (a.s.) karnında bütün denizlerde dolaştırdı. Yûnus balığın karnında sakinleşince uzuvlarını hareket ettirdi, hâlâ hayatta olduğunu anladı ve yüce Allah’a secde etti."
+        },
+        {
+          "id": "ch2-p5",
+          "arabic": "وَجَدَ يُونُسُ عَلَيْهِ السَّلَامُ أَنَّهُ فِي ظُلُمَاتٍ ثَلَاثٍ: ظُلْمَةِ اللَّيْلِ، وَظُلْمَةِ قَاعِ الْبَحْرِ، وَظُلْمَةِ بَطْنِ الْحُوتِ. أَدْرَكَ يُونُسُ أَنَّهُ أَخْطَأَ عِنْدَمَا خَرَجَ مِنَ الْقَرْيَةِ بِغَيْرِ أَمْرِ اللَّهِ، فَبَدَأَ يَسْتَغْفِرُ اللَّهَ، وَدَعَا اللَّهَ: ﴿لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ﴾. اسْتَمَرَّ يُونُسُ عَلَيْهِ السَّلَامُ يَسْتَغْفِرُ اللَّهَ وَيُسَبِّحُ لَهُ، فَغَفَرَ اللَّهُ لَهُ، وَلَوْلَا تَسْبِيحُ اللَّهِ، لَبَقِيَ يُونُسُ عَلَيْهِ السَّلَامُ فِي بَطْنِ الْحُوتِ إِلَى يَوْمِ الْقِيَامَةِ.",
+          "turkish": "Hz. Yûnus (a.s.) kendisini üç karanlığın içinde buldu: gecenin karanlığı, deniz dibinin karanlığı ve balığın karnının karanlığı. Allah’ın emri olmadan beldeden ayrılmakla hata ettiğini anladı; Allah’tan bağışlanma dilemeye başladı ve şöyle dua etti: «Senden başka hiçbir ilah yoktur, seni bütün noksanlardan tenzih ederim; gerçekten ben zalimlerden oldum.» Hz. Yûnus (a.s.) Allah’tan af dilemeye ve O’nu tesbih etmeye devam edince Allah onu bağışladı. Allah’ı tesbih etmeseydi, kıyamet gününe kadar balığın karnında kalacaktı."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: النَّجَاةُ وَالْعَوْدَةُ إِلَى نِينَوَى",
+      "titleTr": "3. Bölüm: Kurtuluş ve Ninova’ya Dönüş",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "خَرَجَ يُونُسُ عَلَيْهِ السَّلَامُ مِنْ بَطْنِ الْحُوتِ وَهُوَ فِي غَايَةِ الضَّعْفِ، لَكِنَّ عِنَايَةَ اللَّهِ أَنْبَتَتْ لَهُ شَجَرَةَ يَقْطِينٍ عَلَى شَاطِئِ الْبَحْرِ، فَكَانَ يُونُسُ عَلَيْهِ السَّلَامُ يَأْكُلُ مِنْ شَجَرَةِ الْيَقْطِينِ وَيَحْتَمِي بِأَوْرَاقِهَا مِنَ الشَّمْسِ، وَيَتَدَاوَى بِهَا.",
+          "turkish": "Hz. Yûnus (a.s.) balığın karnından son derece bitkin bir hâlde çıktı; ancak Allah’ın inayeti onun için deniz kıyısında geniş yapraklı bir kabak ağacı bitirdi. Hz. Yûnus (a.s.) bu kabak ağacından yiyor, yapraklarıyla güneşten korunuyor ve onunla şifa buluyordu."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "مَشَى يُونُسُ عَلَيْهِ السَّلَامُ وَوَجَدَ غُلَامًا يَرْعَى غَنَمًا، سَأَلَ يُونُسُ الْغُلَامَ: مِنْ أَيِّ الْأَقْوَامِ أَنْتَ؟ أَجَابَ الْغُلَامُ بِأَنَّهُ مِنْ قَوْمِ يُونُسَ، فَطَلَبَ يُونُسُ عَلَيْهِ السَّلَامُ مِنَ الْغُلَامِ أَنْ يُسَلِّمَ عَلَى قَوْمِهِ وَيُخْبِرَهُمْ أَنَّهُ الْتَقَى بِيُونُسَ.",
+          "turkish": "Hz. Yûnus (a.s.) yürürken koyun otlatan bir gençle karşılaştı. Ona «Hangi kavimdensin?» diye sordu. Genç, Yûnus’un kavminden olduğunu söyleyince Hz. Yûnus (a.s.) gençten kavmine selam söylemesini ve Yûnus ile karşılaştığını onlara haber vermesini istedi."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "كَانَ الْغُلَامُ ذَكِيًّا وَعَارِفًا أَنَّ جَزَاءَ الْكَاذِبِ عِنْدَ قَوْمِهِ الْقَتْلُ، لِذَا سَأَلَ الْغُلَامُ يُونُسَ: مَنْ يَشْهَدُ لِي أَنَّكَ يُونُسُ وَأَنِّي لَقِيتُكَ؟ أَخْبَرَهُ يُونُسُ عَلَيْهِ السَّلَامُ: تَشْهَدُ لَكَ هَذِهِ الشَّجَرَةُ وَهَذِهِ الْبُقْعَةُ. وَقَدْ أَمَرَ يُونُسُ الشَّجَرَةَ وَالْبُقْعَةَ بِالشَّهَادَةِ لِلْغُلَامِ عِنْدَمَا يَطْلُبُ الْغُلَامُ مِنْهُمَا ذَلِكَ، وَهَذَا كُلُّهُ بِإِرَادَةِ اللَّهِ وَقُدْرَتِهِ.",
+          "turkish": "Genç zekiydi ve kendi kavminde yalancının cezasının ölüm olduğunu biliyordu. Bu yüzden Hz. Yûnus’a «Senin Yûnus olduğuna ve seninle görüştüğüme benim lehime kim şahitlik edecek?» diye sordu. Hz. Yûnus (a.s.) ona «Şu ağaç ve şu toprak parçası senin için şahitlik edecektir» dedi. Genç kendilerinden bunu istediğinde şahitlik etmeleri için ağaca ve o yere emir verdi; bütün bunlar Allah’ın iradesi ve kudretiyle gerçekleşiyordu."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "وَعِنْدَمَا عَادَ الْغُلَامُ إِلَى قَوْمِهِ وَأَخْبَرَهُمْ أَنَّ النَّبِيَّ يُونُسَ مَا زَالَ حَيًّا، لَمْ يُصَدِّقُوهُ، وَأَمَرُوا بِقَتْلِهِ، لَكِنَّ الْغُلَامَ ذَهَبَ وَمَعَهُ رِجَالُ الْمَلِكِ إِلَى الْبُقْعَةِ وَالشَّجَرَةِ اللَّتَيْنِ شَهِدَتَا بِلِقَائِهِ بِيُونُسَ عَلَيْهِ السَّلَامُ، فَتَبَيَّنَ صِدْقُ الْغُلَامِ، وَأَنَّ يُونُسَ لَمْ يَمُتْ، وَلَمَّا اسْتَكْمَلَ يُونُسُ عَلَيْهِ السَّلَامُ عَافِيَتَهُ عَادَ إِلَى قَوْمِهِ، فَوَجَدَهُمْ قَدْ آمَنُوا وَعَاشَ مَعَهُمْ إِلَى أَنْ تَوَفَّاهُ اللَّهُ.",
+          "turkish": "Genç kavmine dönüp Hz. Yûnus’un hâlâ hayatta olduğunu haber verdiğinde ona inanmadılar ve öldürülmesini emrettiler. Ancak genç, kralın adamlarıyla birlikte o toprak parçasına ve ağaca gitti; ikisi de gencin Hz. Yûnus’la (a.s.) görüştüğüne şahitlik etti. Böylece gencin doğruluğu ve Yûnus’un ölmediği ortaya çıktı. Hz. Yûnus (a.s.) sağlığına tamamen kavuşunca kavmine döndü; onların iman etmiş olduklarını gördü ve Allah onu vefat ettirinceye kadar onlarla birlikte yaşadı."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "الشِّرْكِ": { "arabic": "شِرْك", "tr": "Allah’a ortak koşma, şirk", "root": "ش-ر-ك", "pos": "Mastar" },
+    "الْأَصْنَامِ": { "arabic": "صَنَم / أَصْنَام", "tr": "putlar", "root": "ص-ن-م", "pos": "İsim (Çoğul)" },
+    "عِنَادِ": { "arabic": "عِنَاد", "tr": "inat, direnme", "root": "ع-ن-د", "pos": "Mastar" },
+    "يَئِسَ": { "arabic": "يَئِسَ", "tr": "ümidini kesti", "root": "ي-أ-س", "pos": "Fiil (Mazi)" },
+    "تَوَعَّدَ": { "arabic": "تَوَعَّدَ", "tr": "azapla uyardı, tehdit etti", "root": "و-ع-د", "pos": "Fiil (Mazi)" },
+    "تَعَجَّلَ": { "arabic": "تَعَجَّلَ", "tr": "acele etti", "root": "ع-ج-ل", "pos": "Fiil (Mazi)" },
+    "الرَّحِيلِ": { "arabic": "رَحِيل", "tr": "ayrılış, göç", "root": "ر-ح-ل", "pos": "Mastar" },
+    "مُهِمَّتَهُ": { "arabic": "مُهِمَّة", "tr": "görevi, vazifesi", "root": "ه-م-م", "pos": "İsim" },
+    "الْهِدَايَةُ": { "arabic": "هِدَايَة", "tr": "doğru yola iletme, hidayet", "root": "ه-د-ي", "pos": "Mastar" },
+    "قَذَفَ": { "arabic": "قَذَفَ", "tr": "attı, saldı (kalbe korku vb.)", "root": "ق-ذ-ف", "pos": "Fiil (Mazi)" },
+    "الرَّهْبَةَ": { "arabic": "رَهْبَة", "tr": "ürperti, derin korku", "root": "ر-ه-ب", "pos": "Mastar" },
+    "النَّدَمِ": { "arabic": "نَدَم", "tr": "pişmanlık", "root": "ن-د-م", "pos": "Mastar" },
+    "يَصْرِفَ": { "arabic": "صَرَفَ / يَصْرِفُ", "tr": "uzaklaştırsın, çevirsin", "root": "ص-ر-ف", "pos": "Fiil (Muzari)" },
+    "جَأَرَتِ": { "arabic": "جَأَرَ", "tr": "yüksek sesle inledi, feryat etti", "root": "ج-أ-ر", "pos": "Fiil (Mazi)" },
+    "انْقَضَتِ": { "arabic": "انْقَضَى", "tr": "geçip bitti, sona erdi", "root": "ق-ض-ي", "pos": "Fiil (Mazi)" },
+    "أَطَلَّ": { "arabic": "أَطَلَّ", "tr": "yüksekten baktı, göz attı", "root": "ط-ل-ل", "pos": "Fiil (Mazi)" },
+    "تَتَمَايَلُ": { "arabic": "تَمَايَلَ / يَتَمَايَلُ", "tr": "sağa sola yalpalıyor, sallanıyor", "root": "م-ي-ل", "pos": "Fiil (Muzari)" },
+    "حُمُولَتِهَا": { "arabic": "حُمُولَة", "tr": "yükü, taşıdığı ağırlık", "root": "ح-م-ل", "pos": "İsim" },
+    "قُرْعَةً": { "arabic": "قُرْعَة", "tr": "kur’a, kura çekimi", "root": "ق-ر-ع", "pos": "İsim" },
+    "مَفَرًّا": { "arabic": "مَفَرّ", "tr": "kaçış, çare", "root": "ف-ر-ر", "pos": "İsm-i Mekân" },
+    "ابْتَلَعَهُ": { "arabic": "ابْتَلَعَ", "tr": "onu yuttu", "root": "ب-ل-ع", "pos": "Fiil (Mazi)" },
+    "قَاعِ": { "arabic": "قَاع", "tr": "dip, taban", "root": "ق-و-ع", "pos": "İsim" },
+    "يَسْتَغْفِرُ": { "arabic": "اسْتَغْفَرَ / يَسْتَغْفِرُ", "tr": "bağışlanma diliyor", "root": "غ-ف-ر", "pos": "Fiil (Muzari)" },
+    "عِنَايَةَ": { "arabic": "عِنَايَة", "tr": "ilahi koruma, inayet", "root": "ع-ن-ي", "pos": "İsim" },
+    "يَقْطِينٍ": { "arabic": "يَقْطِين", "tr": "kabak türü geniş yapraklı bitki", "root": "ق-ط-ن", "pos": "İsim" },
+    "يَتَدَاوَى": { "arabic": "تَدَاوَى / يَتَدَاوَى", "tr": "tedavi oluyor, şifa buluyor", "root": "د-و-ي", "pos": "Fiil (Muzari)" },
+    "الْبُقْعَةُ": { "arabic": "بُقْعَة", "tr": "toprak parçası, yer", "root": "ب-ق-ع", "pos": "İsim" },
+    "عَافِيَتَهُ": { "arabic": "عَافِيَة", "tr": "sağlığı, esenliği", "root": "ع-ف-و", "pos": "İsim" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "تَوَعَّدَ بِالْعَذَابِ", "turkish": "azapla uyardı", "root": "و-ع-د", "pos": "Fiil Cümlesi" },
+    { "id": "fc-2", "arabic": "الْخَوْفُ وَالرَّهْبَةُ", "turkish": "korku ve ürperti", "root": "ر-ه-ب", "pos": "İfade" },
+    { "id": "fc-3", "arabic": "جَأَرَ بِصَوْتٍ عَالٍ", "turkish": "yüksek sesle feryat etti", "root": "ج-أ-ر", "pos": "Fiil Cümlesi" },
+    { "id": "fc-4", "arabic": "أَجْرَوْا قُرْعَةً", "turkish": "kur’a çektiler", "root": "ق-ر-ع", "pos": "Fiil Cümlesi" },
+    { "id": "fc-5", "arabic": "لَمْ يَجِدْ مَفَرًّا", "turkish": "çare / kaçış bulamadı", "root": "ف-ر-ر", "pos": "İfade" },
+    { "id": "fc-6", "arabic": "ابْتَلَعَهُ الْحُوتُ", "turkish": "balık onu yuttu", "root": "ب-ل-ع", "pos": "Fiil Cümlesi" },
+    { "id": "fc-7", "arabic": "ظُلُمَاتٌ ثَلَاثٌ", "turkish": "üç karanlık", "root": "ظ-ل-م", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-8", "arabic": "شَجَرَةُ يَقْطِينٍ", "turkish": "kabak ağacı", "root": "ق-ط-ن", "pos": "İsim Tamlaması" },
+    { "id": "fc-9", "arabic": "يَتَدَاوَى بِهَا", "turkish": "onunla tedavi oluyor", "root": "د-و-ي", "pos": "Fiil (Muzari)" },
+    { "id": "fc-10", "arabic": "اسْتَكْمَلَ عَافِيَتَهُ", "turkish": "sağlığına tamamen kavuştu", "root": "ع-ف-و", "pos": "Fiil Cümlesi" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Hz. Yûnus (a.s.) Ninova beldesinden neden ayrıldı?",
+      "questionAr": "لِمَاذَا خَرَجَ يُونُسُ عَلَيْهِ السَّلَامُ مِنْ قَرْيَةِ نِينَوَى؟",
+      "options": [
+        "لِأَنَّ أَهْلَهَا آمَنُوا بِهِ مُنْذُ الْيَوْمِ الْأَوَّلِ",
+        "لِأَنَّهُ حَزِنَ مِنْ عِنَادِهِمْ وَيَئِسَ مِنْهُمْ فَخَرَجَ غَاضِبًا دُونَ إِذْنٍ",
+        "لِأَنَّ الْمَلِكَ أَرْسَلَهُ فِي رِحْلَةٍ تِجَارِيَّةٍ",
+        "لِأَنَّهُ أَرَادَ أَنْ يَبْنِيَ سَفِينَةً جَدِيدَةً"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Kavminin inadına ve isyanına üzülüp ümidini kesince Allah’tan izin almadan öfkeyle beldeden ayrıldı."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Ninova halkı Allah’ın azabından nasıl kurtuldu?",
+      "questionAr": "كَيْفَ نَجَا أَهْلُ نِينَوَى مِنْ عَذَابِ اللَّهِ؟",
+      "options": [
+        "نَدِمُوا وَبَكَوْا وَدَعَوُا اللَّهَ أَنْ يَرْحَمَهُمْ وَيَصْرِفَ الْعَذَابَ عَنْهُمْ",
+        "هَرَبُوا بِالسُّفُنِ إِلَى بِلَادٍ بَعِيدَةٍ",
+        "اخْتَبَؤُوا فِي الْجِبَالِ ثَلَاثَةَ أَيَّامٍ",
+        "طَلَبُوا الْمُسَاعَدَةَ مِنْ مَلِكِ مِصْرَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Azabın yaklaştığını hissedince pişman olup ağlayarak Allah’a yalvardılar, Allah da azabı onlardan kaldırdı."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Gemi yolcuları neden Hz. Yûnus’u (a.s.) denize attılar?",
+      "questionAr": "لِمَاذَا أَلْقَى رُكَّابُ السَّفِينَةِ يُونُسَ عَلَيْهِ السَّلَامُ فِي الْبَحْرِ؟",
+      "options": [
+        "لِأَنَّهُ لَمْ يَدْفَعْ أُجْرَةَ السَّفِينَةِ",
+        "لِأَنَّهُ أَرَادَ السِّبَاحَةَ إِلَى الشَّاطِئِ",
+        "لِأَنَّ السَّفِينَةَ كَادَتْ تَغْرَقُ وَوَقَعَتِ الْقُرْعَةُ عَلَيْهِ ثَلَاثَ مَرَّاتٍ",
+        "لِأَنَّ رِجَالَ الْمَلِكِ طَلَبُوا ذَلِكَ"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Dalgalar şiddetlenip gemi batma tehlikesi geçirince üç kez kur’a çektiler ve her defasında kur’a Hz. Yûnus’a çıktı."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Hz. Yûnus (a.s.) balığın karnında hangi üç karanlık içindeydi?",
+      "questionAr": "مَا الظُّلُمَاتُ الثَّلَاثُ الَّتِي وَجَدَ يُونُسُ نَفْسَهُ فِيهَا؟",
+      "options": [
+        "ظُلْمَةُ السَّحَابِ وَظُلْمَةُ الْغَابَةِ وَظُلْمَةُ الْجَبَلِ",
+        "ظُلْمَةُ اللَّيْلِ وَظُلْمَةُ قَاعِ الْبَحْرِ وَظُلْمَةُ بَطْنِ الْحُوتِ",
+        "ظُلْمَةُ السِّجْنِ وَظُلْمَةُ الْبِئْرِ وَظُلْمَةُ الشِّتَاءِ",
+        "ظُلْمَةُ السَّفِينَةِ وَظُلْمَةُ الْبَحْرِ وَظُلْمَةُ الْقَرْيَةِ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Metinde açıkça belirtildiği üzere: gecenin karanlığı, deniz dibinin karanlığı ve balığın karnının karanlığı."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Çoban gencin Hz. Yûnus’la (a.s.) görüştüğüne ne şahitlik etti?",
+      "questionAr": "مَا الَّذِي شَهِدَ لِلْغُلَامِ بِأَنَّهُ الْتَقَى بِيُونُسَ عَلَيْهِ السَّلَامُ؟",
+      "options": [
+        "رُكَّابُ السَّفِينَةِ وَالْبَحَّارَةُ",
+        "الْغَنَمُ الَّتِي كَانَ يَرْعَاهَا",
+        "الْحُوتُ الَّذِي ابْتَلَعَهُ",
+        "الشَّجَرَةُ وَالْبُقْعَةُ الَّتِي لَقِيَهُ فِيهَا"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Hz. Yûnus’un Allah’ın izniyle emretmesi üzerine o ağaç ve o toprak parçası kralın adamları önünde gencin doğruluğuna şahitlik etti."
+    }
+  ]
+}

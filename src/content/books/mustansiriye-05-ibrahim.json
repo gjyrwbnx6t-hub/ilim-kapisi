@@ -1,0 +1,219 @@
+{
+  "slug": "kissa-ibrahim",
+  "madrasaSlug": "mustansiriye",
+  "titleAr": "إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ",
+  "titleTr": "Hz. İbrâhîm (a.s.)",
+  "author": "Dr. Enes ez-Züyûd · Seviye 3 · Peygamber Kıssaları (5/5)",
+  "summaryTr": "Hz. İbrâhîm’in (a.s.) Babil’deki tevhid davetini, putları kırmasını, ateşin serin ve selamet kılınmasını, Nemrut ile münazarasını, Harran’da yıldız-ay-güneş delilini, Mısır ve Mekke hicretini ve Kâbe’nin inşasını anlatan 3. seviye tam harekeli Arapça kıssa.",
+  "summaryAr": "قِصَّةُ نَبِيِّ اللَّهِ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ فِي بَابِلَ وَتَحْطِيمِهِ الْأَصْنَامَ، وَمُنَاظَرَتِهِ لِلنَّمْرُودِ، وَهِجْرَتِهِ إِلَى مَكَّةَ وَبِنَائِهِ الْكَعْبَةَ مَعَ ابْنِهِ إِسْمَاعِيلَ.",
+  "coverColor": "#5B4B8A",
+  "estimatedMinutes": 8,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: دَعْوَةُ التَّوْحِيدِ وَتَحْطِيمُ الْأَصْنَامِ",
+      "titleTr": "1. Bölüm: Tevhid Daveti ve Putların Kırılması",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "نَشَأَ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ فِي مَدِينَةِ بَابِلَ فِي الْعِرَاقِ، وَكَانَ قَوْمُهُ يَعْبُدُونَ الْأَصْنَامَ، وَمِنْ بَيْنِهِمْ أَبُوهُ آزَرُ، الَّذِي كَانَ يَعْمَلُ نَجَّارًا وَيَصْنَعُ الْأَصْنَامَ. وَهَبَ اللَّهُ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ الرُّشْدَ وَالْحِكْمَةَ، فَكَانَ يُعْرَفُ بِرَجَاحَةِ عَقْلِهِ، وَيَنْهَى قَوْمَهُ عَنْ عِبَادَةِ الْأَصْنَامِ؛ لِأَنَّهُ يَعْلَمُ أَنَّهَا لَا تَنْفَعُ وَلَا تَضُرُّ.",
+          "turkish": "Hz. İbrâhîm (a.s.) Irak’ın Babil şehrinde yetişti. Kavmi putlara tapıyordu; aralarında marangozluk yapıp put yontan babası Âzer de vardı. Allah, Hz. İbrâhîm’e (a.s.) rüşd ve hikmet bahşetti. Üstün aklıyla tanınırdı ve ne fayda ne de zarar verdiklerini bildiği için kavmini putlara tapmaktan sakındırırdı."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "مَرَّتِ الْأَيَّامُ وَمَا زَالَ قَوْمُ إِبْرَاهِيمَ يَعْبُدُونَ الْأَصْنَامَ، فَأَوْحَى اللَّهُ إِلَى إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ أَنَّ اللَّهَ وَاحِدٌ لَا إِلَهَ إِلَّا هُوَ، خَالِقُ هَذَا الْكَوْنِ، وَبِذَلِكَ بَدَأَتْ نُبُوَّةُ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ، فَحَمَلَ الْأَمَانَةَ وَبَلَّغَ الرِّسَالَةَ، وَصَبَرَ النَّبِيُّ إِبْرَاهِيمُ عَلَى أَذَى قَوْمِهِ، وَاسْتَمَرَّ يَدْعُوهُمْ بِعَزِيمَةٍ وَإِصْرَارٍ.",
+          "turkish": "Günler geçti, İbrâhîm’in kavmi hâlâ putlara tapmaya devam ediyordu. Allah, Hz. İbrâhîm’e (a.s.) bu kâinatın yaratıcısı olarak kendisinden başka ilah bulunmayan tek ilah olduğunu vahyetti. Böylece Hz. İbrâhîm’in (a.s.) peygamberliği başladı; emaneti yüklendi, risaleti tebliğ etti, kavminin eziyetlerine sabretti ve onları kararlılık ve ısrarla hakka davet etmeyi sürdürdü."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "حَزِنَ النَّبِيُّ إِبْرَاهِيمُ أَنَّ أَبَاهُ آزَرَ يَعْبُدُ الْأَصْنَامَ، فَأَخَذَ يَنْصَحُهُ وَيَنْهَاهُ عَنْ عِبَادَتِهَا، قَالَ تَعَالَى: ﴿إِذْ قَالَ لِأَبِيهِ يَا أَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِي عَنْكَ شَيْئًا﴾. وَهَكَذَا ظَلَّ النَّبِيُّ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ يَدْعُو أَبَاهُ وَيُرْشِدُهُ بِلِينٍ وَلُطْفٍ، لَكِنَّ مُحَاوَلَاتِهِ لَمْ تَنْجَحْ، فَهَدَّدَهُ أَبُوهُ بِالرَّجْمِ إِذَا لَمْ يَتَوَقَّفْ عَنْ دَعْوَتِهِ، وَأَمَرَهُ أَبُوهُ بِالِابْتِعَادِ عَنْهُ، وَمَعَ ذَلِكَ ظَلَّ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ يَعْطِفُ عَلَى أَبِيهِ وَيَسْتَغْفِرُ لَهُ.",
+          "turkish": "Hz. İbrâhîm, babası Âzer’in putlara tapmasına çok üzüldü; ona nasihat edip putperestlikten vazgeçirmeye çalıştı. Yüce Allah şöyle buyurdu: «Hani babasına şöyle demişti: Babacığım! İşitmeyen, görmeyen ve sana hiçbir faydası olmayan şeylere niçin tapıyorsun?» Hz. İbrâhîm (a.s.) babasını yumuşaklık ve nezaketle davet edip irşad etmeyi sürdürdü; ancak çabaları sonuç vermedi. Babası davetinden vazgeçmezse onu taşlamakla tehdit etti ve kendisinden uzaklaşmasını emretti; buna rağmen Hz. İbrâhîm (a.s.) babasına şefkat göstermeye ve onun için bağışlanma dilemeye devam etti."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "اسْتَخْدَمَ النَّبِيُّ إِبْرَاهِيمُ الْحُجَّةَ وَالْبُرْهَانَ فِي دَعْوَةِ قَوْمِهِ: كَيْفَ يَعْبُدُونَ صَنَمًا مِنْ حَجَرٍ لَا يَنْفَعُ وَلَا يَضُرُّ؟! وَبَعْدَ مُحَاوَلَاتٍ كَثِيرَةٍ قَرَّرَ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ تَحْطِيمَ الْأَصْنَامِ لِيُبَيِّنَ أَنَّهَا لَا تَسْتَطِيعُ الدِّفَاعَ عَنْ نَفْسِهَا، وَبَيْنَمَا كَانَ قَوْمُهُ يَحْتَفِلُونَ فِي أَحَدِ أَعْيَادِهِمْ، حَطَّمَ النَّبِيُّ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ الْأَصْنَامَ إِلَّا صَنَمًا كَبِيرًا، لَعَلَّ قَوْمَهُ يَرْجِعُونَ إِلَيْهِ وَيَسْأَلُونَهُ.",
+          "turkish": "Hz. İbrâhîm kavmini davet ederken akli delil ve burhan kullandı: Ne fayda ne de zarar veren taştan bir puta nasıl tapılabilir? Pek çok girişimin ardından, kendilerini bile savunamadıklarını göstermek için putları kırmaya karar verdi. Kavmi bayramlarından birini kutlarken, belki dönüp ona sorarlar diye büyük bir put hariç bütün putları kırdı."
+        },
+        {
+          "id": "ch1-p5",
+          "arabic": "وَجَدَ الْقَوْمُ الْأَصْنَامَ مُحَطَّمَةً فَغَضِبُوا غَضَبًا شَدِيدًا، وَتَذَكَّرُوا أَنَّ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ ذَكَرَهَا بِسُوءٍ، فَأَحْضَرُوهُ وَسَأَلُوهُ إِنْ كَانَ فَعَلَ هَذَا بِآلِهَتِهِمْ، فَرَدَّ النَّبِيُّ إِبْرَاهِيمُ عَلَيْهِمْ: ﴿قَالَ بَلْ فَعَلَهُ كَبِيرُهُمْ هَذَا فَاسْأَلُوهُمْ إِنْ كَانُوا يَنْطِقُونَ﴾. وَهُنَا بَدَؤُوا يُفَكِّرُونَ فِي كَيْفِيَّةِ سُؤَالِ الْأَصْنَامِ، فَلَمْ يَصِلُوا لِشَيْءٍ، وَمَعَ ذَلِكَ عَادُوا إِلَى الْعِنَادِ وَالِاسْتِكْبَارِ وَالضَّلَالِ.",
+          "turkish": "Kavmi putları kırılmış hâlde bulunca şiddetle öfkelendiler ve Hz. İbrâhîm’in (a.s.) onlar hakkında olumsuz konuştuğunu hatırladılar. Onu huzura getirip ilahlarına bunu kendisinin mi yaptığını sordular. Hz. İbrâhîm şöyle cevap verdi: «Belki de bunu şu büyükleri yapmıştır; eğer konuşabiliyorlarsa onlara sorun!» Bunun üzerine putlara nasıl soru soracaklarını düşünüp bir sonuca varamadılar; buna rağmen yine de inat, kibir ve sapkınlıklarına geri döndüler."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: النَّارُ وَمُنَاظَرَةُ النَّمْرُودِ",
+      "titleTr": "2. Bölüm: Ateş Mucizesi ve Nemrut ile Münazara",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "فَقَرَّرُوا مُعَاقَبَةَ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ بِحَرْقِهِ، فَأَشْعَلُوا نَارًا كَبِيرَةً وَأَلْقَوْا إِبْرَاهِيمَ فِيهَا، لَكِنَّ اللَّهَ تَعَالَى شَاءَ أَنْ تَكُونَ النَّارُ بَرْدًا وَسَلَامًا عَلَى إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ، إِذْ خَرَجَ مِنْهَا دُونَ أَنْ يُصَابَ بِسُوءٍ، وَهَكَذَا نَصَرَ اللَّهُ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ عَلَى قَوْمِهِ.",
+          "turkish": "Bunun üzerine Hz. İbrâhîm’i (a.s.) yakarak cezalandırmaya karar verdiler. Büyük bir ateş yakıp onu içine attılar; fakat yüce Allah ateşin İbrâhîm’e karşı serin ve esenlik olmasını diledi. Hiçbir zarar görmeden ateşten çıktı; böylece Allah Hz. İbrâhîm’i (a.s.) kavmine karşı muzaffer kıldı."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "وَأَثْنَاءَ إِقَامَةِ النَّبِيِّ إِبْرَاهِيمَ فِي الْعِرَاقِ، كَانَ يَحْكُمُهَا مَلِكٌ ظَالِمٌ مُتَجَبِّرٌ، اسْمُهُ النَّمْرُودُ، وَصَلَ بِهِ الطُّغْيَانُ وَالْكُفْرُ أَنِ ادَّعَى أَنَّهُ إِلَهُ الْكَوْنِ. وَعِنْدَمَا سَمِعَ النَّمْرُودُ بِإِبْرَاهِيمَ وَدَعْوَتِهِ النَّاسَ إِلَى عِبَادَةِ اللَّهِ تَعَالَى، خَافَ عَلَى مُلْكِهِ، فَحَصَلَتْ مُنَاظَرَةٌ بَيْنَهُمَا؛ قَالَ إِبْرَاهِيمُ: ﴿رَبِّيَ الَّذِي يُحْيِي وَيُمِيتُ﴾، فَرَدَّ النَّمْرُودُ: أَنَا أُحْيِي وَأُمِيتُ، وَكَانَ النَّمْرُودُ قَدْ أَمَرَ بِإِعْدَامِ رَجُلَيْنِ، فَنَفَّذَ الْحُكْمَ عَلَى الْأَوَّلِ، وَعَفَا عَنِ الثَّانِي، فَادَّعَى أَنَّهُ أَحْيَا وَأَمَاتَ.",
+          "turkish": "Hz. İbrâhîm Irak’ta bulunduğu sırada orayı Nemrut adında zalim ve zorba bir kral yönetiyordu; azgınlığı ve inkârı kendisini kâinatın ilahı iddia edecek dereceye varmıştı. Nemrut, İbrâhîm’in insanları yüce Allah’a ibadete çağırdığını duyunca saltanatından korktu ve aralarında bir tartışma gerçekleşti. İbrâhîm «Benim Rabbim dirilten ve öldürendir» dedi. Nemrut «Ben de diriltir ve öldürürüm» diye karşılık verdi; idamına hükmettiği iki adamdan birinin cezasını infaz edip diğerini affetti ve böylece diriltip öldürdüğünü iddia etti."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "وَبَعْدَ أَنْ رَأَى إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ تَحَايُلَهُ، قَالَ لَهُ: ﴿فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ﴾. عَجَزَ النَّمْرُودُ عَنِ الرَّدِّ، وَأَحَسَّ بِالضَّعْفِ وَالْمَهَانَةِ، وَهَكَذَا انْتَصَرَ النَّبِيُّ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ عَلَيْهِ.",
+          "turkish": "Hz. İbrâhîm (a.s.) onun bu kurnazlığını görünce şöyle dedi: «Şüphesiz Allah güneşi doğudan getiriyor, haydi sen de onu batıdan getir!» Nemrut cevap vermekten âciz kaldı, zayıflık ve aşağılık duygusuna kapıldı; böylece Hz. İbrâhîm (a.s.) ona karşı galip geldi."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "كَانَ لِلنَّبِيِّ إِبْرَاهِيمَ زَوْجَةٌ اسْمُهَا سَارَةُ، وَكَانَتْ مِنْ أَجْمَلِ نِسَاءِ الْأَرْضِ، لَكِنَّهَا لَا تَلِدُ. وَأَثْنَاءَ إِقَامَتِهِ فِي الْعِرَاقِ أَمَرَ اللَّهُ إِبْرَاهِيمَ بِالْهِجْرَةِ إِلَى بِلَادِ كَنْعَانَ (فِلَسْطِينَ)، فَاسْتَجَابَ وَهَاجَرَ، وَعِنْدَمَا وَصَلَ إِبْرَاهِيمُ إِلَى بِلَادِ الشَّامِ مَكَثَ فِي مَدِينَةِ حَرَّانَ، وَقَدْ وَجَدَ أَهْلَهَا يَعْبُدُونَ الْكَوَاكِبَ.",
+          "turkish": "Hz. İbrâhîm’in Sâre adında yeryüzünün en güzel kadınlarından biri olan bir eşi vardı; ancak çocuğu olmuyordu. Irak’ta bulunduğu sırada Allah, İbrâhîm’e Ken‘ân (Filistin) diyarına hicret etmesini emretti; o da itaat edip hicret etti. Şam topraklarına ulaştığında Harran şehrinde konakladı ve halkının yıldızlara taptığını gördü."
+        },
+        {
+          "id": "ch2-p5",
+          "arabic": "أَرَادَ إِبْرَاهِيمُ أَنْ يَكْشِفَ لِأَهْلِ الْمَدِينَةِ ضَلَالَهُمْ، فَعِنْدَمَا غَرَبَتِ الشَّمْسُ وَرَأَى كَوْكَبًا مُضِيئًا فِي السَّمَاءِ، قَالَ إِبْرَاهِيمُ لَهُمْ: ﴿هَذَا رَبِّي﴾، فَفَرِحَ أَهْلُ الْمَدِينَةِ وَظَنُّوا أَنَّ إِبْرَاهِيمَ يَعْبُدُ الْكَوَاكِبَ مِثْلَهُمْ، وَعِنْدَمَا حَلَّ الصَّبَاحُ وَاخْتَفَى الْكَوْكَبُ، قَالَ إِبْرَاهِيمُ: ﴿لَا أُحِبُّ الْآفِلِينَ﴾، أَيِ الْغَائِبِينَ.",
+          "turkish": "Hz. İbrâhîm şehir halkına içine düştükleri sapkınlığı göstermek istedi. Güneş batıp gökyüzünde parlak bir yıldız görünce onlara «İşte bu benim Rabbim» dedi. Halk sevinerek İbrâhîm’in de kendileri gibi yıldızlara taptığını sandı. Sabah olup yıldız kaybolunca İbrâhîm «Ben batıp kaybolanları sevmem» dedi."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: الْهِجْرَةُ وَبِنَاءُ الْكَعْبَةِ",
+      "titleTr": "3. Bölüm: Hicret ve Kâbe’nin İnşası",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "وَفِي اللَّيْلَةِ الثَّانِيَةِ ظَهَرَ الْقَمَرُ وَكَانَ ضَوْءُهُ سَاطِعًا، فَقَالَ إِبْرَاهِيمُ: ﴿هَذَا رَبِّي﴾، وَلَمَّا جَاءَ الصُّبْحُ اخْتَفَى الْقَمَرُ، فَبَيَّنَ لِأَهْلِ الْمَدِينَةِ أَنَّهُ لَنْ يَعْبُدَ إِلَهًا يَظْهَرُ وَيَخْتَفِي. وَفِي الصَّبَاحِ ظَهَرَتِ الشَّمْسُ، فَقَالَ إِبْرَاهِيمُ: ﴿هَذَا رَبِّي هَذَا أَكْبَرُ﴾، وَلَمَّا غَرَبَتِ الشَّمْسُ أَعْلَنَ إِبْرَاهِيمُ بَرَاءَتَهُ مِمَّا يَعْبُدُ هَؤُلَاءِ الْقَوْمُ، وَبَيَّنَ لَهُمْ أَنَّ هَذِهِ الْكَوَاكِبَ وَالنُّجُومَ الَّتِي تَظْهَرُ وَتَغِيبُ لَا تَسْتَحِقُّ أَنْ تَكُونَ إِلَهًا يُعْبَدُ.",
+          "turkish": "İkinci gece ay parlak ışığıyla ortaya çıkınca İbrâhîm «İşte bu benim Rabbim» dedi; sabah olup ay batınca şehir halkına görünüp kaybolan bir ilaha asla tapmayacağını açıkladı. Sabah güneş doğduğunda «İşte bu benim Rabbim, bu daha büyük» dedi; güneş batınca da o kavmin taptığı şeylerden tamamen uzak olduğunu ilan edip doğup batan yıldız ve gezegenlerin ibadet edilecek bir ilah olmaya layık olmadığını ortaya koydu."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "هَاجَرَ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ إِلَى مِصْرَ، لَعَلَّهُ يَجِدُ قَوْمًا يَسْتَجِيبُونَ لِدَعْوَتِهِ، وَكَانَ يَحْكُمُ مِصْرَ مَلِكٌ ظَالِمٌ، وَضَعَ قَانُونًا يَسْمَحُ لَهُ بِأَخْذِ أَيِّ امْرَأَةٍ جَمِيلَةٍ مِنْ زَوْجِهَا وَقَتْلِ زَوْجِهَا، لَكِنَّهُ لَا يَأْخُذُ الْمَرْأَةَ مِنْ أَخِيهَا أَوْ أَبِيهَا.",
+          "turkish": "Hz. İbrâhîm (a.s.) belki davetine icabet edecek bir topluluk bulur ümidiyle Mısır’a hicret etti. Mısır’ı zalim bir kral yönetiyordu; kocasını öldürüp güzel kadınları elinden almasına izin veren bir yasa koymuştu, fakat kadını kardeşinin veya babasının elinden almazdı."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "وَلَمَّا سَمِعَ الْمَلِكُ بِدُخُولِ إِبْرَاهِيمَ وَزَوْجَتِهِ سَارَةَ مِصْرَ، أَمَرَ بِإِحْضَارِهِمَا، فَطَلَبَ إِبْرَاهِيمُ مِنْ سَارَةَ أَنْ تُخْبِرَ الْمَلِكَ أَنَّهَا أُخْتُهُ، وَعِنْدَمَا حَضَرَتْ سَارَةُ إِلَى الْمَلِكِ نَجَّاهَا اللَّهُ مِنْ بَطْشِهِ، فَتَرَكَهَا وَأَعْطَاهَا جَارِيَةً اسْمُهَا هَاجَرُ.",
+          "turkish": "Kral, İbrâhîm ve eşi Sâre’nin Mısır’a girdiğini duyunca huzuruna getirilmelerini emretti. İbrâhîm, Sâre’den krala kendisinin kız kardeşi olduğunu söylemesini istedi. Sâre kralın huzuruna çıktığında Allah onu kralın şerrinden korudu; kral onu serbest bıraktı ve ona Hâcer adında bir cariye hediye etti."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "تَوَجَّهَ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ وَزَوْجَتُهُ سَارَةُ إِلَى فِلَسْطِينَ وَمَعَهُمَا هَاجَرُ، وَاسْتَقَرُّوا فِي الْقُدْسِ. عَرَضَتْ سَارَةُ عَلَى إِبْرَاهِيمَ الزَّوَاجَ مِنْ هَاجَرَ لَعَلَّهَا تُنْجِبُ لَهُ وَلَدًا، فَوَافَقَ إِبْرَاهِيمُ، فَأَنْجَبَتْ هَاجَرُ لَهُ إِسْمَاعِيلَ. بَعْدَهَا بَدَأَتِ الْغِيرَةُ تَشْتَدُّ فِي نَفْسِ سَارَةَ، فَأَمَرَ اللَّهُ إِبْرَاهِيمَ بِالْهِجْرَةِ إِلَى مَكَّةَ لِإِبْعَادِ هَاجَرَ وَابْنِهَا إِسْمَاعِيلَ عَنْ سَارَةَ.",
+          "turkish": "Hz. İbrâhîm (a.s.) ve eşi Sâre, yanlarında Hâcer ile Filistin’e yönelip Kudüs’e yerleştiler. Sâre, belki kendisine bir evlat verir diye İbrâhîm’e Hâcer ile evlenmesini önerdi. İbrâhîm kabul etti ve Hâcer ona İsmâîl’i doğurdu. Ardından Sâre’nin içinde kıskançlık artmaya başlayınca Allah, Hâcer ile oğlu İsmâîl’i Sâre’den uzaklaştırmak üzere İbrâhîm’e Mekke’ye hicret etmesini emretti."
+        },
+        {
+          "id": "ch3-p5",
+          "arabic": "فَنَزَلُوا فِي مَكَّةَ فِي وَادٍ غَيْرِ ذِي زَرْعٍ، وَقَدْ أَخْرَجَ اللَّهُ لَهُمْ مِنَ الْوَادِي عَيْنَ مَاءِ زَمْزَمَ الْمُبَارَكَةَ. بَدَأَ النَّاسُ يَتَوَافَدُونَ إِلَى مَكَّةَ، فَكَثُرَ سَاكِنُوهَا، وَعَمَّتْ فِيهَا الْحَيَاةُ، وَقَدْ أَمَرَ اللَّهُ إِبْرَاهِيمَ بِبِنَاءِ الْكَعْبَةِ، فَبَنَاهَا هُوَ وَابْنُهُ إِسْمَاعِيلُ لِتَكُونَ مَكَانًا يُعْبَدُ فِيهِ اللَّهُ وَيَحُجُّ إِلَيْهِ النَّاسُ.",
+          "turkish": "Mekke’de ekinsiz bir vadiye indiler ve Allah onlar için bu vadiden mübarek Zemzem su kaynağını çıkardı. İnsanlar akın akın Mekke’ye gelmeye başladı, sakinleri çoğaldı ve orada hayat canlandı. Allah, Hz. İbrâhîm’e Kâbe’yi inşa etmesini emretti; o da oğlu İsmâîl ile birlikte Kâbe’yi, içinde Allah’a ibadet edilen ve insanların hac için yöneldiği bir mekân olarak bina etti."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "نَجَّارًا": { "arabic": "نَجَّار", "tr": "marangoz", "root": "ن-ج-ر", "pos": "İsim" },
+    "الرُّشْدَ": { "arabic": "رُشْد", "tr": "doğruyu bulma, olgunluk", "root": "ر-ش-د", "pos": "Mastar" },
+    "يَنْهَى": { "arabic": "نَهَى / يَنْهَى", "tr": "yasaklıyor, sakındırıyor", "root": "ن-ه-ي", "pos": "Fiil (Muzari)" },
+    "بِعَزِيمَةٍ": { "arabic": "عَزِيمَة", "tr": "kararlılık, azim", "root": "ع-ز-م", "pos": "İsim" },
+    "بِالرَّجْمِ": { "arabic": "رَجْم", "tr": "taşlama", "root": "ر-ج-م", "pos": "Mastar" },
+    "الْحُجَّةَ": { "arabic": "حُجَّة", "tr": "delil, kanıt", "root": "ح-ج-ج", "pos": "İsim" },
+    "الْبُرْهَانَ": { "arabic": "بُرْهَان", "tr": "kesin kanıt, burhan", "root": "ب-ر-ه-ن", "pos": "İsim" },
+    "تَحْطِيمَ": { "arabic": "تَحْطِيم", "tr": "parçalamak, kırmak", "root": "ح-ط-م", "pos": "Mastar" },
+    "يَنْطِقُونَ": { "arabic": "نَطَقَ / يَنْطِقُ", "tr": "konuşuyorlar", "root": "ن-ط-ق", "pos": "Fiil (Muzari)" },
+    "الِاسْتِكْبَارِ": { "arabic": "اسْتِكْبَار", "tr": "büyüklenme, kibir", "root": "ك-ب-ر", "pos": "Mastar" },
+    "الضَّلَالِ": { "arabic": "ضَلَال", "tr": "sapkınlık, doğru yoldan sapma", "root": "ض-ل-ل", "pos": "Mastar" },
+    "بَرْدًا": { "arabic": "بَرْد وَسَلَام", "tr": "serin ve esenlik", "root": "ب-ر-د", "pos": "İsim" },
+    "مُتَجَبِّرٌ": { "arabic": "مُتَجَبِّر", "tr": "zorba, kibirli", "root": "ج-ب-ر", "pos": "İsm-i Fâil" },
+    "مُنَاظَرَةٌ": { "arabic": "مُنَاظَرَة", "tr": "ilmi tartışma, münazara", "root": "ن-ظ-ر", "pos": "Mastar" },
+    "بِإِعْدَامِ": { "arabic": "إِعْدَام", "tr": "idam etme", "root": "ع-د-م", "pos": "Mastar" },
+    "تَحَايُلَهُ": { "arabic": "تَحَايُل", "tr": "kurnazlığı, hileye başvurması", "root": "ح-و-ل", "pos": "Mastar" },
+    "الْمَهَانَةِ": { "arabic": "مَهَانَة", "tr": "aşağılanma, zillet", "root": "ه-و-ن", "pos": "İsim" },
+    "مَكَثَ": { "arabic": "مَكَثَ", "tr": "kaldı, konakladı", "root": "م-ك-ث", "pos": "Fiil (Mazi)" },
+    "الْكَوَاكِبَ": { "arabic": "كَوْكَب / كَوَاكِب", "tr": "gezegenler, parlak yıldızlar", "root": "ك-و-ك-ب", "pos": "İsim (Çoğul)" },
+    "الْآفِلِينَ": { "arabic": "آفِل / آفِلُونَ", "tr": "batıp kaybolanlar", "root": "أ-ف-ل", "pos": "İsm-i Fâil" },
+    "سَاطِعًا": { "arabic": "سَاطِع", "tr": "parlak, ışıl ışıl", "root": "س-ط-ع", "pos": "İsm-i Fâil" },
+    "بَرَاءَتَهُ": { "arabic": "بَرَاءَة", "tr": "uzak oluşu, ilişiğini kesmesi", "root": "ب-ر-أ", "pos": "İsim" },
+    "بِإِحْضَارِهِمَا": { "arabic": "إِحْضَار", "tr": "ikisinin huzura getirilmesi", "root": "ح-ض-ر", "pos": "Mastar" },
+    "بَطْشِهِ": { "arabic": "بَطْش", "tr": "şiddeti, zulmü", "root": "ب-ط-ش", "pos": "Mastar" },
+    "جَارِيَةً": { "arabic": "جَارِيَة", "tr": "cariye, hizmetçi kadın", "root": "ج-ر-ي", "pos": "İsim" },
+    "وَادٍ": { "arabic": "وَادِي", "tr": "vadi", "root": "و-د-ي", "pos": "İsim" },
+    "يَتَوَافَدُونَ": { "arabic": "تَوَافَدَ / يَتَوَافَدُ", "tr": "akın akın geliyorlar", "root": "و-ف-د", "pos": "Fiil (Muzari)" },
+    "يَحُجُّ": { "arabic": "حَجَّ / يَحُجُّ", "tr": "hac ediyor, ziyaret ediyor", "root": "ح-ج-ج", "pos": "Fiil (Muzari)" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "الْحُجَّةُ وَالْبُرْهَانُ", "turkish": "delil ve kesin kanıt", "root": "ح-ج-ج", "pos": "İfade" },
+    { "id": "fc-2", "arabic": "تَحْطِيمُ الْأَصْنَامِ", "turkish": "putların kırılması", "root": "ح-ط-م", "pos": "İsim Tamlaması" },
+    { "id": "fc-3", "arabic": "بَرْدًا وَسَلَامًا", "turkish": "serin ve esenlik olarak", "root": "ب-ر-د", "pos": "İfade" },
+    { "id": "fc-4", "arabic": "مَلِكٌ مُتَجَبِّرٌ", "turkish": "zorba kral", "root": "ج-ب-ر", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-5", "arabic": "مُنَاظَرَةٌ", "turkish": "ilmi tartışma, münazara", "root": "ن-ظ-ر", "pos": "Mastar" },
+    { "id": "fc-6", "arabic": "أَحَسَّ بِالْمَهَانَةِ", "turkish": "aşağılanmış hissetti", "root": "ه-و-ن", "pos": "Fiil Cümlesi" },
+    { "id": "fc-7", "arabic": "لَا أُحِبُّ الْآفِلِينَ", "turkish": "batıp kaybolanları sevmem", "root": "أ-ف-ل", "pos": "İfade" },
+    { "id": "fc-8", "arabic": "أَعْلَنَ بَرَاءَتَهُ", "turkish": "ilişiğini kestiğini ilan etti", "root": "ب-ر-أ", "pos": "Fiil Cümlesi" },
+    { "id": "fc-9", "arabic": "وَادٍ غَيْرُ ذِي زَرْعٍ", "turkish": "ekinsiz bir vadi", "root": "و-د-ي", "pos": "İfade" },
+    { "id": "fc-10", "arabic": "يَتَوَافَدُونَ إِلَى مَكَّةَ", "turkish": "Mekke’ye akın akın geliyorlar", "root": "و-ف-د", "pos": "Fiil Cümlesi" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Hz. İbrâhîm (a.s.) büyük putu kırmayıp neden bıraktı?",
+      "questionAr": "لِمَاذَا تَرَكَ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ الصَّنَمَ الْكَبِيرَ دُونَ تَحْطِيمٍ؟",
+      "options": [
+        "لِأَنَّهُ كَانَ ثَقِيلًا جِدًّا وَلَمْ يَسْتَطِعْ كَسْرَهُ",
+        "لَعَلَّ قَوْمَهُ يَرْجِعُونَ إِلَيْهِ وَيَسْأَلُونَهُ فَيُدْرِكُوا عَجْزَ الْأَصْنَامِ",
+        "لِأَنَّ أَبَاهُ آزَرَ طَلَبَ مِنْهُ ذَلِكَ",
+        "لِأَنَّ قَوْمَهُ عَادُوا مِنَ الْعِيدِ مُبَكِّرًا"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Kavmi dönüp büyük puta sorabilsin ve putların konuşamadığını, kendilerini bile savunamadığını görsün diye onu bıraktı."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Hz. İbrâhîm (a.s.) münazarada Nemrut’u hangi delille susturdu?",
+      "questionAr": "بِأَيِّ حُجَّةٍ أَعْجَزَ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ النَّمْرُودَ فِي الْمُنَاظَرَةِ؟",
+      "options": [
+        "قَالَ لَهُ: فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ",
+        "قَالَ لَهُ: حَطِّمْ هَذِهِ الْأَصْنَامَ بِنَفْسِكَ",
+        "قَالَ لَهُ: أَنْزِلْ عَلَيْنَا مَائِدَةً مِنَ السَّمَاءِ",
+        "قَالَ لَهُ: اضْرِبِ الْبَحْرَ بِعَصَاكَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«Allah güneşi doğudan getiriyor, sen de batıdan getir!» deyince Nemrut cevap veremeyip âciz kaldı."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Hz. İbrâhîm (a.s.) Harran halkına yıldız, ay ve güneşin neden ilah olamayacağını gösterdi?",
+      "questionAr": "لِمَاذَا بَيَّنَ إِبْرَاهِيمُ لِأَهْلِ حَرَّانَ أَنَّ الْكَوَاكِبَ وَالْقَمَرَ وَالشَّمْسَ لَا تَسْتَحِقُّ الْعِبَادَةَ؟",
+      "options": [
+        "لِأَنَّهَا بَعِيدَةٌ جِدًّا عَنِ الْأَرْضِ",
+        "لِأَنَّهَا لَا تُضِيءُ فِي النَّهَارِ",
+        "لِأَنَّهَا تَظْهَرُ وَتَغِيبُ وَتَخْتَفِي",
+        "لِأَنَّهَا مَصْنُوعَةٌ مِنَ الْحَجَرِ"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Görünüp sonra batıp kaybolan (الْآفِلِينَ) varlıkların ibadete layık bir ilah olamayacağını akli delille ortaya koydu."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Mısır’daki zalim kral Hz. Sâre’yi serbest bıraktığında ona kimi hediye etti?",
+      "questionAr": "مَنِ الْجَارِيَةُ الَّتِي أَعْطَاهَا مَلِكُ مِصْرَ لِسَارَةَ بَعْدَ أَنْ نَجَّاهَا اللَّهُ؟",
+      "options": [
+        "مَرْيَمَ",
+        "آسِيَةَ",
+        "صَفُورَاءَ",
+        "هَاجَرَ"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Allah Sâre’yi kralın şerrinden koruyunca kral onu serbest bıraktı ve ona Hâcer’i verdi."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Hz. İbrâhîm (a.s.) Mekke’de Kâbe’yi kiminle birlikte inşa etti?",
+      "questionAr": "مَعَ مَنْ بَنَى إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ الْكَعْبَةَ فِي مَكَّةَ؟",
+      "options": [
+        "مَعَ ابْنِهِ إِسْمَاعِيلَ",
+        "مَعَ أَخِيهِ هَارُونَ",
+        "مَعَ أَبِيهِ آزَرَ",
+        "مَعَ مَلِكِ بَابِلَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Allah’ın emri üzerine Hz. İbrâhîm Kâbe’yi oğlu Hz. İsmâîl ile birlikte inşa etti."
+    }
+  ]
+}

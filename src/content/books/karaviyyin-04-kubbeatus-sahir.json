@@ -1,0 +1,202 @@
+{
+  "slug": "kubbeatus-sahir",
+  "madrasaSlug": "karaviyyin",
+  "titleAr": "قُبَّعَةُ السَّاحِرِ",
+  "titleTr": "Sihirbazın Şapkası",
+  "author": "Seviye 2 · Dereceli Arapça Hikâyeler (4/4)",
+  "summaryTr": "Görünmezlik şapkasıyla halkı korkutup hırsızlık yapan kötü sihirbazın hilesini yerdeki izlerden çözen zeki polisin hikâyesini anlatan, tam harekeli 2. seviye Arapça hikâye.",
+  "summaryAr": "قِصَّةٌ مُشَوِّقَةٌ مُشَكَّلَةٌ لِلْمُسْتَوَى الثَّانِي عَنِ السَّاحِرِ الشِّرِّيرِ وَالشُّرْطِيِّ الذَّكِيِّ الَّذِي كَشَفَ حِيلَتَهُ.",
+  "coverColor": "#4338CA",
+  "estimatedMinutes": 5,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: الْقُبَّعَةُ السِّحْرِيَّةُ",
+      "titleTr": "1. Bölüm: Sihirli Şapka",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "مَاذَا يَصْنَعُ هَذَا الرَّجُلُ؟ إِنَّهُ سَاحِرٌ شِرِّيرٌ، يُلْقِي الْبَخُورَ فِي النَّارِ؛ لِيَحْتَرِقَ وَيَتَصَاعَدَ مِنْهُ الدُّخَانُ السِّحْرِيُّ الَّذِي يَسْحَرُ عُقُولَ النَّاسِ؛ لِيَسْرِقَ حَاجَاتِهِمْ.",
+          "turkish": "Bu adam ne yapıyor? O, insanların eşyalarını çalmak üzere akıllarını büyüleyen sihirli duman yükselsin diye ateşe buhur atan kötü bir sihirbazdır."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "وَقَدْ صَنَعَ هَذَا السَّاحِرُ قُبَّعَةً سِحْرِيَّةً إِذَا لَبِسَهَا عَلَى رَأْسِهِ اخْتَفَى وَلَمْ يَظْهَرْ مِنْهُ شَيْءٌ. وَقَدْ وَقَفَ يُجَرِّبُ الْقُبَّعَةَ. فَمَاذَا حَدَثَ لَمَّا وَضَعَهَا فَوْقَ رَأْسِهِ؟",
+          "turkish": "Bu sihirbaz, başına giydiğinde kendisini tamamen görünmez yapan sihirli bir şapka yapmıştı. Durup şapkayı denedi. Peki şapkayı başına koyduğunda ne oldu?"
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "عَرَفَ السَّاحِرُ أَنَّ حِيلَتَهُ نَجَحَتْ؛ فَخَرَجَ يَمْشِي فِي الطَّرِيقِ؛ لِيُخَوِّفَ النَّاسَ وَيَسْرِقَ مِنْهُمْ مَا يَقْدِرُ عَلَيْهِ. فَلَمَّا رَأَى الْقُبَّعَةَ بَائِعُ الْبَالُونَاتِ خَافَ وَجَرَى.",
+          "turkish": "Sihirbaz hilesinin başarılı olduğunu anladı; insanları korkutup ellerinden alabildiğini çalmak için yola çıktı. Balon satıcısı şapkayı görünce korkup kaçtı."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "أَخَذَ السَّاحِرُ الْبَالُونَاتِ وَمَشَى فِي الطَّرِيقِ وَهُوَ يَخْتَفِي تَحْتَ الْقُبَّعَةِ. وَرَأَى النَّاسُ قُبَّعَةً وَبَالُونَاتٍ تَمْشِي وَحْدَهَا، فَتَعَجَّبُوا وَخَافُوا، وَجَرَوْا وَهُمْ يَصِيحُونَ: عِفْرِيتٌ! عِفْرِيتٌ!",
+          "turkish": "Sihirbaz balonları aldı ve şapkanın altında gizlenerek yolda yürüdü. İnsanlar kendi kendine yürüyen bir şapka ve balonları görünce şaşırıp korktular, «İfrit! İfrit!» diye bağırarak kaçtılar."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: حِيلَةُ الْمِعْزَى",
+      "titleTr": "2. Bölüm: Keçi Hilesi",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "وَصَلَ السَّاحِرُ إِلَى دُكَّانِ حَلْوَانِيٍّ؛ فَأَعْجَبَتْهُ الْحَلْوَى وَالْفَطَائِرُ اللَّذِيذَةُ، فَوَقَفَ تَحْتَ الْقُبَّعَةِ وَصَارَ يَأْكُلُ بِشَرَاهَةٍ، وَصَاحِبُ الْمَحَلِّ يَتَعَجَّبُ وَيَصِيحُ وَهُوَ لَا يَعْرِفُ السَّبَبَ!",
+          "turkish": "Sihirbaz bir tatlıcı dükkânına ulaştı; lezzetli tatlılar ve börekler hoşuna gitti, şapkanın altında durup açgözlülükle yemeye başladı; dükkân sahibi ise sebebini bilmeden şaşırıp bağırıyordu!"
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "ذَهَبَ صَاحِبُ الدُّكَّانِ وَالنَّاسُ مَعَهُ إِلَى الشُّرْطِيِّ الَّذِي يَقِفُ فِي الشَّارِعِ، وَأَخْبَرُوهُ بِمَا حَدَثَ لَهُمْ مِنَ الْقُبَّعَةِ، فَقَالَ لَهُمُ الشُّرْطِيُّ: تَحْتَ الْقُبَّعَةِ سَاحِرٌ، أَمْسِكُوهُ وَلَا تَخَافُوا!",
+          "turkish": "Dükkân sahibi ve yanındaki insanlar caddede duran polise gidip şapkanın başlarına getirdiklerini anlattılar; polis onlara «Şapkanın altında bir sihirbaz var, korkmayın onu yakalayın!» dedi."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "رَآهُمُ السَّاحِرُ يَشْكُونَ لِلشُّرْطِيِّ؛ فَخَافَ وَخَلَعَ الْقُبَّعَةَ وَوَضَعَهَا عَلَى رَأْسِ مِعْزًى، وَقَالَ لَهَا: امْشِي فِي الطَّرِيقِ، وَانْطَحِي كُلَّ مَنْ يُحَاوِلُ أَنْ يَقْتَرِبَ مِنْكِ؛ فَنَفَّذَتِ الْمِعْزَى أَمْرَهُ.",
+          "turkish": "Sihirbaz onların polise şikâyet ettiklerini görünce korktu; şapkayı çıkarıp bir keçinin başına koydu ve «Yolda yürü, sana yaklaşmaya çalışan herkesi tosla!» dedi; keçi de emrini yerine getirdi."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "رَجَعَ النَّاسُ إِلَى الْقُبَّعَةِ وَهُمْ يَقُولُونَ: الشُّرْطِيُّ مُحِقٌّ، نَهْجُمُ عَلَى الْقُبَّعَةِ وَنُمْسِكُ السَّاحِرَ. وَهَجَمَ وَاحِدٌ مِنْهُمْ عَلَى الْقُبَّعَةِ، فَنَطَحَتْهُ الْمِعْزَى بِقَرْنَيْهَا نَطْحَةً شَدِيدَةً.",
+          "turkish": "İnsanlar «Polis haklı, şapkanın üstüne atılıp sihirbazı yakalayalım» diyerek geri döndüler. İçlerinden biri şapkaya atılınca keçi boynuzlarıyla ona sert bir tos vurdu."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: نِهَايَةُ الْقُبَّعَةِ الشِّرِّيرَةِ",
+      "titleTr": "3. Bölüm: Kötü Şapkanın Sonu",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "تَأَلَّمَ الرَّجُلُ مِنَ النَّطْحَةِ الَّتِي أَصَابَتْ بَطْنَهُ، فَصَاحَ: آهِ! آهِ! إِنَّهُ عِفْرِيتٌ وَلَيْسَ سَاحِرًا! وَسَمِعَ رَجُلُ الشُّرْطَةِ الصِّيَاحَ، فَجَاءَ يَجْرِي وَعَرَفَ الْحِكَايَةَ!",
+          "turkish": "Adam karnına isabet eden tostan canı yanınca «Ah! Ah! Bu sihirbaz değil, ifrit!» diye bağırdı. Polis bağırışları duyunca koşarak geldi ve olayı öğrendi!"
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "تَعَجَّبَ الشُّرْطِيُّ مِمَّا سَمِعَ؛ فَنَظَرَ إِلَى الْأَرْضِ، فَرَأَى وَرَاءَ الْقُبَّعَةِ آثَارَ الْمِعْزَى فِي الطَّرِيقِ، فَعَرَفَ السِّرَّ، وَقَالَ لِلْوَاقِفِينَ: إِنَّهَا مِعْزًى وَلَيْسَتْ عِفْرِيتًا، اهْجُمُوا عَلَيْهَا وَأَمْسِكُوهَا!",
+          "turkish": "Polis duyduklarına şaşırdı; yere bakınca yolda şapkanın arkasında keçi izlerini gördü, sırrı çözdü ve oradakilere «Bu ifrit değil bir keçi, üstüne atılıp yakalayın!» dedi."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "صَدَّقَ النَّاسُ الشُّرْطِيَّ لَمَّا نَظَرُوا إِلَى الْأَرْضِ وَرَأَوْا آثَارَ الْمِعْزَى فِي الطَّرِيقِ، وَهَجَمُوا عَلَى الْمِعْزَى مِنْ كُلِّ جِهَةٍ، وَسَدُّوا الطَّرِيقَ عَلَيْهَا، وَنَزَعُوا الْقُبَّعَةَ مِنْ فَوْقِ رَأْسِهَا.",
+          "turkish": "İnsanlar yere bakıp yoldaki keçi izlerini görünce polise inandılar; her yandan keçinin üstüne atılıp yolunu kestiler ve başından şapkayı aldılar."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "أَخَذَ الشُّرْطِيُّ الْقُبَّعَةَ وَهُوَ يَقُولُ: إِنَّهَا قُبَّعَةٌ شِرِّيرَةٌ! مَنْ صَنَعَهَا يَا تُرَى؟ كُنْتُ أَظُنُّ تَحْتَهَا سَاحِرًا... وَقَصَّهَا بِالْمِقَصِّ. أَمَّا السَّاحِرُ الشِّرِّيرُ فَوَقَفَ يَنْظُرُ إِلَى قُبَّعَتِهِ مِنْ بَعِيدٍ وَيَتَحَسَّرُ!",
+          "turkish": "Polis şapkayı alıp «Bu kötü bir şapka! Acaba bunu kim yaptı? Altında bir sihirbaz var sanıyordum...» dedi ve onu makasla kesti. Kötü sihirbaz ise uzaktan şapkasına bakıp pişmanlıkla hayıflanıyordu!"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "قُبَّعَةً": { "arabic": "قُبَّعَة", "tr": "şapka", "root": "ق-ب-ع", "pos": "İsim" },
+    "سَاحِرٌ": { "arabic": "سَاحِر", "tr": "sihirbaz, büyücü", "root": "س-ح-ر", "pos": "İsm-i Fâil" },
+    "شِرِّيرٌ": { "arabic": "شِرِّير", "tr": "kötü, şerli", "root": "ش-ر-ر", "pos": "Sıfat" },
+    "يُلْقِي": { "arabic": "أَلْقَى / يُلْقِي", "tr": "atıyor, bırakıyor", "root": "ل-ق-ي", "pos": "Fiil (Muzari)" },
+    "الْبَخُورَ": { "arabic": "بَخُور", "tr": "tütsü, buhur", "root": "ب-خ-ر", "pos": "İsim" },
+    "الدُّخَانُ": { "arabic": "دُخَان", "tr": "duman", "root": "د-خ-ن", "pos": "İsim" },
+    "يُجَرِّبُ": { "arabic": "جَرَّبَ / يُجَرِّبُ", "tr": "deniyor, test ediyor", "root": "ج-ر-ب", "pos": "Fiil (Muzari)" },
+    "حِيلَتَهُ": { "arabic": "حِيلَة", "tr": "hilesi, oyunu", "root": "ح-و-ل", "pos": "İsim" },
+    "نَجَحَتْ": { "arabic": "نَجَحَ", "tr": "başarılı oldu", "root": "ن-ج-ح", "pos": "Fiil (Mazi)" },
+    "عِفْرِيتٌ": { "arabic": "عِفْرِيت", "tr": "ifrit, cin", "root": "ع-ف-ر", "pos": "İsim" },
+    "حَلْوَانِيٍّ": { "arabic": "حَلْوَانِيّ", "tr": "tatlıcı, şekerci", "root": "ح-ل-و", "pos": "İsim" },
+    "اللَّذِيذَةُ": { "arabic": "لَذِيذ", "tr": "lezzetli, tatlı", "root": "ل-ذ-ذ", "pos": "Sıfat" },
+    "بِشَرَاهَةٍ": { "arabic": "شَرَاهَة", "tr": "açgözlülükle, oburca", "root": "ش-ر-ه", "pos": "İsim" },
+    "يَشْكُونَ": { "arabic": "شَكَا / يَشْكُو", "tr": "şikâyet ediyorlar", "root": "ش-ك-و", "pos": "Fiil (Muzari)" },
+    "مِعْزًى": { "arabic": "مِعْزَى", "tr": "keçi", "root": "م-ع-ز", "pos": "İsim" },
+    "انْطَحِي": { "arabic": "نَطَحَ", "tr": "tosla, boynuzla", "root": "ن-ط-ح", "pos": "Emir Fiili" },
+    "نَفَّذَتْ": { "arabic": "نَفَّذَ", "tr": "yerine getirdi, uyguladı", "root": "ن-ف-ذ", "pos": "Fiil (Mazi)" },
+    "مُحِقٌّ": { "arabic": "مُحِقّ", "tr": "haklı", "root": "ح-ق-ق", "pos": "İsm-i Fâil" },
+    "بِقَرْنَيْهَا": { "arabic": "قَرْن / قَرْنَانِ", "tr": "iki boynuzuyla", "root": "ق-ر-ن", "pos": "İsim (Tesniye)" },
+    "تَأَلَّمَ": { "arabic": "تَأَلَّمَ", "tr": "acı çekti, canı yandı", "root": "أ-ل-م", "pos": "Fiil (Mazi)" },
+    "آثَارَ": { "arabic": "أَثَر / آثَار", "tr": "izler, ayak izleri", "root": "أ-ث-ر", "pos": "İsim (Çoğul)" },
+    "السِّرَّ": { "arabic": "سِرّ", "tr": "sır, gizli gerçek", "root": "س-ر-ر", "pos": "İsim" },
+    "سَدُّوا": { "arabic": "سَدَّ", "tr": "kapattılar, kestiler", "root": "س-د-د", "pos": "Fiil (Mazi)" },
+    "قَصَّهَا": { "arabic": "قَصَّ", "tr": "onu kesti", "root": "ق-ص-ص", "pos": "Fiil (Mazi)" },
+    "بِالْمِقَصِّ": { "arabic": "مِقَصّ", "tr": "makasla", "root": "ق-ص-ص", "pos": "İsm-i Âlet" },
+    "يَتَحَسَّرُ": { "arabic": "تَحَسَّرَ / يَتَحَسَّرُ", "tr": "hayıflanıyor, pişmanlık duyuyor", "root": "ح-س-ر", "pos": "Fiil (Muzari)" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "قُبَّعَةٌ سِحْرِيَّةٌ", "turkish": "sihirli şapka", "root": "ق-ب-ع", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-2", "arabic": "نَجَحَتْ حِيلَتُهُ", "turkish": "hilesi başarılı oldu", "root": "ح-و-ل", "pos": "Fiil Cümlesi" },
+    { "id": "fc-3", "arabic": "دُكَّانُ حَلْوَانِيٍّ", "turkish": "tatlıcı dükkânı", "root": "ح-ل-و", "pos": "İsim Tamlaması" },
+    { "id": "fc-4", "arabic": "يَأْكُلُ بِشَرَاهَةٍ", "turkish": "oburca yiyor", "root": "ش-ر-ه", "pos": "Fiil Cümlesi" },
+    { "id": "fc-5", "arabic": "مِعْزًى", "turkish": "keçi", "root": "م-ع-ز", "pos": "İsim" },
+    { "id": "fc-6", "arabic": "نَطَحَتْهُ بِقَرْنَيْهَا", "turkish": "boynuzlarıyla ona tosladı", "root": "ن-ط-ح", "pos": "Fiil Cümlesi" },
+    { "id": "fc-7", "arabic": "آثَارُ الْمِعْزَى", "turkish": "keçinin ayak izleri", "root": "أ-ث-ر", "pos": "İsim Tamlaması" },
+    { "id": "fc-8", "arabic": "سَدُّوا الطَّرِيقَ", "turkish": "yolu kestiler", "root": "س-د-د", "pos": "Fiil Cümlesi" },
+    { "id": "fc-9", "arabic": "قَصَّهَا بِالْمِقَصِّ", "turkish": "onu makasla kesti", "root": "ق-ص-ص", "pos": "Fiil Cümlesi" },
+    { "id": "fc-10", "arabic": "يَتَحَسَّرُ", "turkish": "hayıflanıyor, üzülüyor", "root": "ح-س-ر", "pos": "Fiil (Muzari)" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Sihirbaz şapkayı giydiğinde ne oluyordu?",
+      "questionAr": "مَاذَا كَانَ يَحْدُثُ عِنْدَمَا يَلْبَسُ السَّاحِرُ الْقُبَّعَةَ؟",
+      "options": [
+        "يَطِيرُ فِي الْهَوَاءِ",
+        "يَخْتَفِي وَلَا يَظْهَرُ مِنْهُ شَيْءٌ",
+        "يَتَحَوَّلُ إِلَى غُرَابٍ",
+        "يَنَامُ طُولَ النَّهَارِ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«إِذَا لَبِسَهَا عَلَى رَأْسِهِ اخْتَفَى وَلَمْ يَظْهَرْ مِنْهُ شَيْءٌ» — Başına giyince tamamen görünmez oluyordu."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "İnsanlar yolda yürüyen şapka ve balonları görünce neden korktular?",
+      "questionAr": "لِمَاذَا خَافَ النَّاسُ لَمَّا رَأَوُا الْقُبَّعَةَ وَالْبَالُونَاتِ تَمْشِي وَحْدَهَا؟",
+      "options": [
+        "ظَنُّوهَا عِفْرِيتًا",
+        "ظَنُّوهَا نَمِرًا",
+        "لِأَنَّ الْبَالُونَاتِ انْفَجَرَتْ",
+        "لِأَنَّ الدُّكَّانَ كَانَ مُغْلَقًا"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«وَجَرَوْا وَهُمْ يَصِيحُونَ: عِفْرِيتٌ! عِفْرِيتٌ!» — Şapkayı ifrit sanarak korkup kaçtılar."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Sihirbaz polisten korkunca şapkayı kimin başına koydu?",
+      "questionAr": "عَلَى رَأْسِ مَنْ وَضَعَ السَّاحِرُ الْقُبَّعَةَ لَمَّا خَافَ مِنَ الشُّرْطِيِّ؟",
+      "options": [
+        "عَلَى رَأْسِ حِمَارٍ",
+        "عَلَى رَأْسِ مِعْزًى",
+        "عَلَى رَأْسِ قِطٍّ",
+        "عَلَى رَأْسِ الْحَلْوَانِيِّ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«وَخَلَعَ الْقُبَّعَةَ وَوَضَعَهَا عَلَى رَأْسِ مِعْزًى» — Şapkayı bir keçinin başına koydu."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Polis şapkanın altındaki sırrı nasıl çözdü?",
+      "questionAr": "كَيْفَ عَرَفَ الشُّرْطِيُّ سِرَّ الْقُبَّعَةِ؟",
+      "options": [
+        "رَأَى آثَارَ الْمِعْزَى عَلَى الْأَرْضِ فِي الطَّرِيقِ",
+        "أَخْبَرَهُ السَّاحِرُ",
+        "سَمِعَ صَوْتَ الْبَالُونَاتِ",
+        "رَأَى الدُّخَانَ فِي الدُّكَّانِ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«فَنَظَرَ إِلَى الْأَرْضِ، فَرَأَى وَرَاءَ الْقُبَّعَةِ آثَارَ الْمِعْزَى فِي الطَّرِيقِ» — Yerdeki keçi izlerinden sırrı anladı."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Polis şapkayı ele geçirince ona ne yaptı?",
+      "questionAr": "مَاذَا فَعَلَ الشُّرْطِيُّ بِالْقُبَّعَةِ فِي نِهَايَةِ الْقِصَّةِ؟",
+      "options": [
+        "لَبِسَهَا عَلَى رَأْسِهِ",
+        "أَعْطَاهَا لِلْحَلْوَانِيِّ",
+        "قَصَّهَا بِالْمِقَصِّ",
+        "رَمَاهَا فِي التُّرْعَةِ"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "«وَقَصَّهَا بِالْمِقَصِّ» — Kötü şapkayı makasla kesip yok etti."
+    }
+  ]
+}

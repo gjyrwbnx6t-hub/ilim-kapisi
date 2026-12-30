@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
-  BarChart3,
   BookMarked,
+  BookOpenCheck,
   Compass,
   Layers3,
   Lock,
@@ -45,10 +45,10 @@ const TABS = [
     hasDueBadge: false,
   },
   {
-    href: "/kariyer",
-    labelTr: "Kariyer",
-    labelAr: "المسار",
-    icon: BarChart3,
+    href: "/ezber-takip",
+    labelTr: "Ezber Takip",
+    labelAr: "متابعة الحفظ",
+    icon: BookOpenCheck,
     isCenter: false,
     hasDueBadge: false,
   },
@@ -156,7 +156,7 @@ export default function BottomGameNav({
               </span>
 
               <span
-                className={`mt-1 truncate text-[10px] font-bold tracking-tight sm:text-[11px] ${
+                className={`mt-1 max-w-full truncate text-[9.5px] font-bold tracking-tight sm:text-[11px] ${
                   active ? "text-[#FAF6EE]" : "text-[#BDD1E6]"
                 }`}
               >

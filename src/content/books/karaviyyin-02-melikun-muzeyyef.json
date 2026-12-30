@@ -1,0 +1,199 @@
+{
+  "slug": "melikun-muzeyyef",
+  "madrasaSlug": "karaviyyin",
+  "titleAr": "مَلِكٌ مُزَيَّفٌ",
+  "titleTr": "Sahte Kral",
+  "author": "Seviye 2 · Dereceli Arapça Hikâyeler (2/4)",
+  "summaryTr": "Aslanın kuşlara kral seçeceğini duyan karganın başka kuşların tüylerini takarak hileyle taç giymesini, gerçeğin ortaya çıkmasıyla rezil olmasını anlatan ibretli, tam harekeli 2. seviye Arapça hikâye.",
+  "summaryAr": "قِصَّةٌ تَرْبَوِيَّةٌ مُشَكَّلَةٌ لِلْمُسْتَوَى الثَّانِي عَنِ الْغُرَابِ الَّذِي تَزَيَّنَ بِرِيشِ غَيْرِهِ فَكَشَفَتْهُ الطُّيُورُ.",
+  "coverColor": "#9A3412",
+  "estimatedMinutes": 5,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: اخْتِيَارُ مَلِكٍ لِلطُّيُورِ",
+      "titleTr": "1. Bölüm: Kuşlara Kral Seçimi",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "كَانَ الْأَسَدُ فِي قَدِيمِ الزَّمَانِ مَلِكًا كَبِيرًا، يَحْكُمُ كُلَّ سُكَّانِ الْغَابَةِ مِنْ طُيُورٍ وَحَيَوَانَاتٍ. وَفِي مَرَّةٍ قَالَ فِي نَفْسِهِ: الْأَفْضَلُ أَنْ أَخْتَارَ لِكُلِّ جَمَاعَةٍ مَلِكًا مِنْهَا يُسَاعِدُنِي.",
+          "turkish": "Eski zamanlarda aslan, ormanın kuşlardan ve hayvanlardan oluşan tüm sakinlerini yöneten büyük bir kraldı. Bir defasında kendi kendine «En iyisi her topluluğa kendi içinden bana yardımcı olacak bir kral seçeyim» dedi."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "طَلَبَ الْأَسَدُ الْحِمَارَ وَقَالَ لَهُ: صَوْتُكَ مُرْتَفِعٌ وَقَوِيٌّ. اذْهَبْ إِلَى الطُّيُورِ، وَادْعُهُمْ أَنْ يَحْضُرُوا أَمَامِي؛ لِأَخْتَارَ وَاحِدًا مِنْهُمْ يَكُونُ مَلِكًا عَلَيْهِمْ.",
+          "turkish": "Aslan eşeği çağırıp ona şöyle dedi: «Senin sesin yüksek ve gür. Kuşların yanına git ve içlerinden birini onlara kral seçmem için huzuruma gelmelerini duyur.»"
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "فَرِحَتِ الطُّيُورُ بِهَذَا الْخَبَرِ، وَأَخَذَ كُلُّ طَيْرٍ مِنْهَا يَسْتَعِدُّ وَيَقُولُ: سَأَكُونُ مَلِكًا! قَالَ النَّسْرُ: أَنَا قَوِيٌّ. وَقَالَ الطَّاوُوسُ: أَنَا جَمِيلٌ. وَقَالَتِ الْبَبَّغَاءُ: أَنَا فَصِيحَةٌ.",
+          "turkish": "Kuşlar bu habere çok sevindiler ve her biri «Ben kral olacağım!» diyerek hazırlanmaya başladı. Kartal «Ben güçlüyüm», tavus kuşu «Ben güzelim», papağan ise «Ben düzgün konuşuyorum» dedi."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "وَكَانَ الْغُرَابُ يَعْرِفُ أَنَّهُ قَبِيحُ الشَّكْلِ، وَلَكِنَّهُ طَمِعَ فِي الْمُلْكِ، فَصَارَ يَجْمَعُ رِيشَ الطُّيُورِ الْجَمِيلَةِ، وَيُغَطِّي رِيشَهُ الْأَسْوَدَ الْقَبِيحَ، وَبِذَلِكَ أَصْبَحَ أَجْمَلَ الطُّيُورِ.",
+          "turkish": "Karga görünüşünün çirkin olduğunu biliyordu fakat krallığa tamah etti; güzel kuşların tüylerini toplamaya, çirkin siyah tüylerini onlarla örtmeye başladı ve böylece kuşların en güzeli gibi göründü."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: أَمَامَ عَرْشِ الْأَسَدِ",
+      "titleTr": "2. Bölüm: Aslanın Tahtı Önünde",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "وَفِي الْيَوْمِ الْمُحَدَّدِ جَلَسَ الْأَسَدُ عَلَى عَرْشِهِ، وَوَضَعَ التَّاجَ الصَّغِيرَ بِجَانِبِهِ. وَجَاءَ النَّسْرُ يَقُولُ: أَنَا... أَنَا يَا جَلَالَةَ الْمَلِكِ! فَقَالَ الْأَسَدُ: لَا، أَنْتَ قَوِيٌّ وَظَالِمٌ.",
+          "turkish": "Belirlenen günde aslan tahtına oturdu ve küçük tacı yanına koydu. Kartal gelip «Ben... ben ey haşmetli kral!» dedi. Aslan ise «Hayır, sen güçlü ve zalimsin» dedi."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "وَجَاءَ الطَّاوُوسُ يَمْشِي، وَرَفَعَ رِيشَ ذَيْلِهِ الْجَمِيلِ الزَّاهِي، وَكَانَ يَحْسَبُ أَنَّ الْأَسَدَ سَيَضَعُ التَّاجَ فَوْقَ رَأْسِهِ، وَلَكِنَّ الْأَسَدَ قَالَ لَهُ: أَنْتَ مَغْرُورٌ لَا تَصْلُحُ.",
+          "turkish": "Tavus kuşu yürüyerek geldi, parlak güzel kuyruk tüylerini kabarttı; aslanın tacı başına koyacağını sanıyordu fakat aslan ona «Sen kibirlisin, uygun değilsin» dedi."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "رَأَتِ الْبَبَّغَاءُ مَا حَدَثَ لِلنَّسْرِ وَالطَّاوُوسِ، فَفَرِحَتْ وَاقْتَرَبَتْ مِنَ الْأَسَدِ وَقَالَتْ لَهُ: صَبَاحُ الْخَيْرِ أَيُّهَا الْمَلِكُ! فَقَالَ الْأَسَدُ: مَنْ؟ الْبَبَّغَاءُ الثَّرْثَارَةُ؟ لَا، لَا!",
+          "turkish": "Papağan kartalın ve tavus kuşunun başına geleni görünce sevindi; aslana yaklaşıp «Günaydın ey kral!» dedi. Aslan ise «Kim? Geveze papağan mı? Hayır, hayır!» dedi."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "وَجَاءَ دَوْرُ الْغُرَابِ، فَوَقَفَ أَمَامَ الْأَسَدِ، وَأَظْهَرَ لَهُ الْخُضُوعَ وَالْمَسْكَنَةَ، فَقَالَ الْأَسَدُ: إِنَّهُ جَمِيلُ الرِّيشِ وَضَعِيفٌ، لَا يَثُورُ عَلَيَّ فِي أَحَدِ الْأَيَّامِ. وَأَلْبَسَهُ التَّاجَ.",
+          "turkish": "Sıra kargaya geldi; aslanın önünde durup ona boyun eğiş ve zavallılık gösterdi. Aslan «Hem tüyleri güzel hem de zayıf, bir gün bana başkaldırmaz» dedi ve tacı ona giydirdi."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: انْكِشَافُ الْحِيلَةِ",
+      "titleTr": "3. Bölüm: Hilenin Ortaya Çıkması",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "فَرِحَ الْغُرَابُ بِالتَّاجِ، وَوَقَفَ جَنْبَ الْأَسَدِ، وَتَقَدَّمَتْ بَعْضُ الطُّيُورِ تُهَنِّئُهُ بِالْمُلْكِ، وَتُظْهِرُ لَهُ الْخُضُوعَ، وَتَدْعُو لَهُ بِطُولِ الْعُمْرِ، كَمَا يَفْعَلُ بَعْضُ النَّاسِ مَعَ كُلِّ رَئِيسٍ.",
+          "turkish": "Karga taçla sevindi ve aslanın yanında durdu; bazı kuşlar gelip krallığını tebrik ettiler, boyun eğdiler ve bazı insanların her yöneticiye yaptığı gibi ona uzun ömür dilediler."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "قَالَتِ الْبَبَّغَاءُ: إِنَّ الْغُرَابَ خَدَعَ الْأَسَدَ وَغَشَّهُ. وَقَالَ الطَّاوُوسُ: عَطَفْنَا عَلَيْهِ وَأَعْطَيْنَاهُ رِيشَنَا الْجَمِيلَ. وَقَالَ النَّسْرُ: نَهْجُمُ عَلَيْهِ وَنَأْخُذُ مِنْهُ الرِّيشَ الَّذِي خَدَعَ بِهِ الْأَسَدَ.",
+          "turkish": "Papağan «Karga aslanı kandırdı ve aldattı» dedi. Tavus kuşu «Ona acıyıp güzel tüylerimizi vermiştik» dedi. Kartal ise «Üzerine atılıp aslanı kandırdığı tüyleri ondan geri alalım» dedi."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "تَعَرَّى الْغُرَابُ مِنْ ثَوْبِهِ الْجَمِيلِ، فَنَظَرَ إِلَيْهِ الْأَسَدُ بِغَيْظٍ، وَنَزَعَ التَّاجَ مِنْ فَوْقِ رَأْسِهِ وَطَرَدَهُ وَهُوَ يَقُولُ: أَنْتَ شَرُّ الطُّيُورِ؛ لِأَنَّكَ غَشَّاشٌ!",
+          "turkish": "Karga güzel elbisesinden soyununca aslan ona öfkeyle baktı; başından tacı çekip aldı ve «Sen kuşların en kötüsüsün, çünkü hilekârsın!» diyerek onu kovdu."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "عَرَفَتِ الطُّيُورُ مَا حَدَثَ لِلْغُرَابِ، وَصَارَتْ تَسْخَرُ مِنْهُ إِذَا رَأَتْهُ. وَشَعَرَ الْغُرَابُ بِغَلْطَتِهِ الْكَبِيرَةِ فَقَالَ: مِسْكِينٌ... مِسْكِينٌ مَنْ يَخْدَعُ غَيْرَهُ وَيَغُشُّهُ!",
+          "turkish": "Kuşlar karganın başına geleni öğrendiler ve onu her gördüklerinde alay etmeye başladılar. Karga büyük hatasını anladı ve «Zavallı... Başkasını kandırıp aldatan ne zavallıdır!» dedi."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "مُزَيَّفٌ": { "arabic": "مُزَيَّف", "tr": "sahte, uydurma", "root": "ز-ي-ف", "pos": "İsm-i Mef'ûl" },
+    "الْغَابَةِ": { "arabic": "غَابَة", "tr": "orman", "root": "غ-ي-ب", "pos": "İsim" },
+    "يَحْكُمُ": { "arabic": "حَكَمَ / يَحْكُمُ", "tr": "yönetiyor, hükmediyor", "root": "ح-ك-م", "pos": "Fiil (Muzari)" },
+    "النَّسْرُ": { "arabic": "نَسْر", "tr": "kartal", "root": "ن-س-ر", "pos": "İsim" },
+    "الطَّاوُوسُ": { "arabic": "طَاوُوس", "tr": "tavus kuşu", "root": "ط-و-س", "pos": "İsim" },
+    "قَبِيحُ": { "arabic": "قَبِيح", "tr": "çirkin", "root": "ق-ب-ح", "pos": "Sıfat" },
+    "طَمِعَ": { "arabic": "طَمِعَ", "tr": "tamah etti, göz dikti", "root": "ط-م-ع", "pos": "Fiil (Mazi)" },
+    "رِيشَ": { "arabic": "رِيش", "tr": "kuş tüyü", "root": "ر-ي-ش", "pos": "İsim" },
+    "يُغَطِّي": { "arabic": "غَطَّى / يُغَطِّي", "tr": "örtüyor, kaplıyor", "root": "غ-ط-و", "pos": "Fiil (Muzari)" },
+    "عَرْشِهِ": { "arabic": "عَرْش", "tr": "tahtı", "root": "ع-ر-ش", "pos": "İsim" },
+    "التَّاجَ": { "arabic": "تَاج", "tr": "taç", "root": "ت-و-ج", "pos": "İsim" },
+    "ظَالِمٌ": { "arabic": "ظَالِم", "tr": "zalim, haksızlık eden", "root": "ظ-ل-م", "pos": "İsm-i Fâil" },
+    "الزَّاهِي": { "arabic": "زَاهٍ", "tr": "parlak, göz alıcı", "root": "ز-ه-و", "pos": "Sıfat" },
+    "مَغْرُورٌ": { "arabic": "مَغْرُور", "tr": "kibirli, kendini beğenmiş", "root": "غ-ر-ر", "pos": "İsm-i Mef'ûl" },
+    "الثَّرْثَارَةُ": { "arabic": "ثَرْثَارَة", "tr": "geveze, çok konuşan", "root": "ث-ر-ث-ر", "pos": "Sıfat" },
+    "الْخُضُوعَ": { "arabic": "خُضُوع", "tr": "boyun eğme, itaat", "root": "خ-ض-ع", "pos": "Mastar" },
+    "الْمَسْكَنَةَ": { "arabic": "مَسْكَنَة", "tr": "zavallılık, boynu büküklük", "root": "س-ك-ن", "pos": "İsim" },
+    "يَثُورُ": { "arabic": "ثَارَ / يَثُورُ", "tr": "başkaldırır, isyan eder", "root": "ث-و-ر", "pos": "Fiil (Muzari)" },
+    "تُهَنِّئُهُ": { "arabic": "هَنَّأَ / يُهَنِّئُ", "tr": "onu tebrik ediyor", "root": "ه-ن-أ", "pos": "Fiil (Muzari)" },
+    "خَدَعَ": { "arabic": "خَدَعَ", "tr": "kandırdı, aldattı", "root": "خ-د-ع", "pos": "Fiil (Mazi)" },
+    "غَشَّهُ": { "arabic": "غَشَّ", "tr": "ona hile yaptı, aldattı", "root": "غ-ش-ش", "pos": "Fiil (Mazi)" },
+    "عَطَفْنَا": { "arabic": "عَطَفَ", "tr": "acıdık, şefkat gösterdik", "root": "ع-ط-ف", "pos": "Fiil (Mazi)" },
+    "تَعَرَّى": { "arabic": "تَعَرَّى", "tr": "soyuldu, çıplak kaldı", "root": "ع-ر-ي", "pos": "Fiil (Mazi)" },
+    "بِغَيْظٍ": { "arabic": "غَيْظ", "tr": "öfkeyle, hiddetle", "root": "غ-ي-ظ", "pos": "İsim" },
+    "نَزَعَ": { "arabic": "نَزَعَ", "tr": "çekip aldı, söktü", "root": "ن-ز-ع", "pos": "Fiil (Mazi)" },
+    "طَرَدَهُ": { "arabic": "طَرَدَ", "tr": "onu kovdu", "root": "ط-ر-د", "pos": "Fiil (Mazi)" },
+    "غَشَّاشٌ": { "arabic": "غَشَّاش", "tr": "hilekâr, aldatıcı", "root": "غ-ش-ش", "pos": "Mübalağa Sıfatı" },
+    "تَسْخَرُ": { "arabic": "سَخِرَ / يَسْخَرُ", "tr": "alay ediyor", "root": "س-خ-ر", "pos": "Fiil (Muzari)" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "مَلِكٌ مُزَيَّفٌ", "turkish": "sahte kral", "root": "ز-ي-ف", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-2", "arabic": "طَمِعَ فِي الْمُلْكِ", "turkish": "krallığa tamah etti", "root": "ط-م-ع", "pos": "Fiil Cümlesi" },
+    { "id": "fc-3", "arabic": "الْعَرْشُ وَالتَّاجُ", "turkish": "taht ve taç", "root": "ع-ر-ش", "pos": "İsim" },
+    { "id": "fc-4", "arabic": "مَغْرُورٌ", "turkish": "kibirli, mağrur", "root": "غ-ر-ر", "pos": "Sıfat" },
+    { "id": "fc-5", "arabic": "الثَّرْثَارَةُ", "turkish": "geveze", "root": "ث-ر-ث-ر", "pos": "Sıfat" },
+    { "id": "fc-6", "arabic": "الْخُضُوعُ وَالْمَسْكَنَةُ", "turkish": "boyun eğiş ve zavallılık", "root": "خ-ض-ع", "pos": "İsim" },
+    { "id": "fc-7", "arabic": "تُهَنِّئُهُ بِالْمُلْكِ", "turkish": "krallığını tebrik ediyor", "root": "ه-ن-أ", "pos": "Fiil Cümlesi" },
+    { "id": "fc-8", "arabic": "خَدَعَ وَغَشَّ", "turkish": "kandırdı ve aldattı", "root": "خ-د-ع", "pos": "Fiil" },
+    { "id": "fc-9", "arabic": "نَزَعَ التَّاجَ", "turkish": "tacı çekip aldı", "root": "ن-ز-ع", "pos": "Fiil Cümlesi" },
+    { "id": "fc-10", "arabic": "تَسْخَرُ مِنْهُ", "turkish": "onunla alay ediyor", "root": "س-خ-ر", "pos": "Fiil" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Aslan kuşları huzuruna neden topladı?",
+      "questionAr": "لِمَاذَا جَمَعَ الْأَسَدُ الطُّيُورَ أَمَامَهُ؟",
+      "options": [
+        "لِيَخْتَارَ وَاحِدًا مِنْهُمْ مَلِكًا عَلَيْهِمْ",
+        "لِيَبْنُوا مَدْرَسَةً فِي الْغَابَةِ",
+        "لِأَنَّ الْحِمَارَ غَضِبَ مِنْهُمْ",
+        "لِيَأْخُذَ رِيشَهُمُ الْجَمِيلَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«لِأَخْتَارَ وَاحِدًا مِنْهُمْ يَكُونُ مَلِكًا عَلَيْهِمْ» — İçlerinden birini onlara kral seçmek için topladı."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Aslan tavus kuşunu neden kral olarak seçmedi?",
+      "questionAr": "لِمَاذَا لَمْ يَخْتَرِ الْأَسَدُ الطَّاوُوسَ مَلِكًا؟",
+      "options": [
+        "لِأَنَّهُ قَبِيحُ الشَّكْلِ",
+        "لِأَنَّهُ مَغْرُورٌ لَا يَصْلُحُ",
+        "لِأَنَّهُ ثَرْثَارٌ",
+        "لِأَنَّهُ ضَعِيفٌ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«وَلَكِنَّ الْأَسَدَ قَالَ لَهُ: أَنْتَ مَغْرُورٌ لَا تَصْلُحُ» — Kibirli olduğu için tavus kuşunu reddetti."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Aslan süslü tüyleriyle gelen kargayı neden seçti?",
+      "questionAr": "لِمَاذَا أَلْبَسَ الْأَسَدُ الْغُرَابَ التَّاجَ؟",
+      "options": [
+        "لِأَنَّهُ ظَنَّهُ جَمِيلَ الرِّيشِ وَضَعِيفًا لَا يَثُورُ عَلَيْهِ",
+        "لِأَنَّهُ أَقْوَى مِنَ النَّسْرِ",
+        "لِأَنَّهُ أَفْصَحُ مِنَ الْبَبَّغَاءِ",
+        "لِأَنَّ الطُّيُورَ طَلَبَتْ ذَلِكَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«إِنَّهُ جَمِيلُ الرِّيشِ وَضَعِيفٌ، لَا يَثُورُ عَلَيَّ فِي أَحَدِ الْأَيَّامِ» — Güzel tüylü ve kendisine başkaldıramayacak kadar zayıf sandı."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Aslan hileyi anlayınca kargaya ne dedi?",
+      "questionAr": "أَكْمِلْ: أَنْتَ شَرُّ الطُّيُورِ؛ لِأَنَّكَ ........... !",
+      "options": ["فَصِيحٌ", "غَشَّاشٌ", "مُسَافِرٌ", "جَائِعٌ"],
+      "correctIndex": 1,
+      "explanationTr": "«أَنْتَ شَرُّ الطُّيُورِ؛ لِأَنَّكَ غَشَّاشٌ!» — Hilekâr olduğu için tacı alıp onu kovdu."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Karga hikâyenin sonunda hangi ibretli sözü söyledi?",
+      "questionAr": "مَا الْحِكْمَةُ الَّتِي قَالَهَا الْغُرَابُ فِي النِّهَايَةِ؟",
+      "options": [
+        "مِسْكِينٌ مَنْ يَخْدَعُ غَيْرَهُ وَيَغُشُّهُ",
+        "الصَّبْرُ مِفْتَاحُ الْفَهْمِ",
+        "الرَّجُلُ أَقْوَى مِنِّي",
+        "الْغَابَةُ وَاسِعَةٌ جِدًّا"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«مِسْكِينٌ... مِسْكِينٌ مَنْ يَخْدَعُ غَيْرَهُ وَيَغُشُّهُ!» — Başkasını aldatıp kandıran zavallıdır."
+    }
+  ]
+}

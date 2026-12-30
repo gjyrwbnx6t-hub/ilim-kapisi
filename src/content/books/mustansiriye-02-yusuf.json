@@ -1,0 +1,221 @@
+{
+  "slug": "kissa-yusuf",
+  "madrasaSlug": "mustansiriye",
+  "titleAr": "يُوسُفُ عَلَيْهِ السَّلَامُ",
+  "titleTr": "Hz. Yûsuf (a.s.)",
+  "author": "Dr. Enes ez-Züyûd · Seviye 3 · Peygamber Kıssaları (2/5)",
+  "summaryTr": "Hz. Yûsuf’un (a.s.) çocukluğunda gördüğü rüyayı, kardeşlerinin kıskançlıkla onu kuyuya atmasını, Mısır’da iffeti sebebiyle zindana düşmesini, kralın rüyasını tabir ederek hazine sorumlusu olmasını ve ailesine kavuşmasını anlatan 3. seviye tam harekeli Arapça kıssa.",
+  "summaryAr": "قِصَّةُ نَبِيِّ اللَّهِ يُوسُفَ عَلَيْهِ السَّلَامُ مُنْذُ رُؤْيَاهُ فِي صِغَرِهِ وَإِلْقَائِهِ فِي الْبِئْرِ حَتَّى تَوَلِّيهِ خَزَائِنَ مِصْرَ وَاجْتِمَاعِهِ بِأَبِيهِ وَإِخْوَتِهِ.",
+  "coverColor": "#B86B35",
+  "estimatedMinutes": 8,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: الرُّؤْيَا وَالْبِئْرُ",
+      "titleTr": "1. Bölüm: Rüya ve Kuyu",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "كَانَ لِلنَّبِيِّ يَعْقُوبَ عَلَيْهِ السَّلَامُ اثْنَا عَشَرَ وَلَدًا، عُرِفُوا بِالْأَسْبَاطِ، وَقَدْ كَانَ يَعْقُوبُ عَلَيْهِ السَّلَامُ يُكْثِرُ الْعَطْفَ عَلَى يُوسُفَ وَأَخِيهِ بِنْيَامِينَ لِصِغَرِهِمَا وَمَوْتِ أُمِّهِمَا، مِمَّا زَادَ مِنْ غِيرَةِ إِخْوَةِ يُوسُفَ وَحَسَدِهِمْ.",
+          "turkish": "Hz. Ya‘kûb’un (a.s.) Esbât diye bilinen on iki oğlu vardı. Hz. Ya‘kûb (a.s.) yaşça küçük oldukları ve anneleri vefat ettiği için Yûsuf ile kardeşi Bünyamin’e daha fazla şefkat gösterirdi; bu durum ise Yûsuf’un ağabeylerinin kıskançlığını ve hasedini artırdı."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "اتَّصَفَ يُوسُفُ عَلَيْهِ السَّلَامُ بِالْحُسْنِ وَالْجَمَالِ الْفَائِقِ، وَقَدْ رَأَى فِي مَنَامِهِ أَحَدَ عَشَرَ كَوْكَبًا وَالشَّمْسَ وَالْقَمَرَ سَاجِدِينَ لَهُ، فَأَخْبَرَ أَبَاهُ يَعْقُوبَ عَلَيْهِ السَّلَامُ بِمَا رَأَى، فَعَلِمَ يَعْقُوبُ عَلَيْهِ السَّلَامُ أَنَّ يُوسُفَ سَيَكُونُ لَهُ شَأْنٌ عَظِيمٌ فِي الْمُسْتَقْبَلِ، فَطَلَبَ مِنْهُ أَلَّا يُخْبِرَ إِخْوَتَهُ بِمَا رَآهُ فِي مَنَامِهِ كَيْلَا يَكِيدُوا لَهُ وَيَضُرُّوهُ.",
+          "turkish": "Hz. Yûsuf (a.s.) eşsiz bir güzellikle vasıflanmıştı. Rüyasında on bir yıldızın, güneşin ve ayın kendisine secde ettiğini gördü ve gördüğünü babası Hz. Ya‘kûb’a (a.s.) anlattı. Hz. Ya‘kûb (a.s.) Yûsuf’un gelecekte büyük bir makama sahip olacağını anladı; kendisine tuzak kurup zarar vermesinler diye rüyasını kardeşlerine anlatmamasını istedi."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "وَمَعَ مُرُورِ الْأَيَّامِ زَادَتْ غِيرَةُ إِخْوَةِ يُوسُفَ الْعَشَرَةِ، فَاجْتَمَعُوا ذَاتَ يَوْمٍ وَفَكَّرُوا فِي التَّخَلُّصِ مِنْ يُوسُفَ، فَاقْتَرَحَ أَحَدُهُمْ أَنْ يَرْمُوهُ فِي بِئْرٍ، لَعَلَّ أَحَدَ الْمُسَافِرِينَ يَجِدُهُ وَيَأْخُذُهُ مَعَهُ، فَذَهَبُوا إِلَى أَبِيهِمْ يَعْقُوبَ عَلَيْهِ السَّلَامُ وَطَلَبُوا مِنْهُ أَنْ يَأْخُذُوا يُوسُفَ مَعَهُمْ لِيَلْهُوَ وَيَلْعَبَ.",
+          "turkish": "Günler geçtikçe Yûsuf’un on ağabeyinin kıskançlığı daha da arttı. Bir gün toplanıp Yûsuf’tan kurtulmanın yolunu düşündüler. İçlerinden biri, yolculardan birinin onu bulup götürmesi umuduyla bir kuyuya bırakmayı önerdi. Babaları Hz. Ya‘kûb’a (a.s.) gidip eğlenip oynaması için Yûsuf’u yanlarında götürmek istediklerini söylediler."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "رَفَضَ أَبُوهُمْ خَوْفًا مِنْ أَنْ يَأْكُلَ الذِّئْبُ يُوسُفَ فِي غَفْلَةٍ مِنْهُمْ، فَوَعَدُوهُ بِالْمُحَافَظَةِ عَلَيْهِ وَحِمَايَتِهِ مِنْ أَيِّ سُوءٍ، وَاسْتَمَرُّوا فِي طَلَبِهِمْ حَتَّى أَقْنَعُوا أَبَاهُمْ بِأَخْذِ يُوسُفَ، فَأَخَذُوهُ إِلَى مَكَانٍ بَعِيدٍ، ثُمَّ أَلْقَوْهُ فِي الْبِئْرِ.",
+          "turkish": "Babaları, onların bir anlık dalgınlığında Yûsuf’u kurdun yemesinden korktuğu için önce reddetti. Onlar ise Yûsuf’u koruyup her türlü kötülükten kollayacaklarına söz verdiler ve ısrar ederek babalarını ikna ettiler. Sonunda Yûsuf’u uzak bir yere götürüp kuyuya attılar."
+        },
+        {
+          "id": "ch1-p5",
+          "arabic": "بَعْدَ ذَلِكَ عَادُوا إِلَى أَبِيهِمْ يَبْكُونَ، وَقَالُوا إِنَّ الذِّئْبَ قَدْ أَكَلَ يُوسُفَ، وَحَتَّى لَا يَنْكَشِفَ أَمْرُهُمْ، أَحْضَرُوا مَعَهُمْ قَمِيصًا لِيُوسُفَ وَضَعُوا عَلَيْهِ دَمًا كَذِبًا. وَعِنْدَمَا وَجَدَ يَعْقُوبُ عَلَيْهِ السَّلَامُ أَنَّ الْقَمِيصَ غَيْرُ مُمَزَّقٍ، أَدْرَكَ أَنَّ يُوسُفَ مَا زَالَ حَيًّا وَلَمْ يَأْكُلْهُ الذِّئْبُ، وَعَلِمَ أَنَّهَا مَكِيدَةٌ مِنْ إِخْوَتِهِ، فَمَا كَانَ مِنَ النَّبِيِّ يَعْقُوبَ عَلَيْهِ السَّلَامُ إِلَّا الصَّبْرُ عَلَى مُصِيبَتِهِ.",
+          "turkish": "Ardından ağlayarak babalarına döndüler ve Yûsuf’u kurdun yediğini söylediler. Yalanları ortaya çıkmasın diye de Yûsuf’un üzerine yalandan kan sürdükleri gömleğini getirdiler. Hz. Ya‘kûb (a.s.) gömleğin yırtılmamış olduğunu görünce Yûsuf’un hâlâ sağ olduğunu, onu kurdun yemediğini ve bunun kardeşlerinin bir tuzağı olduğunu anladı; başına gelen bu musibete sabretmekten başka yapacağı bir şey yoktu."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: مِصْرُ وَالسِّجْنُ وَتَفْسِيرُ الرُّؤْيَا",
+      "titleTr": "2. Bölüm: Mısır, Zindan ve Rüya Tabiri",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "مَرَّتْ قَافِلَةُ مُسَافِرِينَ مِنْ بِلَادِ مَدْيَنَ إِلَى مِصْرَ بِالْبِئْرِ، وَعِنْدَمَا أَلْقَى أَحَدُهُمُ الدَّلْوَ فِي الْبِئْرِ، أَمْسَكَ يُوسُفُ بِالْحَبْلِ إِلَى أَنْ خَرَجَ، فَفَرِحَ الْقَوْمُ بِمَا وَجَدُوهُ، وَأَخَذُوا يُوسُفَ مَعَهُمْ إِلَى مِصْرَ، وَهُنَاكَ بَاعُوهُ فِي سُوقِ الْعَبِيدِ، فَاشْتَرَاهُ مَلِكُ مِصْرَ.",
+          "turkish": "Medyen diyarından Mısır’a giden bir yolcu kafilesi kuyunun yanından geçti. İçlerinden biri kuyuya kovayı sarkıtınca Yûsuf ipe tutunarak dışarı çıktı. Kafiledekiler buldukları çocuktan dolayı sevindiler, Yûsuf’u yanlarında Mısır’a götürüp köle pazarında sattılar; onu Mısır’ın yöneticisi satın aldı."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "وَعِنْدَمَا وَصَلَ يُوسُفُ عَلَيْهِ السَّلَامُ إِلَى سِنِّ الْبُلُوغِ، آتَاهُ اللَّهُ الْعِلْمَ وَالْحِكْمَةَ، فَأَحَبَّهُ مَلِكُ مِصْرَ كَأَنَّهُ ابْنٌ لَهُ، لَكِنَّ مَكِيدَةً دُبِّرَتْ لِيُوسُفَ مِنْ زَوْجَةِ مَلِكِ مِصْرَ، الَّتِي دَعَتْهُ إِلَى فِعْلِ الْفَاحِشَةِ مَعَهَا فَرَفَضَ يُوسُفُ عَلَيْهِ السَّلَامُ وَعَصَمَهُ اللَّهُ مِنْهَا، فَأُلْقِيَ يُوسُفُ عَلَيْهِ السَّلَامُ ظُلْمًا فِي السِّجْنِ.",
+          "turkish": "Hz. Yûsuf (a.s.) ergenlik çağına ulaştığında Allah ona ilim ve hikmet verdi. Mısır’ın yöneticisi onu kendi oğlu gibi sevdi; ancak eşinin hazırladığı bir tuzakla Yûsuf’u çirkin bir işe çağırması üzerine Hz. Yûsuf (a.s.) bunu reddetti ve Allah onu korudu. Bunun üzerine Hz. Yûsuf (a.s.) haksız yere zindana atıldı."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "وَكَانَ مَعَهُ رَجُلَانِ فِي السِّجْنِ، رَأَى كِلَاهُمَا رُؤْيَا فِي مَنَامِهِ، فَطَلَبَا مِنْ يُوسُفَ عَلَيْهِ السَّلَامُ تَفْسِيرَ مَا رَأَيَا فِي مَنَامِهِمَا، وَوَجَدَا فِي كَلَامِهِ الْعِلْمَ وَالْحِكْمَةَ، وَصَدَقَ تَفْسِيرُ يُوسُفَ لِرُؤْيَاهُمَا؛ أَحَدُهُمَا صُلِبَ وَأَصْبَحَتِ الطَّيْرُ تَأْكُلُ مِنْ رَأْسِهِ، وَالْآخَرُ عَادَ إِلَى قَصْرِ الْمَلِكِ يَعْمَلُ فِيهِ سَاقِيًا.",
+          "turkish": "Zindanda yanında iki adam daha vardı. İkisi de rüya gördü ve Hz. Yûsuf’tan (a.s.) gördüklerini yorumlamasını istedi; onun sözlerinde ilim ve hikmet buldular. Yûsuf’un yorumu aynen çıktı: biri asıldı ve kuşlar başından yemeye başladı, diğeri ise kralın sarayına dönüp şerbetçi (sâkî) olarak çalışmaya başladı."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "وَذَاتَ يَوْمٍ رَأَى مَلِكُ مِصْرَ فِي مَنَامِهِ سَبْعَ بَقَرَاتٍ سَمِينَةٍ تَأْكُلُهَا سَبْعُ بَقَرَاتٍ نَحِيفَةٍ، فَجَمَعَ الْمُنَجِّمِينَ لِتَفْسِيرِ مَا رَآهُ، لَكِنَّهُمْ عَجَزُوا، وَأَثْنَاءَ ذَلِكَ تَذَكَّرَ سَاقِي الْمَلِكِ يُوسُفَ عَلَيْهِ السَّلَامُ وَقُدْرَتَهُ عَلَى تَفْسِيرِ الرُّؤْيَا، فَأَخْبَرَ الْمَلِكَ بِذَلِكَ، فَطَلَبَ الْمَلِكُ إِحْضَارَ يُوسُفَ، وَأَخْبَرَهُ بِمَا رَأَى.",
+          "turkish": "Bir gün Mısır kralı rüyasında yedi semiz ineği yedi zayıf ineğin yediğini gördü. Gördüğünü yorumlamaları için kâhinleri topladı fakat onlar âciz kaldılar. Bu sırada kralın şerbetçisi Hz. Yûsuf’u (a.s.) ve rüya tabirindeki maharetini hatırlayıp krala haber verdi. Kral da Yûsuf’un huzuruna getirilmesini emretti ve rüyasını ona anlattı."
+        },
+        {
+          "id": "ch2-p5",
+          "arabic": "فَقَالَ لَهُ يُوسُفُ عَلَيْهِ السَّلَامُ: إِنَّ مِصْرَ سَتَمُرُّ عَلَيْهَا سَبْعُ سِنِينَ تَزْرَعُونَ فِيهَا خَيْرًا وَفِيرًا، ثُمَّ تَلِيهَا سَبْعُ سِنِينَ مِنَ الْجَفَافِ وَالْقَحْطِ، فَيَجِبُ تَخْزِينُ الزَّرْعِ وَالْغِذَاءِ اسْتِعْدَادًا لِسَنَوَاتِ الْقَحْطِ. أُعْجِبَ الْمَلِكُ بِتَفْسِيرِ يُوسُفَ عَلَيْهِ السَّلَامُ وَعَفَا عَنْهُ بَعْدَ أَنْ ظَهَرَتْ بَرَاءَتُهُ، وَعَيَّنَهُ مَسْؤُولًا عَلَى خَزَائِنِ الْمَالِ فِي مِصْرَ.",
+          "turkish": "Hz. Yûsuf (a.s.) ona şöyle dedi: «Mısır’da bol mahsul ekeceğiniz yedi bereketli yıl geçecek, ardından yedi kuraklık ve kıtlık yılı gelecektir. Kıtlık yıllarına hazırlık olarak ekinleri ve gıdayı depolamak gerekir.» Kral, Hz. Yûsuf’un (a.s.) bu yorumunu çok beğendi; masumiyeti ortaya çıktıktan sonra onu serbest bıraktı ve Mısır’ın hazinelerinin başına sorumlu tayin etti."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: سَنَوَاتُ الْقَحْطِ وَاللِّقَاءُ",
+      "titleTr": "3. Bölüm: Kıtlık Yılları ve Kavuşma",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "جَاءَتْ سَنَوَاتُ الْقَحْطِ وَالْجَفَافِ الَّتِي تَحَدَّثَ عَنْهَا يُوسُفُ عَلَيْهِ السَّلَامُ، وَقَدْ طَلَبَ يَعْقُوبُ عَلَيْهِ السَّلَامُ مِنْ أَبْنَائِهِ أَنْ يُسَافِرُوا إِلَى مِصْرَ لِيَشْتَرُوا الْغِذَاءَ مِنْهَا. وَعِنْدَمَا وَصَلَ أَبْنَاءُ يَعْقُوبَ إِلَى مِصْرَ، وَدَخَلُوا عَلَى النَّبِيِّ يُوسُفَ لِيَشْتَرُوا الْحُبُوبَ، عَرَفَ أَنَّهُمْ إِخْوَتُهُ دُونَ أَنْ يَعْرِفُوهُ، وَأَعْطَاهُمْ مَا يَطْلُبُونَ، وَطَلَبَ مِنْهُمْ عِنْدَمَا يَعُودُونَ فِي الْمَرَّةِ الْقَادِمَةِ أَنْ يُحْضِرُوا مَعَهُمْ أَخَاهُمُ الصَّغِيرَ مِنْ أَبِيهِمْ، وَإِلَّا لَنْ يَحْصُلُوا عَلَى الْحُبُوبِ.",
+          "turkish": "Hz. Yûsuf’un (a.s.) haber verdiği kıtlık ve kuraklık yılları geldi. Hz. Ya‘kûb (a.s.) oğullarından erzak satın almaları için Mısır’a gitmelerini istedi. Ya‘kûb’un oğulları Mısır’a ulaşıp zahire almak için Hz. Yûsuf’un huzuruna girdiklerinde Yûsuf onları tanıdı, onlar ise onu tanıyamadılar. İstediklerini verdi ve bir dahaki gelişlerinde baba bir küçük kardeşlerini de yanlarında getirmelerini, aksi hâlde zahire alamayacaklarını söyledi."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "عَادَ الْإِخْوَةُ إِلَى أَبِيهِمْ يَعْقُوبَ عَلَيْهِ السَّلَامُ وَأَخْبَرُوهُ بِرَغْبَةِ مَسْؤُولِ بَيْتِ مَالِ مِصْرَ، فَسَمَحَ لَهُمْ أَنْ يَأْخُذُوا مَعَهُمْ أَخَاهُمُ الْأَصْغَرَ، بَعْدَ أَنْ أَخَذَ مِنْهُمْ عَهْدًا بِالْمُحَافَظَةِ عَلَيْهِ.",
+          "turkish": "Kardeşler babaları Hz. Ya‘kûb’a (a.s.) dönüp Mısır hazine sorumlusunun isteğini ilettiler. Babaları, küçük kardeşlerini koruyacaklarına dair onlardan kesin söz aldıktan sonra onu yanlarında götürmelerine izin verdi."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "عَادَ إِخْوَةُ يُوسُفَ إِلَى مِصْرَ وَمَعَهُمْ أَخُوهُمُ الصَّغِيرُ، وَبَعْدَ أَنْ أَخَذُوا حَاجَتَهُمْ مِنَ الْغِذَاءِ، طَلَبَ يُوسُفُ عَلَيْهِ السَّلَامُ وَضْعَ صُوَاعِ الْمَلِكِ (كَأْسِهِ) فِي مَتَاعِ أَخِيهِ، وَبَعْدَ ذَلِكَ أَعْلَنَ أَحَدُ الْجُنُودِ عَنْ فُقْدَانِ صُوَاعِ الْمَلِكِ، وَقَامُوا بِالْبَحْثِ وَالتَّفْتِيشِ عَنْهُ، فَوَجَدُوهُ فِي مَتَاعِ الْأَخِ الصَّغِيرِ، فَأَمَرَ يُوسُفُ بِاحْتِجَازِهِ.",
+          "turkish": "Yûsuf’un kardeşleri yanlarında küçük kardeşleriyle birlikte Mısır’a döndüler. İhtiyaçları olan erzakı aldıktan sonra Hz. Yûsuf (a.s.) kralın su kabının (kâsesinin) kardeşinin yüküne konulmasını emretti. Ardından askerlerden biri kralın kabının kaybolduğunu ilan etti; arama ve inceleme yapılınca kap küçük kardeşin yükünde bulundu ve Yûsuf onun alıkonulmasını emretti."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "وَعِنْدَمَا عَادَ إِخْوَةُ يُوسُفَ إِلَى أَبِيهِمْ، وَأَخْبَرُوهُ بِمَا حَصَلَ، حَزِنَ كَثِيرًا عَلَى فَقْدِ ابْنِهِ الصَّغِيرِ حَتَّى فَقَدَ بَصَرَهُ، وَطَلَبَ مِنْهُمْ أَنْ يَذْهَبُوا وَيَبْحَثُوا عَنْ يُوسُفَ وَيَعُودُوا بِهِ وَبِأَخِيهِ.",
+          "turkish": "Yûsuf’un kardeşleri babalarına dönüp olanları anlattıklarında babaları küçük oğlunu da kaybetmenin derin üzüntüsüyle gözlerini yitirdi ve onlardan gidip Yûsuf’u araştırmalarını, onu ve kardeşini geri getirmelerini istedi."
+        },
+        {
+          "id": "ch3-p5",
+          "arabic": "عَادَ الْإِخْوَةُ إِلَى يُوسُفَ عَلَيْهِ السَّلَامُ يَسْتَعْطِفُونَهُ، وَلَمَّا رَأَى سُوءَ حَالِهِمْ، أَخْبَرَهُمْ أَنَّهُ يُوسُفُ، فَاعْتَرَفُوا بِخَطَئِهِمْ نَادِمِينَ، فَسَامَحَهُمْ وَسَأَلَهُمْ عَنْ أَبِيهِ، فَأَخْبَرُوهُ بِسُوءِ حَالِ أَبِيهِمْ وَفُقْدَانِهِ الْبَصَرَ، فَأَعْطَاهُمْ يُوسُفُ عَلَيْهِ السَّلَامُ قَمِيصَهُ، وَطَلَبَ مِنْهُمْ أَنْ يَضَعُوهُ عَلَى وَجْهِ أَبِيهِ لِيَعُودَ إِلَيْهِ بَصَرُهُ. وَبَعْدَ أَنْ عَادَ الْبَصَرُ لِيَعْقُوبَ عَلَيْهِ السَّلَامُ فَرِحَ كَثِيرًا وَشَكَرَ اللَّهَ تَعَالَى، وَارْتَحَلَ مَعَ أَبْنَائِهِ وَأَهْلِهِ إِلَى مِصْرَ، وَهُنَاكَ اجْتَمَعَ مَعَ ابْنِهِ يُوسُفَ عَلَيْهِ السَّلَامُ بَعْدَ غِيَابٍ طَوِيلٍ، وَهَكَذَا تَحَقَّقَتْ رُؤْيَا يُوسُفَ عَلَيْهِ السَّلَامُ وَهُوَ صَغِيرٌ.",
+          "turkish": "Kardeşler merhamet dilemek için Hz. Yûsuf’un (a.s.) yanına döndüler. Yûsuf onların zor durumunu görünce kendisinin Yûsuf olduğunu açıkladı. Kardeşleri pişmanlık içinde hatalarını itiraf ettiler; o da onları bağışladı ve babasının hâlini sordu. Babalarının üzüntüden gözlerini kaybettiğini söylediklerinde Hz. Yûsuf (a.s.) gömleğini verip gözlerinin yeniden görmesi için babasının yüzüne sürmelerini istedi. Hz. Ya‘kûb’un (a.s.) gözleri yeniden açılınca çok sevinip yüce Allah’a şükretti; oğulları ve ailesiyle Mısır’a göç etti ve uzun bir ayrılıktan sonra oğlu Hz. Yûsuf’a (a.s.) kavuştu. Böylece Yûsuf’un küçüklüğünde gördüğü rüya gerçekleşmiş oldu."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "بِالْأَسْبَاطِ": { "arabic": "سِبْط / أَسْبَاط", "tr": "Hz. Ya‘kûb’un oğulları ve soyu", "root": "س-ب-ط", "pos": "İsim (Çoğul)" },
+    "الْعَطْفَ": { "arabic": "عَطْف", "tr": "şefkat, merhamet", "root": "ع-ط-ف", "pos": "Mastar" },
+    "غِيرَةِ": { "arabic": "غِيرَة", "tr": "kıskançlık", "root": "غ-ي-ر", "pos": "İsim" },
+    "الْفَائِقِ": { "arabic": "فَائِق", "tr": "üstün, eşsiz", "root": "ف-و-ق", "pos": "Sıfat" },
+    "شَأْنٌ": { "arabic": "شَأْن", "tr": "makam, yüksek değer", "root": "ش-أ-ن", "pos": "İsim" },
+    "يَكِيدُوا": { "arabic": "كَادَ / يَكِيدُ", "tr": "tuzak kursunlar", "root": "ك-ي-د", "pos": "Fiil (Muzari)" },
+    "التَّخَلُّصِ": { "arabic": "تَخَلُّص", "tr": "kurtulma", "root": "خ-ل-ص", "pos": "Mastar" },
+    "لِيَلْهُوَ": { "arabic": "لَهَا / يَلْهُو", "tr": "eğlensin, oyalansın", "root": "ل-ه-و", "pos": "Fiil (Muzari)" },
+    "الذِّئْبُ": { "arabic": "ذِئْب", "tr": "kurt", "root": "ذ-أ-ب", "pos": "İsim" },
+    "أَقْنَعُوا": { "arabic": "أَقْنَعَ", "tr": "ikna ettiler", "root": "ق-ن-ع", "pos": "Fiil (Mazi)" },
+    "مُمَزَّقٍ": { "arabic": "مُمَزَّق", "tr": "yırtılmış, parçalanmış", "root": "م-ز-ق", "pos": "İsm-i Mef‘ûl" },
+    "مَكِيدَةٌ": { "arabic": "مَكِيدَة", "tr": "tuzak, hile", "root": "ك-ي-د", "pos": "İsim" },
+    "قَافِلَةُ": { "arabic": "قَافِلَة", "tr": "kervan, yolcu kafilesi", "root": "ق-ف-ل", "pos": "İsim" },
+    "الدَّلْوَ": { "arabic": "دَلْو", "tr": "su kovası", "root": "د-ل-و", "pos": "İsim" },
+    "الْبُلُوغِ": { "arabic": "بُلُوغ", "tr": "ergenlik, olgunluk çağı", "root": "ب-ل-غ", "pos": "Mastar" },
+    "دُبِّرَتْ": { "arabic": "دُبِّرَ", "tr": "planlandı, kuruldu (meçhul)", "root": "د-ب-ر", "pos": "Fiil (Meçhul)" },
+    "عَصَمَهُ": { "arabic": "عَصَمَ", "tr": "onu korudu, günahtan muhafaza etti", "root": "ع-ص-م", "pos": "Fiil (Mazi)" },
+    "صُلِبَ": { "arabic": "صُلِبَ", "tr": "asıldı, çarmıha gerildi", "root": "ص-ل-ب", "pos": "Fiil (Meçhul)" },
+    "سَاقِيًا": { "arabic": "سَاقِي", "tr": "şerbetçi, içecek sunan görevli", "root": "س-ق-ي", "pos": "İsm-i Fâil" },
+    "الْمُنَجِّمِينَ": { "arabic": "مُنَجِّم", "tr": "kâhinler, müneccimler", "root": "ن-ج-م", "pos": "İsim (Çoğul)" },
+    "وَفِيرًا": { "arabic": "وَفِير", "tr": "bol, bereketli", "root": "و-ف-ر", "pos": "Sıfat" },
+    "الْقَحْطِ": { "arabic": "قَحْط", "tr": "kıtlık", "root": "ق-ح-ط", "pos": "İsim" },
+    "تَخْزِينُ": { "arabic": "تَخْزِين", "tr": "depolamak, saklamak", "root": "خ-ز-ن", "pos": "Mastar" },
+    "بَرَاءَتُهُ": { "arabic": "بَرَاءَة", "tr": "suçsuzluğu, masumiyeti", "root": "ب-ر-أ", "pos": "İsim" },
+    "الْحُبُوبَ": { "arabic": "حَبّ / حُبُوب", "tr": "tahıllar, zahire", "root": "ح-ب-ب", "pos": "İsim (Çoğul)" },
+    "صُوَاعِ": { "arabic": "صُوَاع", "tr": "ölçek kabı, kâse", "root": "ص-و-ع", "pos": "İsim" },
+    "مَتَاعِ": { "arabic": "مَتَاع", "tr": "yük, eşya", "root": "م-ت-ع", "pos": "İsim" },
+    "بِاحْتِجَازِهِ": { "arabic": "احْتِجَاز", "tr": "alıkonulması, tutulması", "root": "ح-ج-ز", "pos": "Mastar" },
+    "يَسْتَعْطِفُونَهُ": { "arabic": "اسْتَعْطَفَ", "tr": "ondan merhamet diliyorlar", "root": "ع-ط-ف", "pos": "Fiil (Muzari)" },
+    "ارْتَحَلَ": { "arabic": "ارْتَحَلَ", "tr": "göç etti, yola çıktı", "root": "ر-ح-ل", "pos": "Fiil (Mazi)" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "الْغِيرَةُ وَالْحَسَدُ", "turkish": "kıskançlık ve haset", "root": "غ-ي-ر", "pos": "İfade" },
+    { "id": "fc-2", "arabic": "شَأْنٌ عَظِيمٌ", "turkish": "büyük makam ve değer", "root": "ش-أ-ن", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-3", "arabic": "دُبِّرَتْ مَكِيدَةٌ", "turkish": "bir tuzak kuruldu", "root": "ك-ي-د", "pos": "Fiil Cümlesi" },
+    { "id": "fc-4", "arabic": "عَصَمَهُ اللَّهُ", "turkish": "Allah onu korudu", "root": "ع-ص-م", "pos": "Fiil Cümlesi" },
+    { "id": "fc-5", "arabic": "تَفْسِيرُ الرُّؤْيَا", "turkish": "rüya tabiri", "root": "ف-س-ر", "pos": "İsim Tamlaması" },
+    { "id": "fc-6", "arabic": "الْجَفَافُ وَالْقَحْطُ", "turkish": "kuraklık ve kıtlık", "root": "ق-ح-ط", "pos": "İfade" },
+    { "id": "fc-7", "arabic": "خَزَائِنُ الْمَالِ", "turkish": "devlet hazineleri", "root": "خ-ز-ن", "pos": "İsim Tamlaması" },
+    { "id": "fc-8", "arabic": "صُوَاعُ الْمَلِكِ", "turkish": "kralın kâsesi / ölçeği", "root": "ص-و-ع", "pos": "İsim Tamlaması" },
+    { "id": "fc-9", "arabic": "يَسْتَعْطِفُهُ", "turkish": "ondan merhamet diliyor", "root": "ع-ط-ف", "pos": "Fiil (Muzari)" },
+    { "id": "fc-10", "arabic": "تَحَقَّقَتِ الرُّؤْيَا", "turkish": "rüya gerçekleşti", "root": "ح-ق-ق", "pos": "Fiil Cümlesi" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Hz. Ya‘kûb (a.s.) neden Yûsuf’tan rüyasını kardeşlerine anlatmamasını istedi?",
+      "questionAr": "لِمَاذَا طَلَبَ يَعْقُوبُ عَلَيْهِ السَّلَامُ مِنْ يُوسُفَ أَلَّا يُخْبِرَ إِخْوَتَهُ بِرُؤْيَاهُ؟",
+      "options": [
+        "لِأَنَّهُ كَانَ يَخَافُ أَنْ يَكِيدُوا لَهُ وَيَضُرُّوهُ",
+        "لِأَنَّ إِخْوَتَهُ كَانُوا مُسَافِرِينَ إِلَى مِصْرَ",
+        "لِأَنَّ الرُّؤْيَا لَمْ تَكُنْ وَاضِحَةً",
+        "لِأَنَّهُ أَرَادَ أَنْ يُخْبِرَ الْمَلِكَ أَوَّلًا"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Kıskançlık sebebiyle Yûsuf’a tuzak kurup zarar vermemeleri için rüyasını gizlemesini istedi."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Hz. Ya‘kûb (a.s.) Yûsuf’u kurdun yemediğini nereden anladı?",
+      "questionAr": "كَيْفَ أَدْرَكَ يَعْقُوبُ عَلَيْهِ السَّلَامُ أَنَّ الذِّئْبَ لَمْ يَأْكُلْ يُوسُفَ؟",
+      "options": [
+        "لِأَنَّ أَحَدَ الْمُسَافِرِينَ أَخْبَرَهُ بِذَلِكَ",
+        "لِأَنَّ قَمِيصَ يُوسُفَ كَانَ غَيْرَ مُمَزَّقٍ",
+        "لِأَنَّ الذِّئَابَ لَمْ تَكُنْ تَعِيشُ فِي تِلْكَ الْأَرْضِ",
+        "لِأَنَّ بِنْيَامِينَ كَانَ مَعَهُمْ عِنْدَ الْبِئْرِ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "Üzerine yalandan kan sürülen gömlek yırtılmamıştı; bu da olayın kardeşlerinin tuzağı olduğunu gösterdi."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Hz. Yûsuf (a.s.) Mısır kralının rüyasını nasıl yorumladı?",
+      "questionAr": "كَيْفَ فَسَّرَ يُوسُفُ عَلَيْهِ السَّلَامُ رُؤْيَا مَلِكِ مِصْرَ؟",
+      "options": [
+        "بِسَبْعِ سِنِينَ مِنَ الْحُرُوبِ تَلِيهَا سَبْعُ سِنِينَ مِنَ السَّلَامِ",
+        "بِسَبْعِ قَوَافِلَ تَأْتِي مِنْ بِلَادِ مَدْيَنَ",
+        "بِسَبْعِ سِنِينَ مِنَ الْخَيْرِ الْوَفِيرِ تَلِيهَا سَبْعُ سِنِينَ مِنَ الْجَفَافِ وَالْقَحْطِ",
+        "بِسَبْعِ سِنِينَ فِي السِّجْنِ ثُمَّ الْعَوْدَةِ إِلَى الْقَصْرِ"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "Yedi bereketli ekim yılının ardından yedi kuraklık ve kıtlık yılı geleceğini, bu yüzden gıda depolanması gerektiğini bildirdi."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Hz. Yûsuf (a.s.) küçük kardeşini yanında alıkoymak için yüküne ne koydurdu?",
+      "questionAr": "مَاذَا طَلَبَ يُوسُفُ عَلَيْهِ السَّلَامُ أَنْ يُوضَعَ فِي مَتَاعِ أَخِيهِ الصَّغِيرِ؟",
+      "options": [
+        "قَمِيصَهُ الَّذِي كَانَ يَلْبَسُهُ",
+        "كِيسًا مِنَ الذَّهَبِ وَالْفِضَّةِ",
+        "رِسَالَةً إِلَى أَبِيهِ يَعْقُوبَ",
+        "صُوَاعَ الْمَلِكِ (كَأْسَهُ)"
+      ],
+      "correctIndex": 3,
+      "explanationTr": "Kralın su kabını (صُوَاعَ الْمَلِكِ) küçük kardeşinin yüküne koydurdu; aramada bulununca onu alıkoydu."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Hz. Ya‘kûb’un (a.s.) görme yetisi nasıl geri döndü?",
+      "questionAr": "كَيْفَ عَادَ الْبَصَرُ إِلَى يَعْقُوبَ عَلَيْهِ السَّلَامُ؟",
+      "options": [
+        "عِنْدَمَا وَضَعَ الْإِخْوَةُ قَمِيصَ يُوسُفَ عَلَى وَجْهِ أَبِيهِمْ",
+        "بَعْدَ أَنْ عَالَجَهُ أَطِبَّاءُ مَلِكِ مِصْرَ",
+        "عِنْدَمَا شَرِبَ مِنْ مَاءِ الْبِئْرِ",
+        "بَعْدَ أَنْ أَكَلَ مِنَ الْحُبُوبِ الَّتِي أَحْضَرُوهَا"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Hz. Yûsuf’un gönderdiği gömlek babasının yüzüne konulunca Allah’ın izniyle gözleri yeniden açıldı."
+    }
+  ]
+}

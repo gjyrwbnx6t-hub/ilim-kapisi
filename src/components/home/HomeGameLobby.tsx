@@ -4,6 +4,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
 import {
   Award,
+  BarChart3,
   BookOpen,
   CheckCircle2,
   ClipboardCheck,
@@ -309,9 +310,10 @@ export default function HomeGameLobby({ data }: { data: HomeLobbyData }) {
         </header>
 
         {/* ============================================================
-            2. ÜST PROFİL + ROZET VİTRİNİ & SAĞ KONTROLLER
+            2. ÜST PROFİL + ROZET VİTRİNİ & SAĞ KONTROLLER + YUVARLAK ORB SATIRI
            ============================================================ */}
-        <section className="grid grid-cols-12 items-start gap-2 sm:gap-3">
+        <section className="space-y-1.5 sm:space-y-2">
+          <div className="grid grid-cols-12 items-start gap-2 sm:gap-3">
           {/* Sol Blok: Rozet Vitrini + İsim Soyisim Plakası */}
           <div className="col-span-7 flex flex-col gap-1.5 sm:col-span-8 sm:gap-2">
             {/* Rozet Vitrini (Parşömen Kart + Bal Altını Şerit Başlık) */}
@@ -407,16 +409,16 @@ export default function HomeGameLobby({ data }: { data: HomeLobbyData }) {
               </Link>
 
               <Link
-                href="/ayarlar"
-                title={isAr ? "الإعدادات" : "Ayarlar"}
+                href="/kariyer"
+                title={isAr ? "المسار" : "Kariyer"}
                 className="flex flex-1 flex-col items-center justify-center rounded-2xl border-2 border-[#5D95CE]/70 bg-gradient-to-b from-[#2F70B5] via-[#1D4E89] to-[#163B68] px-1 py-1.5 text-white shadow-[0_3px_0_#0F2A4A,inset_0_1px_0_rgba(255,255,255,0.3)] transition-all hover:brightness-110 active:translate-y-0.5 active:shadow-[0_2px_0_#0F2A4A] sm:px-2 sm:py-2.5 sm:shadow-[0_4px_0_#0F2A4A,inset_0_1px_0_rgba(255,255,255,0.3)]"
               >
-                <Settings
+                <BarChart3
                   className="h-4 w-4 text-[#FAF6EE] sm:h-5 sm:w-5"
                   aria-hidden="true"
                 />
                 <span className="mt-0.5 text-[9px] font-extrabold leading-none sm:mt-1 sm:text-[10px]">
-                  {isAr ? "الإعدادات" : "Ayarlar"}
+                  {isAr ? "المسار" : "Kariyer"}
                 </span>
               </Link>
 
@@ -480,12 +482,33 @@ export default function HomeGameLobby({ data }: { data: HomeLobbyData }) {
                 />
               </div>
             </button>
+          </div>
+          </div>
 
-            {/* Günlük Bonus Ödevler: Küçük, yuvarlak, ışık saçan buton -> aynı sayfada büyüyen pencere */}
+          {/* Alt Yuvarlak Aksiyon Satırı: Sol (Ayarlar) ↔ Sağ (Günlük Bonus Ödev Yıldızı) */}
+          <div className="flex items-center justify-between px-0.5 pt-0.5">
+            <Link
+              href="/ayarlar"
+              aria-label={isAr ? "الإعدادات" : "Ayarlar"}
+              title={isAr ? "الإعدادات" : "Ayarlar"}
+              className="group relative inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#A8CBEF] bg-gradient-to-br from-[#3B7FC6] via-[#1D4E89] to-[#123158] text-[#FAF6EE] shadow-[0_4px_14px_rgba(29,78,137,0.35),0_2px_0_#0F2A4A,inset_0_1px_0_rgba(255,255,255,0.45)] transition-transform duration-200 hover:scale-105 hover:brightness-110 active:scale-95 sm:h-12 sm:w-12"
+            >
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_30%_25%,rgba(255,255,255,0.45),transparent_58%)]"
+              />
+              <Settings
+                className="relative z-10 h-5 w-5 text-[#FAF6EE] transition-transform duration-300 group-hover:rotate-45"
+                strokeWidth={2.2}
+                aria-hidden="true"
+              />
+            </Link>
+
             <BonusAssignmentsWidget
               isAuthed={data.isAuthed}
               isTeacher={data.isTeacher}
               isAr={isAr}
+              inline
             />
           </div>
         </section>

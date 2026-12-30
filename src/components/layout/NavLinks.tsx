@@ -18,6 +18,7 @@ const baseLinks = [
   { href: "/rearapca", labelKey: "rearapca" },
   { href: "/garibul-kuran-vel-hadis", labelKey: "garib" },
   { href: "/kariyer", labelKey: "career" },
+  { href: "/ezber-takip", labelKey: "ezberTakip" },
   { href: "/rutin", labelKey: "routine" },
   { href: "/ayarlar", labelKey: "settings" },
 ] as const;

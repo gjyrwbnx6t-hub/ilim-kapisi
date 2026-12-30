@@ -1,0 +1,196 @@
+{
+  "slug": "hamametun-mufekkire",
+  "madrasaSlug": "sahn-i-seman",
+  "titleAr": "حَمَامَةٌ مُفَكِّرَةٌ",
+  "titleTr": "Düşünen Güvercin",
+  "author": "Seviye 1 · Dereceli Arapça Hikâyeler (4/5)",
+  "summaryTr": "Buldukları kayıp para kesesinin sahibini bulamayınca tüm kuşlara faydalı olacak bir okul kurmaya karar veren emanet ve hikmet sahibi güvercinin tam harekeli başlangıç seviyesi Arapça hikâyesi.",
+  "summaryAr": "قِصَّةٌ تَرْبَوِيَّةٌ مُشَكَّلَةٌ لِلْمُسْتَوَى الْأَوَّلِ عَنْ حَمَامَةٍ حَكِيمَةٍ دَعَتِ الطُّيُورَ إِلَى بِنَاءِ مَدْرَسَةٍ.",
+  "coverColor": "#1E6B52",
+  "estimatedMinutes": 4,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: كِيسُ النُّقُودِ وَالْأَمَانَةُ",
+      "titleTr": "1. Bölüm: Para Kesesi ve Emanet",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "قَالَتِ الْحَمَامَةُ لِزَوْجِهَا: تَعَالَ نَجْمَعُ الْقَشَّ وَالْخِرَقَ، وَنَبْنِي عُشًّا لَيِّنًا لِأَوْلَادِنَا الصِّغَارِ.",
+          "turkish": "Güvercin eşine şöyle dedi: «Gel saman ve kumaş parçaları toplayalım, küçük yavrularımız için yumuşak bir yuva yapalım.»"
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "وَجَدَ الزَّوْجُ كِيسَ نُقُودٍ، فَطَارَ بِهِ إِلَى الْحَمَامَةِ وَقَالَ: نَحْفَظُهُ لِأَوْلَادِنَا فِي الْعُشِّ.",
+          "turkish": "Eşi bir para kesesi buldu; onunla güvercinin yanına uçtu ve «Bunu yuvada yavrularımız için saklayalım» dedi."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "قَالَتِ الْحَمَامَةُ: لَا! أَرْجِعْهُ إِلَى صَاحِبِهِ. ذَهَبَ الزَّوْجُ وَسَأَلَ الدِّيكَ: هَلْ ضَاعَ مِنْكَ كِيسٌ؟",
+          "turkish": "Güvercin «Hayır! Onu sahibine geri ver» dedi. Eşi gitti ve horoza sordu: «Senden bir kese kayboldu mu?»"
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "قَالَ الدِّيكُ: لَا! فَذَهَبَ الزَّوْجُ إِلَى الْبَطِّ وَالْإِوَزِّ، وَسَأَلَ عَنْ صَاحِبِ الْكِيسِ، فَلَمْ يَعْرِفُوهُ.",
+          "turkish": "Horoz «Hayır!» dedi. Bunun üzerine eşi ördeklerin ve kazların yanına gidip kesenin sahibini sordu; fakat onu tanımıyorlardı."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: مَشُورَةُ الطُّيُورِ",
+      "titleTr": "2. Bölüm: Kuşların İstişaresi",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "قَالَتِ الْحَمَامَةُ: نَعْمَلُ بِالنُّقُودِ شَيْئًا يَنْفَعُ الطُّيُورَ كُلَّهُمْ. وَجَمَعَتِ الطُّيُورَ لِتُشَاوِرَهُمْ.",
+          "turkish": "Güvercin «Bu parayla tüm kuşlara fayda verecek bir iş yapalım» dedi ve onlara danışmak için kuşları topladı."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "قَالَتِ الدَّجَاجَةُ: نَشْتَرِي أَرْضًا وَنَزْرَعُهَا، وَنَأْكُلُ مِنْهَا. فَقَالَتِ الْإِوَزَّةُ: وَمَنْ يُعَلِّمُنَا الزِّرَاعَةَ؟",
+          "turkish": "Tavuk «Bir arazi satın alalım, ekelim ve ürününden yiyelim» dedi. Kaz ise «Bize tarımı kim öğretecek?» dedi."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "وَقَالَتِ الْبَطَّةُ: الْأَفْضَلُ أَنْ نَبْنِيَ مُسْتَشْفًى وَنُعَالِجَ فِيهِ أَنْفُسَنَا. صَاحُوا كُلُّهُمْ: لَا نَعْرِفُ الْعِلَاجَ.",
+          "turkish": "Ördek «En iyisi bir hastane yapalım ve orada kendimizi tedavi edelim» dedi. Hepsi birden «Tedavi etmeyi bilmiyoruz» diye bağırdılar."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "فَقَالَتِ الْحَمَامَةُ: الْأَفْضَلُ أَنْ نَبْنِيَ مَدْرَسَةً وَنَتَعَلَّمَ فِيهَا؛ نَتَعَلَّمُ الْأَشْيَاءَ الَّتِي لَا نَعْرِفُهَا. فَوَافَقُوا عَلَى كَلَامِهَا.",
+          "turkish": "Bunun üzerine güvercin «En iyisi bir okul yapıp orada öğrenelim; bilmediğimiz şeyleri öğreniriz» dedi. Hepsi onun sözünü onayladı."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: مَدْرَسَةُ الطُّيُورِ",
+      "titleTr": "3. Bölüm: Kuşların Okulu",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "تَعَاوَنَ الطُّيُورُ كُلُّهُمْ، وَبَنَوُا الْمَدْرَسَةَ، وَاشْتَرَوُا الْأَدَوَاتِ اللَّازِمَةَ، وَقَالُوا لِلْحَمَامَةِ: أَنْتِ النَّاظِرَةُ.",
+          "turkish": "Tüm kuşlar yardımlaştılar, okulu inşa ettiler, gerekli araç gereçleri aldılar ve güvercine «Okul müdürü sensin» dediler."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "أَحْضَرَتِ الْحَمَامَةُ الْبَبَّغَاءَ وَقَالَتْ لَهَا: أَنْتِ فَصِيحَةٌ، عَلِّمِي الطُّيُورَ الْقِرَاءَةَ وَالْكِتَابَةَ.",
+          "turkish": "Güvercin papağanı getirdi ve ona «Sen düzgün konuşuyorsun, kuşlara okuma ve yazmayı öğret» dedi."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "وَقَالَتْ لِأَبِي قِرْدَانَ: أَنْتَ صَدِيقُ الْفَلَّاحِ، عَلِّمِ الطُّيُورَ حَرْثَ الْأَرْضِ وَزَرْعَهَا.",
+          "turkish": "Ebû Kırdân’a (sığır balıkçılına) ise «Sen çiftçinin dostusun, kuşlara toprağı sürmeyi ve ekmeyi öğret» dedi."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "وَقَالَتْ لِلْبُلْبُلِ: صَوْتُكَ جَمِيلٌ، عَلِّمِ الطُّيُورَ الْغِنَاءَ. فَتَعَلَّمَ الطُّيُورُ أَشْيَاءَ كَثِيرَةً، وَعَاشُوا سُعَدَاءَ!",
+          "turkish": "Bülbüle de «Sesin güzel, kuşlara şarkı söylemeyi öğret» dedi. Böylece kuşlar pek çok şey öğrendiler ve mutlu yaşadılar!"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "الْحَمَامَةُ": { "arabic": "حَمَامَة", "tr": "güvercin", "root": "ح-م-م", "pos": "İsim" },
+    "الْقَشَّ": { "arabic": "قَشّ", "tr": "saman, çerçöp", "root": "ق-ش-ش", "pos": "İsim" },
+    "الْخِرَقَ": { "arabic": "خِرْقَة / خِرَق", "tr": "kumaş parçaları", "root": "خ-ر-ق", "pos": "İsim (Çoğul)" },
+    "عُشًّا": { "arabic": "عُشّ", "tr": "kuş yuvası", "root": "ع-ش-ش", "pos": "İsim" },
+    "لَيِّنًا": { "arabic": "لَيِّن", "tr": "yumuşak", "root": "ل-ي-ن", "pos": "Sıfat" },
+    "كِيسَ": { "arabic": "كِيس", "tr": "kese, torba", "root": "ك-ي-س", "pos": "İsim" },
+    "نُقُودٍ": { "arabic": "نَقْد / نُقُود", "tr": "para, akçe", "root": "ن-ق-د", "pos": "İsim (Çoğul)" },
+    "أَرْجِعْهُ": { "arabic": "أَرْجَعَ", "tr": "onu geri ver, iade et", "root": "ر-ج-ع", "pos": "Emir Fiili" },
+    "ضَاعَ": { "arabic": "ضَاعَ", "tr": "kayboldu", "root": "ض-ي-ع", "pos": "Fiil (Mazi)" },
+    "يَنْفَعُ": { "arabic": "نَفَعَ / يَنْفَعُ", "tr": "fayda verir", "root": "ن-ف-ع", "pos": "Fiil (Muzari)" },
+    "تُشَاوِرَهُمْ": { "arabic": "شَاوَرَ / يُشَاوِرُ", "tr": "onlara danışsın, istişare etsin", "root": "ش-و-ر", "pos": "Fiil (Muzari)" },
+    "الدَّجَاجَةُ": { "arabic": "دَجَاجَة", "tr": "tavuk", "root": "د-ج-ج", "pos": "İsim" },
+    "الزِّرَاعَةَ": { "arabic": "زِرَاعَة", "tr": "tarım, ziraat", "root": "ز-ر-ع", "pos": "İsim" },
+    "مُسْتَشْفًى": { "arabic": "مُسْتَشْفًى", "tr": "hastane", "root": "ش-ف-ي", "pos": "İsim" },
+    "نُعَالِجَ": { "arabic": "عَالَجَ / يُعَالِجُ", "tr": "tedavi edelim", "root": "ع-ل-ج", "pos": "Fiil (Muzari)" },
+    "وَافَقُوا": { "arabic": "وَافَقَ", "tr": "onayladılar, kabul ettiler", "root": "و-ف-ق", "pos": "Fiil (Mazi)" },
+    "تَعَاوَنَ": { "arabic": "تَعَاوَنَ", "tr": "yardımlaştı, işbirliği yaptı", "root": "ع-و-ن", "pos": "Fiil (Mazi)" },
+    "الْأَدَوَاتِ": { "arabic": "أَدَاة / أَدَوَات", "tr": "araç gereçler, malzemeler", "root": "أ-د-و", "pos": "İsim (Çoğul)" },
+    "النَّاظِرَةُ": { "arabic": "نَاظِرَة", "tr": "kadın müdür", "root": "ن-ظ-ر", "pos": "İsim" },
+    "الْبَبَّغَاءَ": { "arabic": "بَبَّغَاء", "tr": "papağan", "root": "ب-ب-غ", "pos": "İsim" },
+    "فَصِيحَةٌ": { "arabic": "فَصِيحَة", "tr": "fasih, düzgün konuşan", "root": "ف-ص-ح", "pos": "Sıfat" },
+    "الْفَلَّاحِ": { "arabic": "فَلَّاح", "tr": "çiftçi", "root": "ف-ل-ح", "pos": "İsim" },
+    "حَرْثَ": { "arabic": "حَرْث", "tr": "toprağı sürme", "root": "ح-ر-ث", "pos": "Mastar" },
+    "الْبُلْبُلِ": { "arabic": "بُلْبُل", "tr": "bülbül", "root": "ب-ل-ب-ل", "pos": "İsim" },
+    "سُعَدَاءَ": { "arabic": "سَعِيد / سُعَدَاء", "tr": "mutlular", "root": "س-ع-د", "pos": "Sıfat (Çoğul)" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "عُشٌّ لَيِّنٌ", "turkish": "yumuşak yuva", "root": "ع-ش-ش", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-2", "arabic": "كِيسُ نُقُودٍ", "turkish": "para kesesi", "root": "ن-ق-د", "pos": "İsim Tamlaması" },
+    { "id": "fc-3", "arabic": "ضَاعَ", "turkish": "kayboldu", "root": "ض-ي-ع", "pos": "Fiil (Mazi)" },
+    { "id": "fc-4", "arabic": "شَاوَرَ", "turkish": "danıştı, istişare etti", "root": "ش-و-ر", "pos": "Fiil (Mazi)" },
+    { "id": "fc-5", "arabic": "الزِّرَاعَةُ", "turkish": "tarım, ziraat", "root": "ز-ر-ع", "pos": "İsim" },
+    { "id": "fc-6", "arabic": "مُسْتَشْفًى", "turkish": "hastane", "root": "ش-ف-ي", "pos": "İsim" },
+    { "id": "fc-7", "arabic": "تَعَاوَنَ", "turkish": "yardımlaştı", "root": "ع-و-ن", "pos": "Fiil (Mazi)" },
+    { "id": "fc-8", "arabic": "الْبَبَّغَاءُ", "turkish": "papağan", "root": "ب-ب-غ", "pos": "İsim" },
+    { "id": "fc-9", "arabic": "فَصِيحَةٌ", "turkish": "fasih, akıcı konuşan", "root": "ف-ص-ح", "pos": "Sıfat" },
+    { "id": "fc-10", "arabic": "حَرْثُ الْأَرْضِ", "turkish": "toprağı sürmek", "root": "ح-ر-ث", "pos": "İsim Tamlaması" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Güvercinin eşi ne buldu?",
+      "questionAr": "مَاذَا وَجَدَ زَوْجُ الْحَمَامَةِ؟",
+      "options": ["كِيسَ نُقُودٍ", "مَدْرَسَةً", "قِطْعَةَ كَعْكٍ", "عَصًا كَبِيرَةً"],
+      "correctIndex": 0,
+      "explanationTr": "«وَجَدَ الزَّوْجُ كِيسَ نُقُودٍ» — Güvercinin eşi bir para kesesi buldu."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Güvercin keseyi görünce eşine ilk olarak ne dedi?",
+      "questionAr": "مَاذَا قَالَتِ الْحَمَامَةُ لِزَوْجِهَا عِنْدَمَا رَأَتِ الْكِيسَ؟",
+      "options": [
+        "نَحْفَظُهُ فِي الْعُشِّ",
+        "لَا! أَرْجِعْهُ إِلَى صَاحِبِهِ",
+        "نَشْتَرِي بِهِ بَالُونَاتٍ",
+        "نُعْطِيهِ لِلثَّعْلَبِ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«قَالَتِ الْحَمَامَةُ: لَا! أَرْجِعْهُ إِلَى صَاحِبِهِ» — Emanet bilinciyle keseyi sahibine iade etmesini istedi."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Kuşlar istişare sonunda parayla ne yapmaya karar verdiler?",
+      "questionAr": "عَلَى مَاذَا وَافَقَ الطُّيُورُ بَعْدَ الْمَشُورَةِ؟",
+      "options": [
+        "أَنْ يَبْنُوا مَدْرَسَةً وَيَتَعَلَّمُوا فِيهَا",
+        "أَنْ يُسَافِرُوا مَعَ الثَّعْلَبِ",
+        "أَنْ يَشْتَرُوا مَرْكَبًا",
+        "أَنْ يَتْرُكُوا الْكِيسَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«الْأَفْضَلُ أَنْ نَبْنِيَ مَدْرَسَةً وَنَتَعَلَّمَ فِيهَا... فَوَافَقُوا عَلَى كَلَامِهَا» — Önce öğrenmek için okul kurmaya karar verdiler."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Papağan okulda kuşlara neyi öğretti?",
+      "questionAr": "مَاذَا دَرَّسَتِ الْبَبَّغَاءُ فِي الْمَدْرَسَةِ؟",
+      "options": [
+        "الْغِنَاءَ",
+        "حَرْثَ الْأَرْضِ",
+        "الْقِرَاءَةَ وَالْكِتَابَةَ",
+        "الْعِلَاجَ"
+      ],
+      "correctIndex": 2,
+      "explanationTr": "«أَنْتِ فَصِيحَةٌ، عَلِّمِي الطُّيُورَ الْقِرَاءَةَ وَالْكِتَابَةَ» — Papağan okuma ve yazmayı öğretti."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Ebû Kırdân okulda hangi dersi verdi?",
+      "questionAr": "مَاذَا دَرَّسَ أَبُو قِرْدَانَ فِي الْمَدْرَسَةِ؟",
+      "options": [
+        "حَرْثَ الْأَرْضِ وَزَرْعَهَا",
+        "الْقِرَاءَةَ وَالْكِتَابَةَ",
+        "الْغِنَاءَ",
+        "السِّبَاحَةَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«أَنْتَ صَدِيقُ الْفَلَّاحِ، عَلِّمِ الطُّيُورَ حَرْثَ الْأَرْضِ وَزَرْعَهَا» — Ebû Kırdân toprağı sürme ve ekme dersini verdi."
+    }
+  ]
+}

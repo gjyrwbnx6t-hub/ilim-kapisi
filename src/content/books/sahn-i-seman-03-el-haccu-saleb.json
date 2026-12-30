@@ -1,0 +1,184 @@
+{
+  "slug": "el-haccu-saleb",
+  "madrasaSlug": "sahn-i-seman",
+  "titleAr": "الْحَاجُّ ثَعْلَبٌ",
+  "titleTr": "Hacı Tilki",
+  "author": "Seviye 1 · Dereceli Arapça Hikâyeler (3/5)",
+  "summaryTr": "Kurnaz tilkinin hacca gitme bahanesiyle kuşları kandırmasını ve sadık köpeğin arkadaşlarını tilkinin tuzağından kurtarmasını anlatan ibretli, tam harekeli başlangıç seviyesi Arapça hikâye.",
+  "summaryAr": "قِصَّةٌ طَرِيفَةٌ مُشَكَّلَةٌ لِلْمُسْتَوَى الْأَوَّلِ عَنِ الثَّعْلَبِ الْمَكَّارِ وَالْكَلْبِ الْوَفِيِّ الَّذِي أَنْقَذَ الطُّيُورَ.",
+  "coverColor": "#B45309",
+  "estimatedMinutes": 4,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: خُدْعَةُ السَّفَرِ إِلَى الْحَجِّ",
+      "titleTr": "1. Bölüm: Hac Yolculuğu Hilesi",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "وَقَفَ الدِّيكُ يَصِيحُ بِجِوَارِ التُّرْعَةِ، وَأَمَامَهُ الْحِمَارُ وَالْإِوَزُّ وَالْبَطُّ، تَأْكُلُ وَتَلْعَبُ.",
+          "turkish": "Horoz su kanalının yanında durup ötüyordu; önünde eşek, kazlar ve ördekler yiyip oynuyorlardı."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "رَآهُمُ الثَّعْلَبُ فَرَكِبَ الْمَرْكَبَ، وَلَمَّا وَصَلَ قَالَ لِلْبَطَّةِ: أَنَا مُسَافِرٌ إِلَى الْحَجِّ.",
+          "turkish": "Tilki onları gördü ve kayığa bindi; ulaştığında ördeğe şöyle dedi: «Ben hacca gidiyorum.»"
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "ذَهَبَتِ الْبَطَّةُ إِلَى الدِّيكِ وَقَالَتْ: الثَّعْلَبُ مُسَافِرٌ إِلَى الْحَجِّ. تَعَالَوْا جَمِيعًا نُسَافِرْ مَعَهُ.",
+          "turkish": "Ördek horozun yanına gidip dedi ki: «Tilki hacca gidiyor. Haydi hep birlikte onunla yolculuğa çıkalım.»"
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "دَخَلُوا بُيُوتَهُمْ، وَلَبِسُوا أَحْسَنَ مَلَابِسِهِمْ، وَخَرَجُوا وَهُمْ فَرْحَانُونَ لِسَفَرِهِمْ إِلَى الْحَجِّ مَعَ الثَّعْلَبِ.",
+          "turkish": "Evlerine girdiler, en güzel kıyafetlerini giydiler ve tilkiyle hacca gidecekleri için sevinçle dışarı çıktılar."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: دَعْوَةُ الشَّايِ فِي بَيْتِ الثَّعْلَبِ",
+      "titleTr": "2. Bölüm: Tilkinin Evinde Çay Daveti",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "قَالَتِ الْبَطَّةُ الصَّغِيرَةُ لِأُمِّهَا: خُذِينِي مَعَكِ إِلَى الْحَجِّ. فَقَالَتْ أُمُّهَا: لَا، أَنْتِ صَغِيرَةٌ.",
+          "turkish": "Küçük ördek annesine «Beni de seninle hacca götür» dedi. Annesi ise «Hayır, sen küçüksün» dedi."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "ذَهَبَتِ الْبَطَّةُ تَبْكِي وَتَقُولُ لِلْكَلْبِ: أُمِّي وَالطُّيُورُ سَافَرُوا مَعَ الثَّعْلَبِ إِلَى الْحَجِّ.",
+          "turkish": "Küçük ördek ağlayarak köpeğe gitti ve şöyle dedi: «Annem ve kuşlar tilkiyle hacca gittiler.»"
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "نَزَلَ الثَّعْلَبُ مِنَ الْمَرْكَبِ وَقَالَ لِلطُّيُورِ: تَعِبْنَا مِنَ السَّفَرِ، الْأَفْضَلُ أَنْ نَشْرَبَ الشَّايَ فِي بَيْتِي وَنَسْتَرِيحَ.",
+          "turkish": "Tilki kayıktan indi ve kuşlara şöyle dedi: «Yolculuktan yorulduk; en iyisi benim evimde çay içip dinlenelim.»"
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "صَدَّقَتِ الطُّيُورُ كَلَامَ الثَّعْلَبِ، وَنَزَلَتِ الْبَطَّةُ مِنَ الْمَرْكَبِ، وَمَشَتْ إِلَى بَيْتِهِ لِتَشْرَبَ الشَّايَ.",
+          "turkish": "Kuşlar tilkinin sözüne inandılar; ördek kayıktan indi ve çay içmek için tilkinin evine doğru yürüdü."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: نَجَاةُ الطُّيُورِ",
+      "titleTr": "3. Bölüm: Kuşların Kurtuluşu",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "خَرَجَ الْكَلْبُ يَبْحَثُ عَنْ أَصْدِقَائِهِ الطُّيُورِ، فَرَأَى الْبَطَّةَ تَمْشِي إِلَى بَيْتِ الثَّعْلَبِ.",
+          "turkish": "Köpek arkadaşları kuşları aramak için yola çıktı ve ördeğin tilkinin evine doğru yürüdüğünü gördü."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "سَبَحَ الْكَلْبُ فِي الْمَاءِ لِيُخَلِّصَ الطُّيُورَ، فَرَآهُ الثَّعْلَبُ فَأَمْسَكَ الْمِجْدَافَ لِيُخَوِّفَهُ.",
+          "turkish": "Köpek kuşları kurtarmak için suda yüzdü; tilki onu görünce korkutmak için küreği eline aldı."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "وَصَلَ الْكَلْبُ إِلَى الطُّيُورِ، فَخَافَ الثَّعْلَبُ وَهَرَبَ، فَفَرِحَتِ الطُّيُورُ كَثِيرًا.",
+          "turkish": "Köpek kuşların yanına ulaştı; tilki korkup kaçtı ve kuşlar çok sevindiler."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "رَجَعَ الْكَلْبُ مَعَ الطُّيُورِ وَهُوَ يَقُولُ: الثَّعْلَبُ مَكَّارٌ، لَا تُصَدِّقُوهُ مَرَّةً ثَانِيَةً!",
+          "turkish": "Köpek kuşlarla birlikte geri dönerken şöyle diyordu: «Tilki kurnazdır, ona bir daha asla inanmayın!»"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "الدِّيكُ": { "arabic": "دِيك", "tr": "horoz", "root": "د-ي-ك", "pos": "İsim" },
+    "يَصِيحُ": { "arabic": "صَاحَ / يَصِيحُ", "tr": "ötüyor, bağırıyor", "root": "ص-ي-ح", "pos": "Fiil (Muzari)" },
+    "بِجِوَارِ": { "arabic": "جِوَار", "tr": "yanında, civarında", "root": "ج-و-ر", "pos": "Zarf / İsim" },
+    "التُّرْعَةِ": { "arabic": "تُرْعَة", "tr": "su kanalı, dere", "root": "ت-ر-ع", "pos": "İsim" },
+    "الْإِوَزُّ": { "arabic": "إِوَزّ", "tr": "kazlar", "root": "أ-و-ز", "pos": "İsim" },
+    "الْبَطُّ": { "arabic": "بَطّ", "tr": "ördekler", "root": "ب-ط-ط", "pos": "İsim" },
+    "الثَّعْلَبُ": { "arabic": "ثَعْلَب", "tr": "tilki", "root": "ث-ع-ل-ب", "pos": "İsim" },
+    "الْمَرْكَبَ": { "arabic": "مَرْكَب", "tr": "kayık, gemi, tekne", "root": "ر-ك-ب", "pos": "İsim" },
+    "مُسَافِرٌ": { "arabic": "مُسَافِر", "tr": "yolcu, yolculuğa çıkan", "root": "س-ف-ر", "pos": "İsm-i Fâil" },
+    "تَعَالَوْا": { "arabic": "تَعَالَ / تَعَالَوْا", "tr": "gelin, haydi", "root": "ع-ل-و", "pos": "Emir Fiili" },
+    "لَبِسُوا": { "arabic": "لَبِسَ", "tr": "giydiler", "root": "ل-ب-س", "pos": "Fiil (Mazi)" },
+    "مَلَابِسِهِمْ": { "arabic": "مَلَابِس", "tr": "kıyafetleri, elbiseleri", "root": "ل-ب-س", "pos": "İsim (Çoğul)" },
+    "تَبْكِي": { "arabic": "بَكَى / يَبْكِي", "tr": "ağlıyor", "root": "ب-ك-ي", "pos": "Fiil (Muzari)" },
+    "تَعِبْنَا": { "arabic": "تَعِبَ", "tr": "yorulduk", "root": "ت-ع-ب", "pos": "Fiil (Mazi)" },
+    "نَسْتَرِيحَ": { "arabic": "اسْتَرَاحَ / يَسْتَرِيحُ", "tr": "dinlenelim", "root": "ر-و-ح", "pos": "Fiil (Muzari)" },
+    "صَدَّقَتْ": { "arabic": "صَدَّقَ", "tr": "inandı, doğruladı", "root": "ص-د-ق", "pos": "Fiil (Mazi)" },
+    "يَبْحَثُ": { "arabic": "بَحَثَ / يَبْحَثُ", "tr": "arıyor, araştırıyor", "root": "ب-ح-ث", "pos": "Fiil (Muzari)" },
+    "سَبَحَ": { "arabic": "سَبَحَ", "tr": "yüzdü", "root": "س-ب-ح", "pos": "Fiil (Mazi)" },
+    "أَمْسَكَ": { "arabic": "أَمْسَكَ", "tr": "tuttu, yakaladı", "root": "م-س-ك", "pos": "Fiil (Mazi)" },
+    "الْمِجْدَافَ": { "arabic": "مِجْدَاف", "tr": "kayık küreği", "root": "ج-د-ف", "pos": "İsim" },
+    "يُخَوِّفَهُ": { "arabic": "خَوَّفَ / يُخَوِّفُ", "tr": "onu korkutsun", "root": "خ-و-ف", "pos": "Fiil (Muzari)" },
+    "هَرَبَ": { "arabic": "هَرَبَ", "tr": "kaçtı", "root": "ه-ر-ب", "pos": "Fiil (Mazi)" },
+    "مَكَّارٌ": { "arabic": "مَكَّار", "tr": "çok kurnaz, hilekâr", "root": "م-ك-ر", "pos": "Mübalağa Sıfatı" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "بِجِوَارِ التُّرْعَةِ", "turkish": "su kanalının yanında", "root": "ج-و-ر", "pos": "Zarf" },
+    { "id": "fc-2", "arabic": "الدِّيكُ وَالْبَطُّ", "turkish": "horoz ve ördekler", "root": "د-ي-ك", "pos": "İsim" },
+    { "id": "fc-3", "arabic": "الْمَرْكَبُ", "turkish": "kayık, tekne", "root": "ر-ك-ب", "pos": "İsim" },
+    { "id": "fc-4", "arabic": "أَحْسَنُ مَلَابِسِهِمْ", "turkish": "en güzel kıyafetleri", "root": "ل-ب-س", "pos": "İsim Tamlaması" },
+    { "id": "fc-5", "arabic": "تَعِبْنَا مِنَ السَّفَرِ", "turkish": "yolculuktan yorulduk", "root": "ت-ع-ب", "pos": "Fiil Cümlesi" },
+    { "id": "fc-6", "arabic": "نَسْتَرِيحُ", "turkish": "dinleniyoruz", "root": "ر-و-ح", "pos": "Fiil (Muzari)" },
+    { "id": "fc-7", "arabic": "يَبْحَثُ عَنْ", "turkish": "...-i arıyor", "root": "ب-ح-ث", "pos": "Fiil" },
+    { "id": "fc-8", "arabic": "سَبَحَ فِي الْمَاءِ", "turkish": "suda yüzdü", "root": "س-ب-ح", "pos": "Fiil Cümlesi" },
+    { "id": "fc-9", "arabic": "الْمِجْدَافُ", "turkish": "kayık küreği", "root": "ج-د-ف", "pos": "İsim" },
+    { "id": "fc-10", "arabic": "ثَعْلَبٌ مَكَّارٌ", "turkish": "kurnaz tilki", "root": "م-ك-ر", "pos": "Sıfat Tamlaması" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Horoz nerede durup ötüyordu?",
+      "questionAr": "أَيْنَ كَانَ الدِّيكُ وَاقِفًا؟",
+      "options": [
+        "فِي بَيْتِ الثَّعْلَبِ",
+        "بِجِوَارِ التُّرْعَةِ",
+        "فَوْقَ الشَّجَرَةِ",
+        "عَلَى السُّلَّمِ"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«وَقَفَ الدِّيكُ يَصِيحُ بِجِوَارِ التُّرْعَةِ» — Horoz su kanalının yanında durup ötüyordu."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Tilki kayıkla gelince ördeğe ne söyledi?",
+      "questionAr": "مَاذَا قَالَ الثَّعْلَبُ لِلْبَطَّةِ؟",
+      "options": [
+        "أَنَا مُسَافِرٌ إِلَى الْحَجِّ",
+        "أَنَا أَبْحَثُ عَنِ الْكَلْبِ",
+        "أَنَا ذَاهِبٌ إِلَى الْمَدْرَسَةِ",
+        "لَا أُحِبُّ السَّفَرَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«قَالَ لِلْبَطَّةِ: أَنَا مُسَافِرٌ إِلَى الْحَجِّ» — Tilki hacca gittiğini söyleyerek onları kandırdı."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Tilki köpeği korkutmak için neyi eline aldı?",
+      "questionAr": "أَكْمِلْ: رَأَى الثَّعْلَبُ الْكَلْبَ فَأَمْسَكَ ........... لِيُخَوِّفَهُ.",
+      "options": ["الْمِجْدَافَ", "الشَّايَ", "الْخَيْطَ", "الْكِيسَ"],
+      "correctIndex": 0,
+      "explanationTr": "«فَرَآهُ الثَّعْلَبُ فَأَمْسَكَ الْمِجْدَافَ لِيُخَوِّفَهُ» — Köpeği korkutmak için kayık küreğini tuttu."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Köpek hikâyenin sonunda tilkiyi hangi sıfatla tanımladı?",
+      "questionAr": "بِمَاذَا وَصَفَ الْكَلْبُ الثَّعْلَبَ فِي نِهَايَةِ الْقِصَّةِ؟",
+      "options": ["صَادِقٌ", "مَكَّارٌ", "ضَعِيفٌ", "صَغِيرٌ"],
+      "correctIndex": 1,
+      "explanationTr": "«الثَّعْلَبُ مَكَّارٌ، لَا تُصَدِّقُوهُ مَرَّةً ثَانِيَةً!» — Tilki kurnazdır, ona bir daha inanmayın."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Kuşları tilkinin tuzağından kim kurtardı?",
+      "questionAr": "مَنْ خَلَّصَ الطُّيُورَ مِنَ الثَّعْلَبِ؟",
+      "options": ["الْحِمَارُ", "الْكَلْبُ", "الْإِوَزَّةُ", "الدِّيكُ"],
+      "correctIndex": 1,
+      "explanationTr": "«سَبَحَ الْكَلْبُ فِي الْمَاءِ لِيُخَلِّصَ الطُّيُورَ... فَخَافَ الثَّعْلَبُ وَهَرَبَ» — Köpek yüzerek gidip kuşları kurtardı."
+    }
+  ]
+}

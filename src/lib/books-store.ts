@@ -341,13 +341,42 @@ const readCachedAllPublishedBookShortcuts = unstable_cache(
 export async function getAllPublishedBookShortcuts(): Promise<
   PublishedBookShortcut[]
 > {
-  return readCachedAllPublishedBookShortcuts();
+  const cached = await readCachedAllPublishedBookShortcuts();
+  const madrasaTitleMap = new Map(
+    MADRASA_LEVELS.map((m) => [m.slug, m.shortNameTr]),
+  );
+  const merged = new Map<string, PublishedBookShortcut>();
+  for (const book of readCodeBooks()) {
+    const key = `${book.madrasaSlug}:${book.slug}`;
+    merged.set(key, {
+      madrasaSlug: book.madrasaSlug,
+      madrasaTitleTr: madrasaTitleMap.get(book.madrasaSlug) ?? book.madrasaSlug,
+      slug: book.slug,
+      titleTr: book.titleTr,
+      titleAr: book.titleAr,
+      coverColor: book.coverColor,
+    });
+  }
+  for (const item of cached) {
+    merged.set(`${item.madrasaSlug}:${item.slug}`, item);
+  }
+  return [...merged.values()];
 }
 
 export async function getBookShelfSummariesByMadrasa(
   madrasaSlug: string,
 ): Promise<BookShelfSummary[]> {
-  return readCachedPublishedShelfSummaries(madrasaSlug);
+  const cached = await readCachedPublishedShelfSummaries(madrasaSlug);
+  const merged = new Map<string, BookShelfSummary>();
+  for (const book of readCodeBooks()) {
+    if (book.madrasaSlug === madrasaSlug) {
+      merged.set(book.slug, toBookShelfSummary(book));
+    }
+  }
+  for (const item of cached) {
+    merged.set(item.slug, item);
+  }
+  return [...merged.values()];
 }
 
 /**
@@ -379,6 +408,11 @@ export async function getBookBySlugs(
 ): Promise<BookDocument | null> {
   const published = await readCachedPublishedBookBySlugs(madrasaSlug, bookSlug);
   if (published) return published;
+
+  const codeMatch = readCodeBooks().find(
+    (book) => book.madrasaSlug === madrasaSlug && book.slug === bookSlug,
+  );
+  if (codeMatch) return codeMatch;
 
   // Öğretmen taslak (published = false) bir kitabı önizliyorsa oturumlu sorguyla kontrol et
   if (!isSupabaseConfigured()) return null;

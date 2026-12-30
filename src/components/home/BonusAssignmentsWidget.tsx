@@ -47,6 +47,7 @@ interface BonusAssignmentsWidgetProps {
   isAuthed: boolean;
   isTeacher: boolean;
   isAr: boolean;
+  inline?: boolean;
 }
 
 const TYPE_ICONS: Record<BonusAssignmentType, typeof Sparkles> = {
@@ -74,6 +75,7 @@ export default function BonusAssignmentsWidget({
   isAuthed,
   isTeacher,
   isAr,
+  inline = false,
 }: BonusAssignmentsWidgetProps) {
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -294,44 +296,52 @@ export default function BonusAssignmentsWidget({
   const pendingCount = activeItems.length;
   const hasGlowAlert = pendingCount > 0 || feedbackItemsCount > 0;
 
+  const orbButton = (
+    <button
+      type="button"
+      onClick={handleOpenModal}
+      aria-haspopup="dialog"
+      aria-expanded={open}
+      aria-label={isAr ? "المهام الإضافية اليومية" : "Günlük Bonus Ödevler"}
+      title={isAr ? "المهام الإضافية اليومية" : "Günlük Bonus Ödevler"}
+      className="bonus-orb-btn group relative inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#FFF1C2] bg-gradient-to-br from-[#FFF4C8] via-[#F2BE48] to-[#D48D1E] text-[#0F2A4A] transition-transform duration-200 hover:scale-105 active:scale-95 sm:h-12 sm:w-12"
+    >
+      {/* Dışa doğru yumuşak ışık halesi */}
+      <span
+        aria-hidden="true"
+        className="bonus-orb-halo pointer-events-none absolute -inset-1.5 rounded-full"
+      />
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_30%_25%,rgba(255,255,255,0.85),transparent_55%)]"
+      />
+      <Sparkles
+        className="relative z-10 h-5 w-5 text-[#0F2A4A] transition-transform duration-300 group-hover:rotate-12 sm:h-5 sm:w-5"
+        strokeWidth={2.4}
+        aria-hidden="true"
+      />
+
+      {/* Bekleyen ödev sayısı veya yeni geri bildirim ışığı */}
+      {pendingCount > 0 ? (
+        <span className="absolute -right-1 -top-1 z-20 flex h-5 min-w-[20px] items-center justify-center rounded-full border-2 border-[#FAF6EE] bg-[#D94848] px-1 text-[10px] font-black leading-none text-white shadow-sm">
+          {pendingCount}
+        </span>
+      ) : hasGlowAlert ? (
+        <span className="absolute -right-0.5 -top-0.5 z-20 flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-[#FAF6EE] bg-emerald-500 shadow-sm" />
+      ) : null}
+    </button>
+  );
+
   return (
     <>
       {/* GÜNLÜK HEDEF ALTINDAKİ KÜÇÜK, YUVARLAK, PARLAYAN BONUS BUTONU */}
-      <div className="mt-1 flex items-center justify-end pr-0.5">
-        <button
-          type="button"
-          onClick={handleOpenModal}
-          aria-haspopup="dialog"
-          aria-expanded={open}
-          aria-label={isAr ? "المهام الإضافية اليومية" : "Günlük Bonus Ödevler"}
-          title={isAr ? "المهام الإضافية اليومية" : "Günlük Bonus Ödevler"}
-          className="bonus-orb-btn group relative inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#FFF1C2] bg-gradient-to-br from-[#FFF4C8] via-[#F2BE48] to-[#D48D1E] text-[#0F2A4A] transition-transform duration-200 hover:scale-105 active:scale-95 sm:h-12 sm:w-12"
-        >
-          {/* Dışa doğru yumuşak ışık halesi */}
-          <span
-            aria-hidden="true"
-            className="bonus-orb-halo pointer-events-none absolute -inset-1.5 rounded-full"
-          />
-          <span
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_30%_25%,rgba(255,255,255,0.85),transparent_55%)]"
-          />
-          <Sparkles
-            className="relative z-10 h-5 w-5 text-[#0F2A4A] transition-transform duration-300 group-hover:rotate-12 sm:h-5 sm:w-5"
-            strokeWidth={2.4}
-            aria-hidden="true"
-          />
-
-          {/* Bekleyen ödev sayısı veya yeni geri bildirim ışığı */}
-          {pendingCount > 0 ? (
-            <span className="absolute -right-1 -top-1 z-20 flex h-5 min-w-[20px] items-center justify-center rounded-full border-2 border-[#FAF6EE] bg-[#D94848] px-1 text-[10px] font-black leading-none text-white shadow-sm">
-              {pendingCount}
-            </span>
-          ) : hasGlowAlert ? (
-            <span className="absolute -right-0.5 -top-0.5 z-20 flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-[#FAF6EE] bg-emerald-500 shadow-sm" />
-          ) : null}
-        </button>
-      </div>
+      {inline ? (
+        orbButton
+      ) : (
+        <div className="mt-1 flex items-center justify-end pr-0.5">
+          {orbButton}
+        </div>
+      )}
 
       {/* AYNI SAYFA İÇİNDE BÜYÜYEREK AÇILAN PENCERE (TAM EKRANI KAPLAMAZ) */}
       {open && (
@@ -739,21 +749,30 @@ export default function BonusAssignmentsWidget({
                       const evalResult = isLocked
                         ? computeFillIrabAutoScore(content, itemAnswers)
                         : null;
+                      const hasPassage = Boolean(content.passageAr?.trim());
                       return (
                         <div className="space-y-3">
-                          <div className="rounded-2xl border border-[#E7DCC7] bg-white p-4">
-                            {content.instruction && (
-                              <p className="mb-2 text-[11px] font-bold text-primary">
-                                {content.instruction}
-                              </p>
-                            )}
-                            <p
-                              dir="rtl"
-                              className="font-arabic whitespace-pre-wrap text-right text-xl font-bold leading-loose text-ink"
-                            >
-                              {content.passageAr}
-                            </p>
-                          </div>
+                          {(hasPassage || content.instruction) && (
+                            <div className="rounded-2xl border border-[#E7DCC7] bg-white p-4">
+                              {content.instruction && (
+                                <p
+                                  className={`text-[11px] font-bold text-primary ${
+                                    hasPassage ? "mb-2" : ""
+                                  }`}
+                                >
+                                  {content.instruction}
+                                </p>
+                              )}
+                              {hasPassage && (
+                                <p
+                                  dir="rtl"
+                                  className="font-arabic whitespace-pre-wrap text-right text-xl font-bold leading-loose text-ink"
+                                >
+                                  {content.passageAr}
+                                </p>
+                              )}
+                            </div>
+                          )}
 
                           <div className="space-y-2.5">
                             {(content.items ?? []).map((item, idx) => {
@@ -764,6 +783,9 @@ export default function BonusAssignmentsWidget({
                               const expectedIsAr = Boolean(
                                 res?.expected && /[\u0600-\u06FF]/.test(res.expected),
                               );
+                              const promptIsAr =
+                                /[\u0600-\u06FF]/.test(item.prompt) &&
+                                !/[çğıöşüÇĞİÖŞÜ]/.test(item.prompt);
 
                               return (
                                 <div
@@ -777,7 +799,14 @@ export default function BonusAssignmentsWidget({
                                   }`}
                                 >
                                   <div className="mb-1 flex items-center justify-between gap-2">
-                                    <label className="block text-xs font-bold text-ink">
+                                    <label
+                                      dir={promptIsAr ? "rtl" : "ltr"}
+                                      className={`block min-w-0 flex-1 break-words font-bold text-ink ${
+                                        promptIsAr
+                                          ? "font-arabic text-right text-base leading-relaxed"
+                                          : "text-xs"
+                                      }`}
+                                    >
                                       {idx + 1}. {item.prompt}
                                     </label>
                                     {isRight && (

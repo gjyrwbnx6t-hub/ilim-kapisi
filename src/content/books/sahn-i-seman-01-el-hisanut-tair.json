@@ -1,0 +1,195 @@
+{
+  "slug": "el-hisanut-tair",
+  "madrasaSlug": "sahn-i-seman",
+  "titleAr": "الْحِصَانُ الطَّائِرُ",
+  "titleTr": "Uçan At",
+  "author": "Seviye 1 · Dereceli Arapça Hikâyeler (1/5)",
+  "summaryTr": "Ahmed’in doğum gününde Cemal amcasının hediye ettiği tahta atı zekâsıyla hareket ettirip kanat takarak gökyüzünde uçurmasını anlatan, tam harekeli başlangıç seviyesi Arapça hikâye.",
+  "summaryAr": "قِصَّةٌ قَصِيرَةٌ مُشَكَّلَةٌ لِلْمُسْتَوَى الْأَوَّلِ عَنْ أَحْمَدَ وَحِصَانِهِ الْخَشَبِيِّ الَّذِي طَارَ بِهِ إِلَى الْمَدْرَسَةِ.",
+  "coverColor": "#1D4E89",
+  "estimatedMinutes": 4,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: هَدِيَّةُ عِيدِ الْمِيلَادِ",
+      "titleTr": "1. Bölüm: Doğum Günü Hediyesi",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "فِي عِيدِ مِيلَادِ أَحْمَدَ، حَضَرَ الْعَمُّ جَمَالُ. حَضَرَ بِهَدِيَّةٍ لِأَحْمَدَ. الْهَدِيَّةُ حِصَانٌ مِنَ الْخَشَبِ.",
+          "turkish": "Ahmed’in doğum gününde Cemal amca geldi. Ahmed için bir hediye getirdi. Hediye, tahtadan bir attı."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "أَحْمَدُ مَعَ أَصْحَابِهِ حَوْلَ الْفَطِيرَةِ. أَحْمَدُ يُطْفِئُ الشُّمُوعَ، وَأَصْحَابُ أَحْمَدَ يُغَنُّونَ وَيُطَبِّلُونَ.",
+          "turkish": "Ahmed arkadaşlarıyla pastanın etrafında. Ahmed mumları üflüyor, Ahmed’in arkadaşları ise şarkı söyleyip tempo tutuyorlar."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "أَصْحَابُ أَحْمَدَ خَرَجُوا بَعْدَ الْحَفْلَةِ. أَحْمَدُ يَرْكَبُ الْحِصَانَ أَمَامَ أَبِيهِ وَأُمِّهِ. أَحْمَدُ فَرْحَانُ.",
+          "turkish": "Ahmed’in arkadaşları kutlamadan sonra çıktılar. Ahmed babası ve annesinin önünde ata biniyor. Ahmed çok mutlu."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "أَحْمَدُ رَكِبَ الْحِصَانَ وَحْدَهُ. أَحْمَدُ قَالَ: امْشِ يَا حِصَانِي، امْشِ! الْحِصَانُ لَمْ يَمْشِ.",
+          "turkish": "Ahmed ata tek başına bindi. Ahmed şöyle dedi: Yürü atım, yürü! At yürümedi."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: الْحِصَانُ يَمْشِي وَيَرْكُضُ",
+      "titleTr": "2. Bölüm: At Yürüyor ve Koşuyor",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "أَحْمَدُ ذَكِيٌّ. أَحْمَدُ فَكَّرَ وَرَكَّبَ نَابِضًا لِلْحِصَانِ. الْحِصَانُ مَشَى بِأَحْمَدَ وَدَخَلَ الْمَطْبَخَ.",
+          "turkish": "Ahmed zekidir. Ahmed düşündü ve ata bir yay (zemberek) taktı. At, Ahmed’le birlikte yürüdü ve mutfağa girdi."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "أَحْمَدُ جَلَسَ يَأْكُلُ. الْحِصَانُ مَدَّ فَمَهُ لِأَحْمَدَ. أَحْمَدُ فَرِحَ وَقَالَ: يَا لَلْعَجَبِ! وَأَعْطَاهُ قِطْعَةَ كَعْكٍ.",
+          "turkish": "Ahmed yemek yemek için oturdu. At ağzını Ahmed’e doğru uzattı. Ahmed sevindi ve «Ne hayret verici şey!» dedi, ona bir parça kurabiye/kek verdi."
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "الْحِصَانُ أَكَلَ قِطْعَةَ الْكَعْكِ وَرَكَضَ. أَحْمَدُ نَادَى: أُمِّي! أُمِّي! حِصَانِي يَأْكُلُ وَيَرْكُضُ! يَا لَلْعَجَبِ!",
+          "turkish": "At kek parçasını yedi ve koştu. Ahmed seslendi: «Anne! Anne! Atım yemek yiyor ve koşuyor! Ne şaşırtıcı!»"
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "أَحْمَدُ وَقَفَ يَصْنَعُ طَائِرَةً مِنَ الْوَرَقِ. الْحِصَانُ قَالَ: اصْنَعْ لِي جَنَاحَيْنِ يَا صَدِيقِي أَحْمَدُ.",
+          "turkish": "Ahmed ayakta kâğıttan bir uçak yapıyordu. At şöyle dedi: «Dostum Ahmed, benim için de iki kanat yap.»"
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: رِحْلَةٌ إِلَى الْمَدْرَسَةِ",
+      "titleTr": "3. Bölüm: Okula Yolculuk",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "أَحْمَدُ فَرِحَ. أَحْمَدُ صَنَعَ جَنَاحَيْنِ لِلْحِصَانِ. أَحْمَدُ وَضَعَ الْجَنَاحَيْنِ فِي سَرْجِ الْحِصَانِ.",
+          "turkish": "Ahmed sevindi. Ahmed at için iki kanat yaptı. Ahmed kanatları atın eyerine yerleştirdi."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "الْحِصَانُ قَالَ: انْظُرْ يَا صَدِيقِي أَحْمَدُ! وَطَارَ فِي الْحُجْرَةِ. أَحْمَدُ يَنْظُرُ وَهُوَ فَرْحَانُ.",
+          "turkish": "At «Bak dostum Ahmed!» dedi ve odanın içinde uçtu. Ahmed sevinçle ona bakıyor."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "أَحْمَدُ رَكِبَ الْحِصَانَ. الْحِصَانُ خَرَجَ بِأَحْمَدَ مِنَ النَّافِذَةِ. الْحِصَانُ طَارَ بِأَحْمَدَ عَالِيًا.",
+          "turkish": "Ahmed ata bindi. At, Ahmed’le birlikte pencereden dışarı çıktı. At, Ahmed’le yükseklerde uçtu."
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "الْحِصَانُ طَارَ بِأَحْمَدَ إِلَى الْمَدْرَسَةِ. النَّاظِرُ قَالَ: أَنْتَ مُهَنْدِسٌ يَا أَحْمَدُ. النَّاظِرُ أَعْطَى أَحْمَدَ هَدِيَّةً.",
+          "turkish": "At, Ahmed’le birlikte okula uçtu. Müdür şöyle dedi: «Sen bir mühendissin Ahmed!» Müdür Ahmed’e bir hediye verdi."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "حِصَانٌ": { "arabic": "حِصَان", "tr": "at", "root": "ح-ص-ن", "pos": "İsim" },
+    "الْخَشَبِ": { "arabic": "خَشَب", "tr": "tahta, ahşap", "root": "خ-ش-ب", "pos": "İsim" },
+    "هَدِيَّةٍ": { "arabic": "هَدِيَّة", "tr": "hediye, armağan", "root": "ه-د-ي", "pos": "İsim" },
+    "حَضَرَ": { "arabic": "حَضَرَ", "tr": "geldi, hazır bulundu", "root": "ح-ض-ر", "pos": "Fiil (Mazi)" },
+    "الْفَطِيرَةِ": { "arabic": "فَطِيرَة", "tr": "pasta, börek, çörek", "root": "ف-ط-ر", "pos": "İsim" },
+    "يُطْفِئُ": { "arabic": "أَطْفَأَ / يُطْفِئُ", "tr": "söndürüyor", "root": "ط-ف-أ", "pos": "Fiil (Muzari)" },
+    "الشُّمُوعَ": { "arabic": "شَمْعَة / شُمُوع", "tr": "mumlar", "root": "ش-م-ع", "pos": "İsim (Çoğul)" },
+    "يُغَنُّونَ": { "arabic": "غَنَّى / يُغَنِّي", "tr": "şarkı söylüyorlar", "root": "غ-ن-ي", "pos": "Fiil (Muzari)" },
+    "يُطَبِّلُونَ": { "arabic": "طَبَّلَ / يُطَبِّلُ", "tr": "davul çalıyorlar, tempo tutuyorlar", "root": "ط-ب-ل", "pos": "Fiil (Muzari)" },
+    "الْحَفْلَةِ": { "arabic": "حَفْلَة", "tr": "tören, kutlama, parti", "root": "ح-ف-ل", "pos": "İsim" },
+    "يَرْكَبُ": { "arabic": "رَكِبَ / يَرْكَبُ", "tr": "biniyor", "root": "ر-ك-ب", "pos": "Fiil (Muzari)" },
+    "فَرْحَانُ": { "arabic": "فَرْحَان", "tr": "sevinçli, mutlu", "root": "ف-ر-ح", "pos": "Sıfat" },
+    "ذَكِيٌّ": { "arabic": "ذَكِيّ", "tr": "zeki, akıllı", "root": "ذ-ك-و", "pos": "Sıfat" },
+    "رَكَّبَ": { "arabic": "رَكَّبَ", "tr": "taktı, monte etti", "root": "ر-ك-ب", "pos": "Fiil (Mazi)" },
+    "نَابِضًا": { "arabic": "نَابِض", "tr": "yay, zemberek", "root": "ن-ب-ض", "pos": "İsim" },
+    "الْمَطْبَخَ": { "arabic": "مَطْبَخ", "tr": "mutfak", "root": "ط-ب-خ", "pos": "İsim" },
+    "مَدَّ": { "arabic": "مَدَّ", "tr": "uzattı", "root": "م-د-د", "pos": "Fiil (Mazi)" },
+    "قِطْعَةَ": { "arabic": "قِطْعَة", "tr": "parça, dilim", "root": "ق-ط-ع", "pos": "İsim" },
+    "كَعْكٍ": { "arabic": "كَعْك", "tr": "kek, kurabiye", "root": "ك-ع-ك", "pos": "İsim" },
+    "رَكَضَ": { "arabic": "رَكَضَ", "tr": "koştu", "root": "ر-ك-ض", "pos": "Fiil (Mazi)" },
+    "نَادَى": { "arabic": "نَادَى", "tr": "seslendi, çağırdı", "root": "ن-د-و", "pos": "Fiil (Mazi)" },
+    "جَنَاحَيْنِ": { "arabic": "جَنَاح / جَنَاحَانِ", "tr": "iki kanat", "root": "ج-ن-ح", "pos": "İsim (Tesniye)" },
+    "سَرْجِ": { "arabic": "سَرْج", "tr": "eyer", "root": "س-ر-ج", "pos": "İsim" },
+    "طَارَ": { "arabic": "طَارَ", "tr": "uçtu", "root": "ط-ي-ر", "pos": "Fiil (Mazi)" },
+    "الْحُجْرَةِ": { "arabic": "حُجْرَة", "tr": "oda", "root": "ح-ج-ر", "pos": "İsim" },
+    "النَّافِذَةِ": { "arabic": "نَافِذَة", "tr": "pencere", "root": "ن-ف-ذ", "pos": "İsim" },
+    "عَالِيًا": { "arabic": "عَالٍ", "tr": "yüksekte, yükseğe", "root": "ع-ل-و", "pos": "Zarf / Sıfat" },
+    "النَّاظِرُ": { "arabic": "نَاظِر", "tr": "okul müdürü", "root": "ن-ظ-ر", "pos": "İsim" },
+    "مُهَنْدِسٌ": { "arabic": "مُهَنْدِس", "tr": "mühendis", "root": "ه-ن-د-س", "pos": "İsim" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "حِصَانٌ مِنَ الْخَشَبِ", "turkish": "tahta at", "root": "ح-ص-ن", "pos": "İsim Tamlaması" },
+    { "id": "fc-2", "arabic": "يُطْفِئُ الشُّمُوعَ", "turkish": "mumları söndürüyor", "root": "ط-ف-أ", "pos": "Fiil Cümlesi" },
+    { "id": "fc-3", "arabic": "نَابِضٌ", "turkish": "yay, zemberek", "root": "ن-ب-ض", "pos": "İsim" },
+    { "id": "fc-4", "arabic": "الْمَطْبَخُ", "turkish": "mutfak", "root": "ط-ب-خ", "pos": "İsim" },
+    { "id": "fc-5", "arabic": "قِطْعَةُ كَعْكٍ", "turkish": "bir parça kek / kurabiye", "root": "ق-ط-ع", "pos": "İsim Tamlaması" },
+    { "id": "fc-6", "arabic": "رَكَضَ", "turkish": "koştu", "root": "ر-ك-ض", "pos": "Fiil (Mazi)" },
+    { "id": "fc-7", "arabic": "جَنَاحَانِ", "turkish": "iki kanat", "root": "ج-ن-ح", "pos": "İsim (Tesniye)" },
+    { "id": "fc-8", "arabic": "سَرْجُ الْحِصَانِ", "turkish": "atın eyeri", "root": "س-ر-ج", "pos": "İsim Tamlaması" },
+    { "id": "fc-9", "arabic": "النَّافِذَةُ", "turkish": "pencere", "root": "ن-ف-ذ", "pos": "İsim" },
+    { "id": "fc-10", "arabic": "النَّاظِرُ", "turkish": "okul müdürü", "root": "ن-ظ-ر", "pos": "İsim" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Ahmed’e tahta atı kim getirdi?",
+      "questionAr": "مَنْ أَحْضَرَ الْحِصَانَ لِأَحْمَدَ؟",
+      "options": ["أَبُوهُ", "الْعَمُّ جَمَالُ", "النَّاظِرُ", "أَصْحَابُهُ"],
+      "correctIndex": 1,
+      "explanationTr": "Hikâyenin başında «حَضَرَ الْعَمُّ جَمَالُ. حَضَرَ بِهَدِيَّةٍ لِأَحْمَدَ» (Cemal amca Ahmed’e hediyeyle geldi) geçmektedir."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Ahmed’in arkadaşları doğum gününde ne yaptılar?",
+      "questionAr": "مَاذَا صَنَعَ أَصْحَابُ أَحْمَدَ فِي عِيدِ مِيلَادِهِ؟",
+      "options": [
+        "نَامُوا فِي الْحُجْرَةِ",
+        "يُغَنُّونَ وَيُطَبِّلُونَ",
+        "ذَهَبُوا إِلَى الْمَدْرَسَةِ",
+        "صَنَعُوا طَائِرَةً"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«وَأَصْحَابُ أَحْمَدَ يُغَنُّونَ وَيُطَبِّلُونَ» — Ahmed’in arkadaşları şarkı söyleyip tempo tutuyorlardı."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Ahmed’in atı nasıl yürümeye başladı?",
+      "questionAr": "كَيْفَ مَشَى حِصَانُ أَحْمَدَ؟",
+      "options": [
+        "رَكَّبَ أَحْمَدُ نَابِضًا لِلْحِصَانِ",
+        "دَفَعَهُ أَبُوهُ",
+        "شَرِبَ الْمَاءَ",
+        "وَضَعَهُ فِي النَّافِذَةِ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«أَحْمَدُ فَكَّرَ وَرَكَّبَ نَابِضًا لِلْحِصَانِ. الْحِصَانُ مَشَى بِأَحْمَدَ» — Ahmed ata bir yay taktı ve at yürüdü."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "At, Ahmed’den kendisi için ne yapmasını istedi?",
+      "questionAr": "مَاذَا طَلَبَ الْحِصَانُ مِنْ أَحْمَدَ؟",
+      "options": [
+        "أَنْ يَصْنَعَ لَهُ جَنَاحَيْنِ",
+        "أَنْ يَشْتَرِيَ فَطِيرَةً",
+        "أَنْ يُطْفِئَ الشُّمُوعَ",
+        "أَنْ يَخْرُجَ مِنَ الْمَطْبَخِ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«الْحِصَانُ قَالَ: اصْنَعْ لِي جَنَاحَيْنِ يَا صَدِيقِي أَحْمَدُ» — Dostum Ahmed, bana iki kanat yap."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Cümleyi tamamlayın: Okul müdürü Ahmed’e ne dedi?",
+      "questionAr": "أَكْمِلْ: النَّاظِرُ قَالَ: أَنْتَ ........... يَا أَحْمَدُ.",
+      "options": ["طَبِيبٌ", "مُهَنْدِسٌ", "بَائِعٌ", "مُعَلِّمٌ"],
+      "correctIndex": 1,
+      "explanationTr": "«النَّاظِرُ قَالَ: أَنْتَ مُهَنْدِسٌ يَا أَحْمَدُ» — Müdür «Sen bir mühendissin Ahmed!» dedi."
+    }
+  ]
+}

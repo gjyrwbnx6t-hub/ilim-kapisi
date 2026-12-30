@@ -1,0 +1,200 @@
+{
+  "slug": "cildun-nemir",
+  "madrasaSlug": "karaviyyin",
+  "titleAr": "جِلْدُ النَّمِرِ",
+  "titleTr": "Kaplanın Derisi",
+  "author": "Seviye 2 · Dereceli Arapça Hikâyeler (3/4)",
+  "summaryTr": "Kuvvetiyle övünüp kibirlenen kaplanın kurdun yönlendirmesiyle insanı aramasını ve insanın aklıyla kaplanı alt edip derisinde siyah çizgiler bırakmasını anlatan, tam harekeli 2. seviye Arapça hikâye.",
+  "summaryAr": "قِصَّةٌ طَرِيفَةٌ مُشَكَّلَةٌ لِلْمُسْتَوَى الثَّانِي عَنِ النَّمِرِ الْمَغْرُورِ الَّذِي تَعَلَّمَ أَنَّ الْعَقْلَ أَقْوَى مِنَ الْقُوَّةِ.",
+  "coverColor": "#B45309",
+  "estimatedMinutes": 5,
+  "published": true,
+  "chapters": [
+    {
+      "id": "ch-1",
+      "titleAr": "الْجُزْءُ الْأَوَّلُ: غُرُورُ النَّمِرِ",
+      "titleTr": "1. Bölüm: Kaplanın Kibri",
+      "paragraphs": [
+        {
+          "id": "ch1-p1",
+          "arabic": "أَنْتَ تَعْرِفُ النَّمِرَ بِجِلْدِهِ الْمُخَطَّطِ الْمُنَقَّطِ، لَكِنَّ جِلْدَ النَّمِرِ فِي هَذِهِ الصُّورَةِ لَيْسَ فِيهِ نُقَطٌ وَلَا خُطُوطٌ. تَعَالَ نَعْرِفْ سَبَبَ ذَلِكَ.",
+          "turkish": "Sen kaplanı çizgili ve benekli derisiyle tanırsın; fakat bu resimdeki kaplanın derisinde ne benek ne de çizgi var. Gel bunun sebebini öğrenelim."
+        },
+        {
+          "id": "ch1-p2",
+          "arabic": "فِي الزَّمَانِ الْقَدِيمِ جِدًّا، كَانَ النَّمِرُ كَمَا تَرَاهُ فِي الصُّورَةِ، لَيْسَ فِيهِ نُقَطٌ وَلَا خُطُوطٌ. وَكَانَ مُتَكَبِّرًا وَمَغْرُورًا. وَرَأَى ذِئْبًا يَمْشِي...",
+          "turkish": "Çok eski zamanlarda kaplan tıpkı resimde gördüğün gibiydi; üzerinde ne benek ne çizgi vardı. Çok kibirli ve mağrurdu. Bir gün yürüyen bir kurt gördü..."
+        },
+        {
+          "id": "ch1-p3",
+          "arabic": "صَاحَ النَّمِرُ فِي الذِّئْبِ: قِفْ أَيُّهَا الذِّئْبُ! انْظُرْ قُوَّتِي! وَضَرَبَ الشَّجَرَةَ ضَرْبَةً شَدِيدَةً، فَاهْتَزَّتِ الشَّجَرَةُ وَسَقَطَتْ أَوْرَاقُهَا، فَخَافَ الذِّئْبُ مِنْهُ...",
+          "turkish": "Kaplan kurda bağırdı: «Dur ey kurt! Gücüme bak!» ve ağaca şiddetli bir darbe vurdu; ağaç sarsıldı, yaprakları döküldü ve kurt ondan korktu..."
+        },
+        {
+          "id": "ch1-p4",
+          "arabic": "ثُمَّ نَظَرَ النَّمِرُ إِلَى الذِّئْبِ نَظْرَةَ تَهْدِيدٍ وَسَأَلَهُ: هَلْ تَعْرِفُ شَيْئًا يَغْلِبُنِي؟ فَأَجَابَ الذِّئْبُ بِخُبْثٍ وَمَكْرٍ: لَا... لَكِنِّي سَمِعْتُ عَنْ قُوَّةِ الرَّجُلِ...",
+          "turkish": "Sonra kaplan kurda tehditkâr bir bakışla bakıp sordu: «Beni yenebilecek bir şey biliyor musun?» Kurt kurnazlık ve hinlikle cevap verdi: «Hayır... ama insanın gücünü duymuştum...»"
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "titleAr": "الْجُزْءُ الثَّانِي: الْبَحْثُ عَنِ الرَّجُلِ",
+      "titleTr": "2. Bölüm: İnsanı Arayış",
+      "paragraphs": [
+        {
+          "id": "ch2-p1",
+          "arabic": "فَقَالَ النَّمِرُ وَهُوَ يَسْخَرُ: تَعَالَ مَعِي نَبْحَثْ عَنِ الرَّجُلِ. وَفِي الطَّرِيقِ رَأَى جَمَلًا مِنْ بَعِيدٍ، فَقَالَ: هَذَا حَيَوَانٌ كَبِيرٌ، لَا بُدَّ أَنْ يَكُونَ هُوَ الرَّجُلَ!",
+          "turkish": "Kaplan alay ederek «Gel benimle, insanı arayalım» dedi. Yolda uzaktan bir deve gördü ve «Bu iri bir canlı, kesinlikle insan budur!» dedi."
+        },
+        {
+          "id": "ch2-p2",
+          "arabic": "فَقَالَ الذِّئْبُ: لَا... هَذَا جَمَلٌ وَالرَّجُلُ أَقْوَى مِنْهُ! الرَّجُلُ يَرْكَبُ الْجَمَلَ، وَيَضَعُ حَبْلًا فِي رَأْسِهِ وَيَجُرُّهُ، وَالْجَمَلُ يَخْضَعُ لَهُ وَيَطْلُبُ مِنْهُ الرَّحْمَةَ وَالشَّفَقَةَ!",
+          "turkish": "Kurt şöyle dedi: «Hayır... bu devedir, insan ondan daha güçlüdür! İnsan deveye biner, başına ip takıp onu çeker; deve de ona boyun eğer ve ondan merhamet ve şefkat diler!»"
+        },
+        {
+          "id": "ch2-p3",
+          "arabic": "تَرَكَا الْجَمَلَ وَمَشَيَا فِي الطَّرِيقِ، فَلَقِيَا فِيلًا ضَخْمًا. فَقَالَ النَّمِرُ: لَا بُدَّ أَنْ يَكُونَ هُوَ الرَّجُلَ... إِنَّهُ ضَخْمٌ وَيَظْهَرُ أَنَّهُ قَوِيٌّ، لَكِنِّي أَقْوَى مِنْهُ! وَسَيَرَى قُوَّتِي!",
+          "turkish": "Deveyi bırakıp yolda yürüdüler; derken kocaman bir fille karşılaştılar. Kaplan «İnsan kesinlikle budur... Çok iri ve güçlü görünüyor ama ben ondan daha güçlüyüm! Gücümü görecek!» dedi."
+        },
+        {
+          "id": "ch2-p4",
+          "arabic": "فَضَحِكَ الذِّئْبُ وَقَالَ: انْتَظِرْ يَا صَاحِبِي وَلَا تَتَسَرَّعْ... إِنَّهُ فِيلٌ وَلَيْسَ رَجُلًا. الرَّجُلُ يَرْكَبُ الْفِيلَ وَيَضَعُ عَلَيْهِ بِضَاعَتَهُ وَيَتَنَزَّهُ بِهِ.",
+          "turkish": "Kurt güldü ve şöyle dedi: «Bekle dostum, acele etme... Bu fildir, insan değil. İnsan file biner, üzerine yükünü/malını koyar ve onunla gezintiye çıkar.»"
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "titleAr": "الْجُزْءُ الثَّالِثُ: دَرْسٌ لَا يُنْسَى",
+      "titleTr": "3. Bölüm: Unutulmaz Bir Ders",
+      "paragraphs": [
+        {
+          "id": "ch3-p1",
+          "arabic": "وَأَخِيرًا أَبْصَرَا رَجُلًا يَشْوِي أَرْنَبًا لِيَأْكُلَهُ؛ فَقَالَ الذِّئْبُ: هَذَا هُوَ الرَّجُلُ يَا صَدِيقِي! فَقَالَ النَّمِرُ بِغُرُورٍ: مَا أَضْعَفَهُ!",
+          "turkish": "Sonunda yemek için bir tavşan kızartan bir adam gördüler; kurt «İşte insan budur dostum!» dedi. Kaplan kibirle «Ne kadar da zayıf!» dedi."
+        },
+        {
+          "id": "ch3-p2",
+          "arabic": "طَلَبَ النَّمِرُ مِنَ الرَّجُلِ أَنْ يُصَارِعَهُ؛ فَوَافَقَ الرَّجُلُ وَقَالَ: لَكِنِّي تَرَكْتُ قُوَّتِي فِي الْبَيْتِ... أَذْهَبُ لِأُحْضِرَهَا، وَأَرْبِطُكَ فِي الشَّجَرَةِ حَتَّى لَا تَهْرُبَ!",
+          "turkish": "Kaplan adamdan kendisiyle güreşmesini istedi; adam kabul etti ve «Ama ben gücümü evde bıraktım... Gidip getireyim, kaçmayasın diye de seni ağaca bağlayayım!» dedi."
+        },
+        {
+          "id": "ch3-p3",
+          "arabic": "وَلَمَّا رَبَطَهُ أَمْسَكَ عَصًا غَلِيظَةً مُشْتَعِلَةً بِالنَّارِ، وَأَخَذَ يَضْرِبُهُ وَالنَّارُ تَحْرِقُ شَعْرَهُ وَتُسَوِّدُهُ، وَهُوَ يَصْرُخُ وَيُنَادِي الذِّئْبَ لِيُخَلِّصَهُ!",
+          "turkish": "Onu bağlayınca ateşle tutuşmuş kalın bir sopa aldı ve ona vurmaya başladı; ateş kaplanın tüylerini yakıp karartıyor, kaplan da bağırıp kendisini kurtarması için kurda sesleniyordu!"
+        },
+        {
+          "id": "ch3-p4",
+          "arabic": "مَشَى الرَّجُلُ، وَجَاءَ الذِّئْبُ يَفُكُّ النَّمِرَ وَيَضْحَكُ؛ فَقَالَ النَّمِرُ: صَدَقْتَ... الرَّجُلُ أَقْوَى مِنِّي. فَقَالَ الذِّئْبُ: وَسَتَبْقَى الْحُرُوقُ فِي جِلْدِكَ تُذَكِّرُكَ بِقُوَّتِهِ!",
+          "turkish": "Adam yürüyüp gitti; kurt gelip gülerek kaplanı çözdü. Kaplan «Haklıymışsın... İnsan benden daha güçlüymüş» dedi. Kurt ise «Ve derindeki yanık izleri sana onun gücünü hep hatırlatacak!» dedi."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "النَّمِرَ": { "arabic": "نَمِر", "tr": "kaplan / pars", "root": "ن-م-ر", "pos": "İsim" },
+    "جِلْدِهِ": { "arabic": "جِلْد", "tr": "derisi, postu", "root": "ج-ل-د", "pos": "İsim" },
+    "الْمُخَطَّطِ": { "arabic": "مُخَطَّط", "tr": "çizgili", "root": "خ-ط-ط", "pos": "İsm-i Mef'ûl" },
+    "الْمُنَقَّطِ": { "arabic": "مُنَقَّط", "tr": "benekli, noktalı", "root": "ن-ق-ط", "pos": "İsm-i Mef'ûl" },
+    "مُتَكَبِّرًا": { "arabic": "مُتَكَبِّر", "tr": "kibirli, büyüklenen", "root": "ك-ب-ر", "pos": "İsm-i Fâil" },
+    "ذِئْبًا": { "arabic": "ذِئْب", "tr": "kurt", "root": "ذ-أ-ب", "pos": "İsim" },
+    "اهْتَزَّتْ": { "arabic": "اهْتَزَّ", "tr": "sarsıldı, sallandı", "root": "ه-ز-ز", "pos": "Fiil (Mazi)" },
+    "تَهْدِيدٍ": { "arabic": "تَهْدِيد", "tr": "tehdit, gözdağı", "root": "ه-د-د", "pos": "Mastar" },
+    "يَغْلِبُنِي": { "arabic": "غَلَبَ / يَغْلِبُ", "tr": "beni yener", "root": "غ-ل-ب", "pos": "Fiil (Muzari)" },
+    "بِخُبْثٍ": { "arabic": "خُبْث", "tr": "hinlikle, kötülükle", "root": "خ-ب-ث", "pos": "İsim" },
+    "جَمَلًا": { "arabic": "جَمَل", "tr": "deve", "root": "ج-م-ل", "pos": "İsim" },
+    "حَبْلًا": { "arabic": "حَبْل", "tr": "ip, halat", "root": "ح-ب-ل", "pos": "İsim" },
+    "يَجُرُّهُ": { "arabic": "جَرَّ / يَجُرُّ", "tr": "onu çeker", "root": "ج-ر-ر", "pos": "Fiil (Muzari)" },
+    "يَخْضَعُ": { "arabic": "خَضَعَ / يَخْضَعُ", "tr": "boyun eğer", "root": "خ-ض-ع", "pos": "Fiil (Muzari)" },
+    "ضَخْمًا": { "arabic": "ضَخْم", "tr": "iri, dev, kocaman", "root": "ض-خ-م", "pos": "Sıfat" },
+    "تَتَسَرَّعْ": { "arabic": "تَسَرَّعَ", "tr": "acele etme", "root": "س-ر-ع", "pos": "Fiil (Muzari)" },
+    "بِضَاعَتَهُ": { "arabic": "بِضَاعَة", "tr": "malını, yükünü", "root": "ب-ض-ع", "pos": "İsim" },
+    "يَتَنَزَّهُ": { "arabic": "تَنَزَّهَ / يَتَنَزَّهُ", "tr": "gezintiye çıkar", "root": "ن-ز-ه", "pos": "Fiil (Muzari)" },
+    "أَبْصَرَا": { "arabic": "أَبْصَرَ", "tr": "ikisi gördü", "root": "ب-ص-ر", "pos": "Fiil (Mazi)" },
+    "يَشْوِي": { "arabic": "شَوَى / يَشْوِي", "tr": "kızartıyor, ızgara yapıyor", "root": "ش-و-ي", "pos": "Fiil (Muzari)" },
+    "أَرْنَبًا": { "arabic": "أَرْنَب", "tr": "tavşan", "root": "أ-ر-ن-ب", "pos": "İsim" },
+    "يُصَارِعَهُ": { "arabic": "صَارَعَ / يُصَارِعُ", "tr": "onunla güreşsin", "root": "ص-ر-ع", "pos": "Fiil (Muzari)" },
+    "غَلِيظَةً": { "arabic": "غَلِيظ", "tr": "kalın, kaba", "root": "غ-ل-ظ", "pos": "Sıfat" },
+    "مُشْتَعِلَةً": { "arabic": "مُشْتَعِل", "tr": "tutuşmuş, yanan", "root": "ش-ع-ل", "pos": "İsm-i Fâil" },
+    "تَحْرِقُ": { "arabic": "حَرَقَ / يَحْرِقُ", "tr": "yakıyor", "root": "ح-ر-ق", "pos": "Fiil (Muzari)" },
+    "تُسَوِّدُهُ": { "arabic": "سَوَّدَ / يُسَوِّدُ", "tr": "onu karartıyor", "root": "س-و-د", "pos": "Fiil (Muzari)" },
+    "يَصْرُخُ": { "arabic": "صَرَخَ / يَصْرُخُ", "tr": "çığlık atıyor, bağırıyor", "root": "ص-ر-خ", "pos": "Fiil (Muzari)" },
+    "يَفُكُّ": { "arabic": "فَكَّ / يَفُكُّ", "tr": "çözüyor", "root": "ف-ك-ك", "pos": "Fiil (Muzari)" },
+    "الْحُرُوقُ": { "arabic": "حَرْق / حُرُوق", "tr": "yanıklar, yanık izleri", "root": "ح-ر-ق", "pos": "İsim (Çoğul)" }
+  },
+  "flashcards": [
+    { "id": "fc-1", "arabic": "مُخَطَّطٌ وَمُنَقَّطٌ", "turkish": "çizgili ve benekli", "root": "خ-ط-ط", "pos": "Sıfat" },
+    { "id": "fc-2", "arabic": "اهْتَزَّتِ الشَّجَرَةُ", "turkish": "ağaç sarsıldı", "root": "ه-ز-ز", "pos": "Fiil Cümlesi" },
+    { "id": "fc-3", "arabic": "نَظْرَةُ تَهْدِيدٍ", "turkish": "tehdit bakışı", "root": "ه-د-د", "pos": "İsim Tamlaması" },
+    { "id": "fc-4", "arabic": "فِيلٌ ضَخْمٌ", "turkish": "kocaman fil", "root": "ض-خ-م", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-5", "arabic": "لَا تَتَسَرَّعْ", "turkish": "acele etme", "root": "س-ر-ع", "pos": "Nehiy" },
+    { "id": "fc-6", "arabic": "يَشْوِي أَرْنَبًا", "turkish": "tavşan kızartıyor", "root": "ش-و-ي", "pos": "Fiil Cümlesi" },
+    { "id": "fc-7", "arabic": "يُصَارِعُ", "turkish": "güreşiyor, mücadele ediyor", "root": "ص-ر-ع", "pos": "Fiil (Muzari)" },
+    { "id": "fc-8", "arabic": "عَصًا مُشْتَعِلَةٌ", "turkish": "yanan sopa", "root": "ش-ع-ل", "pos": "Sıfat Tamlaması" },
+    { "id": "fc-9", "arabic": "يَفُكُّ الْحَبْلَ", "turkish": "ipi çözüyor", "root": "ف-ك-ك", "pos": "Fiil Cümlesi" },
+    { "id": "fc-10", "arabic": "الْحُرُوقُ", "turkish": "yanık izleri", "root": "ح-ر-ق", "pos": "İsim (Çoğul)" }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "questionTr": "Kaplan kurda gücünü nasıl gösterdi?",
+      "questionAr": "كَيْفَ أَظْهَرَ النَّمِرُ قُوَّتَهُ لِلذِّئْبِ؟",
+      "options": [
+        "ضَرَبَ الشَّجَرَةَ ضَرْبَةً شَدِيدَةً فَسَقَطَتْ أَوْرَاقُهَا",
+        "سَبَحَ فِي التُّرْعَةِ",
+        "رَكِبَ الْجَمَلَ",
+        "حَمَلَ الْفِيلَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«وَضَرَبَ الشَّجَرَةَ ضَرْبَةً شَدِيدَةً، فَاهْتَزَّتِ الشَّجَرَةُ وَسَقَطَتْ أَوْرَاقُهَا» — Ağaca şiddetle vurup yapraklarını döktü."
+    },
+    {
+      "id": "q-2",
+      "questionTr": "Kaplan kocaman fili görünce ne söyledi?",
+      "questionAr": "مَاذَا قَالَ النَّمِرُ لَمَّا رَأَى الْفِيلَ؟",
+      "options": [
+        "لَا بُدَّ أَنْ يَكُونَ هُوَ الرَّجُلَ، لَكِنِّي أَقْوَى مِنْهُ",
+        "مَا أَضْعَفَهُ",
+        "هَذَا جَمَلٌ كَبِيرٌ",
+        "أَنَا خَائِفٌ مِنْهُ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "«لَا بُدَّ أَنْ يَكُونَ هُوَ الرَّجُلَ... لَكِنِّي أَقْوَى مِنْهُ!» — Fili insan sandı ama yine kendisinin daha güçlü olduğunu söyledi."
+    },
+    {
+      "id": "q-3",
+      "questionTr": "Cümleyi tamamlayın: Kaplan ve kurt sonunda ne yapan bir adam gördüler?",
+      "questionAr": "أَكْمِلْ: أَبْصَرَا رَجُلًا يَشْوِي ........... لِيَأْكُلَهُ.",
+      "options": ["أَرْنَبًا", "بَطَّةً", "فَأْرًا", "عُصْفُورًا"],
+      "correctIndex": 0,
+      "explanationTr": "«أَبْصَرَا رَجُلًا يَشْوِي أَرْنَبًا لِيَأْكُلَهُ» — Yemek için tavşan kızartan bir adam gördüler."
+    },
+    {
+      "id": "q-4",
+      "questionTr": "Adam kaplanı nasıl yendi?",
+      "questionAr": "كَيْفَ غَلَبَ الرَّجُلُ النَّمِرَ؟",
+      "options": [
+        "بِحِيلَةٍ؛ رَبَطَهُ فِي الشَّجَرَةِ ثُمَّ ضَرَبَهُ بِعَصًا مُشْتَعِلَةٍ",
+        "هَرَبَ مِنْهُ إِلَى الْبَيْتِ",
+        "نَادَى الْفِيلَ لِيُسَاعِدَهُ",
+        "أَعْطَاهُ الْأَرْنَبَ"
+      ],
+      "correctIndex": 0,
+      "explanationTr": "Gücümü evde unuttum bahanesiyle kaplanı ağaca bağladı, sonra yanan sopayla vurarak ona unutulmaz bir ders verdi."
+    },
+    {
+      "id": "q-5",
+      "questionTr": "Kurt hikâyenin sonunda kaplanın derisindeki yanık izleri hakkında ne dedi?",
+      "questionAr": "مَاذَا قَالَ الذِّئْبُ عَنِ الْحُرُوقِ فِي جِلْدِ النَّمِرِ؟",
+      "options": [
+        "سَتَزُولُ غَدًا",
+        "سَتَبْقَى تُذَكِّرُكَ بِقُوَّةِ الرَّجُلِ",
+        "إِنَّهَا مِنْ أَوْرَاقِ الشَّجَرَةِ",
+        "لَا أَحَدَ سَيَرَاهَا"
+      ],
+      "correctIndex": 1,
+      "explanationTr": "«وَسَتَبْقَى الْحُرُوقُ فِي جِلْدِكَ تُذَكِّرُكَ بِقُوَّتِهِ!» — Derindeki yanık izleri sana onun gücünü hep hatırlatacak."
+    }
+  ]
+}

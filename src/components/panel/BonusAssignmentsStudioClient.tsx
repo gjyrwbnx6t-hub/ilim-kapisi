@@ -501,10 +501,14 @@ function SubmissionReviewCard({
  */
 function StudentPreviewBody({
   draft,
+  quizCorrectOverrides,
+  onQuizCorrectChange,
   fillAnswerOverrides,
   onFillAnswerChange,
 }: {
   draft: SmartParsedBonusAssignment;
+  quizCorrectOverrides?: Record<number, number>;
+  onQuizCorrectChange?: (qIdx: number, optIdx: number) => void;
   fillAnswerOverrides?: Record<number, string>;
   onFillAnswerChange?: (idx: number, val: string) => void;
 }) {
@@ -512,47 +516,71 @@ function StudentPreviewBody({
     const questions = (draft.content as BonusQuizContent).questions ?? [];
     return (
       <div className="space-y-2.5">
-        {questions.map((q, qIdx) => (
-          <div
-            key={q.id}
-            className="space-y-1.5 rounded-2xl border border-[#E7DCC7] bg-white p-3"
-          >
-            <p className="text-xs font-black text-ink sm:text-sm">
-              {qIdx + 1}. {q.question}
-            </p>
-            <div className="grid gap-1.5 sm:grid-cols-2">
-              {q.options.map((opt, oIdx) => {
-                const isCorrect = oIdx === q.correctIndex;
-                return (
-                  <div
-                    key={oIdx}
-                    className={`flex items-center gap-2 rounded-xl border px-2.5 py-1.5 text-xs font-bold ${
-                      isCorrect
-                        ? "border-emerald-400 bg-emerald-50 text-emerald-900"
-                        : "border-cream-border bg-surface text-ink"
-                    }`}
-                  >
-                    <span
-                      className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-black ${
+        {questions.map((q, qIdx) => {
+          const activeCorrect =
+            quizCorrectOverrides && qIdx in quizCorrectOverrides
+              ? quizCorrectOverrides[qIdx]
+              : q.correctIndex;
+          return (
+            <div
+              key={q.id}
+              className="min-w-0 space-y-2 rounded-2xl border border-[#E7DCC7] bg-white p-3"
+            >
+              <p className="break-words text-xs font-black leading-relaxed text-ink sm:text-sm">
+                {qIdx + 1}. {q.question}
+              </p>
+              <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                {q.options.map((opt, oIdx) => {
+                  const isCorrect = oIdx === activeCorrect;
+                  const optIsAr = /[\u0600-\u06FF]/.test(opt) && !/[çğıöşüÇĞİÖŞÜ]/.test(opt);
+                  return (
+                    <button
+                      key={oIdx}
+                      type="button"
+                      onClick={() => onQuizCorrectChange?.(qIdx, oIdx)}
+                      title="Doğru şık olarak işaretlemek için tıkla"
+                      className={`flex w-full min-w-0 items-center gap-2 rounded-xl border px-2.5 py-2 text-left text-xs font-bold transition-colors ${
                         isCorrect
-                          ? "bg-emerald-600 text-white"
-                          : "bg-white text-slate-600"
+                          ? "border-emerald-400 bg-emerald-50 text-emerald-900"
+                          : "border-cream-border bg-surface text-ink hover:border-primary/40"
                       }`}
                     >
-                      {String.fromCharCode(65 + oIdx)}
-                    </span>
-                    <span className="truncate">{opt}</span>
-                  </div>
-                );
-              })}
+                      <span
+                        className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-black ${
+                          isCorrect
+                            ? "bg-emerald-600 text-white"
+                            : "bg-white text-slate-600"
+                        }`}
+                      >
+                        {String.fromCharCode(65 + oIdx)}
+                      </span>
+                      <span
+                        dir={optIsAr ? "rtl" : "ltr"}
+                        className={`min-w-0 flex-1 break-words whitespace-normal ${
+                          optIsAr ? "font-arabic text-right text-base leading-snug" : ""
+                        }`}
+                      >
+                        {opt}
+                      </span>
+                      {isCorrect && (
+                        <Check
+                          className="h-3.5 w-3.5 shrink-0 text-emerald-600"
+                          strokeWidth={3}
+                          aria-hidden="true"
+                        />
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+              {q.explanation && (
+                <p className="break-words rounded-lg bg-primary-light/50 px-2.5 py-1.5 text-[11px] font-medium text-primary">
+                  Açıklama: {q.explanation}
+                </p>
+              )}
             </div>
-            {q.explanation && (
-              <p className="rounded-lg bg-primary-light/50 px-2.5 py-1 text-[11px] font-medium text-primary">
-                Açıklama: {q.explanation}
-              </p>
-            )}
-          </div>
-        ))}
+          );
+        })}
       </div>
     );
   }
@@ -593,36 +621,48 @@ function StudentPreviewBody({
 
   if (draft.assignmentType === "fill_irab") {
     const content = draft.content as BonusFillIrabContent;
+    const hasPassage = Boolean(content.passageAr?.trim());
     return (
       <div className="space-y-2.5">
-        <div className="rounded-2xl border border-[#E7DCC7] bg-white p-4">
-          {content.instruction && (
-            <p className="mb-1.5 text-[11px] font-bold text-primary">
-              {content.instruction}
-            </p>
-          )}
-          <p
-            dir="rtl"
-            className="font-arabic whitespace-pre-wrap text-right text-xl font-bold leading-loose text-ink"
-          >
-            {content.passageAr}
-          </p>
-        </div>
+        {(hasPassage || content.instruction) && (
+          <div className="rounded-2xl border border-[#E7DCC7] bg-white p-4">
+            {content.instruction && (
+              <p className={`text-[11px] font-bold text-primary ${hasPassage ? "mb-1.5" : ""}`}>
+                {content.instruction}
+              </p>
+            )}
+            {hasPassage && (
+              <p
+                dir="rtl"
+                className="font-arabic whitespace-pre-wrap text-right text-xl font-bold leading-loose text-ink"
+              >
+                {content.passageAr}
+              </p>
+            )}
+          </div>
+        )}
         <div className="space-y-1.5">
           {content.items.map((it, i) => {
             const currentAns =
               fillAnswerOverrides && i in fillAnswerOverrides
                 ? fillAnswerOverrides[i]
                 : (getFillIrabExpectedAnswer(it) ?? "");
+            const promptIsAr =
+              /[\u0600-\u06FF]/.test(it.prompt) && !/[çğıöşüÇĞİÖŞÜ]/.test(it.prompt);
             return (
               <div
                 key={it.id}
                 className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#E7DCC7] bg-white px-3 py-2 text-xs"
               >
-                <span className="font-bold text-ink">
+                <span
+                  dir={promptIsAr ? "rtl" : "ltr"}
+                  className={`min-w-0 flex-1 break-words font-bold text-ink ${
+                    promptIsAr ? "font-arabic text-right text-base" : ""
+                  }`}
+                >
                   {i + 1}. {it.prompt}
                 </span>
-                <div className="flex items-center gap-1.5">
+                <div className="flex shrink-0 items-center gap-1.5">
                   <span className="text-[10px] font-bold text-surface-muted">
                     Doğru cevap:
                   </span>
@@ -707,9 +747,13 @@ export default function BonusAssignmentsStudioClient({
 
   // ---- TEK AKILLI YAPIŞTIRMA KUTUSU + ÖNİZLEME STATE ----
   const [rawPaste, setRawPaste] = useState("");
+  const [forcedType, setForcedType] = useState<BonusAssignmentType | null>(null);
   const [titleOverride, setTitleOverride] = useState<string | null>(null);
   const [descOverride, setDescOverride] = useState<string | null>(null);
   const [xpOverride, setXpOverride] = useState<number | null>(null);
+  const [quizCorrectOverrides, setQuizCorrectOverrides] = useState<
+    Record<number, number>
+  >({});
   const [fillAnswerOverrides, setFillAnswerOverrides] = useState<
     Record<number, string>
   >({});
@@ -723,23 +767,37 @@ export default function BonusAssignmentsStudioClient({
     text: string;
   } | null>(null);
 
-  const smartResult = useMemo(() => parseSmartBonusAssignment(rawPaste), [rawPaste]);
+  const smartResult = useMemo(
+    () => parseSmartBonusAssignment(rawPaste, forcedType),
+    [forcedType, rawPaste],
+  );
   const parsedDraft = smartResult.parsed;
 
   const finalContent = useMemo<BonusAssignmentContent | null>(() => {
     if (!parsedDraft) return null;
-    if (parsedDraft.assignmentType !== "fill_irab") return parsedDraft.content;
-    const fc = parsedDraft.content as BonusFillIrabContent;
-    const items = (fc.items ?? []).map((item, idx) => {
-      if (!(idx in fillAnswerOverrides)) return item;
-      const trimmed = fillAnswerOverrides[idx].trim();
-      return {
-        ...item,
-        expectedAnswer: trimmed || undefined,
-      };
-    });
-    return { ...fc, items } satisfies BonusFillIrabContent;
-  }, [fillAnswerOverrides, parsedDraft]);
+    if (parsedDraft.assignmentType === "quiz") {
+      const qc = parsedDraft.content as BonusQuizContent;
+      const questions = (qc.questions ?? []).map((q, qIdx) =>
+        qIdx in quizCorrectOverrides
+          ? { ...q, correctIndex: quizCorrectOverrides[qIdx] }
+          : q,
+      );
+      return { questions } satisfies BonusQuizContent;
+    }
+    if (parsedDraft.assignmentType === "fill_irab") {
+      const fc = parsedDraft.content as BonusFillIrabContent;
+      const items = (fc.items ?? []).map((item, idx) => {
+        if (!(idx in fillAnswerOverrides)) return item;
+        const trimmed = fillAnswerOverrides[idx].trim();
+        return {
+          ...item,
+          expectedAnswer: trimmed || undefined,
+        };
+      });
+      return { ...fc, items } satisfies BonusFillIrabContent;
+    }
+    return parsedDraft.content;
+  }, [fillAnswerOverrides, parsedDraft, quizCorrectOverrides]);
 
   const draftIsAutoGraded = useMemo(
     () =>
@@ -759,9 +817,21 @@ export default function BonusAssignmentsStudioClient({
 
   const handlePasteChange = (nextText: string) => {
     setRawPaste(nextText);
+    setForcedType(null);
     setTitleOverride(null);
     setDescOverride(null);
     setXpOverride(null);
+    setQuizCorrectOverrides({});
+    setFillAnswerOverrides({});
+    setFormMsg(null);
+  };
+
+  const handleSwitchDetectedType = (nextType: BonusAssignmentType) => {
+    setForcedType(nextType);
+    setTitleOverride(null);
+    setDescOverride(null);
+    setXpOverride(null);
+    setQuizCorrectOverrides({});
     setFillAnswerOverrides({});
     setFormMsg(null);
   };
@@ -821,9 +891,11 @@ export default function BonusAssignmentsStudioClient({
         text: `"${finalTitle.trim()}" yayınlandı! Öğrencilerin ana sayfasındaki parlayan görev butonunda hemen görünecektir.`,
       });
       setRawPaste("");
+      setForcedType(null);
       setTitleOverride(null);
       setDescOverride(null);
       setXpOverride(null);
+      setQuizCorrectOverrides({});
       setFillAnswerOverrides({});
       setTweakOpen(false);
       router.refresh();
@@ -1019,6 +1091,44 @@ export default function BonusAssignmentsStudioClient({
             />
           </section>
 
+          {/* Tek Tıkla Tür Değiştirici (Algılanan tür istenenden farklıysa) */}
+          {rawPaste.trim().length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5 rounded-2xl border border-cream-border bg-white px-3.5 py-2.5 shadow-2xs">
+              <span className="text-[11px] font-extrabold text-surface-muted">
+                Algılanan tür:
+              </span>
+              {(
+                Object.keys(BONUS_ASSIGNMENT_TYPE_META) as BonusAssignmentType[]
+              ).map((t) => {
+                const Icon = TYPE_ICONS[t];
+                const isActive =
+                  (forcedType ?? parsedDraft?.assignmentType) === t;
+                return (
+                  <button
+                    key={t}
+                    type="button"
+                    onClick={() => handleSwitchDetectedType(t)}
+                    aria-pressed={isActive}
+                    className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-bold transition-colors ${
+                      isActive
+                        ? "border-primary bg-primary text-white shadow-2xs"
+                        : "border-cream-border bg-surface text-ink hover:border-primary hover:text-primary"
+                    }`}
+                  >
+                    <Icon className="h-3 w-3" aria-hidden="true" />
+                    {BONUS_ASSIGNMENT_TYPE_META[t].shortLabel}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
+          {smartResult.error && !parsedDraft && (
+            <div className="rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs font-bold text-amber-950">
+              {smartResult.error}
+            </div>
+          )}
+
           {/* Canlı Önizleme ve Tek Tıkla Yayınlama Kartı */}
           {parsedDraft && (
             <section className="overflow-hidden rounded-3xl border-2 border-[#E5A93C] bg-[#FAF6EE] shadow-md">
@@ -1112,8 +1222,21 @@ export default function BonusAssignmentsStudioClient({
                   )}
                 </div>
 
+                {/* Quiz'de cevap anahtarı eksikse tek tıkla işaretleme hatırlatması */}
+                {parsedDraft.assignmentType === "quiz" &&
+                  (parsedDraft.missingAnswerCount ?? 0) > 0 && (
+                    <div className="flex items-start gap-2 rounded-xl border border-amber-300 bg-amber-50 px-3.5 py-2 text-xs font-bold text-amber-950">
+                      <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
+                      <span>
+                        {parsedDraft.missingAnswerCount} soruda doğru şık metinde
+                        işaretli değildi (varsayılan A seçildi). Aşağıdaki önizlemede
+                        doğru şıkkın üzerine dokunarak tek tıkla düzeltebilirsiniz.
+                      </span>
+                    </div>
+                  )}
+
                 {/* Birebir Öğrenci Önizleme İçeriği */}
-                <div>
+                <div className="min-w-0">
                   {finalDescription && (
                     <p className="mb-2.5 rounded-xl border border-[#E7DCC7] bg-white px-3.5 py-2 text-xs font-medium text-surface-muted">
                       {finalDescription}
@@ -1121,6 +1244,13 @@ export default function BonusAssignmentsStudioClient({
                   )}
                   <StudentPreviewBody
                     draft={parsedDraft}
+                    quizCorrectOverrides={quizCorrectOverrides}
+                    onQuizCorrectChange={(qIdx, optIdx) =>
+                      setQuizCorrectOverrides((prev) => ({
+                        ...prev,
+                        [qIdx]: optIdx,
+                      }))
+                    }
                     fillAnswerOverrides={fillAnswerOverrides}
                     onFillAnswerChange={(idx, val) =>
                       setFillAnswerOverrides((prev) => ({ ...prev, [idx]: val }))
