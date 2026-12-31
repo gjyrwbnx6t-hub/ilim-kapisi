@@ -22,7 +22,6 @@ import {
   Settings,
   Snowflake,
   Sparkles,
-  Star,
   Target,
   Trophy,
   User,
@@ -485,31 +484,52 @@ export default function HomeGameLobby({ data }: { data: HomeLobbyData }) {
           </div>
           </div>
 
-          {/* Alt Yuvarlak Aksiyon Satırı: Sol (Ayarlar) ↔ Sağ (Günlük Bonus Ödev Yıldızı) */}
-          <div className="flex items-center justify-between px-0.5 pt-0.5">
+          {/* Alt Yuvarlak Aksiyon Satırı: Sol (Ayarlar + Bonus Ödev) ↔ Sağ (Harita) */}
+          <div className="pointer-events-none -mb-11 flex items-start justify-between px-0.5 pt-0.5 sm:-mb-12">
+            {/* Sol Dikey Küme: Ayarlar ve hemen altında Günlük Bonus Ödevler */}
+            <div className="pointer-events-auto flex flex-col items-center gap-2">
+              <Link
+                href="/ayarlar"
+                aria-label={isAr ? "الإعدادات" : "Ayarlar"}
+                title={isAr ? "الإعدادات" : "Ayarlar"}
+                className="group relative z-20 inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#A8CBEF] bg-gradient-to-br from-[#3B7FC6] via-[#1D4E89] to-[#123158] text-[#FAF6EE] shadow-[0_4px_14px_rgba(29,78,137,0.35),0_2px_0_#0F2A4A,inset_0_1px_0_rgba(255,255,255,0.45)] transition-transform duration-200 hover:scale-105 hover:brightness-110 active:scale-95 sm:h-12 sm:w-12"
+              >
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_30%_25%,rgba(255,255,255,0.45),transparent_58%)]"
+                />
+                <Settings
+                  className="relative z-10 h-5 w-5 text-[#FAF6EE] transition-transform duration-300 group-hover:rotate-45"
+                  strokeWidth={2.2}
+                  aria-hidden="true"
+                />
+              </Link>
+
+              <BonusAssignmentsWidget
+                isAuthed={data.isAuthed}
+                isTeacher={data.isTeacher}
+                isAr={isAr}
+                inline
+              />
+            </div>
+
+            {/* Sağ: Harita Butonu */}
             <Link
-              href="/ayarlar"
-              aria-label={isAr ? "الإعدادات" : "Ayarlar"}
-              title={isAr ? "الإعدادات" : "Ayarlar"}
-              className="group relative inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#A8CBEF] bg-gradient-to-br from-[#3B7FC6] via-[#1D4E89] to-[#123158] text-[#FAF6EE] shadow-[0_4px_14px_rgba(29,78,137,0.35),0_2px_0_#0F2A4A,inset_0_1px_0_rgba(255,255,255,0.45)] transition-transform duration-200 hover:scale-105 hover:brightness-110 active:scale-95 sm:h-12 sm:w-12"
+              href="/harita"
+              aria-label={isAr ? "الخريطة" : "Harita"}
+              title={isAr ? "الخريطة" : "Harita"}
+              className="pointer-events-auto group relative z-20 inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#F4CC76] bg-gradient-to-br from-[#3B7FC6] via-[#1D4E89] to-[#123158] text-[#FAF6EE] shadow-[0_4px_14px_rgba(29,78,137,0.35),0_2px_0_#0F2A4A,inset_0_1px_0_rgba(255,255,255,0.45)] transition-transform duration-200 hover:scale-105 hover:brightness-110 active:scale-95 sm:h-12 sm:w-12"
             >
               <span
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_30%_25%,rgba(255,255,255,0.45),transparent_58%)]"
               />
-              <Settings
-                className="relative z-10 h-5 w-5 text-[#FAF6EE] transition-transform duration-300 group-hover:rotate-45"
+              <MapIcon
+                className="relative z-10 h-5 w-5 text-[#FFF6DC] transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-110"
                 strokeWidth={2.2}
                 aria-hidden="true"
               />
             </Link>
-
-            <BonusAssignmentsWidget
-              isAuthed={data.isAuthed}
-              isTeacher={data.isTeacher}
-              isAr={isAr}
-              inline
-            />
           </div>
         </section>
 

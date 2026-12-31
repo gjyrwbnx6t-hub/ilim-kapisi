@@ -304,7 +304,7 @@ export default function BonusAssignmentsWidget({
       aria-expanded={open}
       aria-label={isAr ? "المهام الإضافية اليومية" : "Günlük Bonus Ödevler"}
       title={isAr ? "المهام الإضافية اليومية" : "Günlük Bonus Ödevler"}
-      className="bonus-orb-btn group relative inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#FFF1C2] bg-gradient-to-br from-[#FFF4C8] via-[#F2BE48] to-[#D48D1E] text-[#0F2A4A] transition-transform duration-200 hover:scale-105 active:scale-95 sm:h-12 sm:w-12"
+      className="bonus-orb-btn group relative z-20 inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#FFF1C2] bg-gradient-to-br from-[#FFF4C8] via-[#F2BE48] to-[#D48D1E] text-[#0F2A4A] transition-transform duration-200 hover:scale-105 active:scale-95 sm:h-12 sm:w-12"
     >
       {/* Dışa doğru yumuşak ışık halesi */}
       <span

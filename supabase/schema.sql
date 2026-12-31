@@ -1379,6 +1379,33 @@ create policy "ezber_records_own_update"
   with check (auth.uid() = user_id);
 
 -- ============================================================
+-- 7c. İman Kalesi Haritası (Farz, Vacip, Sünnet, Edep Surları & Kuleler)
+-- ============================================================
+create table if not exists public.fortress_records (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  data jsonb not null default '{}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+
+alter table public.fortress_records enable row level security;
+
+drop policy if exists "fortress_records_own_select" on public.fortress_records;
+create policy "fortress_records_own_select"
+  on public.fortress_records for select
+  using (auth.uid() = user_id);
+
+drop policy if exists "fortress_records_own_insert" on public.fortress_records;
+create policy "fortress_records_own_insert"
+  on public.fortress_records for insert
+  with check (auth.uid() = user_id);
+
+drop policy if exists "fortress_records_own_update" on public.fortress_records;
+create policy "fortress_records_own_update"
+  on public.fortress_records for update
+  using (auth.uid() = user_id)
+  with check (auth.uid() = user_id);
+
+-- ============================================================
 -- 8. Öğretmen atama (elle) - ihtiyaç oldukça çalıştırın
 -- ============================================================
 -- Bir kullanıcıyı öğretmen yapmak için (e-postasını yazın):
