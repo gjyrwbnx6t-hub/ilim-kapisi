@@ -453,12 +453,58 @@
     animation: bonusPanelExpand 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
   }
 
+  /* Kur'an Ezberi çentik + 5. çapraz parlama + yıldız doğuş animasyonları */
+  @keyframes quran-star-pop {
+    0% {
+      transform: scale(0.3) rotate(-25deg);
+      opacity: 0;
+    }
+    65% {
+      transform: scale(1.25) rotate(8deg);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1) rotate(0deg);
+      opacity: 1;
+    }
+  }
+
+  @keyframes quran-tally-slash {
+    0% {
+      stroke-dashoffset: 38;
+      opacity: 1;
+    }
+    55% {
+      stroke-dashoffset: 0;
+      opacity: 1;
+    }
+    100% {
+      stroke-dashoffset: 0;
+      opacity: 0;
+    }
+  }
+
+  .quran-star-pop {
+    animation: quran-star-pop 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .quran-tally-slash {
+    stroke-dasharray: 38;
+    animation: quran-tally-slash 0.38s ease-out forwards;
+  }
+
+  html.theme-dark .quran-watermark-num {
+    color: rgba(245, 239, 228, 0.2);
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .mindmap-enter-forward,
     .mindmap-enter-back,
     .bonus-orb-btn,
     .bonus-orb-halo,
-    .bonus-panel-expand {
+    .bonus-panel-expand,
+    .quran-star-pop,
+    .quran-tally-slash {
       animation: none;
     }
   }

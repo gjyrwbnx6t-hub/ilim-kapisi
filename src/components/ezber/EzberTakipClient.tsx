@@ -14,7 +14,6 @@ import {
   type EzberReadingMode,
   type EzberStore,
   type EzberTextDocument,
-  type QuranPageStatus,
   type SectionMemStatus,
 } from "@/lib/ezber-types";
 
@@ -251,56 +250,79 @@ export default function EzberTakipClient() {
     [updateStore],
   );
 
-  // Kur'an 606 sayfa aksiyonları
-  const handleSetQuranPage = useCallback(
-    (page: number, status: QuranPageStatus) => {
-      if (page < 1 || page > QURAN_TOTAL_PAGES) return;
-      updateStore((prev) => {
-        const key = String(page);
-        const nextPages = { ...prev.quranPages };
-        if (status === "empty") {
-          delete nextPages[key];
-        } else {
-          nextPages[key] = status;
-        }
-        return {
-          ...prev,
-          quranPages: nextPages,
-        };
-      });
-    },
-    [updateStore],
-  );
-
-  const handleSetQuranRange = useCallback(
-    (from: number, to: number, status: QuranPageStatus) => {
-      updateStore((prev) => {
-        const nextPages = { ...prev.quranPages };
-        for (let p = Math.max(1, from); p <= Math.min(QURAN_TOTAL_PAGES, to); p++) {
-          const key = String(p);
-          if (status === "empty") delete nextPages[key];
-          else nextPages[key] = status;
-        }
-        return {
-          ...prev,
-          quranPages: nextPages,
-        };
-      });
-    },
-    [updateStore],
-  );
-
+  // Kur'an 606 sayfa çentik / yıldız aksiyonları
   const handleAdjustQuranReview = useCallback(
     (page: number, delta: number) => {
       if (page < 1 || page > QURAN_TOTAL_PAGES) return;
       updateStore((prev) => {
         const key = String(page);
-        const nextVal = Math.max(0, (prev.quranPageReviews[key] ?? 0) + delta);
+        const current = prev.quranPageReviews[key] ?? 0;
+        const nextVal = Math.max(0, current + delta);
         const nextRevs = { ...prev.quranPageReviews };
-        if (nextVal <= 0) delete nextRevs[key];
-        else nextRevs[key] = nextVal;
+        const nextPages = { ...prev.quranPages };
+        if (nextVal <= 0) {
+          delete nextRevs[key];
+          delete nextPages[key];
+        } else {
+          nextRevs[key] = nextVal;
+          nextPages[key] = nextVal >= 5 ? "solid" : "memorized";
+        }
         return {
           ...prev,
+          quranPages: nextPages,
+          quranPageReviews: nextRevs,
+        };
+      });
+    },
+    [updateStore],
+  );
+
+  const handleResetQuranPage = useCallback(
+    (page: number) => {
+      if (page < 1 || page > QURAN_TOTAL_PAGES) return;
+      updateStore((prev) => {
+        const key = String(page);
+        const nextRevs = { ...prev.quranPageReviews };
+        const nextPages = { ...prev.quranPages };
+        delete nextRevs[key];
+        delete nextPages[key];
+        return {
+          ...prev,
+          quranPages: nextPages,
+          quranPageReviews: nextRevs,
+        };
+      });
+    },
+    [updateStore],
+  );
+
+  const handleBatchQuranReview = useCallback(
+    (from: number, to: number, mode: "add" | "subtract" | "reset", amount = 1) => {
+      const start = Math.max(1, Math.min(from, to));
+      const end = Math.min(QURAN_TOTAL_PAGES, Math.max(from, to));
+      updateStore((prev) => {
+        const nextRevs = { ...prev.quranPageReviews };
+        const nextPages = { ...prev.quranPages };
+        for (let p = start; p <= end; p++) {
+          const key = String(p);
+          const cur = nextRevs[key] ?? 0;
+          const nextVal =
+            mode === "reset"
+              ? 0
+              : mode === "add"
+                ? cur + amount
+                : Math.max(0, cur - amount);
+          if (nextVal <= 0) {
+            delete nextRevs[key];
+            delete nextPages[key];
+          } else {
+            nextRevs[key] = nextVal;
+            nextPages[key] = nextVal >= 5 ? "solid" : "memorized";
+          }
+        }
+        return {
+          ...prev,
+          quranPages: nextPages,
           quranPageReviews: nextRevs,
         };
       });
@@ -313,13 +335,13 @@ export default function EzberTakipClient() {
     [store.customTexts],
   );
 
-  const quranDoneCount = useMemo(
-    () =>
-      Object.values(store.quranPages).filter(
-        (st) => st === "memorized" || st === "solid",
-      ).length,
-    [store.quranPages],
-  );
+  const quranDoneCount = useMemo(() => {
+    let count = 0;
+    for (const val of Object.values(store.quranPageReviews)) {
+      if (val > 0) count += 1;
+    }
+    return count;
+  }, [store.quranPageReviews]);
 
   return (
     <div className="mx-auto w-full max-w-4xl flex-1 px-2.5 pb-10 pt-4 sm:px-5 sm:pt-6">
@@ -335,7 +357,7 @@ export default function EzberTakipClient() {
                 Ezber Takip
               </h1>
               <p className="text-xs font-semibold text-[#5B6B7C]">
-                İlmî metin tekrarları ve 606 sayfalık Kur’ân-ı Kerîm hıfz çizelgesi
+                İlmî metin tekrarları ve 604 sayfalık Medine Mushafı hıfz çizelgesi
               </p>
             </div>
           </div>
@@ -395,7 +417,7 @@ export default function EzberTakipClient() {
                   : "bg-[#EAE0CE] text-[#5B6B7C]"
               }`}
             >
-              {quranDoneCount}/606
+              {quranDoneCount}/{QURAN_TOTAL_PAGES}
             </span>
           </button>
         </div>
@@ -418,11 +440,10 @@ export default function EzberTakipClient() {
         />
       ) : (
         <QuranGridPanel
-          pages={store.quranPages}
           pageReviews={store.quranPageReviews}
-          onSetPageStatus={handleSetQuranPage}
-          onSetPageRange={handleSetQuranRange}
           onAdjustPageReview={handleAdjustQuranReview}
+          onResetPageReview={handleResetQuranPage}
+          onBatchPageReview={handleBatchQuranReview}
         />
       )}
     </div>

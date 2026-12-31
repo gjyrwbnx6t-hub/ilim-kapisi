@@ -1,4 +1,4 @@
-export const QURAN_TOTAL_PAGES = 606;
+export const QURAN_TOTAL_PAGES = 604;
 export const QURAN_PAGES_PER_ROW = 20;
 
 export type EzberTextCategory =
@@ -62,9 +62,9 @@ export interface EzberStore {
   hiddenTextIds: string[];
   /** Metin okuma modu: kaydırmalı (scroll) veya sayfa geçişli (paged) */
   readingMode: EzberReadingMode;
-  /** Sayfa numarası ("1" .. "606") -> durum */
+  /** Sayfa numarası ("1" .. "604", Medine Mushafı) -> durum */
   quranPages: Record<string, Exclude<QuranPageStatus, "empty">>;
-  /** Sayfa numarası ("1" .. "606") -> tekrar sayısı */
+  /** Sayfa numarası ("1" .. "604", Medine Mushafı) -> tekrar sayısı */
   quranPageReviews: Record<string, number>;
   updatedAt: string;
 }
@@ -175,6 +175,13 @@ export function normalizeEzberStore(raw: unknown): EzberStore {
       ) {
         base.quranPageReviews[String(num)] = Math.floor(count);
       }
+    }
+  }
+
+  // Eski renkli boyama verisini koru: tekrar sayısı yoksa durumdan başlangıç çentiğine çevir
+  for (const [pageKey, status] of Object.entries(base.quranPages)) {
+    if (!base.quranPageReviews[pageKey]) {
+      base.quranPageReviews[pageKey] = status === "solid" ? 5 : 1;
     }
   }
 
