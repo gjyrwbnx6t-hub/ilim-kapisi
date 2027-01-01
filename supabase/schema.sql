@@ -1034,7 +1034,7 @@ create policy user_personal_words_delete_own on public.user_personal_words
 
 create table if not exists public.garib_cards (
   id text primary key,
-  source_id text not null check (source_id in ('mufredat', 'nihaye')),
+  source_id text not null check (source_id in ('kelimatul-kuran', 'mufredat', 'nihaye')),
   letter text not null default 'أ',
   word text not null,
   root text,

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Lock } from "lucide-react";
 import GaribulKuranHadisApp from "@/components/garibul-kuran-hadis/GaribulKuranHadisApp";
+import { KELIMATUL_KURAN_CARD_COUNT } from "@/data/kelimatulKuran";
 import { getGaribSourcesWithCards } from "@/lib/garib-store";
 import {
   GARIB_PUBLIC_OPEN,
@@ -15,7 +16,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Garibü'l Kur'an ve'l Hadis",
   description:
-    "el-Müfredât ve en-Nihâye kaynaklı garîb kelime kartları — Arapça-Arapça ve Arapça-Türkçe aralıklı tekrar alanı.",
+    "Kelimâtü'l-Kur'ân, el-Müfredât ve en-Nihâye kaynaklı garîb kelime kartları — Arapça-Arapça ve Arapça-Türkçe aralıklı tekrar alanı.",
 };
 
 export default async function GaribulKuranHadisPage() {
@@ -63,7 +64,7 @@ export default async function GaribulKuranHadisPage() {
   }
 
   const [sources, initialProgressRows] = await Promise.all([
-    getGaribSourcesWithCards(),
+    getGaribSourcesWithCards({ includeKelimatulKuranCode: false }),
     supabase && user
       ? supabase
           .from("garib_word_progress")
@@ -100,10 +101,9 @@ export default async function GaribulKuranHadisPage() {
       : Promise.resolve([] as GaribCardProgressRecord[]),
   ]);
 
-  const totalCardCount = sources.reduce(
-    (sum, source) => sum + source.cards.length,
-    0,
-  );
+  const totalCardCount =
+    sources.reduce((sum, source) => sum + source.cards.length, 0) +
+    KELIMATUL_KURAN_CARD_COUNT;
 
   return (
     <GaribulKuranHadisApp

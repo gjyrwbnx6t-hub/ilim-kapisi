@@ -27,8 +27,14 @@ import {
 } from "lucide-react";
 import { useSitePreferences } from "@/components/settings/SitePreferencesProvider";
 import {
+  getKelimatulKuranCards,
+  KELIMATUL_KURAN_SURAHS,
+} from "@/data/kelimatulKuran";
+import { normalizeArabicLookupKey } from "@/lib/book-arabic";
+import {
   ARABIC_LETTERS_ORDER,
   GARIB_PUBLIC_OPEN,
+  isSourceSupportedInMode,
   type GaribCard,
   type GaribCardProgressRecord,
   type GaribSourceId,
@@ -57,7 +63,8 @@ import {
 
 type Tab = "learn" | "archive" | "menu";
 type LearnView = "home" | "learn-new" | "review" | "browse";
-type SourceFilter = "all" | GaribSourceKind;
+type ArchiveSourceFilter = "all" | GaribSourceId;
+const ARCHIVE_PAGE_SIZE = 50;
 
 interface GaribulKuranHadisAppProps {
   sources: GaribSourceWithCards[];
@@ -329,6 +336,8 @@ function GaribFlashcardView({
   onSpeak: (text: string) => void;
 }) {
   const [peekOtherLang, setPeekOtherLang] = useState(false);
+  const hasMeaningTr =
+    card.meaningTr.trim().length > 0 && card.meaningTr !== card.meaningAr;
 
   useEffect(() => {
     setPeekOtherLang(false);
@@ -347,7 +356,7 @@ function GaribFlashcardView({
       }}
       className="cursor-pointer rounded-3xl border-2 border-cream-border bg-white p-6 shadow-md transition-all hover:border-primary/40 sm:p-8"
     >
-      {/* Üst Bilgi: Kaynak + Kök + Ses */}
+      {/* Üst Bilgi: Kaynak + Sure/Kök + Ses */}
       <div className="flex items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-1.5">
           <SourceBadge kind={sourceKind} />
@@ -357,6 +366,14 @@ function GaribFlashcardView({
         </div>
 
         <div className="flex items-center gap-1.5">
+          {card.surahNameAr && (
+            <span
+              dir="rtl"
+              className="font-arabic rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-bold text-amber-900 border border-amber-200/80"
+            >
+              {card.surahNameAr}
+            </span>
+          )}
           {card.root && (
             <span
               dir="rtl"
@@ -388,7 +405,7 @@ function GaribFlashcardView({
           {card.word}
         </p>
 
-        {card.exampleAr && (
+        {card.exampleAr ? (
           <div className="mt-4 rounded-2xl border border-cream-border bg-surface px-4 py-3">
             <p
               dir="rtl"
@@ -405,14 +422,18 @@ function GaribFlashcardView({
               </p>
             )}
           </div>
-        )}
+        ) : card.surahNumber && card.surahNameTr ? (
+          <p className="mt-3 text-xs font-semibold text-surface-muted">
+            {card.surahNumber}. {card.surahNameTr} Suresi
+          </p>
+        ) : null}
       </div>
 
       {/* Arka Yüz: Arapça→Arapça veya Arapça→Türkçe */}
       {!revealed ? (
         <p className="border-t border-cream-border pt-4 text-center text-xs font-bold text-surface-muted">
           {studyMode === "ar-ar"
-            ? "Arapça şerhini görmek için karta dokun"
+            ? "Arapça tefsir ve beyanını görmek için karta dokun"
             : "Türkçe anlamını görmek için karta dokun"}
         </p>
       ) : (
@@ -420,10 +441,12 @@ function GaribFlashcardView({
           onClick={(e) => e.stopPropagation()}
           className="space-y-3 border-t border-cream-border pt-4"
         >
-          {studyMode === "ar-ar" ? (
+          {studyMode === "ar-ar" || !hasMeaningTr ? (
             <>
               <p className="text-[11px] font-extrabold uppercase tracking-wider text-primary">
-                Klasik Arapça Açıklama (عربي ← عربي)
+                {card.sourceId === "kelimatul-kuran"
+                  ? "التفسير والبيان (عربي ← عربي)"
+                  : "Klasik Arapça Açıklama (عربي ← عربي)"}
               </p>
               <p
                 dir="rtl"
@@ -432,18 +455,20 @@ function GaribFlashcardView({
                 {card.meaningAr}
               </p>
 
-              <div className="flex items-center justify-end">
-                <button
-                  type="button"
-                  onClick={() => setPeekOtherLang((prev) => !prev)}
-                  className="inline-flex items-center gap-1 rounded-lg border border-cream-border bg-surface px-2.5 py-1 text-xs font-bold text-primary hover:border-primary"
-                >
-                  <Languages className="h-3.5 w-3.5" aria-hidden="true" />
-                  {peekOtherLang ? "Türkçeyi gizle" : "Türkçesini gör"}
-                </button>
-              </div>
+              {hasMeaningTr && (
+                <div className="flex items-center justify-end">
+                  <button
+                    type="button"
+                    onClick={() => setPeekOtherLang((prev) => !prev)}
+                    className="inline-flex items-center gap-1 rounded-lg border border-cream-border bg-surface px-2.5 py-1 text-xs font-bold text-primary hover:border-primary"
+                  >
+                    <Languages className="h-3.5 w-3.5" aria-hidden="true" />
+                    {peekOtherLang ? "Türkçeyi gizle" : "Türkçesini gör"}
+                  </button>
+                </div>
+              )}
 
-              {peekOtherLang && (
+              {hasMeaningTr && peekOtherLang && (
                 <div className="rounded-xl border border-cream-border bg-surface px-3.5 py-2.5 text-sm">
                   <p className="font-bold text-ink">{card.meaningTr}</p>
                   {card.noteTr && (
@@ -508,6 +533,7 @@ export default function GaribulKuranHadisApp({
   const [learnView, setLearnView] = useState<LearnView>("home");
   const [prefs, setPrefs] = useState<GaribUserPrefs>(DEFAULT_GARIB_PREFS);
   const [selectedLetter, setSelectedLetter] = useState<string>("all");
+  const [selectedSurah, setSelectedSurah] = useState<number | "all">("all");
   const [progressMap, setProgressMap] = useState<
     Record<string, GaribCardProgressRecord>
   >(() => {
@@ -527,8 +553,11 @@ export default function GaribulKuranHadisApp({
 
   // Arşiv filtreleri
   const [archiveQuery, setArchiveQuery] = useState("");
-  const [archiveFilter, setArchiveFilter] = useState<SourceFilter>("all");
+  const [archiveFilter, setArchiveFilter] = useState<ArchiveSourceFilter>("all");
+  const [archiveSurah, setArchiveSurah] = useState<number | "all">("all");
   const [archiveLetter, setArchiveLetter] = useState<string>("all");
+  const [archiveVisibleCount, setArchiveVisibleCount] =
+    useState<number>(ARCHIVE_PAGE_SIZE);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
@@ -567,31 +596,87 @@ export default function GaribulKuranHadisApp({
     });
   }, []);
 
+  // Kelimâtü'l-Kur'ân'ın yerleşik 114 surelik kartlarını istemcide birleştir
+  // (SSR HTML boyutunu küçük tutar; Supabase'te aynı ID'li kart varsa üstüne yazar)
+  const mergedSources = useMemo(() => {
+    const kelimatCards = getKelimatulKuranCards();
+    return sources.map((src) => {
+      if (src.id !== "kelimatul-kuran") return src;
+      const byId = new Map<string, GaribCard>();
+      for (const card of kelimatCards) byId.set(card.id, card);
+      for (const card of src.cards) byId.set(card.id, card);
+      return { ...src, cards: [...byId.values()] };
+    });
+  }, [sources]);
+
   const sourceById = useMemo(
-    () => new Map(sources.map((s) => [s.id, s])),
-    [sources],
+    () => new Map(mergedSources.map((s) => [s.id, s])),
+    [mergedSources],
   );
 
-  // Seçili kaynak ve harflerdeki aktif kart havuzu
+  // Aktif çalışma modunda (Arapça→Arapça / Arapça→Türkçe) desteklenen kaynaklar
+  const modeSources = useMemo(
+    () =>
+      mergedSources.filter((s) => isSourceSupportedInMode(s, prefs.studyMode)),
+    [mergedSources, prefs.studyMode],
+  );
+
+  const effectiveSelectedSources = useMemo(() => {
+    const modeIds = new Set(modeSources.map((s) => s.id));
+    const filtered = prefs.selectedSources.filter((id) => modeIds.has(id));
+    return filtered.length > 0 ? filtered : modeSources.map((s) => s.id);
+  }, [modeSources, prefs.selectedSources]);
+
+  const hasKelimatulKuranSelected =
+    prefs.studyMode === "ar-ar" &&
+    effectiveSelectedSources.includes("kelimatul-kuran");
+
+  // Seçili kaynak, sure ve harflerdeki aktif kart havuzu
   const activeCards = useMemo(() => {
-    const allowed = new Set(prefs.selectedSources);
-    return sources
+    const allowed = new Set(effectiveSelectedSources);
+    return modeSources
       .filter((s) => allowed.has(s.id))
       .flatMap((s) => s.cards)
-      .filter(
-        (card) => selectedLetter === "all" || card.letter === selectedLetter,
-      );
-  }, [prefs.selectedSources, selectedLetter, sources]);
+      .filter((card) => {
+        if (hasKelimatulKuranSelected && selectedSurah !== "all") {
+          if (card.surahNumber !== selectedSurah) return false;
+        }
+        if (selectedLetter !== "all" && card.letter !== selectedLetter) {
+          return false;
+        }
+        return true;
+      });
+  }, [
+    effectiveSelectedSources,
+    hasKelimatulKuranSelected,
+    modeSources,
+    selectedLetter,
+    selectedSurah,
+  ]);
 
   const availableLetters = useMemo(() => {
-    const allowed = new Set(prefs.selectedSources);
+    const allowed = new Set(effectiveSelectedSources);
     const set = new Set<string>();
-    for (const s of sources) {
+    for (const s of modeSources) {
       if (!allowed.has(s.id)) continue;
-      for (const c of s.cards) set.add(c.letter);
+      for (const c of s.cards) {
+        if (
+          hasKelimatulKuranSelected &&
+          selectedSurah !== "all" &&
+          c.surahNumber !== selectedSurah
+        ) {
+          continue;
+        }
+        set.add(c.letter);
+      }
     }
     return ARABIC_LETTERS_ORDER.filter((letter) => set.has(letter));
-  }, [prefs.selectedSources, sources]);
+  }, [
+    effectiveSelectedSources,
+    hasKelimatulKuranSelected,
+    modeSources,
+    selectedSurah,
+  ]);
 
   // SRS Kuyrukları & İstatistikler
   const nowRef = useMemo(() => new Date(), [progressMap, learnView]);
@@ -758,21 +843,48 @@ export default function GaribulKuranHadisApp({
   // =========================================================================
   const allCardsWithSource = useMemo(
     () =>
-      sources.flatMap((s) =>
+      mergedSources.flatMap((s) =>
         s.cards.map((card) => ({
           ...card,
-          sourceTitle: s.title,
+          sourceTitle: s.shortTitle,
           sourceKind: s.kind,
+          searchAr: normalizeArabicLookupKey(
+            `${card.word} ${card.meaningAr} ${card.root ?? ""} ${card.exampleAr ?? ""} ${card.reference ?? ""}`,
+          ),
         })),
       ),
-    [sources],
+    [mergedSources],
   );
+
+  const archiveAvailableLetters = useMemo(() => {
+    const set = new Set<string>();
+    for (const card of allCardsWithSource) {
+      if (archiveFilter !== "all" && card.sourceId !== archiveFilter) continue;
+      if (
+        (archiveFilter === "all" || archiveFilter === "kelimatul-kuran") &&
+        archiveSurah !== "all" &&
+        card.surahNumber !== archiveSurah
+      ) {
+        continue;
+      }
+      set.add(card.letter);
+    }
+    return ARABIC_LETTERS_ORDER.filter((letter) => set.has(letter));
+  }, [allCardsWithSource, archiveFilter, archiveSurah]);
 
   const filteredArchiveCards = useMemo(() => {
     const q = archiveQuery.trim();
     const qLower = q.toLocaleLowerCase("tr-TR");
+    const qAr = normalizeArabicLookupKey(q);
     return allCardsWithSource.filter((card) => {
-      if (archiveFilter !== "all" && card.sourceKind !== archiveFilter) {
+      if (archiveFilter !== "all" && card.sourceId !== archiveFilter) {
+        return false;
+      }
+      if (
+        (archiveFilter === "all" || archiveFilter === "kelimatul-kuran") &&
+        archiveSurah !== "all" &&
+        card.surahNumber !== archiveSurah
+      ) {
         return false;
       }
       if (archiveLetter !== "all" && card.letter !== archiveLetter) {
@@ -780,15 +892,51 @@ export default function GaribulKuranHadisApp({
       }
       if (!q) return true;
       return (
+        (qAr.length > 0 && card.searchAr.includes(qAr)) ||
         card.word.includes(q) ||
         (card.root?.includes(q) ?? false) ||
         card.meaningAr.includes(q) ||
         card.meaningTr.toLocaleLowerCase("tr-TR").includes(qLower) ||
+        (card.surahNameTr?.toLocaleLowerCase("tr-TR").includes(qLower) ??
+          false) ||
         (card.exampleAr?.includes(q) ?? false) ||
         (card.reference?.includes(q) ?? false)
       );
     });
-  }, [allCardsWithSource, archiveFilter, archiveLetter, archiveQuery]);
+  }, [
+    allCardsWithSource,
+    archiveFilter,
+    archiveLetter,
+    archiveQuery,
+    archiveSurah,
+  ]);
+
+  const visibleArchiveCards = useMemo(
+    () => filteredArchiveCards.slice(0, archiveVisibleCount),
+    [archiveVisibleCount, filteredArchiveCards],
+  );
+
+  useEffect(() => {
+    setArchiveVisibleCount(ARCHIVE_PAGE_SIZE);
+  }, [archiveFilter, archiveLetter, archiveQuery, archiveSurah]);
+
+  const selectedSurahMeta = useMemo(
+    () =>
+      selectedSurah === "all"
+        ? null
+        : (KELIMATUL_KURAN_SURAHS.find((s) => s.number === selectedSurah) ??
+          null),
+    [selectedSurah],
+  );
+
+  const computedTotalCardCount = useMemo(
+    () =>
+      Math.max(
+        totalCardCount,
+        mergedSources.reduce((sum, s) => sum + s.cards.length, 0),
+      ),
+    [mergedSources, totalCardCount],
+  );
 
   const todayIndex = new Date().getDay();
   const weekActivitySet = useMemo(() => {
@@ -994,12 +1142,13 @@ export default function GaribulKuranHadisApp({
         <header className="mt-6 text-center">
           <p className="mb-2.5 inline-flex items-center gap-2 rounded-lg border border-gold/30 bg-amber-50 px-3 py-1 text-xs font-bold text-amber-800">
             <BookMarked className="h-3.5 w-3.5" aria-hidden="true" />
-            el-Müfredât &amp; en-Nihâye
+            Kelimâtü&apos;l-Kur&apos;ân · el-Müfredât · en-Nihâye
           </p>
           <h1 className="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">
             Garibü&apos;l Kur&apos;an ve&apos;l Hadis
           </h1>
           <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-slate-500 sm:text-sm">
+            Hasaneyn Mahlûf’un <em>Kelimâtü’l-Kur’ân</em>’ı (Arapça→Arapça),
             Râgıb el-İsfahânî’nin <em>el-Müfredât</em>’ı ve İbnü’l-Esîr’in{" "}
             <em>en-Nihâye</em>’siyle aralıklı tekrar.
           </p>
@@ -1016,7 +1165,13 @@ export default function GaribulKuranHadisApp({
                 <SectionLabel>Kart Modu</SectionLabel>
                 <StudyModeToggle
                   mode={prefs.studyMode}
-                  onChange={(studyMode) => updatePrefs({ studyMode })}
+                  onChange={(studyMode) => {
+                    updatePrefs({ studyMode });
+                    if (studyMode === "ar-tr") {
+                      setSelectedSurah("all");
+                    }
+                    setSelectedLetter("all");
+                  }}
                 />
               </div>
 
@@ -1029,11 +1184,13 @@ export default function GaribulKuranHadisApp({
                         <Layers3 className="h-5 w-5" strokeWidth={2.2} />
                       </span>
                     }
-                    title={`${prefs.selectedSources.length} kaynak seçili`}
+                    title={`${effectiveSelectedSources.length} kaynak seçili`}
                     subtitle={
-                      selectedLetter === "all"
-                        ? `${activeCards.length} aktif kart · Kaynak ve harf seç`
-                        : `${activeCards.length} kart · Harf: ${selectedLetter}`
+                      selectedSurahMeta
+                        ? `${activeCards.length.toLocaleString("tr-TR")} kart · ${selectedSurahMeta.number}. ${selectedSurahMeta.nameTr} (${selectedSurahMeta.nameAr})${selectedLetter !== "all" ? ` · Harf: ${selectedLetter}` : ""}`
+                        : selectedLetter === "all"
+                          ? `${activeCards.length.toLocaleString("tr-TR")} aktif kart · Kaynak${hasKelimatulKuranSelected ? ", sure" : ""} ve harf seç`
+                          : `${activeCards.length.toLocaleString("tr-TR")} kart · Harf: ${selectedLetter}`
                     }
                     onClick={() => setSourcePickerOpen((prev) => !prev)}
                   />
@@ -1044,7 +1201,7 @@ export default function GaribulKuranHadisApp({
                       </span>
                     }
                     title="Yeni kelime öğren"
-                    subtitle={`${unseenCards.length} yeni kelime`}
+                    subtitle={`${unseenCards.length.toLocaleString("tr-TR")} yeni kelime`}
                     disabled={unseenCards.length === 0}
                     onClick={startLearnNew}
                   />
@@ -1082,18 +1239,22 @@ export default function GaribulKuranHadisApp({
                       </span>
                     }
                     title="Kartları gözat"
-                    subtitle={`${activeCards.length} kart`}
+                    subtitle={`${activeCards.length.toLocaleString("tr-TR")} kart`}
                     disabled={activeCards.length === 0}
                     onClick={startBrowse}
                   />
                 </ListCard>
 
-                {/* Açılır Kaynak & Harf Seçici */}
+                {/* Açılır Kaynak, Sure & Harf Seçici */}
                 {sourcePickerOpen && (
                   <div className="mt-3 space-y-3 rounded-2xl border border-cream-border bg-white p-4 shadow-sm">
                     <div className="flex items-center justify-between">
                       <p className="text-xs font-black uppercase tracking-wider text-ink">
-                        Kaynak Seçimi
+                        Kaynak Seçimi (
+                        {prefs.studyMode === "ar-ar"
+                          ? "Arapça → Arapça"
+                          : "Arapça → Türkçe"}
+                        )
                       </p>
                       <button
                         type="button"
@@ -1105,20 +1266,33 @@ export default function GaribulKuranHadisApp({
                       </button>
                     </div>
                     <div className="space-y-2">
-                      {sources.map((src) => {
-                        const checked = prefs.selectedSources.includes(src.id);
+                      {modeSources.map((src) => {
+                        const checked = effectiveSelectedSources.includes(
+                          src.id,
+                        );
                         return (
                           <button
                             key={src.id}
                             type="button"
                             onClick={() => {
                               const next = checked
-                                ? prefs.selectedSources.filter(
+                                ? effectiveSelectedSources.filter(
                                     (id) => id !== src.id,
                                   )
-                                : [...prefs.selectedSources, src.id];
+                                : [...effectiveSelectedSources, src.id];
                               if (next.length === 0) return;
-                              updatePrefs({ selectedSources: next });
+                              // Diğer modun seçili kaynaklarını koru
+                              const otherModeSelected =
+                                prefs.selectedSources.filter(
+                                  (id) =>
+                                    !modeSources.some((ms) => ms.id === id),
+                                );
+                              updatePrefs({
+                                selectedSources: [...otherModeSelected, ...next],
+                              });
+                              if (!next.includes("kelimatul-kuran")) {
+                                setSelectedSurah("all");
+                              }
                               setSelectedLetter("all");
                             }}
                             className={cx(
@@ -1129,17 +1303,24 @@ export default function GaribulKuranHadisApp({
                             )}
                           >
                             <div className="min-w-0">
-                              <div className="flex items-center gap-2">
+                              <div className="flex flex-wrap items-center gap-1.5">
                                 <span className="text-sm font-bold text-ink">
                                   {src.title}
                                 </span>
                                 <SourceBadge kind={src.kind} />
+                                {src.supportedModes.length === 1 &&
+                                  src.supportedModes[0] === "ar-ar" && (
+                                    <span className="rounded-md bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-900">
+                                      114 Sure · عربي ← عربي
+                                    </span>
+                                  )}
                               </div>
                               <p
                                 dir="rtl"
-                                className="font-arabic text-right text-xs text-surface-muted"
+                                className="font-arabic mt-0.5 text-right text-xs text-surface-muted"
                               >
-                                {src.titleAr} · {src.cards.length} kart
+                                {src.titleAr} ·{" "}
+                                {src.cards.length.toLocaleString("tr-TR")} kart
                               </p>
                             </div>
                             <span
@@ -1156,6 +1337,61 @@ export default function GaribulKuranHadisApp({
                         );
                       })}
                     </div>
+
+                    {prefs.studyMode === "ar-tr" && (
+                      <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50/80 px-3 py-2.5 text-xs text-amber-950">
+                        <span>
+                          <em>Kelimâtü&apos;l-Kur&apos;ân</em> (5.958 kart)
+                          yalnızca <strong>Arapça → Arapça</strong> modunda
+                          çalışılır.
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            updatePrefs({ studyMode: "ar-ar" });
+                            setSelectedLetter("all");
+                          }}
+                          className="rounded-lg bg-primary px-2.5 py-1 text-[11px] font-bold text-white hover:bg-primary-dark"
+                        >
+                          Arapça → Arapça&apos;ya Geç
+                        </button>
+                      </div>
+                    )}
+
+                    {/* Sure Filtresi (Kelimâtü'l-Kur'ân seçiliyse) */}
+                    {hasKelimatulKuranSelected && (
+                      <div className="border-t border-cream-border pt-3">
+                        <label
+                          htmlFor="garib-learn-surah-filter"
+                          className="mb-1.5 block text-xs font-bold text-surface-muted"
+                        >
+                          Sure Filtresi (Kelimâtü&apos;l-Kur&apos;ân · 114 Sure)
+                        </label>
+                        <select
+                          id="garib-learn-surah-filter"
+                          value={
+                            selectedSurah === "all"
+                              ? "all"
+                              : String(selectedSurah)
+                          }
+                          onChange={(e) => {
+                            const val = e.target.value;
+                            setSelectedSurah(val === "all" ? "all" : Number(val));
+                            setSelectedLetter("all");
+                          }}
+                          className="w-full rounded-xl border border-cream-border bg-surface px-3 py-2 text-xs font-bold text-ink outline-none focus:border-primary"
+                        >
+                          <option value="all">
+                            Tüm Sureler (114 Sure)
+                          </option>
+                          {KELIMATUL_KURAN_SURAHS.map((s) => (
+                            <option key={s.number} value={s.number}>
+                              {s.number}. {s.nameTr} — {s.nameAr} ({s.count})
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+                    )}
 
                     {availableLetters.length > 0 && (
                       <div className="border-t border-cream-border pt-3">
@@ -1297,22 +1533,34 @@ export default function GaribulKuranHadisApp({
                       type="search"
                       value={archiveQuery}
                       onChange={(event) => setArchiveQuery(event.target.value)}
-                      placeholder="Kelime, kök, ayet veya Türkçe anlam ara"
+                      placeholder="Kelime, sure, kök veya anlam ara (harekesiz de çalışır)"
                       className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-3 text-sm text-slate-900 outline-none focus:border-primary"
                       aria-label="Kelime veya kaynak ara"
                     />
                   </div>
 
-                  <div className="mt-3 grid grid-cols-3 gap-2">
-                    {[
-                      { id: "all" as const, label: "Tümü" },
-                      { id: "quran" as const, label: "el-Müfredât" },
-                      { id: "hadith" as const, label: "en-Nihâye" },
-                    ].map((option) => (
+                  <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                    {(
+                      [
+                        { id: "all", label: "Tümü" },
+                        { id: "kelimatul-kuran", label: "Kelimâtü'l-Kur'ân" },
+                        { id: "mufredat", label: "el-Müfredât" },
+                        { id: "nihaye", label: "en-Nihâye" },
+                      ] as const
+                    ).map((option) => (
                       <button
                         key={option.id}
                         type="button"
-                        onClick={() => setArchiveFilter(option.id)}
+                        onClick={() => {
+                          setArchiveFilter(option.id);
+                          if (
+                            option.id !== "all" &&
+                            option.id !== "kelimatul-kuran"
+                          ) {
+                            setArchiveSurah("all");
+                          }
+                          setArchiveLetter("all");
+                        }}
                         className={cx(
                           "rounded-xl border px-2.5 py-2 text-xs font-bold transition-colors",
                           archiveFilter === option.id
@@ -1325,7 +1573,32 @@ export default function GaribulKuranHadisApp({
                     ))}
                   </div>
 
-                  {availableLetters.length > 0 && (
+                  {(archiveFilter === "all" ||
+                    archiveFilter === "kelimatul-kuran") && (
+                    <div className="mt-3">
+                      <select
+                        value={
+                          archiveSurah === "all" ? "all" : String(archiveSurah)
+                        }
+                        onChange={(e) => {
+                          const val = e.target.value;
+                          setArchiveSurah(val === "all" ? "all" : Number(val));
+                          setArchiveLetter("all");
+                        }}
+                        aria-label="Arşivde sure filtrele"
+                        className="w-full rounded-xl border border-slate-200 bg-surface px-3 py-2 text-xs font-bold text-ink outline-none focus:border-primary"
+                      >
+                        <option value="all">Tüm Sureler (114 Sure)</option>
+                        {KELIMATUL_KURAN_SURAHS.map((s) => (
+                          <option key={s.number} value={s.number}>
+                            {s.number}. {s.nameTr} — {s.nameAr} ({s.count})
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  )}
+
+                  {archiveAvailableLetters.length > 0 && (
                     <div className="mt-3 flex flex-wrap gap-1" dir="rtl">
                       <button
                         type="button"
@@ -1339,9 +1612,7 @@ export default function GaribulKuranHadisApp({
                       >
                         الكل
                       </button>
-                      {ARABIC_LETTERS_ORDER.filter((l) =>
-                        allCardsWithSource.some((c) => c.letter === l),
-                      ).map((letter) => (
+                      {archiveAvailableLetters.map((letter) => (
                         <button
                           key={letter}
                           type="button"
@@ -1358,6 +1629,14 @@ export default function GaribulKuranHadisApp({
                       ))}
                     </div>
                   )}
+
+                  <p className="mt-3 text-[11px] font-semibold text-surface-muted">
+                    {filteredArchiveCards.length.toLocaleString("tr-TR")} kart
+                    bulundu
+                    {filteredArchiveCards.length > visibleArchiveCards.length
+                      ? ` · İlk ${visibleArchiveCards.length.toLocaleString("tr-TR")} kart gösteriliyor`
+                      : ""}
+                  </p>
                 </div>
 
                 <div className="divide-y divide-slate-100 px-5">
@@ -1366,11 +1645,22 @@ export default function GaribulKuranHadisApp({
                       Eşleşen kart bulunamadı.
                     </div>
                   ) : (
-                    filteredArchiveCards.map((card) => (
+                    visibleArchiveCards.map((card) => (
                       <div key={card.id} className="space-y-2 py-4">
                         <div className="flex items-start justify-between gap-2">
                           <div className="flex flex-wrap items-center gap-1.5">
                             <SourceBadge kind={card.sourceKind} />
+                            <span className="rounded-full bg-primary-light/70 px-2 py-0.5 text-[10px] font-bold text-primary">
+                              {card.sourceTitle}
+                            </span>
+                            {card.surahNameAr && (
+                              <span
+                                dir="rtl"
+                                className="font-arabic rounded-full bg-amber-50 px-2 py-0.5 text-[11px] font-bold text-amber-900"
+                              >
+                                {card.surahNameAr}
+                              </span>
+                            )}
                             <ProgressBadge record={progressMap[card.id]} />
                             {card.root && (
                               <span
@@ -1403,9 +1693,11 @@ export default function GaribulKuranHadisApp({
                         >
                           {card.meaningAr}
                         </p>
-                        <p className="text-sm font-bold text-slate-800">
-                          {card.meaningTr}
-                        </p>
+                        {card.meaningTr.trim() && (
+                          <p className="text-sm font-bold text-slate-800">
+                            {card.meaningTr}
+                          </p>
+                        )}
                         {card.exampleAr && (
                           <p
                             dir="rtl"
@@ -1419,6 +1711,26 @@ export default function GaribulKuranHadisApp({
                     ))
                   )}
                 </div>
+
+                {filteredArchiveCards.length > visibleArchiveCards.length && (
+                  <div className="border-t border-slate-100 p-4 text-center">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setArchiveVisibleCount((c) => c + ARCHIVE_PAGE_SIZE)
+                      }
+                      className="rounded-xl border border-primary/30 bg-primary-light px-4 py-2 text-xs font-bold text-primary transition-colors hover:bg-primary hover:text-white"
+                    >
+                      Daha fazla göster (
+                      {Math.min(
+                        ARCHIVE_PAGE_SIZE,
+                        filteredArchiveCards.length -
+                          visibleArchiveCards.length,
+                      )}{" "}
+                      kart daha)
+                    </button>
+                  </div>
+                )}
               </ListCard>
             </div>
           )}
@@ -1490,14 +1802,14 @@ export default function GaribulKuranHadisApp({
             <BookOpen className="mb-1.5 h-5 w-5 text-primary" aria-hidden="true" />
             <p className="text-xs font-bold text-surface-muted">Kaynak</p>
             <p className="mt-0.5 text-sm font-black text-ink">
-              {sources.length} klasik eser
+              {mergedSources.length} klasik eser
             </p>
           </div>
           <div className="rounded-2xl border border-cream-border bg-white px-4 py-3 shadow-sm">
             <Library className="mb-1.5 h-5 w-5 text-gold" aria-hidden="true" />
             <p className="text-xs font-bold text-surface-muted">Toplam Kart</p>
             <p className="mt-0.5 text-sm font-black text-ink">
-              {totalCardCount} kelime
+              {computedTotalCardCount.toLocaleString("tr-TR")} kelime
             </p>
           </div>
         </div>

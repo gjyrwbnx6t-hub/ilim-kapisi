@@ -58,8 +58,10 @@ export interface EzberStore {
   version: 1;
   texts: Record<string, TextProgressEntry>;
   customTexts: EzberTextDocument[];
-  /** Listede göz ikonuyla gizlenen metin kimlikleri */
+  /** Listede göz ikonuyla silikleştirilen / uç uca akıştan çıkarılan metin kimlikleri */
   hiddenTextIds: string[];
+  /** Kullanıcının sürükle-bırak ile belirlediği metin sıralaması (metin ID'leri) */
+  textOrder: string[];
   /** Metin okuma modu: kaydırmalı (scroll) veya sayfa geçişli (paged) */
   readingMode: EzberReadingMode;
   /** Sayfa numarası ("1" .. "604", Medine Mushafı) -> durum */
@@ -83,6 +85,7 @@ export function createEmptyEzberStore(): EzberStore {
     texts: {},
     customTexts: [],
     hiddenTextIds: [],
+    textOrder: [],
     readingMode: "scroll",
     quranPages: {},
     quranPageReviews: {},
@@ -137,6 +140,16 @@ export function normalizeEzberStore(raw: unknown): EzberStore {
     base.hiddenTextIds = Array.from(
       new Set(
         obj.hiddenTextIds.filter(
+          (id): id is string => typeof id === "string" && id.trim().length > 0,
+        ),
+      ),
+    );
+  }
+
+  if (Array.isArray(obj.textOrder)) {
+    base.textOrder = Array.from(
+      new Set(
+        obj.textOrder.filter(
           (id): id is string => typeof id === "string" && id.trim().length > 0,
         ),
       ),

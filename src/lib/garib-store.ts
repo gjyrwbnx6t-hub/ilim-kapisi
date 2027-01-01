@@ -2,8 +2,13 @@ import { unstable_cache } from "next/cache";
 import { createClient as createSupabaseJsClient } from "@supabase/supabase-js";
 import { STARTER_GARIB_CARDS } from "@/data/garibulKuranHadis";
 import {
+  getKelimatulKuranCards,
+  KELIMATUL_KURAN_CARD_COUNT,
+} from "@/data/kelimatulKuran";
+import {
   GARIB_SOURCES,
   inferArabicLetter,
+  isValidGaribSourceId,
   type GaribCard,
   type GaribSourceId,
   type GaribSourceMeta,
@@ -36,8 +41,9 @@ function createPublicReadClient() {
 }
 
 function mapDbRowToGaribCard(row: GaribCardDbRow): GaribCard {
-  const sourceId: GaribSourceId =
-    row.source_id === "nihaye" ? "nihaye" : "mufredat";
+  const sourceId: GaribSourceId = isValidGaribSourceId(row.source_id)
+    ? row.source_id
+    : "mufredat";
   return {
     id: row.id,
     sourceId,
@@ -53,40 +59,34 @@ function mapDbRowToGaribCard(row: GaribCardDbRow): GaribCard {
   };
 }
 
-const readCachedAllGaribCards = unstable_cache(
+/**
+ * Yalnızca Supabase'deki dinamik kartları önbellekler (Next.js Data Cache 2 MB
+ * sınırına takılmamak için yerleşik Kelimâtü'l-Kur'ân koleksiyonu dışarıda birleştirilir).
+ */
+const readCachedDbGaribCards = unstable_cache(
   async (): Promise<GaribCard[]> => {
-    const merged = new Map<string, GaribCard>();
-    for (const card of STARTER_GARIB_CARDS) {
-      merged.set(card.id, card);
-    }
+    if (!isSupabaseConfigured()) return [];
+    const publicClient = createPublicReadClient();
+    if (!publicClient) return [];
 
-    if (isSupabaseConfigured()) {
-      const publicClient = createPublicReadClient();
-      if (publicClient) {
-        try {
-          const { data, error } = await publicClient
-            .from("garib_cards")
-            .select(
-              "id,source_id,letter,word,root,meaning_ar,meaning_tr,example_ar,reference,note_tr",
-            )
-            .order("created_at", { ascending: true })
-            .limit(5000);
+    try {
+      const { data, error } = await publicClient
+        .from("garib_cards")
+        .select(
+          "id,source_id,letter,word,root,meaning_ar,meaning_tr,example_ar,reference,note_tr",
+        )
+        .order("created_at", { ascending: true })
+        .limit(5000);
 
-          if (!error && Array.isArray(data)) {
-            for (const row of data as GaribCardDbRow[]) {
-              const card = mapDbRowToGaribCard(row);
-              merged.set(card.id, card);
-            }
-          }
-        } catch {
-          // Yerleşik başlangıç kartları dönmeye devam eder
-        }
+      if (!error && Array.isArray(data)) {
+        return (data as GaribCardDbRow[]).map(mapDbRowToGaribCard);
       }
+    } catch {
+      // Yerleşik kartlar dönmeye devam eder
     }
-
-    return [...merged.values()];
+    return [];
   },
-  ["garib-cards-all-v1"],
+  ["garib-cards-db-v2"],
   { tags: [GARIB_CARDS_CACHE_TAG], revalidate: 3600 },
 );
 
@@ -94,14 +94,32 @@ export interface GaribSourceWithCards extends GaribSourceMeta {
   cards: GaribCard[];
 }
 
-export async function getAllGaribCards(): Promise<GaribCard[]> {
-  return readCachedAllGaribCards();
+export async function getAllGaribCards(options?: {
+  includeKelimatulKuranCode?: boolean;
+}): Promise<GaribCard[]> {
+  const includeKelimat = options?.includeKelimatulKuranCode ?? true;
+  const dbCards = await readCachedDbGaribCards();
+
+  const merged = new Map<string, GaribCard>();
+  if (includeKelimat) {
+    for (const card of getKelimatulKuranCards()) {
+      merged.set(card.id, card);
+    }
+  }
+  for (const card of STARTER_GARIB_CARDS) {
+    merged.set(card.id, card);
+  }
+  for (const card of dbCards) {
+    merged.set(card.id, card);
+  }
+
+  return [...merged.values()];
 }
 
-export async function getGaribSourcesWithCards(): Promise<
-  GaribSourceWithCards[]
-> {
-  const cards = await readCachedAllGaribCards();
+export async function getGaribSourcesWithCards(options?: {
+  includeKelimatulKuranCode?: boolean;
+}): Promise<GaribSourceWithCards[]> {
+  const cards = await getAllGaribCards(options);
   return GARIB_SOURCES.map((meta) => ({
     ...meta,
     cards: cards.filter((card) => card.sourceId === meta.id),
@@ -111,12 +129,14 @@ export async function getGaribSourcesWithCards(): Promise<
 export async function getGaribStudioData(): Promise<{
   dbCards: GaribCard[];
   starterCards: GaribCard[];
+  kelimatulKuranCount: number;
   schemaMissing: boolean;
 }> {
   if (!isSupabaseConfigured()) {
     return {
       dbCards: [],
       starterCards: STARTER_GARIB_CARDS,
+      kelimatulKuranCount: KELIMATUL_KURAN_CARD_COUNT,
       schemaMissing: false,
     };
   }
@@ -139,6 +159,7 @@ export async function getGaribStudioData(): Promise<{
       return {
         dbCards: [],
         starterCards: STARTER_GARIB_CARDS,
+        kelimatulKuranCount: KELIMATUL_KURAN_CARD_COUNT,
         schemaMissing,
       };
     }
@@ -146,12 +167,14 @@ export async function getGaribStudioData(): Promise<{
     return {
       dbCards: ((data ?? []) as GaribCardDbRow[]).map(mapDbRowToGaribCard),
       starterCards: STARTER_GARIB_CARDS,
+      kelimatulKuranCount: KELIMATUL_KURAN_CARD_COUNT,
       schemaMissing: false,
     };
   } catch {
     return {
       dbCards: [],
       starterCards: STARTER_GARIB_CARDS,
+      kelimatulKuranCount: KELIMATUL_KURAN_CARD_COUNT,
       schemaMissing: false,
     };
   }

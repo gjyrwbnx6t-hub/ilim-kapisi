@@ -1,11 +1,13 @@
-import type {
-  GaribCardProgressRecord,
-  GaribSourceId,
-  GaribStudyMode,
+import {
+  isValidGaribSourceId,
+  type GaribCardProgressRecord,
+  type GaribSourceId,
+  type GaribStudyMode,
 } from "./garib-types";
 
 const PROGRESS_KEY = "ilim-kapisi-garib-progress-v1";
-const PREFS_KEY = "ilim-kapisi-garib-prefs-v1";
+const PREFS_KEY = "ilim-kapisi-garib-prefs-v2";
+const LEGACY_PREFS_KEY = "ilim-kapisi-garib-prefs-v1";
 const ACTIVITY_DAYS_KEY = "ilim-kapisi-garib-activity-days-v1";
 
 export interface GaribUserPrefs {
@@ -16,7 +18,7 @@ export interface GaribUserPrefs {
 
 export const DEFAULT_GARIB_PREFS: GaribUserPrefs = {
   studyMode: "ar-ar",
-  selectedSources: ["mufredat", "nihaye"],
+  selectedSources: ["kelimatul-kuran", "mufredat", "nihaye"],
   dailyGoal: 15,
 };
 
@@ -52,16 +54,22 @@ export function writeLocalGaribProgress(
 export function readLocalGaribPrefs(): GaribUserPrefs {
   if (typeof window === "undefined") return DEFAULT_GARIB_PREFS;
   try {
-    const raw = window.localStorage.getItem(PREFS_KEY);
+    const rawV2 = window.localStorage.getItem(PREFS_KEY);
+    const raw = rawV2 ?? window.localStorage.getItem(LEGACY_PREFS_KEY);
     if (!raw) return DEFAULT_GARIB_PREFS;
     const parsed = JSON.parse(raw) as Partial<GaribUserPrefs>;
     const studyMode: GaribStudyMode =
       parsed.studyMode === "ar-tr" ? "ar-tr" : "ar-ar";
-    const selectedSources = Array.isArray(parsed.selectedSources)
-      ? (parsed.selectedSources.filter(
-          (id): id is GaribSourceId => id === "mufredat" || id === "nihaye",
-        ) as GaribSourceId[])
-      : DEFAULT_GARIB_PREFS.selectedSources;
+    let selectedSources: GaribSourceId[] = Array.isArray(parsed.selectedSources)
+      ? parsed.selectedSources.filter(
+          (id): id is GaribSourceId =>
+            typeof id === "string" && isValidGaribSourceId(id),
+        )
+      : [...DEFAULT_GARIB_PREFS.selectedSources];
+    // Eski v1 kaydından geçerken yeni Kelimâtü'l-Kur'ân kaynağını otomatik dahil et
+    if (!rawV2 && !selectedSources.includes("kelimatul-kuran")) {
+      selectedSources = ["kelimatul-kuran", ...selectedSources];
+    }
     const dailyGoal =
       typeof parsed.dailyGoal === "number" && Number.isFinite(parsed.dailyGoal)
         ? Math.max(5, Math.min(100, Math.round(parsed.dailyGoal)))
@@ -70,7 +78,9 @@ export function readLocalGaribPrefs(): GaribUserPrefs {
     return {
       studyMode,
       selectedSources:
-        selectedSources.length > 0 ? selectedSources : ["mufredat", "nihaye"],
+        selectedSources.length > 0
+          ? selectedSources
+          : [...DEFAULT_GARIB_PREFS.selectedSources],
       dailyGoal,
     };
   } catch {

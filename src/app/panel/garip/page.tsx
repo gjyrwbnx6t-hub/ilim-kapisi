@@ -43,7 +43,8 @@ export default async function TeacherGaribStudioPage() {
     redirect("/profil");
   }
 
-  const { dbCards, starterCards, schemaMissing } = await getGaribStudioData();
+  const { dbCards, starterCards, kelimatulKuranCount, schemaMissing } =
+    await getGaribStudioData();
 
   return (
     <>
@@ -96,6 +97,7 @@ export default async function TeacherGaribStudioPage() {
         <GaribStudioClient
           dbCards={dbCards}
           starterCards={starterCards}
+          kelimatulKuranCount={kelimatulKuranCount}
           schemaMissing={schemaMissing}
         />
       </div>

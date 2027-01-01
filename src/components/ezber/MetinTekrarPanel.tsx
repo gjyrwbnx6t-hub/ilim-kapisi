@@ -8,10 +8,10 @@ import {
   ChevronDown,
   ChevronLeft,
   ChevronRight,
-  ChevronUp,
   Eye,
   EyeOff,
   Hand,
+  Menu,
   Minus,
   Play,
   Plus,
@@ -39,6 +39,7 @@ interface MetinTekrarPanelProps {
   hiddenTextIds: string[];
   readingMode: EzberReadingMode;
   onToggleHideText: (textId: string) => void;
+  onReorderTexts: (orderedIds: string[]) => void;
   onSetReadingMode: (mode: EzberReadingMode) => void;
   onIncrementTotalReview: (textId: string) => void;
   onAdjustSectionReview: (textId: string, sectionId: string, delta: number) => void;
@@ -332,6 +333,24 @@ const TEXT_THEME_BY_ID: Record<string, TextThemePalette> = {
     badgeText: "#534084",
     dividerColor: "#E5DDF7",
   },
+  // 7. Minhâcü'l-Vüsûl — Yeşim / Petrol Yeşili
+  "minhacul-vusul": {
+    headerFrom: "#CCEBE6",
+    headerTo: "#AEE0D8",
+    headerBorder: "#7BBFB4",
+    headerMetaText: "#13544B",
+    outerBg: "#E0F4F0",
+    outerBorder: "#9FD1C9",
+    stripBg: "#CEEBE5",
+    stripBorder: "#A5D5CD",
+    frameOuterBorder: "#5CA398",
+    frameInnerBorder: "#9ACED6",
+    paperBg: "#F1FAF8",
+    coverBg: "#E1F4F0",
+    badgeBg: "#D6EFEA",
+    badgeText: "#166258",
+    dividerColor: "#D5ECE8",
+  },
 };
 
 const FALLBACK_THEMES: TextThemePalette[] = Object.values(TEXT_THEME_BY_ID);
@@ -349,6 +368,7 @@ export default function MetinTekrarPanel({
   hiddenTextIds,
   readingMode,
   onToggleHideText,
+  onReorderTexts,
   onSetReadingMode,
   onIncrementTotalReview,
   onAdjustSectionReview,
@@ -356,9 +376,24 @@ export default function MetinTekrarPanel({
   onAddCustomText,
   onDeleteCustomText,
 }: MetinTekrarPanelProps) {
-  // null = Liste ekranı; "stitched" = görünür metinlerin uç uca birleşik okuyucusu; diğer id = gizli metin tekil önizleme
+  // null = Liste ekranı; "stitched" = görünür metinlerin uç uca birleşik okuyucusu; diğer id = silik metin tekil önizleme
   const [readerScope, setReaderScope] = useState<null | "stitched" | string>(null);
-  const [showHiddenDrawer, setShowHiddenDrawer] = useState(false);
+
+  // Sürükle-bırak ile sıra değiştirme (en soldaki yatay üç çizgi tutamağından)
+  const [dragState, setDragState] = useState<{
+    id: string;
+    anchorY: number;
+    currentY: number;
+    order: string[];
+  } | null>(null);
+  const dragStateRef = useRef<{
+    id: string;
+    anchorY: number;
+    currentY: number;
+    order: string[];
+    initialOrder: string[];
+  } | null>(null);
+  const rowRefs = useRef<Record<string, HTMLDivElement | null>>({});
 
   // Okuyucu Ayarları
   const [showTashkeel, setShowTashkeel] = useState(true);
@@ -398,10 +433,133 @@ export default function MetinTekrarPanel({
     () => texts.filter((t) => !hiddenSet.has(t.id)),
     [texts, hiddenSet],
   );
-  const hiddenTexts = useMemo(
-    () => texts.filter((t) => hiddenSet.has(t.id)),
-    [texts, hiddenSet],
-  );
+
+  // Liste görünümü için aktif sürükleme sırası (sürükleme bittiğinde store'a kaydedilir)
+  const orderedListTexts = useMemo(() => {
+    if (!dragState) return texts;
+    const byId = new Map(texts.map((t) => [t.id, t]));
+    return dragState.order
+      .map((id) => byId.get(id))
+      .filter((doc): doc is EzberTextDocument => Boolean(doc));
+  }, [dragState, texts]);
+
+  const isDraggingAny = dragState !== null;
+
+  // En soldaki 3 çizgi tutamağından yukarı/aşağı sürükleme takibi
+  useEffect(() => {
+    if (!isDraggingAny) return;
+
+    const handlePointerMove = (e: PointerEvent) => {
+      const st = dragStateRef.current;
+      if (!st) return;
+
+      let order = st.order;
+      let anchorY = st.anchorY;
+      const idx = order.indexOf(st.id);
+
+      if (idx > 0) {
+        const prevId = order[idx - 1];
+        const prevEl = rowRefs.current[prevId];
+        const currEl = rowRefs.current[st.id];
+        if (prevEl && currEl) {
+          const prevRect = prevEl.getBoundingClientRect();
+          const currRect = currEl.getBoundingClientRect();
+          if (e.clientY < prevRect.top + prevRect.height / 2) {
+            const nextOrder = [...order];
+            nextOrder[idx] = prevId;
+            nextOrder[idx - 1] = st.id;
+            const step = currRect.top - prevRect.top;
+            order = nextOrder;
+            anchorY = anchorY - (step > 0 ? step : prevRect.height + 10);
+          }
+        }
+      }
+
+      const nextIdx = order.indexOf(st.id);
+      if (nextIdx >= 0 && nextIdx < order.length - 1) {
+        const nextId = order[nextIdx + 1];
+        const nextEl = rowRefs.current[nextId];
+        const currEl = rowRefs.current[st.id];
+        if (nextEl && currEl) {
+          const nextRect = nextEl.getBoundingClientRect();
+          const currRect = currEl.getBoundingClientRect();
+          if (e.clientY > nextRect.top + nextRect.height / 2) {
+            const nextOrder = [...order];
+            nextOrder[nextIdx] = nextId;
+            nextOrder[nextIdx + 1] = st.id;
+            const step = nextRect.top - currRect.top;
+            order = nextOrder;
+            anchorY = anchorY + (step > 0 ? step : nextRect.height + 10);
+          }
+        }
+      }
+
+      st.order = order;
+      st.anchorY = anchorY;
+      st.currentY = e.clientY;
+      setDragState({
+        id: st.id,
+        anchorY,
+        currentY: e.clientY,
+        order,
+      });
+    };
+
+    const finishDrag = () => {
+      const st = dragStateRef.current;
+      dragStateRef.current = null;
+      setDragState(null);
+      if (st) {
+        const changed = st.order.some((id, i) => id !== st.initialOrder[i]);
+        if (changed) {
+          onReorderTexts(st.order);
+        }
+      }
+    };
+
+    window.addEventListener("pointermove", handlePointerMove, { passive: true });
+    window.addEventListener("pointerup", finishDrag);
+    window.addEventListener("pointercancel", finishDrag);
+    return () => {
+      window.removeEventListener("pointermove", handlePointerMove);
+      window.removeEventListener("pointerup", finishDrag);
+      window.removeEventListener("pointercancel", finishDrag);
+    };
+  }, [isDraggingAny, onReorderTexts]);
+
+  const startHandleDrag = (
+    e: React.PointerEvent<HTMLButtonElement>,
+    textId: string,
+  ) => {
+    if (e.button !== 0 && e.pointerType === "mouse") return;
+    e.preventDefault();
+    e.stopPropagation();
+    const initialOrder = texts.map((t) => t.id);
+    const next = {
+      id: textId,
+      anchorY: e.clientY,
+      currentY: e.clientY,
+      order: initialOrder,
+      initialOrder,
+    };
+    dragStateRef.current = next;
+    setDragState({
+      id: textId,
+      anchorY: e.clientY,
+      currentY: e.clientY,
+      order: initialOrder,
+    });
+  };
+
+  const handleMoveByKeyboard = (textId: string, delta: -1 | 1) => {
+    const ids = texts.map((t) => t.id);
+    const idx = ids.indexOf(textId);
+    const target = idx + delta;
+    if (idx < 0 || target < 0 || target >= ids.length) return;
+    const next = [...ids];
+    [next[idx], next[target]] = [next[target], next[idx]];
+    onReorderTexts(next);
+  };
 
   // Görünür metinlerin uç uca birleştirilmiş sayfaları
   const visibleStitchedPages = useMemo(
@@ -1494,7 +1652,7 @@ export default function MetinTekrarPanel({
   }
 
   // =================================================================
-  // 2. METİN LİSTESİ (2. Fotoğraf Stili Hap Satırlar + Göz İkonuyla Uç Uca Akışı Seç)
+  // 2. METİN LİSTESİ (Hap Satırlar + En Solda 3 Çizgi Tutamağı + Yerinde Silikleştirme)
   // =================================================================
   const renderPillRow = (doc: EzberTextDocument, isHidden: boolean, rowIdx: number) => {
     const prog = progressById[doc.id] ?? EMPTY_TEXT_PROGRESS;
@@ -1503,30 +1661,77 @@ export default function MetinTekrarPanel({
     ).length;
     const span = !isHidden ? textPageSpanById[doc.id] : undefined;
     const theme = getTextTheme(doc.id, rowIdx);
+    const isDraggingThis = dragState?.id === doc.id;
+    const dragOffsetY = isDraggingThis
+      ? dragState.currentY - dragState.anchorY
+      : 0;
 
     return (
       <div
         key={doc.id}
+        ref={(el) => {
+          rowRefs.current[doc.id] = el;
+        }}
         data-metin-row={doc.id}
         data-metin-hidden={isHidden ? "true" : "false"}
-        className={`flex items-center gap-2 rounded-full border px-2 py-1.5 transition-all sm:px-3 sm:py-2 ${
+        data-metin-dragging={isDraggingThis ? "true" : "false"}
+        className={`relative flex items-center gap-1.5 rounded-full border px-2 py-1.5 sm:gap-2 sm:px-3 sm:py-2 ${
+          isDraggingThis
+            ? "z-20 select-none shadow-[0_12px_28px_rgba(15,42,74,0.18)] ring-2 ring-[#1D4E89]/35"
+            : "transition-all"
+        } ${
           isHidden
-            ? "border-dashed border-[#D7C9B0] bg-[#F5EFE2]/80 opacity-75"
+            ? "border-dashed border-[#D7C9B0] bg-[#F5EFE2]/70"
             : "shadow-[0_3px_12px_rgba(15,42,74,0.05)] hover:brightness-[0.985]"
         }`}
-        style={
-          !isHidden
+        style={{
+          ...(!isHidden
             ? {
                 backgroundColor: theme.paperBg,
                 borderColor: theme.outerBorder,
               }
-            : undefined
-        }
+            : {}),
+          ...(isDraggingThis
+            ? {
+                transform: `translateY(${dragOffsetY}px) scale(1.015)`,
+              }
+            : {}),
+        }}
       >
+        {/* En Soldaki Yatay Üç Çizgi — Basılı Tutup Yukarı/Aşağı Sıra Değiştir */}
+        <button
+          type="button"
+          data-drag-handle={doc.id}
+          onPointerDown={(e) => startHandleDrag(e, doc.id)}
+          onKeyDown={(e) => {
+            if (e.key === "ArrowUp") {
+              e.preventDefault();
+              handleMoveByKeyboard(doc.id, -1);
+            } else if (e.key === "ArrowDown") {
+              e.preventDefault();
+              handleMoveByKeyboard(doc.id, 1);
+            }
+          }}
+          aria-label={`${doc.titleTr} sırasını değiştir (yukarı/aşağı sürükle)`}
+          title="Basılı tutup yukarı veya aşağı sürükleyerek sırayı değiştir"
+          style={{ touchAction: "none" }}
+          className={`inline-flex h-9 w-8 shrink-0 select-none items-center justify-center rounded-full transition-colors ${
+            isDraggingThis
+              ? "cursor-grabbing bg-[#1D4E89]/15 text-[#1D4E89]"
+              : isHidden
+                ? "cursor-grab text-[#9A8B74]/60 hover:bg-black/5 hover:text-[#5B6B7C]"
+                : "cursor-grab text-[#8A7960] hover:bg-black/5 hover:text-[#0F2A4A]"
+          }`}
+        >
+          <Menu className="h-4 w-4" strokeWidth={2.2} aria-hidden="true" />
+        </button>
+
         <button
           type="button"
           onClick={() => handleOpenTextFromList(doc, isHidden)}
-          className="flex min-w-0 flex-1 items-center justify-between gap-2 rounded-full px-3 py-1.5 text-start transition-colors hover:bg-[#FAF6EE]/70"
+          className={`flex min-w-0 flex-1 items-center justify-between gap-2 rounded-full px-2 py-1.5 text-start transition-opacity hover:bg-[#FAF6EE]/70 sm:px-3 ${
+            isHidden ? "opacity-40" : ""
+          }`}
         >
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-2">
@@ -1571,23 +1776,24 @@ export default function MetinTekrarPanel({
           </div>
         </button>
 
-        {/* Göz İkonu — Görünür metinler uç uca akışa dahil olur; gizliler akıştan çıkar */}
+        {/* Göz İkonu — Satırı olduğu yerde silikleştirir ve uç uca akıştan çıkarır */}
         <button
           type="button"
           onClick={() => onToggleHideText(doc.id)}
+          aria-pressed={isHidden}
           aria-label={
             isHidden
-              ? `${doc.titleTr} metnini yeniden görünür yap`
-              : `${doc.titleTr} metnini görünmez yap`
+              ? `${doc.titleTr} metnini yeniden aktif et`
+              : `${doc.titleTr} metnini silikleştir`
           }
           title={
             isHidden
-              ? "Görünür yap (uç uca akışa dahil et)"
-              : "Görünmez yap (uç uca akıştan çıkar)"
+              ? "Aktif et (uç uca akışa dahil et)"
+              : "Silikleştir (uç uca akıştan çıkar)"
           }
           className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border transition-colors ${
             isHidden
-              ? "border-[#1D4E89]/40 bg-white text-[#1D4E89] hover:bg-[#EEF5FC]"
+              ? "border-[#D7C9B0] bg-white/80 text-[#7A6A53] hover:border-[#1D4E89]/50 hover:bg-[#EEF5FC] hover:text-[#1D4E89]"
               : "border-[#EAE0CE] bg-[#FAF6EE] text-[#7A6A53] hover:border-[#C88E26] hover:bg-[#FDF4DD] hover:text-[#0F2A4A]"
           }`}
         >
@@ -1602,7 +1808,9 @@ export default function MetinTekrarPanel({
           type="button"
           onClick={() => handleOpenTextFromList(doc, isHidden)}
           aria-label={`${doc.titleTr} metnini aç`}
-          className="inline-flex h-9 w-7 shrink-0 items-center justify-center text-[#8A7960] transition-transform hover:translate-x-0.5 hover:text-[#0F2A4A]"
+          className={`inline-flex h-9 w-7 shrink-0 items-center justify-center text-[#8A7960] transition-transform hover:translate-x-0.5 hover:text-[#0F2A4A] ${
+            isHidden ? "opacity-40" : ""
+          }`}
         >
           <ChevronRight className="h-5 w-5" aria-hidden="true" />
         </button>
@@ -1621,7 +1829,7 @@ export default function MetinTekrarPanel({
               {visibleStitchedPages.length} sayfa)
             </p>
             <p className="text-[11px] font-semibold text-[#6E5B3E]">
-              Gözü açık tüm metinler art arda eklenir; tek akışta kesintisiz tekrar et.
+              Gözü açık tüm metinler bu sırayla art arda eklenir; tek akışta kesintisiz tekrar et.
             </p>
           </div>
           <button
@@ -1640,7 +1848,7 @@ export default function MetinTekrarPanel({
         <div className="flex items-center gap-2">
           <BookOpen className="h-4 w-4 text-[#1D4E89]" aria-hidden="true" />
           <span className="text-xs font-black uppercase tracking-wider text-[#5B6B7C]">
-            Görünür Metinler ({visibleTexts.length})
+            Metinler ({visibleTexts.length}/{texts.length})
           </span>
         </div>
 
@@ -1680,60 +1888,12 @@ export default function MetinTekrarPanel({
         </div>
       </div>
 
-      {/* Görünür Metinler — 2. Fotoğraf Stili Hap Satırlar */}
-      {visibleTexts.length === 0 ? (
-        <div className="rounded-3xl border-2 border-dashed border-[#DFCEAE] bg-[#FFFDF9] p-7 text-center">
-          <EyeOff className="mx-auto h-7 w-7 text-[#9A6B1A]" aria-hidden="true" />
-          <p className="mt-2 text-sm font-black text-[#0F2A4A]">
-            Tüm metinler gizlendi
-          </p>
-          <p className="mt-1 text-xs text-[#5B6B7C]">
-            Aşağıdaki “Gizlenen Metinler” bölümünden göz işaretine basarak uç uca
-            akışa tekrar dahil edebilirsin.
-          </p>
-          {hiddenTexts.length > 0 && (
-            <button
-              type="button"
-              onClick={() => setShowHiddenDrawer(true)}
-              className="mt-3 rounded-full bg-[#1D4E89] px-4 py-2 text-xs font-extrabold text-white"
-            >
-              Gizlenenleri Göster ({hiddenTexts.length})
-            </button>
-          )}
-        </div>
-      ) : (
-        <div className="space-y-2.5">
-          {visibleTexts.map((doc, idx) => renderPillRow(doc, false, idx))}
-        </div>
-      )}
-
-      {/* Gizlenen Metinler Çekmecesi */}
-      {hiddenTexts.length > 0 && (
-        <div className="pt-1">
-          <button
-            type="button"
-            onClick={() => setShowHiddenDrawer((v) => !v)}
-            aria-expanded={showHiddenDrawer}
-            className="flex w-full items-center justify-between rounded-full border border-dashed border-[#D7C6A5] bg-[#FAF6EE] px-4 py-2.5 text-xs font-extrabold text-[#6E5B3E] transition-colors hover:border-[#C88E26] hover:text-[#0F2A4A]"
-          >
-            <span className="inline-flex items-center gap-2">
-              <EyeOff className="h-4 w-4" aria-hidden="true" />
-              <span>Gizlenen Metinler ({hiddenTexts.length})</span>
-            </span>
-            {showHiddenDrawer ? (
-              <ChevronUp className="h-4 w-4" aria-hidden="true" />
-            ) : (
-              <ChevronDown className="h-4 w-4" aria-hidden="true" />
-            )}
-          </button>
-
-          {showHiddenDrawer && (
-            <div className="mt-2.5 space-y-2">
-              {hiddenTexts.map((doc, idx) => renderPillRow(doc, true, idx))}
-            </div>
-          )}
-        </div>
-      )}
+      {/* Tüm Metinler — Tek Liste, En Solda 3 Çizgiyle Sıralama, Göz İkonuyla Yerinde Silikleştirme */}
+      <div className="space-y-2.5">
+        {orderedListTexts.map((doc, idx) =>
+          renderPillRow(doc, hiddenSet.has(doc.id), idx),
+        )}
+      </div>
 
       {/* Yeni Özel Metin Ekle */}
       <div className="flex justify-center pt-2">

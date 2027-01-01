@@ -6,40 +6,75 @@ import { stripArabicTashkeel } from "./book-arabic";
  */
 export const GARIB_PUBLIC_OPEN = false;
 
-export type GaribSourceId = "mufredat" | "nihaye";
+export type GaribSourceId = "kelimatul-kuran" | "mufredat" | "nihaye";
 export type GaribSourceKind = "quran" | "hadith";
 export type GaribStudyMode = "ar-ar" | "ar-tr";
 
 export interface GaribSourceMeta {
   id: GaribSourceId;
+  shortTitle: string;
   title: string;
   titleAr: string;
   authorTr: string;
   authorAr: string;
   subtitle: string;
   kind: GaribSourceKind;
+  supportedModes: readonly GaribStudyMode[];
+  organization: "surah" | "letter";
 }
 
 export const GARIB_SOURCES: readonly GaribSourceMeta[] = [
   {
+    id: "kelimatul-kuran",
+    shortTitle: "Kelimâtü'l-Kur'ân",
+    title: "Kelimâtü'l-Kur'ân (Tefsîr ve Beyân)",
+    titleAr: "كلمات القرآن تفسير وبيان",
+    authorTr: "Hasaneyn Muhammed Mahlûf (ö. 1410/1990)",
+    authorAr: "الشيخ حسنين محمد مخلوف",
+    subtitle:
+      "114 sure sırasıyla Kur'an kelimelerinin özlü Arapça tefsir ve beyanı",
+    kind: "quran",
+    supportedModes: ["ar-ar"],
+    organization: "surah",
+  },
+  {
     id: "mufredat",
+    shortTitle: "el-Müfredât",
     title: "el-Müfredât fî Garîbi'l-Kur'ân",
     titleAr: "المفردات في غريب القرآن",
     authorTr: "Râgıb el-İsfahânî (ö. V./XI. yy)",
     authorAr: "الراغب الأصفهاني",
     subtitle: "Kur'an kelimelerinin kökleri, türevleri ve anlam ayrımları",
     kind: "quran",
+    supportedModes: ["ar-ar", "ar-tr"],
+    organization: "letter",
   },
   {
     id: "nihaye",
+    shortTitle: "en-Nihâye",
     title: "en-Nihâye fî Garîbi'l-Hadîs ve'l-Eser",
     titleAr: "النهاية في غريب الحديث والأثر",
     authorTr: "İbnü'l-Esîr (ö. 606/1210)",
     authorAr: "ابن الأثير الجزري",
     subtitle: "Hadis ve eserlerde geçen garîb lafızların klasik şerhi",
     kind: "hadith",
+    supportedModes: ["ar-ar", "ar-tr"],
+    organization: "letter",
   },
 ] as const;
+
+export function isValidGaribSourceId(value: string): value is GaribSourceId {
+  return (
+    value === "kelimatul-kuran" || value === "mufredat" || value === "nihaye"
+  );
+}
+
+export function isSourceSupportedInMode(
+  source: Pick<GaribSourceMeta, "supportedModes">,
+  mode: GaribStudyMode,
+): boolean {
+  return source.supportedModes.includes(mode);
+}
 
 export interface GaribCard {
   id: string;
@@ -52,6 +87,9 @@ export interface GaribCard {
   exampleAr?: string;
   reference?: string;
   noteTr?: string;
+  surahNumber?: number;
+  surahNameAr?: string;
+  surahNameTr?: string;
   source?: "code" | "supabase";
 }
 
@@ -133,7 +171,7 @@ export function parseAndValidateGaribCardsBatch(
     list = raw;
   } else if (raw && typeof raw === "object") {
     const obj = raw as Record<string, unknown>;
-    if (obj.sourceId === "mufredat" || obj.sourceId === "nihaye") {
+    if (typeof obj.sourceId === "string" && isValidGaribSourceId(obj.sourceId)) {
       sourceOverride = obj.sourceId;
     }
     if (Array.isArray(obj.cards)) {
@@ -168,8 +206,9 @@ export function parseAndValidateGaribCardsBatch(
     if (!word || (!meaningAr && !meaningTr)) continue;
 
     const rawSource = String(item.sourceId ?? item.source_id ?? sourceOverride);
-    const sourceId: GaribSourceId =
-      rawSource === "nihaye" ? "nihaye" : "mufredat";
+    const sourceId: GaribSourceId = isValidGaribSourceId(rawSource)
+      ? rawSource
+      : sourceOverride;
     const root = String(item.root ?? "").trim() || undefined;
     const rawLetter = String(item.letter ?? "").trim();
     const letter = rawLetter
@@ -196,7 +235,8 @@ export function parseAndValidateGaribCardsBatch(
       word,
       ...(root ? { root } : {}),
       meaningAr: meaningAr || meaningTr,
-      meaningTr: meaningTr || meaningAr,
+      meaningTr:
+        sourceId === "kelimatul-kuran" ? meaningTr : meaningTr || meaningAr,
       ...(exampleAr ? { exampleAr } : {}),
       ...(reference ? { reference } : {}),
       ...(noteTr ? { noteTr } : {}),

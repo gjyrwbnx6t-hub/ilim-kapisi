@@ -68,7 +68,9 @@ export default function EzberTakipClient() {
         const hasLocalData =
           Object.keys(localStore.texts).length > 0 ||
           Object.keys(localStore.quranPages).length > 0 ||
-          localStore.customTexts.length > 0;
+          localStore.customTexts.length > 0 ||
+          localStore.hiddenTextIds.length > 0 ||
+          localStore.textOrder.length > 0;
 
         if (!hasLocalData || remoteTime > localTime) {
           setStore(remoteStore);
@@ -204,6 +206,10 @@ export default function EzberTakipClient() {
       updateStore((prev) => ({
         ...prev,
         customTexts: [doc, ...prev.customTexts],
+        textOrder:
+          prev.textOrder.length > 0
+            ? [...prev.textOrder, doc.id]
+            : prev.textOrder,
       }));
     },
     [updateStore],
@@ -218,9 +224,20 @@ export default function EzberTakipClient() {
           ...prev,
           customTexts: prev.customTexts.filter((t) => t.id !== textId),
           hiddenTextIds: prev.hiddenTextIds.filter((id) => id !== textId),
+          textOrder: prev.textOrder.filter((id) => id !== textId),
           texts: nextTexts,
         };
       });
+    },
+    [updateStore],
+  );
+
+  const handleReorderTexts = useCallback(
+    (orderedIds: string[]) => {
+      updateStore((prev) => ({
+        ...prev,
+        textOrder: Array.from(new Set(orderedIds)),
+      }));
     },
     [updateStore],
   );
@@ -330,10 +347,23 @@ export default function EzberTakipClient() {
     [updateStore],
   );
 
-  const allTexts = useMemo(
-    () => [...BUILTIN_EZBER_TEXTS, ...store.customTexts],
-    [store.customTexts],
-  );
+  const allTexts = useMemo(() => {
+    const combined = [...BUILTIN_EZBER_TEXTS, ...store.customTexts];
+    if (store.textOrder.length === 0) return combined;
+    const byId = new Map(combined.map((doc) => [doc.id, doc]));
+    const ordered: EzberTextDocument[] = [];
+    for (const id of store.textOrder) {
+      const found = byId.get(id);
+      if (found) {
+        ordered.push(found);
+        byId.delete(id);
+      }
+    }
+    for (const rest of byId.values()) {
+      ordered.push(rest);
+    }
+    return ordered;
+  }, [store.customTexts, store.textOrder]);
 
   const quranDoneCount = useMemo(() => {
     let count = 0;
@@ -431,6 +461,7 @@ export default function EzberTakipClient() {
           hiddenTextIds={store.hiddenTextIds}
           readingMode={store.readingMode}
           onToggleHideText={handleToggleHideText}
+          onReorderTexts={handleReorderTexts}
           onSetReadingMode={handleSetReadingMode}
           onIncrementTotalReview={handleIncrementTotalReview}
           onAdjustSectionReview={handleAdjustSectionReview}
